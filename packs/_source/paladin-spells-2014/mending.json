@@ -4,11 +4,11 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Repair one break or tear in an object.</p><p lang=\"ru\">Почини один разрыв или перелом предмета.</p>"
+      "value": "<p>This spell repairs a single break or tear in an object you touch, such as a broken chain link, two halves of a broken key, a torn cloak, or a leaking wineskin. As long as the break or tear is no larger than 1 foot in any dimension, you mend it, leaving no trace of the former damage.</p><p>This spell can physically repair a magic item or construct, but the spell can't restore magic to such an object.</p>"
     },
     "source": {
       "rules": "2014",
-      "book": "SRD 5.1",
+      "book": "PHB",
       "license": "CC-BY-4.0"
     },
     "activation": {
@@ -125,7 +125,16 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "blessedWarriorSpell": true
+      "blessedWarriorSpell": true,
+      "contentLocale": {
+        "name": "Починка",
+        "description": "<p>Почини один разрыв или перелом предмета.</p>",
+        "oldDescription": "db375a79",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "dnd5eactivity000": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/commodities/cloth/thread-spindle-white.webp",

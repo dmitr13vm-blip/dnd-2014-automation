@@ -1,11 +1,11 @@
 {
-  "name": "Aura Of Life",
+  "name": "Aura of Life",
   "type": "spell",
   "img": "systems/dnd5e/icons/svg/items/spell.svg",
   "system": {
     "source": {
       "rules": "2014",
-      "book": "Player's Handbook (2014)"
+      "book": "PHB"
     },
     "level": 4,
     "school": "abj",
@@ -46,7 +46,7 @@
     "prepared": 0,
     "ability": "cha",
     "description": {
-      "value": "<p lang=\"en\">Nonhostile creatures within 30 feet resist necrotic damage and cannot have maximum HP reduced. An eligible living creature at zero HP regains 1 HP at turn start.</p><p lang=\"ru\">Невраждебные существа в 30 футах сопротивляются некротическому урону и сохраняют максимум хитов. Подходящее живое существо с 0 хитов восстанавливает 1 в начале хода.</p>"
+      "value": "<p>For the duration, you and nonhostile creatures within 30 feet of you have resistance to necrotic damage, and your hit point maximums cannot be reduced. A nonhostile living creature at 0 hit points regains 1 hit point when it starts its turn in the aura.</p>"
     }
   },
   "effects": [],
@@ -55,7 +55,14 @@
   "flags": {
     "dnd-2014-automation": {
       "paladinSpell": true,
-      "paladinOptionalSpell": false
+      "paladinOptionalSpell": false,
+      "contentLocale": {
+        "name": "Аура жизни",
+        "description": "<p>До конца заклинания ты и невраждебные существа в пределах 30 футов получаете сопротивление некротическому урону. Ваш максимум хитов нельзя уменьшить. Если живое невраждебное существо начинает ход в ауре с 0 хитов, оно восстанавливает 1 хит.</p>",
+        "oldDescription": "add2aec1",
+        "oldName": "Aura Of Life",
+        "oldBook": "Player's Handbook (2014)"
+      }
     }
   }
 }

@@ -4,10 +4,10 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">End spells of level 3 or lower on the chosen creature, object or effect. Make a spellcasting ability check against DC 10 plus the level of each stronger spell.</p><p lang=\"ru\">Закончи заклинания до 3-го круга на выбранной цели. Для более сильных бросай проверку заклинательной характеристики против Сл 10 + круг.</p>"
+      "value": "<p>Choose one creature, object, or magical effect within range. Any spell of 3rd level or lower on the target ends. For each spell of 4th level or higher on the target, make an ability check using your spellcasting ability. The DC equals 10 + the spell's level. On a successful check, the spell ends.</p><p><strong>At Higher Levels.</strong> When you cast this spell using a spell slot of 4th level or higher, you automatically end the effects of a spell on the target if the spell's level is equal to or less than the level of the spell slot you used.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -135,7 +135,16 @@
   "flags": {
     "dnd-2014-automation": {
       "paladinSpell": true,
-      "paladinOptionalSpell": false
+      "paladinOptionalSpell": false,
+      "contentLocale": {
+        "name": "Рассеивание магии",
+        "description": "<p>Закончи заклинания до 3-го круга на выбранной цели. Для более сильных бросай проверку заклинательной характеристики против Сл 10 + круг.</p>",
+        "oldDescription": "4fd615be",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "lHMXMFOvwhBwU5JN": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/skills/melee/sword-damaged-broken-purple.webp",

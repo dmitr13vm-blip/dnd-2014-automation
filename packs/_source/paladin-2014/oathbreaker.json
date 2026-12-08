@@ -8,7 +8,7 @@
     "identifier": "oathbreaker",
     "classIdentifier": "paladin",
     "source": {
-      "book": "Dungeon Master's Guide (2014)",
+      "book": "DMG",
       "rules": "2014"
     },
     "advancement": [
@@ -80,11 +80,20 @@
         },
         "value": {}
       }
-    ]
+    ],
+    "description": {
+      "value": "<p>An Oathbreaker is an evil paladin of at least 3rd level who abandons a sacred oath to pursue dark ambitions or an evil power. The DM decides whether the option is available. Its Channel Divinity options are Control Undead and Dreadful Aspect. Later features are Aura of Hate, Supernatural Resistance, and Dread Lord.</p>"
+    }
   },
   "flags": {
     "dnd-2014-automation": {
-      "paladinOath": "oathbreaker"
+      "paladinOath": "oathbreaker",
+      "contentLocale": {
+        "name": "Клятвопреступник",
+        "description": "<p>Клятвопреступник — злой паладин как минимум 3-го уровня, оставивший священную клятву ради тёмных замыслов или злой силы. Доступность варианта решает ведущий. Варианты Божественного канала — «Подчинение нежити» и «Ужасающий облик». На следующих уровнях он получает «Ауру ненависти», «Сверхъестественное сопротивление» и «Владыку ужаса».</p>",
+        "oldDescription": "811c9dc5",
+        "oldBook": "Dungeon Master's Guide (2014)"
+      }
     }
   }
 }

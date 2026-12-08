@@ -7,11 +7,11 @@
   "system": {
     "identifier": "scornful-rebuke",
     "source": {
-      "book": "Xanathar's Guide to Everything",
+      "book": "XGE",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">While capable, deal psychic damage equal to your Charisma modifier, minimum 1, to a creature that hits you.</p><p lang=\"ru\"><strong>Презрительный отпор.</strong> Пока ты дееспособен, попавшее по тебе существо получает психический урон в размере модификатора Харизмы, минимум 1.</p>"
+      "value": "<p>While capable, deal psychic damage equal to your Charisma modifier, minimum 1, to a creature that hits you.</p>"
     },
     "type": {
       "value": "class",
@@ -28,6 +28,12 @@
         "key": "scornful-rebuke",
         "level": 15,
         "oath": "oath-of-conquest"
+      },
+      "contentLocale": {
+        "name": "Презрительный отпор",
+        "description": "<p><strong>Презрительный отпор.</strong> Пока ты дееспособен, попавшее по тебе существо получает психический урон в размере модификатора Харизмы, минимум 1.</p>",
+        "oldDescription": "fdbfa469",
+        "oldBook": "Xanathar's Guide to Everything"
       }
     }
   }

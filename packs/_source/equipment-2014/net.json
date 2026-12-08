@@ -1,14 +1,14 @@
 {
   "_id": "DlaGearWpn000037",
-  "name": "Net · Сеть",
+  "name": "Net",
   "type": "weapon",
   "img": "icons/tools/fishing/net-simple-brown.webp",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">A hit restrains a Large or smaller creature with a form. A DC 10 Strength check as an action frees a creature. The net has AC 10 and is destroyed by 5 slashing damage. Throwing a net uses the only attack of that action.</p><p lang=\"ru\">Попадание опутывает существо крупного размера или меньше, имеющее форму. Действием можно освободить существо, пройдя проверку Силы Сл 10. У сети КД 10, она рвётся от 5 рубящего урона. Бросок сети занимает единственную атаку этого действия.</p>"
+      "value": "<p>These thickly woven fibers are reinforced for use in combat to entrap and entangle even the most dangerous foes, rendering them vulnerable for assault with other weaponry.</p>\n<p><strong>Special.</strong> A Large or smaller creature hit by a net is restrained until it is freed. A net has no effect on creatures that are formless, or creatures that are Huge or larger. A creature can use its action to make a DC 10 Strength check, freeing itself or another creature within its reach on a success. Dealing 5 slashing damage to the net (AC 10) also frees the creature without harming it, ending the effect and destroying the net. When you use an action, bonus action, or reaction to attack with a net, you can make only one attack regardless of the number of attacks you can normally make.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -245,7 +245,14 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "legacyWeapon": "net"
+      "legacyWeapon": "net",
+      "contentLocale": {
+        "name": "Сеть",
+        "description": "<p>Попадание опутывает существо крупного размера или меньше, имеющее форму. Действием можно освободить существо, пройдя проверку Силы Сл 10. У сети КД 10, она рвётся от 5 рубящего урона. Бросок сети занимает единственную атаку этого действия.</p>",
+        "oldDescription": "0547d8e9",
+        "oldName": "Net · Сеть",
+        "oldBook": "SRD 5.1"
+      }
     }
   },
   "_key": "!items!DlaGearWpn000037"

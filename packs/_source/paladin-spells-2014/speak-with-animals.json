@@ -4,11 +4,11 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Understand and communicate with beasts for ten minutes.</p><p lang=\"ru\">Понимай зверей и разговаривай с ними десять минут.</p>"
+      "value": "<p>You gain the ability to comprehend and verbally communicate with beasts for the duration. The knowledge and awareness of many beasts is limited by their intelligence, but at minimum, beasts can give you information about nearby locations and monsters, including whatever they can perceive or have perceived within the past day. You might be able to persuade a beast to perform a small favor for you, at the DM's discretion.</p>"
     },
     "source": {
       "rules": "2014",
-      "book": "SRD 5.1",
+      "book": "PHB",
       "license": "CC-BY-4.0"
     },
     "activation": {
@@ -128,7 +128,16 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "paladinSpell": false
+      "paladinSpell": false,
+      "contentLocale": {
+        "name": "Разговор с животными",
+        "description": "<p>Понимай зверей и разговаривай с ними десять минут.</p>",
+        "oldDescription": "6dabfc77",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "dnd5eactivity000": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/creatures/abilities/wolf-howl-moon-white.webp",

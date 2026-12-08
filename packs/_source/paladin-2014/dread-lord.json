@@ -7,11 +7,11 @@
   "system": {
     "identifier": "dread-lord",
     "source": {
-      "book": "Dungeon Master's Guide (2014)",
+      "book": "DMG",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">For a minute dim bright light within 30 feet. Enemies frightened by you take 4d10 psychic damage at their turn start inside it. Sight-based attacks against chosen shrouded creatures have disadvantage. Your bonus-action shadow attack deals 3d10 plus Charisma necrotic damage.</p><p lang=\"ru\"><strong>Владыка ужаса.</strong> На минуту приглуши яркий свет в 30 футах. Напуганные тобой враги в области начинают ход с 4к10 психического урона. Атакам по выбранным, окутанным тенью существам, если они зависят от зрения, даётся помеха. Атака тенью за бонусное действие наносит 3к10 + Харизма некротического урона.</p>"
+      "value": "<p>For a minute dim bright light within 30 feet. Enemies frightened by you take 4d10 psychic damage at their turn start inside it. Sight-based attacks against chosen shrouded creatures have disadvantage. Your bonus-action shadow attack deals 3d10 plus Charisma necrotic damage.</p>"
     },
     "type": {
       "value": "class",
@@ -101,6 +101,15 @@
         "key": "dread-lord",
         "level": 20,
         "oath": "oathbreaker"
+      },
+      "contentLocale": {
+        "name": "Владыка ужаса",
+        "description": "<p><strong>Владыка ужаса.</strong> На минуту приглуши яркий свет в 30 футах. Напуганные тобой враги в области начинают ход с 4к10 психического урона. Атакам по выбранным, окутанным тенью существам, если они зависят от зрения, даётся помеха. Атака тенью за бонусное действие наносит 3к10 + Харизма некротического урона.</p>",
+        "oldDescription": "19db9f34",
+        "oldBook": "Dungeon Master's Guide (2014)",
+        "activities": {
+          "DlaDreadShadow01": "Удар тени"
+        }
       }
     }
   }

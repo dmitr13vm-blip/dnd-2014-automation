@@ -4,10 +4,10 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Choose a direction for creatures that fail a Wisdom save to move using their movement. The spell cannot compel obvious fatal movement.</p><p lang=\"ru\">Укажи направление движения целям, провалившим спасбросок Мудрости. Заклинание не принуждает к очевидно смертельному движению.</p>"
+      "value": "<p>Creatures of your choice that you can see within range and that can hear you must make a Wisdom saving throw. A target automatically succeeds on this saving throw if it can't be charmed. On a failed save, a target is affected by this spell. Until the spell ends, you can use a bonus action on each of your turns to designate a direction that is horizontal to you. Each affected target must use as much of its movement as possible to move in that direction on its next turn. It can take any action before it moves. After moving in this way, it can make another Wisdom save to try to end the effect.</p><p>A target isn't compelled to move into an obviously deadly hazard, such as a fire or a pit, but it will provoke opportunity to move in the designated direction.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -202,7 +202,7 @@
       },
       "J8w3t1ZIa72KHHIu": {
         "type": "save",
-        "name": "Repeat Save (After Comand)",
+        "name": "Repeat Save (After Command)",
         "_id": "J8w3t1ZIa72KHHIu",
         "img": "",
         "sort": 200000,
@@ -290,7 +290,21 @@
   "flags": {
     "dnd-2014-automation": {
       "paladinSpell": false,
-      "paladinOptionalSpell": false
+      "paladinOptionalSpell": false,
+      "contentLocale": {
+        "name": "Принуждение",
+        "description": "<p>Укажи направление движения целям, провалившим спасбросок Мудрости. Заклинание не принуждает к очевидно смертельному движению.</p>",
+        "oldDescription": "c512dd28",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "dnd5eactivity000": "Сотворить",
+          "qke4TeKUX3koQVvv": "Отдать приказ существам",
+          "J8w3t1ZIa72KHHIu": "Повторить спасбросок после приказа"
+        },
+        "oldActivities": {
+          "J8w3t1ZIa72KHHIu": "Repeat Save (After Comand)"
+        }
+      }
     }
   },
   "img": "icons/magic/control/voodoo-doll-pain-damage-pink.webp",

@@ -5,7 +5,7 @@
   "system": {
     "source": {
       "rules": "2014",
-      "book": "Xanathar's Guide to Everything"
+      "book": "XGE"
     },
     "level": 4,
     "school": "con",
@@ -187,7 +187,7 @@
     "prepared": 0,
     "ability": "cha",
     "description": {
-      "value": "<p lang=\"en\">Summon a loyal intelligent spirit steed, choosing an appropriate larger form.</p><p lang=\"ru\">Призови верного разумного духа-скакуна в выбранной большей форме.</p>"
+      "value": "<p>Summon a loyal spirit as a griffon, pegasus, peryton, dire wolf, rhinoceros, or saber-toothed tiger in an open space you can see. It uses that form’s statistics, has your choice of celestial, fey, or fiend as its type, and has Intelligence of at least 6. It understands one language you speak. You control it in combat and can communicate telepathically within one mile. While mounted, you may also affect the steed with a spell you cast that targets only yourself. The steed disappears when it reaches 0 hit points or when you dismiss it as an action. Casting again can return the same steed at full hit points. You may have only one steed bonded by this spell or Find Steed.</p>"
     }
   },
   "effects": [],
@@ -196,7 +196,16 @@
   "flags": {
     "dnd-2014-automation": {
       "paladinSpell": true,
-      "paladinOptionalSpell": true
+      "paladinOptionalSpell": true,
+      "contentLocale": {
+        "name": "Поиск высшего скакуна",
+        "description": "<p>Призови верного духа в видимую свободную клетку в облике грифона, пегаса, перитона, лютого волка, носорога или саблезубого тигра. Дух использует характеристики выбранной формы, становится небожителем, феей или исчадием по твоему выбору и имеет Интеллект не ниже 6. Он понимает один из твоих языков. Ты управляешь им в бою и можешь общаться с ним телепатически в пределах мили. Верхом можешь распространить на скакуна своё заклинание, целью которого являешься только ты. Скакун исчезает при 0 хитов или если отпустить его действием. Повторный призыв может вернуть его с полными хитами. Связь со скакуном от этого заклинания или «Поиска скакуна» может быть только одна.</p>",
+        "oldDescription": "7a5f038b",
+        "oldBook": "Xanathar's Guide to Everything",
+        "activities": {
+          "DlaGreaterSteed1": "Призвать скакуна"
+        }
+      }
     }
   }
 }

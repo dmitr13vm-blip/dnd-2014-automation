@@ -7,11 +7,11 @@
   "system": {
     "identifier": "aura-of-hate",
     "source": {
-      "book": "Dungeon Master's Guide (2014)",
+      "book": "DMG",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">Yourself, fiends and undead in 10 feet gain your Charisma modifier, minimum 1, to melee weapon damage. It cannot stack with another such aura. Radius rises to 30 feet at level 18.</p><p lang=\"ru\"><strong>Аура ненависти.</strong> Ты, исчадия и нежить в 10 футах прибавляете твой модификатор Харизмы, минимум 1, к урону рукопашного оружия. Одинаковые ауры не складываются. На 18-м уровне радиус 30 футов.</p>"
+      "value": "<p>Yourself, fiends and undead in 10 feet gain your Charisma modifier, minimum 1, to melee weapon damage. It cannot stack with another such aura. Radius rises to 30 feet at level 18.</p>"
     },
     "type": {
       "value": "class",
@@ -28,6 +28,12 @@
         "key": "aura-of-hate",
         "level": 7,
         "oath": "oathbreaker"
+      },
+      "contentLocale": {
+        "name": "Аура ненависти",
+        "description": "<p><strong>Аура ненависти.</strong> Ты, исчадия и нежить в 10 футах прибавляете твой модификатор Харизмы, минимум 1, к урону рукопашного оружия. Одинаковые ауры не складываются. На 18-м уровне радиус 30 футов.</p>",
+        "oldDescription": "a56c32e9",
+        "oldBook": "Dungeon Master's Guide (2014)"
       }
     }
   }

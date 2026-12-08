@@ -4,11 +4,11 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">A creature that hurt you makes a Dexterity save against fire damage.</p><p lang=\"ru\">Нанёсшее тебе урон существо совершает спасбросок Ловкости против урона огнём.</p>"
+      "value": "<p>When you are damaged by a creature within 60 feet of you that you can see, you point your finger, and the creature that damaged you is momentarily surrounded by hellish flames. The creature must make a Dexterity saving throw. It takes 2d10 fire damage on a failed save, or half as much damage on a successful one.</p><p><strong>At Higher Levels.</strong> When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d10 for each slot level above 1st.</p>"
     },
     "source": {
       "rules": "2014",
-      "book": "SRD 5.1",
+      "book": "PHB",
       "license": "CC-BY-4.0"
     },
     "activation": {
@@ -148,7 +148,16 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "paladinSpell": false
+      "paladinSpell": false,
+      "contentLocale": {
+        "name": "Адское возмездие",
+        "description": "<p>Нанёсшее тебе урон существо совершает спасбросок Ловкости против урона огнём.</p>",
+        "oldDescription": "857daf0f",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "dnd5eactivity000": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/magic/fire/flame-burning-skeleton-explosion.webp",

@@ -4,10 +4,10 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Fill an area with thick growth that slows travel, or enrich the land after a longer casting.</p><p lang=\"ru\">Заполни область густой растительностью, замедляющей движение, или удобри землю при продолжительном сотворении.</p>"
+      "value": "<p>This spell channels vitality into plants within a specific area. There are two possible uses for the spell, granting either immediate or long-term benefits.</p><p>If you cast this spell using 1 action, choose a point within range. All normal plants in a 100-foot radius centered on that point become thick and overgrown. A creature moving through the area must spend 4 feet of movement for every 1 foot it moves.</p><p>You can exclude one or more areas of any size within the spell's area from being affected.</p><p>If you cast this spell over 8 hours, you enrich the land. All plants in a half-mile radius centered on a point within range become enriched for 1 year. The plants yield twice the normal amount of food when harvested.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -206,7 +206,17 @@
   "flags": {
     "dnd-2014-automation": {
       "paladinSpell": false,
-      "paladinOptionalSpell": false
+      "paladinOptionalSpell": false,
+      "contentLocale": {
+        "name": "Рост растений",
+        "description": "<p>Заполни область густой растительностью, замедляющей движение, или удобри землю при продолжительном сотворении.</p>",
+        "oldDescription": "00e6be49",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "7LSLjVemL20laO4P": "Сотворить действием",
+          "QCOidGIiPcyNjj9Y": "Сотворить за 8 часов"
+        }
+      }
     }
   },
   "img": "icons/magic/nature/plant-sprout-snow-green.webp",

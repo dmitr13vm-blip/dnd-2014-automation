@@ -4,11 +4,11 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">While concentrating, sense the direction of a known object, subject to range and barriers.</p><p lang=\"ru\">Пока длится концентрация, определяй направление к знакомому предмету с учётом дальности и преград.</p>"
+      "value": "<p>Describe or name an object that is familiar to you. You sense the direction to the object's location, as long as that object is within 1,000 feet of you. If the object is in motion, you know the direction of its movement.</p><p>The spell can locate a specific object known to you, as long as you have seen it up close—within 30 feet—at least once. Alternatively, the spell can locate the nearest object of a particular kind, such as a certain kind of apparel, jewelry, furniture, tool, or weapon.</p><p>This spell can't locate an object if any thickness of lead, even a thin sheet, blocks a direct path between you and the object.</p>"
     },
     "source": {
       "rules": "2014",
-      "book": "SRD 5.1",
+      "book": "PHB",
       "license": "CC-BY-4.0"
     },
     "activation": {
@@ -125,7 +125,16 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "paladinSpell": true
+      "paladinSpell": true,
+      "contentLocale": {
+        "name": "Поиск предмета",
+        "description": "<p>Пока длится концентрация, определяй направление к знакомому предмету с учётом дальности и преград.</p>",
+        "oldDescription": "d3ec8fc1",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "dnd5eactivity000": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/commodities/treasure/statue-runed-blue-grey.webp",

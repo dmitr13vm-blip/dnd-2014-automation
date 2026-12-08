@@ -7,11 +7,11 @@
   "system": {
     "identifier": "inspiring-smite",
     "source": {
-      "book": "Tasha’s Cauldron of Everything",
+      "book": "TCE",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">After Divine Smite, distribute a temporary hit point pool of 2d8 plus your level.</p><p lang=\"ru\">После Божественной кары распредели запас временных хитов, равный 2d8 + уровень паладина.</p>"
+      "value": "<p>Immediately after you deal damage with Divine Smite, you can use a bonus action and Channel Divinity to grant temporary hit points to creatures of your choice within 30 feet, including yourself. Roll 2d8, add your paladin level, and divide that many temporary hit points among the creatures as you choose.</p>"
     },
     "type": {
       "value": "class",
@@ -36,7 +36,16 @@
   "effects": [],
   "flags": {
     "dnd-2014-automation": {
-      "paladinChannel": "inspiring-smite"
+      "paladinChannel": "inspiring-smite",
+      "contentLocale": {
+        "name": "Вдохновляющая кара",
+        "description": "<p>Сразу после нанесения урона Божественной карой можешь бонусным действием потратить Божественный канал. Брось 2к8, прибавь уровень паладина и по своему выбору распредели столько временных хитов между существами в пределах 30 футов. Ты можешь выбрать и себя.</p>",
+        "oldDescription": "6ed104a7",
+        "oldBook": "Tasha’s Cauldron of Everything",
+        "activities": {
+          "DlaChannelAb0016": "Вдохновляющая кара"
+        }
+      }
     }
   }
 }

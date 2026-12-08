@@ -4,10 +4,10 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">End curses affecting a creature or object. Cursed items can be removed after breaking their attunement.</p><p lang=\"ru\">Сними проклятия с существа или предмета. Проклятый предмет можно снять после разрыва настройки.</p>"
+      "value": "<p>At your touch, all curses affecting one creature or object end. If the object is a cursed magic item, its curse remains, but the spell breaks its owner's Attunement to the object so it can be removed or discarded.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -125,7 +125,16 @@
   "flags": {
     "dnd-2014-automation": {
       "paladinSpell": true,
-      "paladinOptionalSpell": false
+      "paladinOptionalSpell": false,
+      "contentLocale": {
+        "name": "Снятие проклятия",
+        "description": "<p>Сними проклятия с существа или предмета. Проклятый предмет можно снять после разрыва настройки.</p>",
+        "oldDescription": "306e8762",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "dnd5eactivity000": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/sundries/scrolls/scroll-bound-sealed-red-green.webp",

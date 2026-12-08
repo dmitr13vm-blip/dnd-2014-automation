@@ -4,11 +4,11 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Neutralize an existing poison and protect the creature from poison for an hour.</p><p lang=\"ru\">Нейтрализуй один яд и дай существу защиту от яда на час.</p>"
+      "value": "<p>You touch a creature. If it is poisoned, you neutralize the poison. If more than one poison afflicts the target, you neutralize one poison that you know is present, or you neutralize one at random.</p><p>For the duration, the target has advantage on saving throws against being &amp;Reference[poisoned apply=false], and it has resistance to poison damage.</p>"
     },
     "source": {
       "rules": "2014",
-      "book": "SRD 5.1",
+      "book": "PHB",
       "license": "CC-BY-4.0"
     },
     "activation": {
@@ -132,7 +132,16 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "paladinSpell": true
+      "paladinSpell": true,
+      "contentLocale": {
+        "name": "Защита от яда",
+        "description": "<p>Нейтрализуй один яд и дай существу защиту от яда на час.</p>",
+        "oldDescription": "f4f0015b",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "dnd5eactivity000": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/skills/toxins/symbol-poison-drop-skull-green.webp",

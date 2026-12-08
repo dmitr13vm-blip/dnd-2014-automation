@@ -133,7 +133,7 @@
     },
     "details": {
       "biography": {
-        "value": "<p>A greater steed summoned by a paladin. Its creature type is selected when it is summoned.</p><p>Дух-скакун паладина. Тип духа выбирается при призыве.</p>"
+        "value": "<p>A greater steed summoned by a paladin. Its creature type is selected when it is summoned.</p>"
       },
       "alignment": "Unaligned",
       "race": null,
@@ -511,7 +511,7 @@
     },
     "tools": {},
     "source": {
-      "book": "SRD 5.1",
+      "book": "MM",
       "rules": "2014",
       "license": "CC-BY-4.0"
     }
@@ -616,11 +616,11 @@
       "img": "icons/creatures/abilities/mouth-teeth-rows-red.webp",
       "system": {
         "description": {
-          "value": "<p>Bite · spirit steed</p>"
+          "value": "<p>[[/attack extended]]. [[/damage extended]].</p>"
         },
         "source": {
           "custom": "",
-          "book": "",
+          "book": "MM",
           "page": "",
           "license": "CC-BY-4.0",
           "rules": "2014",
@@ -809,7 +809,15 @@
       },
       "effects": [],
       "sort": 0,
-      "flags": {},
+      "flags": {
+        "dnd-2014-automation": {
+          "contentLocale": {
+            "name": "Укус",
+            "description": "<p>Дальность 5 фт. При попадании — 10 (1к10 + 5) колющего урона.</p>",
+            "oldDescription": "c1ce2927"
+          }
+        }
+      },
       "_key": "!actors.items!DlaPalSteed00011.npiswgaiGzupcEmw"
     },
     {
@@ -819,11 +827,11 @@
       "img": "icons/commodities/claws/claw-canine-brown-grey.webp",
       "system": {
         "description": {
-          "value": "<p>Claw · spirit steed</p>"
+          "value": "<p>[[/attack extended]]. [[/damage extended]].</p>"
         },
         "source": {
           "custom": "",
-          "book": "",
+          "book": "MM",
           "page": "",
           "license": "CC-BY-4.0",
           "rules": "2014",
@@ -1012,7 +1020,15 @@
       },
       "effects": [],
       "sort": 0,
-      "flags": {},
+      "flags": {
+        "dnd-2014-automation": {
+          "contentLocale": {
+            "name": "Коготь",
+            "description": "<p>Дальность 5 фт. При попадании — 12 (2к6 + 5) рубящего урона.</p>",
+            "oldDescription": "c47dcd24"
+          }
+        }
+      },
       "_key": "!actors.items!DlaPalSteed00011.I9zJprscDFYpwwJR"
     },
     {
@@ -1022,11 +1038,11 @@
       "img": "icons/creatures/mammals/wolf-howl-moon-forest-blue.webp",
       "system": {
         "description": {
-          "value": "<p>Keen Smell · spirit steed</p>"
+          "value": "<p>The monster has advantage on Wisdom (Perception) checks that rely on smell.</p>"
         },
         "source": {
           "custom": "",
-          "book": "",
+          "book": "MM",
           "page": "",
           "license": "CC-BY-4.0",
           "rules": "2014",
@@ -1058,7 +1074,15 @@
       },
       "effects": [],
       "sort": -100000,
-      "flags": {},
+      "flags": {
+        "dnd-2014-automation": {
+          "contentLocale": {
+            "name": "Острый нюх",
+            "description": "<p>Зверь совершает с преимуществом проверки Мудрости (Внимательность), полагающиеся на обоняние.</p>",
+            "oldDescription": "cb9d0a35"
+          }
+        }
+      },
       "_key": "!actors.items!DlaPalSteed00011.VoyNdCLFhXcu3pSQ"
     },
     {
@@ -1068,11 +1092,11 @@
       "img": "icons/creatures/abilities/cougar-pounce-stalk-black.webp",
       "system": {
         "description": {
-          "value": "<p>Pounce · spirit steed</p>"
+          "value": "<p>If the monster moves at least 20 feet straight toward a creature and then hits it with a claw attack on the same turn, that target must succeed on a [[/save]] saving throw or be knocked &amp;Reference[prone].</p><p>If the target is prone, the monster can make one [[/item .npiswgaiGzupcEmw]]{bite} attack against it as a bonus action.</p>"
         },
         "source": {
           "custom": "",
-          "book": "",
+          "book": "MM",
           "page": "",
           "license": "CC-BY-4.0",
           "rules": "2014",
@@ -1186,12 +1210,32 @@
       },
       "effects": [],
       "sort": 0,
-      "flags": {},
+      "flags": {
+        "dnd-2014-automation": {
+          "contentLocale": {
+            "name": "Прыжок",
+            "description": "<p>Если тигр движется прямо к цели минимум на 20 фт. и в тот же ход попадает когтем, цель совершает спасбросок Силы Сл 14 или падает ничком. По цели, лежащей ничком, тигр может нанести укус бонусным действием.</p>",
+            "oldDescription": "38e685d7",
+            "activities": {
+              "8dIa5DwJPOAhNkpx": "Спасбросок против прыжка"
+            }
+          }
+        }
+      },
       "_key": "!actors.items!DlaPalSteed00011.9Ayx6ARdliy8D5lj"
     }
   ],
   "effects": [],
   "sort": 0,
-  "flags": {},
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Саблезубый тигр",
+        "description": "<p>Дух-скакун паладина. Тип духа выбирается при призыве.</p>",
+        "oldDescription": "76699e25",
+        "oldBook": "SRD 5.1"
+      }
+    }
+  },
   "_key": "!actors!DlaPalSteed00011"
 }

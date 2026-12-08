@@ -7,12 +7,12 @@
   "system": {
     "identifier": "fighting-style",
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
     "description": {
-      "value": "<p lang=\"en\">Choose a fighting style from Defense, Dueling, Great Weapon Fighting and Protection. Each fighting style can be chosen only once.</p><p lang=\"ru\"><strong>Боевой стиль.</strong> Выбери один боевой стиль из «Обороны», «Дуэлянта», «Сражения большим оружием» и «Защиты». Каждый стиль можно выбрать только один раз.</p>"
+      "value": "<p>You adopt a particular style of fighting as your specialty. Choose one of the following options from the appropriate class list. You can't take a Fighting Style option more than once, even if you later get to choose again.</p>\n<p>Defense</p>\n<p>Dueling</p>\n<p>Great Weapon Fighting</p>\n<p>Protection</p>"
     },
     "type": {
       "value": "class",
@@ -30,5 +30,18 @@
       }
     }
   },
-  "effects": []
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Боевой стиль",
+        "description": "<p><strong>Боевой стиль.</strong> Выбери один боевой стиль из «Обороны», «Дуэлянта», «Сражения большим оружием» и «Защиты». Каждый стиль можно выбрать только один раз.</p>",
+        "oldDescription": "c72bc59e",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "DlaChooseStyle01": "Выбрать боевой стиль"
+        }
+      }
+    }
+  }
 }

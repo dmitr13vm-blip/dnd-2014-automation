@@ -1,3 +1,4 @@
+import { contentLanguage } from "../content-language.mjs";
 import { chooseOath, chooseOathDocument, hasOath } from "./actions.mjs";
 import { escape, form, local, runOnce, select, warn } from "./foundry.mjs";
 import { MODULE, paladinLevel } from "./rules.mjs";
@@ -18,11 +19,6 @@ function startingPaladin(actor) {
 function hasWeapons(actor) {
   return actor.itemTypes.weapon?.some(item => item.system.identifier !== "unarmed-strike"
     && item.system.quantity > 0);
-}
-
-function localizedName(item) {
-  const [en, ru] = item.name.split(" · ");
-  return game.i18n.lang === "ru" && ru ? ru : en;
 }
 
 function copyGear(source, quantity, equipped, container=null) {
@@ -46,18 +42,18 @@ export async function startingEquipment(actor) {
   }));
   function choices(types) {
     return [...byKey].filter(([, item]) => types.includes(item.system.type?.value))
-      .map(([key, item]) => [key, localizedName(item)])
-      .sort((a, b) => a[1].localeCompare(b[1], game.i18n.lang));
+      .map(([key, item]) => [key, item.name])
+      .sort((a, b) => a[1].localeCompare(b[1], contentLanguage()));
   }
   const martial = choices(["martialM", "martialR"]);
   const longsword = martial.findIndex(([key]) => key === "longsword");
   if (longsword > 0) martial.unshift(...martial.splice(longsword, 1));
   const simple = choices(["simpleM"]).filter(([key]) => key !== "unarmed-strike");
-  const bundle = ["priests-pack", "explorers-pack"].map(key => [key, localizedName(byKey.get(key))]);
+  const bundle = ["priests-pack", "explorers-pack"].map(key => [key, byKey.get(key).name]);
   const choice = await form(local("StartingEquipment"),
     `<p>${escape(local("StartingEquipmentHint"))}</p>`
     + select("first", local("FirstWeapon"), martial)
-    + select("second", local("SecondWeapon"), [["shield", localizedName(byKey.get("shield"))], ...martial])
+    + select("second", local("SecondWeapon"), [["shield", byKey.get("shield").name], ...martial])
     + select("simple", local("SimpleWeapon"), [["javelins", local("FiveJavelins")], ...simple])
     + select("pack", local("EquipmentPack"), bundle));
   if (!choice || actor.getFlag(MODULE, "startingGear")) return;

@@ -133,7 +133,7 @@
     },
     "details": {
       "biography": {
-        "value": "<p>A greater steed summoned by a paladin. Its creature type is selected when it is summoned.</p><p>Дух-скакун паладина. Тип духа выбирается при призыве.</p>"
+        "value": "<p>A greater steed summoned by a paladin. Its creature type is selected when it is summoned.</p>"
       },
       "alignment": "Unaligned",
       "race": null,
@@ -511,7 +511,7 @@
     },
     "tools": {},
     "source": {
-      "book": "SRD 5.1",
+      "book": "MM",
       "rules": "2014",
       "license": "CC-BY-4.0"
     }
@@ -616,11 +616,11 @@
       "img": "icons/skills/wounds/bone-broken-tooth-fang-red.webp",
       "system": {
         "description": {
-          "value": "<p>Gore · spirit steed</p>"
+          "value": "<p>[[/attack extended]]. [[/damage extended]].</p>"
         },
         "source": {
           "custom": "",
-          "book": "",
+          "book": "MM",
           "page": "",
           "license": "CC-BY-4.0",
           "rules": "2014",
@@ -809,7 +809,15 @@
       },
       "effects": [],
       "sort": 0,
-      "flags": {},
+      "flags": {
+        "dnd-2014-automation": {
+          "contentLocale": {
+            "name": "Удар рогами",
+            "description": "<p>Дальность 5 фт. При попадании — 14 (2к8 + 5) дробящего урона.</p>",
+            "oldDescription": "e617ebbc"
+          }
+        }
+      },
       "_key": "!actors.items!DlaPalSteed00010.uFv78t6CwySS1gio"
     },
     {
@@ -819,11 +827,11 @@
       "img": "icons/creatures/mammals/bull-horns-eyes-glowin-orange.webp",
       "system": {
         "description": {
-          "value": "<p>Charge · spirit steed</p>"
+          "value": "<p>If the monster moves at least 20 feet straight toward a target and then hits it with a gore attack on the same turn, the target takes an extra [[/damage average]] damage.</p><p>If the target is a creature, it must succeed on a [[/save]] saving throw or be knocked &amp;Reference[prone].</p>"
         },
         "source": {
           "custom": "",
-          "book": "",
+          "book": "MM",
           "page": "",
           "license": "CC-BY-4.0",
           "rules": "2014",
@@ -953,12 +961,32 @@
       },
       "effects": [],
       "sort": 0,
-      "flags": {},
+      "flags": {
+        "dnd-2014-automation": {
+          "contentLocale": {
+            "name": "Рывок",
+            "description": "<p>Если носорог движется прямо к цели минимум на 20 фт. и в тот же ход попадает рогом, цель получает дополнительно 9 (2к8) дробящего урона. Существо совершает спасбросок Силы Сл 15, иначе падает ничком.</p>",
+            "oldDescription": "265e663d",
+            "activities": {
+              "UtbfE0oWqyvC06Yg": "Спасбросок против рывка"
+            }
+          }
+        }
+      },
       "_key": "!actors.items!DlaPalSteed00010.vVxV62ZM3EEkz4KX"
     }
   ],
   "effects": [],
   "sort": 0,
-  "flags": {},
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Носорог",
+        "description": "<p>Дух-скакун паладина. Тип духа выбирается при призыве.</p>",
+        "oldDescription": "76699e25",
+        "oldBook": "SRD 5.1"
+      }
+    }
+  },
   "_key": "!actors!DlaPalSteed00010"
 }

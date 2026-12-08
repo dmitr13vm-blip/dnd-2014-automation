@@ -7,11 +7,11 @@
   "system": {
     "identifier": "aura-of-conquest",
     "source": {
-      "book": "Xanathar's Guide to Everything",
+      "book": "XGE",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">While capable, emanate 10 feet through openings, extending to 30 at level 18. Creatures frightened of you inside have zero speed and take psychic damage equal to half your paladin level at turn start.</p><p lang=\"ru\"><strong>Аура завоевания.</strong> Пока ты дееспособен, в радиусе 10 футов существа, испуганные тобой, теряют скорость и в начале хода получают психический урон в половину уровня паладина. Полное укрытие блокирует ауру, на 18-м уровне радиус 30 футов.</p>"
+      "value": "<p>While capable, emanate 10 feet through openings, extending to 30 at level 18. Creatures frightened of you inside have zero speed and take psychic damage equal to half your paladin level at turn start.</p>"
     },
     "type": {
       "value": "class",
@@ -28,6 +28,12 @@
         "key": "aura-of-conquest",
         "level": 7,
         "oath": "oath-of-conquest"
+      },
+      "contentLocale": {
+        "name": "Аура покорения",
+        "description": "<p><strong>Аура завоевания.</strong> Пока ты дееспособен, в радиусе 10 футов существа, испуганные тобой, теряют скорость и в начале хода получают психический урон в половину уровня паладина. Полное укрытие блокирует ауру, на 18-м уровне радиус 30 футов.</p>",
+        "oldDescription": "03ce8afc",
+        "oldBook": "Xanathar's Guide to Everything"
       }
     }
   }

@@ -7,11 +7,11 @@
   "system": {
     "identifier": "aura-of-the-guardian",
     "source": {
-      "book": "Xanathar's Guide to Everything",
+      "book": "XGE",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">React to take the damage of a creature within 10 feet, rising to 30 feet at level 18. The damage cannot be reduced and other consequences stay with the original target.</p><p lang=\"ru\"><strong>Аура стража.</strong> Реакцией прими урон цели в радиусе 10 футов, с 18-го уровня в 30 футах. Перенесённый урон нельзя уменьшить, остальные эффекты остаются на исходной цели.</p>"
+      "value": "<p>React to take the damage of a creature within 10 feet, rising to 30 feet at level 18. The damage cannot be reduced and other consequences stay with the original target.</p>"
     },
     "type": {
       "value": "class",
@@ -28,6 +28,12 @@
         "key": "aura-of-the-guardian",
         "level": 7,
         "oath": "oath-of-redemption"
+      },
+      "contentLocale": {
+        "name": "Аура стража",
+        "description": "<p><strong>Аура стража.</strong> Реакцией прими урон цели в радиусе 10 футов, с 18-го уровня в 30 футах. Перенесённый урон нельзя уменьшить, остальные эффекты остаются на исходной цели.</p>",
+        "oldDescription": "ef818907",
+        "oldBook": "Xanathar's Guide to Everything"
       }
     }
   }

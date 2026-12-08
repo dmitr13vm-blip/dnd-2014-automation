@@ -7,11 +7,11 @@ import { registerVampireHooks, vampireRegeneration } from "../scripts/vampire-sp
 function harness() {
   const events = new Map();
   function fire(name, ...args) {
-    for (const callback of events.get(name) ?? []) callback(...args);
+    for (const callback of events.get(name) ?? []) if (callback(...args) === false) return false;
   }
-  const gm = { id: "gm", isActiveGM: true };
+  const gm = { id: "gm", isActiveGM: true, active: true };
   const globals = {
-    game: { user: gm, users: { activeGM: gm }, time: { worldTime: 0 }, combats: {} },
+    game: { user: gm, users: { activeGM: gm }, time: { worldTime: 0 }, combats: {}, messages: new Map() },
     Hooks: {
       on(name, fn) { events.set(name, [...(events.get(name) ?? []), fn]); },
       onError(_scope, error) { throw error; }
@@ -26,19 +26,23 @@ function harness() {
       uuid: vampire ? "Actor.vampire" : "Actor.target", isOwner: true, statuses: new Set(),
       system: { attributes }, getFlag: (_scope, key) => flags.get(key),
       async setFlag(_scope, key, value) { flags.set(key, value); },
+      async toggleStatusEffect(status) { this.statuses.add(status); },
       async update(changes) {
+        const biteDrains = {};
         for (const [key, value] of Object.entries(changes)) {
+          if (key.startsWith(`flags.${MODULE}.biteDrains.`)) biteDrains[key.split(".").at(-1)] = value;
           if (key.startsWith(`flags.${MODULE}.`)) flags.set(key.slice(`flags.${MODULE}.`.length), value);
           if (key.startsWith("system.attributes.hp.")) attributes.hp[key.split(".").at(-1)] = value;
         }
-        attributes.hp.effectiveMax = attributes.hp.max + attributes.hp.tempmax;
+        attributes.hp.effectiveMax = Math.max(0, attributes.hp.max + attributes.hp.tempmax);
+        fire("updateActor", this, { flags: { [MODULE]: { biteDrains } } }, {}, game.user.id);
       },
       async applyDamage(parts, options={}) {
         const amount = parts.reduce((total, part) => total + (part.type === "healing" ? -part.value : part.value), 0);
         const summary = Object.assign(parts.map(part => ({ ...part })), { amount });
         fire("dnd5e.calculateDamage", this, summary, options);
         const updates = { "system.attributes.hp.value": Math.max(0, attributes.hp.value - amount) };
-        fire("dnd5e.preApplyDamage", this, amount, updates, options);
+        if (fire("dnd5e.preApplyDamage", this, amount, updates, options) === false) return;
         await this.update(updates);
         fire("dnd5e.applyDamage", this, amount, options);
       }
@@ -92,27 +96,47 @@ test("radiant damage disables only the next regeneration and scene areas apply t
   }
 });
 
-test("a bite drains only necrotic damage after resistance and heals the vampire once", async () => {
+test("each bite from the same chat action drains final necrotic damage and heals the vampire once", async () => {
   const { actor, fire, cleanup } = harness();
   try {
     const victim = actor();
     const vampire = actor({ vampire: true });
-    const origin = { id: "damage-card", system: { origin: "attack-card" },
-      getAssociatedActivity: () => ({ id: "Y3OF7ilrZH7nRDlp", actor: vampire }) };
-    const options = { originatingMessage: origin };
+    const root = { id: "usage-card", getAssociatedActivity: () => ({ id: "Y3OF7ilrZH7nRDlp", actor: vampire }) };
+    function roll(id) {
+      const card = { type: "damage", id, system: { origin: root }, getOriginatingMessage: () => root };
+      game.messages.set(id, card);
+      return { originatingMessage: card };
+    }
     const parts = [{ type: "piercing", value: 5 }, { type: "necrotic", value: 3 }];
-    const changes = { "system.attributes.hp.value": 32, "system.attributes.hp.tempmax": 0 };
-    fire("dnd5e.calculateDamage", victim, parts, options);
-    fire("dnd5e.preApplyDamage", victim, 8, changes, options);
-    await victim.update(changes);
-    fire("dnd5e.applyDamage", victim, 8, options);
+    const first = roll("damage1");
+    const second = roll("damage2");
+    await victim.applyDamage(parts, first);
+    await victim.applyDamage(parts, second);
     await new Promise(resolve => setImmediate(resolve));
-    assert.equal(victim.system.attributes.hp.effectiveMax, 79);
-    assert.equal(vampire.system.attributes.hp.value, 43);
-    fire("dnd5e.calculateDamage", victim, parts, options);
-    const repeated = {};
-    fire("dnd5e.preApplyDamage", victim, 8, repeated, options);
-    assert.deepEqual(repeated, {});
+    assert.equal(victim.system.attributes.hp.effectiveMax, 76);
+    assert.equal(victim.system.attributes.hp.value, 24);
+    assert.equal(vampire.system.attributes.hp.value, 46);
+
+    await victim.applyDamage(parts, first);
+    assert.equal(victim.system.attributes.hp.effectiveMax, 76);
+    assert.equal(victim.system.attributes.hp.value, 24);
+    assert.equal(vampire.system.attributes.hp.value, 46);
+
+    const short = { updateData: {}, deltas: { hitPoints: 0 } };
+    fire("dnd5e.preRestCompleted", victim, short, { type: "short" });
+    assert.deepEqual(short.updateData, {});
+    const long = { updateData: { "system.attributes.hp.value": 76 }, deltas: { hitPoints: 52 } };
+    fire("dnd5e.preRestCompleted", victim, long, { type: "long", recoverTempMax: false });
+    await victim.update(long.updateData);
+    assert.equal(victim.system.attributes.hp.effectiveMax, 82);
+    assert.equal(victim.system.attributes.hp.value, 82);
+    assert.equal(victim.getFlag(MODULE, "biteReduction"), 0);
+
+    await victim.applyDamage([{ type: "necrotic", value: 82 }], roll("lethal"));
+    await new Promise(resolve => setImmediate(resolve));
+    assert.equal(victim.system.attributes.hp.effectiveMax, 0);
+    assert.equal(victim.statuses.has("dead"), true);
+    assert.equal(vampire.system.attributes.hp.value, 82);
   } finally {
     cleanup();
   }

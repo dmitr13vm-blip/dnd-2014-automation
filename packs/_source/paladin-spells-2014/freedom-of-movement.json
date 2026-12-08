@@ -4,10 +4,10 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Protect a willing target from restraints and magical movement penalties for one hour.</p><p lang=\"ru\">На час защити согласную цель от пут и магических штрафов перемещения.</p>"
+      "value": "<p>You touch a willing creature. For the Duration, the target's Movement is unaffected by difficult, and Spells and other magical Effects can neither reduce the target's speed nor cause the target to be Paralyzed or Restrained.</p><p>The target can also spend 5 feet of Movement to automatically escape from nonmagical restraints, such as Manacles or a creature that has it Grappled. Finally, being Underwater imposes no penalties on the target's movement or attacks.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -121,7 +121,13 @@
   "flags": {
     "dnd-2014-automation": {
       "paladinSpell": false,
-      "paladinOptionalSpell": false
+      "paladinOptionalSpell": false,
+      "contentLocale": {
+        "name": "Свобода перемещения",
+        "description": "<p>На час защити согласную цель от пут и магических штрафов перемещения.</p>",
+        "oldDescription": "ca9e6147",
+        "oldBook": "SRD 5.1"
+      }
     }
   },
   "img": "icons/skills/movement/arrow-upward-yellow.webp",

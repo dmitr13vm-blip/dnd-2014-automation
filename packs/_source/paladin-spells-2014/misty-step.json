@@ -4,11 +4,11 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Teleport to an unoccupied space you can see within 30 feet.</p><p lang=\"ru\">Телепортируйся в видимое свободное место в пределах 30 футов.</p>"
+      "value": "<p>Briefly surrounded by silvery mist, you teleport up to 30 feet to an unoccupied space that you can see.</p>"
     },
     "source": {
       "rules": "2014",
-      "book": "SRD 5.1",
+      "book": "PHB",
       "license": "CC-BY-4.0"
     },
     "activation": {
@@ -133,7 +133,16 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "paladinSpell": false
+      "paladinSpell": false,
+      "contentLocale": {
+        "name": "Туманный шаг",
+        "description": "<p>Телепортируйся в видимое свободное место в пределах 30 футов.</p>",
+        "oldDescription": "0229b67b",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "jJNyKYNO9N4a3PZh": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/magic/lightning/orb-ball-blue.webp",

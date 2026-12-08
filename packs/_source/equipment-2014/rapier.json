@@ -1,14 +1,14 @@
 {
   "_id": "DlaGearWpn000026",
-  "name": "Rapier · Рапира",
+  "name": "Rapier",
   "type": "weapon",
   "img": "icons/weapons/swords/sword-guard-bronze.webp",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">2014 weapon. Use its attack activity with a target selected.</p><p lang=\"ru\">Оружие 2014. Выбери цель и используй действие атаки.</p>"
+      "value": "<p>A thin tensile metal blade, light in weight but long in reach designed for quick darting attacks to target weak points in enemy defenses with lightning swiftness.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -182,7 +182,14 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "legacyWeapon": "rapier"
+      "legacyWeapon": "rapier",
+      "contentLocale": {
+        "name": "Рапира",
+        "description": "<p>Оружие 2014. Выбери цель и используй действие атаки.</p>",
+        "oldDescription": "5348bf4d",
+        "oldName": "Rapier · Рапира",
+        "oldBook": "SRD 5.1"
+      }
     }
   },
   "_key": "!items!DlaGearWpn000026"

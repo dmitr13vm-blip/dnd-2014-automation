@@ -4,10 +4,10 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Create a moving poisonous cloud. Creatures caught in it make Constitution saves against poison damage.</p><p lang=\"ru\">Создай движущееся ядовитое облако. Цели в нём совершают спасбросок Телосложения против урона ядом.</p>"
+      "value": "<p>You create a 20-foot-radius sphere of poisonous, yellow-green fog centered on a point you choose within range. The fog spreads around corners. It lasts for the duration or until strong wind disperses the fog, ending the spell. Its area is heavily.</p><p>When a creature enters the spell's area for the first time on a turn or starts its turn there, that creature must make a Constitution saving throw. The creature takes 5d8 poison damage on a failed save, or half as much damage on a successful one. Creatures are affected even if they hold their breath or don't need to breathe.</p><p>The fog moves 10 feet away from you at the start of each of your turns, rolling along the surface of the ground. The vapors, being heavier than air, sink to the lowest level of the land, even pouring down openings.</p><p><strong>Higher Levels. </strong>When you cast this spell using a spell slot of 6th level or higher, the damage increases by 1d8 for each slot level above 5th.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -217,7 +217,17 @@
   "flags": {
     "dnd-2014-automation": {
       "paladinSpell": false,
-      "paladinOptionalSpell": false
+      "paladinOptionalSpell": false,
+      "contentLocale": {
+        "name": "Облако смерти",
+        "description": "<p>Создай движущееся ядовитое облако. Цели в нём совершают спасбросок Телосложения против урона ядом.</p>",
+        "oldDescription": "72a90898",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "dnd5eactivity000": "Спасбросок при входе или в начале хода",
+          "TZbalnzHWqMyAmA6": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/magic/acid/orb-bubble-smoke-drip.webp",

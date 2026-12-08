@@ -1,14 +1,14 @@
 {
   "_id": "DlaGearKit000003",
-  "name": "Emblem · Священный символ",
+  "name": "Emblem",
   "type": "equipment",
   "img": "icons/sundries/flags/banner-symbol-sun-gold-red.webp",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Standard equipment from the 2014 rules.</p><p lang=\"ru\">Стандартное снаряжение из правил 2014 года.</p>"
+      "value": "<p>A symbol engraved or carefully inlaid on a shield or some other device representing a deity through which a true believer can call forth their power and in doing so spread the faith.</p>\n<p><strong>Spellcasting Focus</strong>. A cleric or paladin can use a holy symbol as a spellcasting focus. To use the symbol in this way, the caster must hold it in hand, wear it visibly, or bear it on a shield.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -68,7 +68,14 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "gearKey": "emblem"
+      "gearKey": "emblem",
+      "contentLocale": {
+        "name": "Священный символ",
+        "description": "<p>Священный символ в виде эмблемы. Жрец или паладин может использовать его как фокусировку для заклинаний, если держит или открыто носит символ либо поместил его на щит.</p>",
+        "oldDescription": "257053fc",
+        "oldName": "Emblem · Священный символ",
+        "oldBook": "SRD 5.1"
+      }
     }
   },
   "_key": "!items!DlaGearKit000003"

@@ -7,12 +7,12 @@
   "system": {
     "identifier": "improved-divine-smite",
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
     "description": {
-      "value": "<p lang=\"en\">Each hit with a melee weapon deals an extra 1d8 radiant damage.</p><p lang=\"ru\"><strong>Улучшенная божественная кара.</strong> При каждом попадании рукопашным оружием наноси дополнительно 1d8 урона излучением.</p>"
+      "value": "<p>By 11th level, you are so suffused with righteous might that all your melee weapon strikes carry divine power with them.</p><p>Whenever you hit a creature with a melee weapon, the creature takes an extra 1d8 radiant damage. If you also use your Divine Smite with an attack, you add this damage to the extra damage of your Divine Smite.</p>"
     },
     "type": {
       "value": "class",
@@ -23,5 +23,15 @@
       "level": 11
     }
   },
-  "effects": []
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Улучшенная божественная кара",
+        "description": "<p><strong>Улучшенная божественная кара.</strong> При каждом попадании рукопашным оружием наноси дополнительно 1d8 урона излучением.</p>",
+        "oldDescription": "13dac300",
+        "oldBook": "SRD 5.1"
+      }
+    }
+  }
 }

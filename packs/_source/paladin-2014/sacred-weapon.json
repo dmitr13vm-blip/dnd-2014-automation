@@ -7,12 +7,12 @@
   "system": {
     "identifier": "sacred-weapon",
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
     "description": {
-      "value": "<p lang=\"en\">Apply your Charisma bonus to attacks with the chosen weapon for up to one minute.</p><p lang=\"ru\">Выбранное оружие получает бонус Харизмы к атакам на срок до минуты.</p>"
+      "value": "<p>As an action, you can imbue one weapon that you are holding with positive energy, using your Channel Divinity. For 1 minute, you add your Charisma modifier to attack rolls made with that weapon (with a minimum bonus of +1). The weapon also emits bright light in a 20-foot radius and dim light 20 feet beyond that. If the weapon is not already magical, it becomes magical for the duration.</p><p>You can end this effect on your turn as part of any other action. If you are no longer holding or carrying this weapon, or if you fall unconscious, this effect ends.</p>"
     },
     "type": {
       "value": "class",
@@ -37,7 +37,16 @@
   "effects": [],
   "flags": {
     "dnd-2014-automation": {
-      "paladinChannel": "sacred-weapon"
+      "paladinChannel": "sacred-weapon",
+      "contentLocale": {
+        "name": "Священное оружие",
+        "description": "<p>Действием надели одно оружие, которое держишь, положительной энергией Божественного канала. На 1 минуту прибавляй модификатор Харизмы к броскам атаки этим оружием (минимум +1). Оно испускает яркий свет на 20 футов и тусклый ещё на 20 футов. Если оружие было немагическим, на это время оно считается магическим. Ты можешь прекратить эффект во время своего хода как часть другого действия. Эффект заканчивается, если ты теряешь сознание либо перестаёшь держать или нести оружие.</p>",
+        "oldDescription": "780b78d7",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "DlaChannelAb0001": "Священное оружие"
+        }
+      }
     }
   }
 }

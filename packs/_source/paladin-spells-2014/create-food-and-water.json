@@ -4,10 +4,10 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Create 45 pounds of food and 30 gallons of water. The food spoils after 24 hours.</p><p lang=\"ru\">Создай 45 фунтов пищи и 30 галлонов воды. Пища портится через 24 часа.</p>"
+      "value": "<p>You create 45 pounds of food and 30 gallons of water on the ground or in containers within range, enough to sustain up to fifteen humanoids or five steeds for 24 hours. The food is bland but nourishing, and spoils if uneaten after 24 hours. The water is clean and doesn't go bad.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -126,7 +126,16 @@
   "flags": {
     "dnd-2014-automation": {
       "paladinSpell": true,
-      "paladinOptionalSpell": false
+      "paladinOptionalSpell": false,
+      "contentLocale": {
+        "name": "Сотворение пищи и воды",
+        "description": "<p>Создай 45 фунтов пищи и 30 галлонов воды. Пища портится через 24 часа.</p>",
+        "oldDescription": "da669967",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "dnd5eactivity000": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/consumables/fruit/apple-core-red-white.webp",

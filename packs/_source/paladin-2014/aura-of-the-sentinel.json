@@ -7,11 +7,11 @@
   "system": {
     "identifier": "aura-of-the-sentinel",
     "source": {
-      "book": "Tasha's Cauldron of Everything",
+      "book": "TCE",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">While capable, you and the creatures you choose within 10 feet gain your proficiency bonus on initiative rolls. At level 18 the aura extends to 30 feet.</p><p lang=\"ru\"><strong>Аура дозорного.</strong> Пока ты дееспособен, ты и выбранные существа в 10 футах прибавляете к инициативе твой бонус владения. На 18-м уровне радиус 30 футов.</p>"
+      "value": "<p>While capable, you and the creatures you choose within 10 feet gain your proficiency bonus on initiative rolls. At level 18 the aura extends to 30 feet.</p>"
     },
     "type": {
       "value": "class",
@@ -44,6 +44,12 @@
         "key": "aura-of-the-sentinel",
         "level": 7,
         "oath": "oath-of-the-watchers"
+      },
+      "contentLocale": {
+        "name": "Аура часового",
+        "description": "<p><strong>Аура дозорного.</strong> Пока ты дееспособен, ты и выбранные существа в 10 футах прибавляете к инициативе твой бонус владения. На 18-м уровне радиус 30 футов.</p>",
+        "oldDescription": "62c6ff46",
+        "oldBook": "Tasha's Cauldron of Everything"
       }
     }
   }

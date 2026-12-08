@@ -5,11 +5,11 @@
   "img": "icons/magic/defensive/barrier-shield-dome-blue-purple.webp",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">React to a hit or magic missile with a temporary shield that raises AC by 5.</p><p lang=\"ru\">Среагируй на попадание или волшебную стрелу временным щитом, увеличивающим КД на 5.</p>"
+      "value": "<p>An invisible barrier of magical force appears and protects you. Until the start of your next turn, you have a +5 bonus to AC, including against the triggering attack, and you take no damage from magic missile.</p>"
     },
     "source": {
       "rules": "2014",
-      "book": "SRD 5.1",
+      "book": "PHB",
       "license": "CC-BY-4.0"
     },
     "activation": {
@@ -172,7 +172,16 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "paladinSpell": false
+      "paladinSpell": false,
+      "contentLocale": {
+        "name": "Щит",
+        "description": "<p>Среагируй на попадание или волшебную стрелу временным щитом, увеличивающим КД на 5.</p>",
+        "oldDescription": "699f7b1b",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "dnd5eactivity000": "Сотворить"
+        }
+      }
     }
   },
   "_key": "!items!DlaPalSpell00031"

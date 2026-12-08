@@ -7,11 +7,11 @@
   "system": {
     "identifier": "conquering-presence",
     "source": {
-      "book": "Xanathar’s Guide to Everything",
+      "book": "XGE",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">Creatures you choose within 30 feet may be frightened and repeat the Wisdom save each turn.</p><p lang=\"ru\">Выбранные существа в пределах 30 футов могут быть испуганы и повторяют спасбросок Мудрости каждый ход.</p>"
+      "value": "<p>As an action, choose any number of creatures you can see within 30 feet. Each makes a Wisdom save, becoming frightened of you for one minute on a failure. A creature repeats the save at the end of each of its turns and ends the effect on a success.</p>"
     },
     "type": {
       "value": "class",
@@ -36,7 +36,16 @@
   "effects": [],
   "flags": {
     "dnd-2014-automation": {
-      "paladinChannel": "conquering-presence"
+      "paladinChannel": "conquering-presence",
+      "contentLocale": {
+        "name": "Присутствие завоевателя",
+        "description": "<p>Действием выбери любое число видимых существ в пределах 30 футов. Каждое совершает спасбросок Мудрости. При провале оно боится тебя 1 минуту. В конце каждого своего хода оно повторяет спасбросок, заканчивая эффект при успехе.</p>",
+        "oldDescription": "f35817da",
+        "oldBook": "Xanathar’s Guide to Everything",
+        "activities": {
+          "DlaChannelAb0011": "Присутствие завоевателя"
+        }
+      }
     }
   }
 }

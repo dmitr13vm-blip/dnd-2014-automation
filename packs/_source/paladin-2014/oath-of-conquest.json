@@ -8,7 +8,7 @@
     "identifier": "oath-of-conquest",
     "classIdentifier": "paladin",
     "source": {
-      "book": "Xanathar’s Guide to Everything",
+      "book": "XGE",
       "rules": "2014"
     },
     "advancement": [
@@ -80,11 +80,20 @@
         },
         "value": {}
       }
-    ]
+    ],
+    "description": {
+      "value": "<p>Paladins of Conquest seek order by breaking their foes’ will to resist. Their tenets call for crushing hope, enforcing commands without exception, and remaining strong enough to rule. At 3rd level they gain Conquering Presence and Guided Strike. At 7th, 15th, and 20th level they gain Aura of Conquest, Scornful Rebuke, and Invincible Conqueror.</p>"
+    }
   },
   "flags": {
     "dnd-2014-automation": {
-      "paladinOath": "oath-of-conquest"
+      "paladinOath": "oath-of-conquest",
+      "contentLocale": {
+        "name": "Клятва покорения",
+        "description": "<p>Паладины Клятвы покорения добиваются порядка, ломая волю врагов. Их принципы требуют подавлять надежду, без исключений добиваться повиновения и оставаться достаточно сильными, чтобы править. На 3-м уровне они получают «Присутствие завоевателя» и «Направленный удар», на 7-м, 15-м и 20-м — «Ауру покорения», «Презрительный отпор» и «Непобедимого завоевателя».</p>",
+        "oldDescription": "811c9dc5",
+        "oldBook": "Xanathar’s Guide to Everything"
+      }
     }
   }
 }

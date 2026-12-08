@@ -4,11 +4,11 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">A touched nonmagical weapon gains a magical bonus to attack and damage during concentration.</p><p lang=\"ru\">Немагическое оружие, которого ты касаешься, получает магический бонус к атакам и урону, пока длится концентрация.</p>"
+      "value": "<p>You touch a nonmagical weapon. Until the spell ends, that weapon becomes a magic weapon with a +1 bonus to attack rolls and damage rolls.</p><p><strong>At Higher Levels.</strong> When you cast this spell using a spell slot of 4th level or higher, the bonus increases to +2. When you use a spell slot of 6th level or higher, the bonus increases to +3.</p>"
     },
     "source": {
       "rules": "2014",
-      "book": "SRD 5.1",
+      "book": "PHB",
       "license": "CC-BY-4.0"
     },
     "activation": {
@@ -155,7 +155,16 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "paladinSpell": true
+      "paladinSpell": true,
+      "contentLocale": {
+        "name": "Магическое оружие",
+        "description": "<p>Немагическое оружие, которого ты касаешься, получает магический бонус к атакам и урону, пока длится концентрация.</p>",
+        "oldDescription": "e4e08394",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "dnd5eactivity000": "Зачаровать оружие"
+        }
+      }
     }
   },
   "img": "icons/weapons/polearms/spear-flared-silver-pink.webp",

@@ -7,12 +7,12 @@
   "system": {
     "identifier": "aura-of-protection",
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
     "description": {
-      "value": "<p lang=\"en\">You and friendly creatures within 10 feet add your Charisma modifier to saving throws, with a minimum bonus of +1, while you are conscious. At paladin level 18, the radius is 30 feet.</p><p lang=\"ru\"><strong>Аура защиты.</strong> Пока ты в сознании, ты и дружественные существа в пределах 10 футов прибавляете твой модификатор Харизмы к спасброскам, минимум +1. На 18-м уровне паладина радиус увеличивается до 30 футов.</p>"
+      "value": "<p>Starting at 6th level, whenever you or a friendly creature within 10 feet of you must make a saving throw, the creature gains a bonus to the saving throw equal to your Charisma modifier (with a minimum bonus of +1). You must be conscious to grant this bonus.</p><p> At 18th level, the range of this aura increases to 30 feet.</p>"
     },
     "type": {
       "value": "class",
@@ -23,5 +23,15 @@
       "level": 6
     }
   },
-  "effects": []
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Аура защиты",
+        "description": "<p><strong>Аура защиты.</strong> Пока ты в сознании, ты и дружественные существа в пределах 10 футов прибавляете твой модификатор Харизмы к спасброскам, минимум +1. На 18-м уровне паладина радиус увеличивается до 30 футов.</p>",
+        "oldDescription": "8cb44e28",
+        "oldBook": "SRD 5.1"
+      }
+    }
+  }
 }

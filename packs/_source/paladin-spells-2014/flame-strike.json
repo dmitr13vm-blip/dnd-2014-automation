@@ -4,10 +4,10 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">A column of flame deals fire and radiant damage, with a Dexterity save for half.</p><p lang=\"ru\">Столб пламени наносит урон огнём и излучением. Спасбросок Ловкости уменьшает урон вдвое.</p>"
+      "value": "<p>A vertical column of divine fire roars down from the heavens in a location you specify. Each creature in a 10-foot-radius, 40-foot-high Cylinder centered on a point within range must make a Dexterity saving throw. A creature takes 4d6 fire damage and 4d6 radiant damage on a failed save, or half as much damage on a successful one.</p><p><strong>At Higher Levels.</strong> When you cast this spell using a spell slot of 6th level or higher, the fire damage or the radiant damage (your choice) increases by 1d6 for each slot level above 5th.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -184,7 +184,13 @@
   "flags": {
     "dnd-2014-automation": {
       "paladinSpell": false,
-      "paladinOptionalSpell": false
+      "paladinOptionalSpell": false,
+      "contentLocale": {
+        "name": "Небесный огонь",
+        "description": "<p>Столб пламени наносит урон огнём и излучением. Спасбросок Ловкости уменьшает урон вдвое.</p>",
+        "oldDescription": "319113ea",
+        "oldBook": "SRD 5.1"
+      }
     }
   },
   "img": "icons/magic/light/beam-rays-red-large.webp",

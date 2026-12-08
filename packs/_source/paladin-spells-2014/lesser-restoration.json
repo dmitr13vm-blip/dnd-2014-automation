@@ -4,11 +4,11 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">End one disease or one of the specified conditions affecting the creature you touch.</p><p lang=\"ru\">Устрани одну болезнь или одно из указанных состояний у существа, которого касаешься.</p>"
+      "value": "<p>You touch a creature and can end either one disease or one condition afflicting it. The condition can be blinded, deafened, paralyzed, or poisoned.</p>"
     },
     "source": {
       "rules": "2014",
-      "book": "SRD 5.1",
+      "book": "PHB",
       "license": "CC-BY-4.0"
     },
     "activation": {
@@ -124,7 +124,16 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "paladinSpell": true
+      "paladinSpell": true,
+      "contentLocale": {
+        "name": "Малое восстановление",
+        "description": "<p>Устрани одну болезнь или одно из указанных состояний у существа, которого касаешься.</p>",
+        "oldDescription": "5c2fbec5",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "dnd5eactivity000": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/consumables/plants/leaf-hastate-glowing-green.webp",

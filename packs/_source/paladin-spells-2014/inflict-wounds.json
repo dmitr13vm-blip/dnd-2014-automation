@@ -4,11 +4,11 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Make a melee spell attack to deal necrotic damage.</p><p lang=\"ru\">Соверши рукопашную атаку заклинанием, наносящую некротический урон.</p>"
+      "value": "<p>Make a melee spell Attack against a creature you can reach. On a hit, the target takes 3d10 necrotic damage.</p><p><strong>At Higher Levels.</strong> When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d10 for each slot level above 1st.</p>"
     },
     "source": {
       "rules": "2014",
-      "book": "SRD 5.1",
+      "book": "PHB",
       "license": "CC-BY-4.0"
     },
     "activation": {
@@ -155,7 +155,16 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "paladinSpell": false
+      "paladinSpell": false,
+      "contentLocale": {
+        "name": "Нанесение ран",
+        "description": "<p>Соверши рукопашную атаку заклинанием, наносящую некротический урон.</p>",
+        "oldDescription": "cd2884b9",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "dnd5eactivity000": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/magic/death/hand-withered-gray.webp",

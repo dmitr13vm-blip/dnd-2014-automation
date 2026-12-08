@@ -1,14 +1,14 @@
 {
   "_id": "DlaGearWpn000004",
-  "name": "Handaxe · Ручной топор",
+  "name": "Handaxe",
   "type": "weapon",
   "img": "icons/weapons/axes/axe-broad-black.webp",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">2014 weapon. Use its attack activity with a target selected.</p><p lang=\"ru\">Оружие 2014. Выбери цель и используй действие атаки.</p>"
+      "value": "<p>This one-handed axe is light and balanced for throwing while remaining useful in hand combat.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -184,7 +184,14 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "legacyWeapon": "handaxe"
+      "legacyWeapon": "handaxe",
+      "contentLocale": {
+        "name": "Ручной топор",
+        "description": "<p>Оружие 2014. Выбери цель и используй действие атаки.</p>",
+        "oldDescription": "5348bf4d",
+        "oldName": "Handaxe · Ручной топор",
+        "oldBook": "SRD 5.1"
+      }
     }
   },
   "_key": "!items!DlaGearWpn000004"

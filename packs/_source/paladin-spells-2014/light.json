@@ -4,11 +4,11 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">An object shines for one hour.</p><p lang=\"ru\">Предмет светится один час.</p>"
+      "value": "<p>You touch one object that is no larger than 10 feet in any dimension. Until the spell ends, the object sheds bright in a 20-foot radius and dim for an additional 20 feet. The light can be colored as you like. Completely covering the object with something opaque blocks the light. The spell ends if you cast it again or dismiss it as an action.</p><p>If you target an object held or worn by a hostile creature, that creature must succeed on a Dexterity saving throw to avoid the spell.</p>"
     },
     "source": {
       "rules": "2014",
-      "book": "SRD 5.1",
+      "book": "PHB",
       "license": "CC-BY-4.0"
     },
     "activation": {
@@ -200,7 +200,17 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "blessedWarriorSpell": true
+      "blessedWarriorSpell": true,
+      "contentLocale": {
+        "name": "Свет",
+        "description": "<p>Предмет светится один час.</p>",
+        "oldDescription": "d0a1cbec",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "A0r24ncbAuYRHrRX": "Спасбросок против света",
+          "x3oDVP0hPkb9fAa1": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/magic/light/hand-sparks-glow-yellow.webp",

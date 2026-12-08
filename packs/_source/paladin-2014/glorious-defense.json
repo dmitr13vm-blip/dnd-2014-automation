@@ -7,11 +7,11 @@
   "system": {
     "identifier": "glorious-defense",
     "source": {
-      "book": "Tasha's Cauldron of Everything",
+      "book": "TCE",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">React to add your Charisma modifier, minimum 1, to the AC of a hit creature you can see within 10 feet. If the hit becomes a miss, you may counter with a weapon in range. Uses equal your Charisma modifier, minimum 1, per long rest.</p><p lang=\"ru\"><strong>Славная защита.</strong> Реакцией прибавь свой модификатор Харизмы, минимум 1, к КД видимой цели попадания в 10 футах. Если атака промахнулась, можешь ответить оружием в пределах дальности. Применений за продолжительный отдых столько, сколько модификатор Харизмы, минимум одно.</p>"
+      "value": "<p>React to add your Charisma modifier, minimum 1, to the AC of a hit creature you can see within 10 feet. If the hit becomes a miss, you may counter with a weapon in range. Uses equal your Charisma modifier, minimum 1, per long rest.</p>"
     },
     "type": {
       "value": "class",
@@ -39,6 +39,12 @@
         "key": "glorious-defense",
         "level": 15,
         "oath": "oath-of-glory"
+      },
+      "contentLocale": {
+        "name": "Славная защита",
+        "description": "<p><strong>Славная защита.</strong> Реакцией прибавь свой модификатор Харизмы, минимум 1, к КД видимой цели попадания в 10 футах. Если атака промахнулась, можешь ответить оружием в пределах дальности. Применений за продолжительный отдых столько, сколько модификатор Харизмы, минимум одно.</p>",
+        "oldDescription": "04b3cc19",
+        "oldBook": "Tasha's Cauldron of Everything"
       }
     }
   }

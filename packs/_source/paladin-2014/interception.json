@@ -7,11 +7,11 @@
   "system": {
     "identifier": "interception",
     "source": {
-      "book": "Tasha’s Cauldron of Everything",
+      "book": "TCE",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">Use your reaction and qualifying gear to reduce an incoming hit on a creature nearby.</p><p lang=\"ru\">С подходящим оружием или щитом потрать реакцию, чтобы уменьшить урон по существу рядом.</p>"
+      "value": "<p>When a creature you can see hits a creature other than you within 5 feet of you with an attack, you can react to reduce the damage by 1d10 + your proficiency bonus, to a minimum of 0. You must be wielding a shield or a simple or martial weapon.</p>"
     },
     "type": {
       "value": "class",
@@ -33,7 +33,16 @@
   "flags": {
     "dnd-2014-automation": {
       "optionalPaladinFeature": true,
-      "paladinStyle": "interception"
+      "paladinStyle": "interception",
+      "contentLocale": {
+        "name": "Перехват",
+        "description": "<p>Когда видимый тобой нападающий попадает атакой по другому существу в пределах 5 футов от тебя, можешь реакцией уменьшить урон на 1к10 + бонус мастерства, вплоть до 0. Для этого в руках у тебя должен быть щит, простое или воинское оружие.</p>",
+        "oldDescription": "f688914d",
+        "oldBook": "Tasha’s Cauldron of Everything",
+        "activities": {
+          "DlaInterception1": "Перехват"
+        }
+      }
     }
   },
   "effects": []

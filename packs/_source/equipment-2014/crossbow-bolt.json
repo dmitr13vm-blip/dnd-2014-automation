@@ -1,14 +1,14 @@
 {
   "_id": "DlaGearKit000005",
-  "name": "Crossbow Bolt · Арбалетные болты",
+  "name": "Crossbow Bolt",
   "type": "consumable",
   "img": "icons/weapons/ammunition/arrow-broadhead-white.webp",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Standard equipment from the 2014 rules.</p><p lang=\"ru\">Стандартное снаряжение из правил 2014 года.</p>"
+      "value": "<p>This ammunition is used for all varieties of crossbow and is typically a short metal shaft with a narrow piercing tip.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -67,7 +67,14 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "gearKey": "crossbow-bolt"
+      "gearKey": "crossbow-bolt",
+      "contentLocale": {
+        "name": "Арбалетные болты",
+        "description": "<p>Арбалетные болты подходят для ручных, лёгких и тяжёлых арбалетов.</p>",
+        "oldDescription": "257053fc",
+        "oldName": "Crossbow Bolt · Арбалетные болты",
+        "oldBook": "SRD 5.1"
+      }
     }
   },
   "_key": "!items!DlaGearKit000005"

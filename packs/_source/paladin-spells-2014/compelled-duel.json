@@ -8,10 +8,10 @@
     "identifier": "compelled-duel",
     "source": {
       "rules": "2014",
-      "book": "Player's Handbook (2014)"
+      "book": "PHB"
     },
     "description": {
-      "value": "<p lang=\"en\">A creature that fails a Wisdom save is compelled toward a duel while you concentrate.</p><p lang=\"ru\">Провалившее спасбросок Мудрости существо вынуждено вести дуэль, пока ты концентрируешься.</p>"
+      "value": "<p>Choose a creature you can see within range. If it fails a Wisdom save, it has disadvantage on attacks against creatures other than you. It must also succeed on a Wisdom save each time it attempts to move into a space more than 30 feet from you. Success removes that movement restriction for its current turn. The spell ends if you attack another creature, cast a spell targeting another hostile creature, an ally damages the target or casts a harmful spell on it, or you end your turn more than 30 feet from the target.</p>"
     },
     "level": 1,
     "method": "spell",
@@ -61,7 +61,13 @@
   },
   "flags": {
     "dnd-2014-automation": {
-      "paladinSpell": true
+      "paladinSpell": true,
+      "contentLocale": {
+        "name": "Вызов на дуэль",
+        "description": "<p>Выбери видимое существо в пределах дальности. При провале спасброска Мудрости оно совершает с помехой атаки по всем, кроме тебя. Оно также совершает спасбросок Мудрости при каждой попытке переместиться дальше 30 футов от тебя. При успехе ограничение движения снимается до конца его текущего хода. Заклинание заканчивается, если ты атакуешь другое существо, выбираешь другое враждебное существо целью заклинания, твой союзник наносит цели урон или накладывает на неё вредоносное заклинание либо ты заканчиваешь ход дальше 30 футов от цели.</p>",
+        "oldDescription": "b7469826",
+        "oldBook": "Player's Handbook (2014)"
+      }
     }
   },
   "effects": []

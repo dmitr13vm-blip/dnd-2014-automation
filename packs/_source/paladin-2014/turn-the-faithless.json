@@ -7,11 +7,11 @@
   "system": {
     "identifier": "turn-the-faithless",
     "source": {
-      "book": "Player's Handbook (2014)",
+      "book": "PHB",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">Nearby fey and fiends make a Wisdom saving throw against being turned.</p><p lang=\"ru\">Феи и исчадия поблизости совершают спасбросок Мудрости против изгнания.</p>"
+      "value": "<p>As an action, each fey and fiend within 30 feet that can hear you makes a Wisdom save. On a failure it is turned for one minute or until it takes damage. It moves away from you, cannot willingly move within 30 feet of you, and cannot take reactions. It can only Dash or try to escape an impediment to movement. If it cannot move, it can Dodge. If its true form is obscured by an illusion, shapechanging, or other effect, its true form is revealed while turned.</p>"
     },
     "type": {
       "value": "class",
@@ -36,7 +36,16 @@
   "effects": [],
   "flags": {
     "dnd-2014-automation": {
-      "paladinChannel": "turn-the-faithless"
+      "paladinChannel": "turn-the-faithless",
+      "contentLocale": {
+        "name": "Изгнание неверных",
+        "description": "<p>Действием заставь всех фей и исчадий в пределах 30 футов, которые тебя слышат, совершить спасбросок Мудрости. При провале существо обращено в бегство на 1 минуту или до получения урона. Оно удаляется от тебя, не приближается добровольно ближе 30 футов и лишается реакций. Действием оно может совершить Рывок или попытаться освободиться от препятствия. Если двигаться некуда, оно может использовать Уклонение. Пока эффект действует, становится видна его истинная форма, даже если её скрывала иллюзия или превращение.</p>",
+        "oldDescription": "3f7564c8",
+        "oldBook": "Player's Handbook (2014)",
+        "activities": {
+          "DlaChannelAb0004": "Изгнание неверных"
+        }
+      }
     }
   }
 }

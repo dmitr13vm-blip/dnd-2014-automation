@@ -7,11 +7,11 @@
   "system": {
     "identifier": "emissary-of-redemption",
     "source": {
-      "book": "Xanathar's Guide to Everything",
+      "book": "XGE",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">Resist damage dealt by other creatures and return half an attack's received damage as radiant damage. Both benefits cease against a creature you attack, damage otherwise, or target with a spell until your next long rest.</p><p lang=\"ru\"><strong>Посланник искупления.</strong> Получи сопротивление урону других существ и возвращай нападающему половину полученного урона излучением. Обе защиты прекращаются против цели, которую ты атакуешь, ранишь иным способом или выбираешь целью заклинания, до продолжительного отдыха.</p>"
+      "value": "<p>Resist damage dealt by other creatures and return half an attack's received damage as radiant damage. Both benefits cease against a creature you attack, damage otherwise, or target with a spell until your next long rest.</p>"
     },
     "type": {
       "value": "class",
@@ -28,6 +28,12 @@
         "key": "emissary-of-redemption",
         "level": 20,
         "oath": "oath-of-redemption"
+      },
+      "contentLocale": {
+        "name": "Посланник искупления",
+        "description": "<p><strong>Посланник искупления.</strong> Получи сопротивление урону других существ и возвращай нападающему половину полученного урона излучением. Обе защиты прекращаются против цели, которую ты атакуешь, ранишь иным способом или выбираешь целью заклинания, до продолжительного отдыха.</p>",
+        "oldDescription": "65c2187c",
+        "oldBook": "Xanathar's Guide to Everything"
       }
     }
   }

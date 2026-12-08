@@ -8,10 +8,10 @@
     "identifier": "searing-smite",
     "source": {
       "rules": "2014",
-      "book": "Player's Handbook (2014)"
+      "book": "PHB"
     },
     "description": {
-      "value": "<p lang=\"en\">Your next melee weapon hit while concentrating adds fire damage and can ignite the target.</p><p lang=\"ru\">Следующее попадание рукопашным оружием при концентрации наносит урон огнём и может поджечь цель.</p>"
+      "value": "<p>Your next melee weapon hit during the spell deals an extra 1d6 fire damage and ignites the target. At the start of each of its turns until the spell ends, the target makes a Constitution save. On failure it takes 1d6 fire damage. On success the spell ends. The flames also go out if the target or a creature within reach spends an action to put them out, or an effect such as immersion extinguishes them. The initial damage increases by 1d6 per slot level above 1st.</p>"
     },
     "level": 1,
     "method": "spell",
@@ -53,7 +53,13 @@
   },
   "flags": {
     "dnd-2014-automation": {
-      "paladinSpell": true
+      "paladinSpell": true,
+      "contentLocale": {
+        "name": "Опаляющая кара",
+        "description": "<p>Следующее попадание рукопашной атакой оружием до конца заклинания наносит дополнительно 1к6 урона огнём и поджигает цель. В начале каждого своего хода цель совершает спасбросок Телосложения. При провале она получает 1к6 урона огнём, при успехе заклинание заканчивается. Цель или существо в досягаемости может погасить огонь действием. Пламя также гаснет при погружении в воду или схожем воздействии. Начальный урон увеличивается на 1к6 за каждый круг ячейки выше 1-го.</p>",
+        "oldDescription": "f56e0e71",
+        "oldBook": "Player's Handbook (2014)"
+      }
     }
   },
   "effects": []

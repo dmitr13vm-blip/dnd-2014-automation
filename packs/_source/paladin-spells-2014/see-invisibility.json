@@ -4,11 +4,11 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">See invisible things and into the Ethereal Plane for one hour.</p><p lang=\"ru\">В течение часа видь невидимые предметы и существ, а также Эфирный план.</p>"
+      "value": "<p>For the duration, you see invisible creatures and objects as if they were visible, and you can see into the Ethereal Plane. Ethereal creatures and objects appear ghostly and translucent.</p>"
     },
     "source": {
       "rules": "2014",
-      "book": "SRD 5.1",
+      "book": "PHB",
       "license": "CC-BY-4.0"
     },
     "activation": {
@@ -129,7 +129,16 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "paladinSpell": false
+      "paladinSpell": false,
+      "contentLocale": {
+        "name": "Видение невидимого",
+        "description": "<p>В течение часа видь невидимые предметы и существ, а также Эфирный план.</p>",
+        "oldDescription": "efd3ed71",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "dnd5eactivity000": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/creatures/eyes/humanoid-single-blue.webp",

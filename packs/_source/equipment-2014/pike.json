@@ -1,14 +1,14 @@
 {
   "_id": "DlaGearWpn000025",
-  "name": "Pike · Пика",
+  "name": "Pike",
   "type": "weapon",
   "img": "icons/weapons/polearms/spear-hooked-spike.webp",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">2014 weapon. Use its attack activity with a target selected.</p><p lang=\"ru\">Оружие 2014. Выбери цель и используй действие атаки.</p>"
+      "value": "<p>A sturdy blade mounted upon the end of a long metal haft. Designed as a defensive weapon with considerable reach to both fend off and menace foes.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -184,7 +184,14 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "legacyWeapon": "pike"
+      "legacyWeapon": "pike",
+      "contentLocale": {
+        "name": "Пика",
+        "description": "<p>Оружие 2014. Выбери цель и используй действие атаки.</p>",
+        "oldDescription": "5348bf4d",
+        "oldName": "Pike · Пика",
+        "oldBook": "SRD 5.1"
+      }
     }
   },
   "_key": "!items!DlaGearWpn000025"

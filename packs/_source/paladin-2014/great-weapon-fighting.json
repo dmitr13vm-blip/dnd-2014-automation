@@ -7,12 +7,12 @@
   "system": {
     "identifier": "great-weapon-fighting",
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
     "description": {
-      "value": "<p lang=\"en\">Reroll 1 or 2 once on weapon damage dice when attacking with a two-handed or versatile melee weapon held in two hands.</p><p lang=\"ru\">Один раз перебрасывай 1 и 2 на костях урона рукопашного оружия со свойством «двуручное» или «универсальное», когда держишь его двумя руками.</p>"
+      "value": "<p>When you roll a 1 or 2 on a damage die for an attack you make with a melee weapon that you are wielding with two hands, you can reroll the die and must use the new roll, even if the new roll is a 1 or a 2. The weapon must have the two-handed or versatile property for you to gain this benefit.</p>"
     },
     "type": {
       "value": "class",
@@ -26,7 +26,13 @@
   "effects": [],
   "flags": {
     "dnd-2014-automation": {
-      "paladinStyle": "great-weapon-fighting"
+      "paladinStyle": "great-weapon-fighting",
+      "contentLocale": {
+        "name": "Сражение большим оружием",
+        "description": "<p>Один раз перебрасывай 1 и 2 на костях урона рукопашного оружия со свойством «двуручное» или «универсальное», когда держишь его двумя руками.</p>",
+        "oldDescription": "eae65c4b",
+        "oldBook": "SRD 5.1"
+      }
     }
   }
 }

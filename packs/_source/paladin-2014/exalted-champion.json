@@ -7,11 +7,11 @@
   "system": {
     "identifier": "exalted-champion",
     "source": {
-      "book": "Sword Coast Adventurer's Guide",
+      "book": "SCAG",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">For an hour, resist nonmagical weapon damage. You and allies within 30 feet have advantage on Wisdom saves, and allies have advantage on death saves there. Ends if you die or are incapacitated.</p><p lang=\"ru\"><strong>Возвышенный защитник.</strong> На час получи сопротивление немагическому урону оружия. Ты и союзники в 30 футах совершаете спасброски Мудрости с преимуществом, союзники также получают преимущество к спасброскам от смерти. Завершается при смерти или недееспособности.</p>"
+      "value": "<p>For an hour, resist nonmagical weapon damage. You and allies within 30 feet have advantage on Wisdom saves, and allies have advantage on death saves there. Ends if you die or are incapacitated.</p>"
     },
     "type": {
       "value": "class",
@@ -55,6 +55,12 @@
         "key": "exalted-champion",
         "level": 20,
         "oath": "oath-of-the-crown"
+      },
+      "contentLocale": {
+        "name": "Возвышенный защитник",
+        "description": "<p><strong>Возвышенный защитник.</strong> На час получи сопротивление немагическому урону оружия. Ты и союзники в 30 футах совершаете спасброски Мудрости с преимуществом, союзники также получают преимущество к спасброскам от смерти. Завершается при смерти или недееспособности.</p>",
+        "oldDescription": "f4b51db7",
+        "oldBook": "Sword Coast Adventurer's Guide"
       }
     }
   }

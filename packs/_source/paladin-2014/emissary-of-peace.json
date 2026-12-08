@@ -7,11 +7,11 @@
   "system": {
     "identifier": "emissary-of-peace",
     "source": {
-      "book": "Xanathar’s Guide to Everything",
+      "book": "XGE",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">Gain +5 to Persuasion checks for ten minutes.</p><p lang=\"ru\">В течение десяти минут получай +5 к проверкам Убеждения.</p>"
+      "value": "<p>As a bonus action, use Channel Divinity to gain +5 to Charisma (Persuasion) checks for ten minutes.</p>"
     },
     "type": {
       "value": "class",
@@ -36,7 +36,16 @@
   "effects": [],
   "flags": {
     "dnd-2014-automation": {
-      "paladinChannel": "emissary-of-peace"
+      "paladinChannel": "emissary-of-peace",
+      "contentLocale": {
+        "name": "Посланник мира",
+        "description": "<p>Бонусным действием используй Божественный канал. На 10 минут ты получаешь +5 к проверкам Харизмы (Убеждение).</p>",
+        "oldDescription": "5b8fa5db",
+        "oldBook": "Xanathar’s Guide to Everything",
+        "activities": {
+          "DlaChannelAb0013": "Посланник мира"
+        }
+      }
     }
   }
 }

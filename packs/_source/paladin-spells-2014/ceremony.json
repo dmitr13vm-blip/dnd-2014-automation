@@ -5,7 +5,7 @@
   "system": {
     "source": {
       "rules": "2014",
-      "book": "Xanathar's Guide to Everything"
+      "book": "XGE"
     },
     "level": 1,
     "school": "abj",
@@ -45,7 +45,7 @@
     "prepared": 0,
     "ability": "cha",
     "description": {
-      "value": "<p lang=\"en\">An hour-long rite whose blessing, consecration or restoration depends on the chosen ceremony.</p><p lang=\"ru\">Часовой обряд. Благословение, освящение или восстановление зависят от выбранного обряда.</p>"
+      "value": "<p>An hour-long rite whose blessing, consecration or restoration depends on the chosen ceremony.</p>"
     }
   },
   "effects": [],
@@ -54,7 +54,13 @@
   "flags": {
     "dnd-2014-automation": {
       "paladinSpell": true,
-      "paladinOptionalSpell": true
+      "paladinOptionalSpell": true,
+      "contentLocale": {
+        "name": "Церемония",
+        "description": "<p>Часовой обряд. Благословение, освящение или восстановление зависят от выбранного обряда.</p>",
+        "oldDescription": "9386e3ed",
+        "oldBook": "Xanathar's Guide to Everything"
+      }
     }
   }
 }

@@ -7,11 +7,11 @@
   "system": {
     "identifier": "vow-of-enmity",
     "source": {
-      "book": "Player's Handbook (2014)",
+      "book": "PHB",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">Choose a visible creature within 10 feet. You have advantage on attacks against it for up to one minute.</p><p lang=\"ru\">Выбери видимое существо в пределах 10 футов. До одной минуты атаки по нему совершаются с преимуществом.</p>"
+      "value": "<p>As a bonus action, choose a creature you can see within 10 feet and use Channel Divinity to swear a vow against it. You have advantage on attack rolls against it for one minute or until it drops to 0 hit points or falls unconscious.</p>"
     },
     "type": {
       "value": "class",
@@ -36,7 +36,16 @@
   "effects": [],
   "flags": {
     "dnd-2014-automation": {
-      "paladinChannel": "vow-of-enmity"
+      "paladinChannel": "vow-of-enmity",
+      "contentLocale": {
+        "name": "Обет вражды",
+        "description": "<p>Бонусным действием выбери видимое существо в пределах 10 футов и используй Божественный канал, чтобы дать обет против него. Ты совершаешь атаки по нему с преимуществом 1 минуту или пока оно не опустится до 0 хитов либо не потеряет сознание.</p>",
+        "oldDescription": "1d8afbd9",
+        "oldBook": "Player's Handbook (2014)",
+        "activities": {
+          "DlaChannelAb0006": "Обет вражды"
+        }
+      }
     }
   }
 }

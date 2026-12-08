@@ -133,7 +133,7 @@
     },
     "details": {
       "biography": {
-        "value": "<p>A greater steed summoned by a paladin. Its creature type is selected when it is summoned.</p><p>Дух-скакун паладина. Тип духа выбирается при призыве.</p>"
+        "value": "<p>A greater steed summoned by a paladin. Its creature type is selected when it is summoned.</p>"
       },
       "alignment": "Unaligned",
       "race": null,
@@ -517,7 +517,7 @@
     },
     "tools": {},
     "source": {
-      "book": "Monster Manual (2014)",
+      "book": "MM",
       "rules": "2014"
     }
   },
@@ -621,13 +621,12 @@
       "img": "icons/skills/melee/blade-tips-triple-steel.webp",
       "system": {
         "description": {
-          "value": "<p>Multiattack · spirit steed</p>"
+          "value": "<p>The peryton makes one gore attack and one talon attack.</p>"
         },
         "source": {
           "custom": "",
-          "book": "",
+          "book": "MM",
           "page": "",
-          "license": "CC-BY-4.0",
           "rules": "2014",
           "revision": 1
         },
@@ -717,7 +716,15 @@
       },
       "effects": [],
       "sort": 0,
-      "flags": {},
+      "flags": {
+        "dnd-2014-automation": {
+          "contentLocale": {
+            "name": "Мультиатака",
+            "description": "<p>Скакун совершает по одной атаке каждым из двух видов оружия из своего статблока.</p>",
+            "oldDescription": "e84dcf20"
+          }
+        }
+      },
       "_key": "!actors.items!DlaPalSteed00008.wF7eGWgo8AZNTcyg"
     },
     {
@@ -727,13 +734,12 @@
       "img": "icons/commodities/bones/beak-hooked-red.webp",
       "system": {
         "description": {
-          "value": "<p>Gore · spirit steed</p>"
+          "value": "<p>Melee weapon attack. Reach 5 ft. Hit: 7 (1d8 + 3) piercing damage.</p>"
         },
         "source": {
           "custom": "",
-          "book": "",
+          "book": "MM",
           "page": "",
-          "license": "CC-BY-4.0",
           "rules": "2014",
           "revision": 1
         },
@@ -920,7 +926,15 @@
       },
       "effects": [],
       "sort": 0,
-      "flags": {},
+      "flags": {
+        "dnd-2014-automation": {
+          "contentLocale": {
+            "name": "Удар рогами",
+            "description": "<p>Дальность 5 фт. При попадании — 7 (1к8 + 3) колющего урона.</p>",
+            "oldDescription": "e617ebbc"
+          }
+        }
+      },
       "_key": "!actors.items!DlaPalSteed00008.T2JS1VEL7U2s92Fj"
     },
     {
@@ -930,13 +944,12 @@
       "img": "icons/commodities/claws/claw-bird-pink.webp",
       "system": {
         "description": {
-          "value": "<p>Talons · spirit steed</p>"
+          "value": "<p>Melee weapon attack. Reach 5 ft. Hit: 8 (2d4 + 3) piercing damage.</p>"
         },
         "source": {
           "custom": "",
-          "book": "",
+          "book": "MM",
           "page": "",
-          "license": "CC-BY-4.0",
           "rules": "2014",
           "revision": 1
         },
@@ -1123,7 +1136,15 @@
       },
       "effects": [],
       "sort": 0,
-      "flags": {},
+      "flags": {
+        "dnd-2014-automation": {
+          "contentLocale": {
+            "name": "Когти",
+            "description": "<p>Дальность 5 фт. При попадании — 8 (2к4 + 3) колющего урона.</p>",
+            "oldDescription": "cc32c712"
+          }
+        }
+      },
       "_key": "!actors.items!DlaPalSteed00008.ldVEDIAP2PHxLHsL"
     },
     {
@@ -1133,13 +1154,12 @@
       "img": "icons/creatures/mammals/wolf-howl-moon-forest-blue.webp",
       "system": {
         "description": {
-          "value": "<p>Keen Sight · spirit steed</p>"
+          "value": "<p>The peryton has advantage on Wisdom (Perception) checks made using sight.</p>"
         },
         "source": {
           "custom": "",
-          "book": "",
+          "book": "MM",
           "page": "",
-          "license": "CC-BY-4.0",
           "rules": "2014",
           "revision": 1
         },
@@ -1169,12 +1189,29 @@
       },
       "effects": [],
       "sort": -200000,
-      "flags": {},
+      "flags": {
+        "dnd-2014-automation": {
+          "contentLocale": {
+            "name": "Острое зрение",
+            "description": "<p>Зверь совершает с преимуществом проверки Мудрости (Внимательность), полагающиеся на зрение.</p>",
+            "oldDescription": "efdacf0b"
+          }
+        }
+      },
       "_key": "!actors.items!DlaPalSteed00008.gY3iqkWeFeI00n8V"
     }
   ],
   "effects": [],
   "sort": 0,
-  "flags": {},
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Перитон",
+        "description": "<p>Дух-скакун паладина. Тип духа выбирается при призыве.</p>",
+        "oldDescription": "76699e25",
+        "oldBook": "Monster Manual (2014)"
+      }
+    }
+  },
   "_key": "!actors!DlaPalSteed00008"
 }

@@ -4,11 +4,11 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Touch a living creature at zero hit points to stabilize it.</p><p lang=\"ru\">Коснись живого существа с нулём хитов, чтобы стабилизировать его.</p>"
+      "value": "<p>You touch a living creature that has 0 hit points. The creature becomes stable. This spell has no effect on undead or constructs.</p>"
     },
     "source": {
       "rules": "2014",
-      "book": "SRD 5.1",
+      "book": "PHB",
       "license": "CC-BY-4.0"
     },
     "activation": {
@@ -133,7 +133,16 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "blessedWarriorSpell": true
+      "blessedWarriorSpell": true,
+      "contentLocale": {
+        "name": "Уход за умирающим",
+        "description": "<p>Коснись живого существа с нулём хитов, чтобы стабилизировать его.</p>",
+        "oldDescription": "0b9bac83",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "dnd5eactivity000": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/magic/life/heart-area-circle-red-green.webp",

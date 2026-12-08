@@ -5,6 +5,7 @@ import { MODULE } from "./paladin/rules.mjs";
 
 const DAMAGE = Symbol("vampireDamage");
 const TURN = Symbol("vampireTurn");
+const HEAL = Symbol("vampireBiteHealing");
 const NPC_ID = "DlaVampSpawn0001";
 const BITE = "Y3OF7ilrZH7nRDlp";
 const CLAWS = "AQylc1AMZFWu0fP7";
@@ -99,8 +100,13 @@ function configureAttack(config, dialog, message) {
   if (!kind) return;
   const targets = message.data?.system?.targets ?? [];
   if (targets.length !== 1) return warn("VampireChooseTarget");
+  const target = readDocument(targets[0].token);
+  const source = activeToken(activity.actor);
+  if (source && target && (source.parent !== target.parent || !measureWithin(source, target, 5))) {
+    return warn("InvalidTarget");
+  }
+  if (source && target && !noTotalCover(source, target)) return warn("TargetHasCover");
   if (kind === "bite") {
-    const target = readDocument(targets[0].token);
     const willing = message.data.flags?.[MODULE]?.willingBite === target?.uuid;
     if (!target?.actor || hasStatus(target.actor, ["dead"]) || (!willing && !canBite(activity.actor, target))) {
       return warn("VampireBiteTarget");
@@ -152,7 +158,7 @@ export async function offerClaws(attack, activity, target) {
       { action: "grapple", label: local("VampireClawsGrapple"), callback: () => "grapple" }
     ]
   });
-  if (choice !== "grapple") return false;
+  if (choice !== "grapple") return choice !== "damage";
   await attack.setFlag(MODULE, "vampireGrapple", { token: target.token, sourceToken: token.uuid });
   return true;
 }
@@ -211,25 +217,32 @@ async function cleanGrips(scene) {
   }
 }
 
-function rememberDamage(actor, parts, options) {
+function biteSource(message) {
+  if (message?.type !== "damage") return;
+  const parent = message.getOriginatingMessage?.();
+  const activity = message.getAssociatedActivity?.() ?? parent?.getAssociatedActivity?.();
+  if (vampireAttack(activity) !== "bite") return;
+  const actor = message.getAssociatedActor?.() ?? parent?.getAssociatedActor?.() ?? activity.actor;
+  if (actor?.uuid === activity.actor.uuid) return actor;
+}
+
+function rememberDamage(_actor, parts, options) {
   const origin = options.originatingMessage ?? options.origin;
-  const activity = origin?.getAssociatedActivity?.();
   const amount = type => Math.trunc(parts.filter(part => part.type === type && part.value > 0)
     .reduce((sum, part) => sum + part.value, 0));
   const holyWater = ["holy-water", "flask-of-holy-water"].includes(origin?.getAssociatedItem?.()?.system.identifier);
-  const bite = vampireAttack(activity) === "bite" && amount("necrotic");
-  if (isVampireSpawn(actor) || bite) {
-    options[DAMAGE] = {
-      suppressRegeneration: amount("radiant") > 0 || (holyWater && parts.some(part => part.value > 0)),
-      bite: bite ? { id: origin.system.origin ?? origin.id, source: activity.actor, amount: bite } : null,
-      origin
-    };
-  }
+  const necrotic = amount("necrotic");
+  const source = necrotic && biteSource(origin);
+  options[DAMAGE] = {
+    suppressRegeneration: amount("radiant") > 0 || (holyWater && parts.some(part => part.value > 0)),
+    bite: source && origin.id ? { id: origin.id, source: source.uuid, amount: necrotic } : null
+  };
 }
 
 function prepareVampireDamage(actor, amount, changes, options) {
   const data = options[DAMAGE];
   const turn = options[TURN];
+  if (options[HEAL]) changes[`flags.${MODULE}.biteHealing.${options[HEAL]}`] = true;
   if (turn) {
     changes[`flags.${MODULE}.${turn.phase}`] = turn.key;
     if (turn.phase === "vampireStart") changes[`flags.${MODULE}.regenerationBlocked`] = null;
@@ -241,31 +254,52 @@ function prepareVampireDamage(actor, amount, changes, options) {
     };
   }
   const bite = data.bite;
-  if (!bite || actor.getFlag(MODULE, `biteDrains.${bite.id}`)) {
-    data.bite = null;
-    return;
-  }
-  const marker = `flags.${MODULE}.biteDrains.${bite.id}`;
-  changes[marker] = bite.amount;
+  if (!bite) return;
+  if (actor.getFlag(MODULE, `biteDrains.${bite.id}`)) return false;
   const hp = actor.system.attributes.hp;
   const tempMax = "system.attributes.hp.tempmax";
   const hpValue = "system.attributes.hp.value";
+  let killed = false;
   if (!options.dlaPaladinProtectMaximum) {
     changes[tempMax] = (changes[tempMax] ?? hp.tempmax ?? 0) - bite.amount;
+    changes[`flags.${MODULE}.biteReduction`] = (actor.getFlag(MODULE, "biteReduction") ?? 0) + bite.amount;
     const maximum = Math.max(0, hp.max + changes[tempMax]);
     changes[hpValue] = Math.min(changes[hpValue] ?? hp.value, maximum);
-    bite.killed = maximum === 0;
+    killed = maximum === 0;
   }
+  changes[`flags.${MODULE}.biteDrains.${bite.id}`] = { source: bite.source, amount: bite.amount, killed };
 }
 
-async function finishBite(victim, bite) {
-  if (!victim.getFlag(MODULE, `biteDrains.${bite.id}`)) return;
-  if (bite.killed && !victim.statuses.has("dead")) await victim.toggleStatusEffect("dead", { active: true });
-  const hp = bite.source.system.attributes.hp;
-  const healing = Math.max(0, Math.min(bite.amount, (hp.effectiveMax ?? hp.max) - hp.value));
-  if (healing && bite.source.isOwner && hp.value > 0) {
-    await bite.source.applyDamage([{ type: "healing", value: healing }], { isDelta: true });
+async function finishBite(victim, id, source) {
+  const receipt = victim.getFlag(MODULE, `biteDrains.${id}`);
+  if (!receipt || receipt.source !== source.uuid || !Number.isSafeInteger(receipt.amount) || receipt.amount < 1) return;
+  if (receipt.killed && victim.isOwner && !victim.statuses.has("dead")
+    && victim.system.attributes.hp.effectiveMax === 0) {
+    await victim.toggleStatusEffect("dead", { active: true });
   }
+  const key = `biteHealing.${id}`;
+  if (!source.isOwner || source.getFlag(MODULE, key)) return;
+  const hp = source.system.attributes.hp;
+  const healing = Math.max(0, Math.min(receipt.amount, (hp.effectiveMax ?? hp.max) - hp.value));
+  if (!healing || hp.value <= 0 || source.statuses.has("dead")) return source.setFlag(MODULE, key, true);
+  return source.applyDamage([{ type: "healing", value: healing }], { isDelta: true, [HEAL]: id });
+}
+
+function restoreBiteReduction(actor, result, config) {
+  const reduction = actor.getFlag(MODULE, "biteReduction");
+  if (config.type !== "long" || !reduction) return;
+  const hp = actor.system.attributes.hp;
+  const changes = result.updateData;
+  if (!("system.attributes.hp.tempmax" in changes)) {
+    changes["system.attributes.hp.tempmax"] = (actor.system._source?.attributes.hp.tempmax ?? hp.tempmax) + reduction;
+    if ("system.attributes.hp.value" in changes) {
+      const restored = Math.max(0, hp.max + changes["system.attributes.hp.tempmax"]);
+      result.deltas.hitPoints += restored - changes["system.attributes.hp.value"];
+      result.dhp = result.deltas.hitPoints;
+      changes["system.attributes.hp.value"] = restored;
+    }
+  }
+  changes[`flags.${MODULE}.biteReduction`] = 0;
 }
 
 async function encounterTurn(combat, state, phase) {
@@ -277,7 +311,7 @@ async function encounterTurn(combat, state, phase) {
   if (actor.getFlag(MODULE, marker) === key) return;
 
   if (phase === "End") {
-    if (actor.system.attributes.hp.value > 0 && isInRunningWater(combatant.token)) {
+    if (actor.system.attributes.hp.value > 0 && !actor.statuses.has("dead") && isInRunningWater(combatant.token)) {
       return actor.applyDamage([{ type: "acid", value: 20 }], { isDelta: true, [TURN]: { phase: marker, key } });
     }
     return actor.setFlag(MODULE, marker, key);
@@ -389,12 +423,13 @@ export function registerVampireHooks(supported, waitForAttack) {
   for (const hook of ["dnd5e.preRollAbilityCheckV2", "dnd5e.preRollSkillV2", "dnd5e.preRollToolCheckV2"]) {
     Hooks.on(hook, config => { if (supported()) rollDisadvantage(config); });
   }
+  Hooks.on("dnd5e.preConfigureInitiative", (actor, roll) => {
+    if (supported()) rollDisadvantage({ subject: actor, rolls: [roll] });
+  });
   Hooks.on("dnd5e.calculateDamage", (...args) => { if (supported()) rememberDamage(...args); });
-  Hooks.on("dnd5e.preApplyDamage", (...args) => { if (supported()) prepareVampireDamage(...args); });
-  Hooks.on("dnd5e.applyDamage", (actor, _amount, options) => {
-    const bite = options[DAMAGE]?.bite;
-    if (supported() && bite) void enqueue(healing, bite.source.uuid,
-      () => runOnce(`${actor.uuid}.${bite.id}.bite-heal`, () => finishBite(actor, bite)));
+  Hooks.on("dnd5e.preApplyDamage", (...args) => { if (supported()) return prepareVampireDamage(...args); });
+  Hooks.on("dnd5e.preRestCompleted", (actor, result, config) => {
+    if (supported()) restoreBiteReduction(actor, result, config);
   });
   Hooks.on("preMoveToken", (...args) => { if (supported()) return blockResidence(...args); });
   Hooks.on("updateChatMessage", (message, changes) => {
@@ -407,7 +442,19 @@ export function registerVampireHooks(supported, waitForAttack) {
   };
   Hooks.on("updateToken", token => releaseBrokenGrips(token.parent));
   Hooks.on("deleteToken", token => releaseBrokenGrips(token.parent));
-  Hooks.on("updateActor", actor => {
+  Hooks.on("updateActor", (actor, changes, _options, userId) => {
+    if (!supported()) return;
+    const gm = game.users.activeGM;
+    for (const id of Object.keys(changes?.flags?.[MODULE]?.biteDrains ?? {})) {
+      const message = game.messages.get(id);
+      const source = biteSource(message);
+      const responsible = gm?.id ?? (message?.author?.active ? message.author.id : userId);
+      if (!source || responsible !== game.user.id) {
+        continue;
+      }
+      void enqueue(healing, source.uuid, () => runOnce(`${actor.uuid}.${id}.bite-heal`,
+        () => finishBite(actor, id, source)));
+    }
     if (isVampireSpawn(actor) && (!actor.system.attributes.hp.value || hasStatus(actor, [...INCAPACITATED, "dead"]))) {
       releaseBrokenGrips(activeToken(actor)?.parent);
     }

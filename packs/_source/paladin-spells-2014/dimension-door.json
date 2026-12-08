@@ -4,10 +4,10 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Teleport up to 500 feet with one willing companion, subject to the destination being free.</p><p lang=\"ru\">Телепортируйся до 500 футов с одним согласным спутником. Точка назначения должна быть свободной.</p>"
+      "value": "<p>You teleport yourself from your current location to any other spot within range. You arrive at exactly the spot desired. It can be a place you can see, one you can visualize, or one you can describe by stating distance and direction, such as \"200 feet straight downward\" or \"upward to the northwest at a 45-degree angle, 300 feet.\"</p><p>You can bring along objects as long as their weight doesn't exceed what you can carry. You can also bring one willing creature of your size or smaller who is carrying gear up to its carrying capacity. The creature must be within 5 feet of you when you cast this spell.</p><p>If you would arrive in a place already occupied by an object or a creature, you and any creature traveling with you each take 4d6 force damage, and the spell fails to teleport you.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -204,7 +204,17 @@
   "flags": {
     "dnd-2014-automation": {
       "paladinSpell": false,
-      "paladinOptionalSpell": false
+      "paladinOptionalSpell": false,
+      "contentLocale": {
+        "name": "Дверь в пространстве",
+        "description": "<p>Телепортируйся до 500 футов с одним согласным спутником. Точка назначения должна быть свободной.</p>",
+        "oldDescription": "6c14a318",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "dnd5eactivity000": "Урон за неудачную телепортацию",
+          "sIOWWHVlx6FC1kXH": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/environment/wilderness/mine-interior-dungeon-door.webp",

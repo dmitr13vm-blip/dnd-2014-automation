@@ -7,11 +7,11 @@
   "system": {
     "identifier": "champion-challenge",
     "source": {
-      "book": "Sword Coast Adventurer's Guide",
+      "book": "SCAG",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">Challenge creatures within 30 feet to remain near you after a failed Wisdom save.</p><p lang=\"ru\">Вызови существ в пределах 30 футов. Провалив спасбросок Мудрости, они остаются рядом.</p>"
+      "value": "<p>As a bonus action, choose creatures you can see within 30 feet. Each makes a Wisdom save. On a failure a creature cannot willingly move farther than 30 feet from you. The effect ends for that creature if you are incapacitated, you die, or it is more than 30 feet from you.</p>"
     },
     "type": {
       "value": "class",
@@ -36,7 +36,16 @@
   "effects": [],
   "flags": {
     "dnd-2014-automation": {
-      "paladinChannel": "champion-challenge"
+      "paladinChannel": "champion-challenge",
+      "contentLocale": {
+        "name": "Вызов защитника",
+        "description": "<p>Бонусным действием выбери видимых существ в пределах 30 футов. Каждое совершает спасбросок Мудрости. При провале существо не может добровольно удалиться более чем на 30 футов. Эффект заканчивается для него, если ты недееспособен или мёртв либо расстояние между вами превысило 30 футов.</p>",
+        "oldDescription": "28571f84",
+        "oldBook": "Sword Coast Adventurer's Guide",
+        "activities": {
+          "DlaChannelAb0009": "Вызов защитника"
+        }
+      }
     }
   }
 }

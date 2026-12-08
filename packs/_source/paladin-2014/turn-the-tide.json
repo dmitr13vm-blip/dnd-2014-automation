@@ -7,11 +7,11 @@
   "system": {
     "identifier": "turn-the-tide",
     "source": {
-      "book": "Sword Coast Adventurer's Guide",
+      "book": "SCAG",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">Heal creatures within 30 feet that can hear you and have at most half their hit points.</p><p lang=\"ru\">Исцели существ в пределах 30 футов, которые слышат тебя и имеют не более половины хитов.</p>"
+      "value": "<p>As a bonus action, choose creatures within 30 feet that can hear you. Each one with no more than half of its maximum hit points restores 1d6 + your Charisma modifier hit points, with at least 1 hit point restored.</p>"
     },
     "type": {
       "value": "class",
@@ -36,7 +36,16 @@
   "effects": [],
   "flags": {
     "dnd-2014-automation": {
-      "paladinChannel": "turn-the-tide"
+      "paladinChannel": "turn-the-tide",
+      "contentLocale": {
+        "name": "Перелом хода битвы",
+        "description": "<p>Бонусным действием выбери существ в пределах 30 футов, которые тебя слышат. Каждый, у кого осталась не более чем половина максимума хитов, восстанавливает 1к6 + твой модификатор Харизмы, минимум 1 хит.</p>",
+        "oldDescription": "fa0ef8b0",
+        "oldBook": "Sword Coast Adventurer's Guide",
+        "activities": {
+          "DlaChannelAb0010": "Перелом хода битвы"
+        }
+      }
     }
   }
 }

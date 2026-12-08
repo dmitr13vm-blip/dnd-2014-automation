@@ -1,11 +1,11 @@
 {
-  "name": "Aura Of Vitality",
+  "name": "Aura of Vitality",
   "type": "spell",
   "img": "systems/dnd5e/icons/svg/items/spell.svg",
   "system": {
     "source": {
       "rules": "2014",
-      "book": "Player's Handbook (2014)"
+      "book": "PHB"
     },
     "level": 3,
     "school": "evo",
@@ -79,7 +79,7 @@
     "prepared": 0,
     "ability": "cha",
     "description": {
-      "value": "<p lang=\"en\">While you concentrate, spend a bonus action to restore 2d6 HP to one creature within 30 feet.</p><p lang=\"ru\">Пока длится концентрация, бонусным действием восстанови 2к6 хитов существу в 30 футах.</p>"
+      "value": "<p>A 30-foot aura moves with you for the spell's duration. As a bonus action, you can have one creature in the aura regain 2d6 hit points. You can choose yourself.</p>"
     }
   },
   "effects": [],
@@ -88,7 +88,17 @@
   "flags": {
     "dnd-2014-automation": {
       "paladinSpell": true,
-      "paladinOptionalSpell": false
+      "paladinOptionalSpell": false,
+      "contentLocale": {
+        "name": "Аура живучести",
+        "description": "<p>Аура радиусом 30 футов перемещается вместе с тобой до конца заклинания. Бонусным действием ты можешь восстановить 2к6 хитов одному существу в ауре. Можно выбрать себя.</p>",
+        "oldDescription": "960972ff",
+        "oldName": "Aura Of Vitality",
+        "oldBook": "Player's Handbook (2014)",
+        "activities": {
+          "DlaTierAuraHeal1": "Восстановить живучесть"
+        }
+      }
     }
   }
 }

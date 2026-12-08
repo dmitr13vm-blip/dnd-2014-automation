@@ -5,11 +5,11 @@
   "img": "icons/magic/symbols/runes-carved-stone-yellow.webp",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Choose three creatures to add a d4 to their attacks and saves during concentration.</p><p lang=\"ru\">Выбери трёх существ. Пока длится концентрация, они добавляют d4 к атакам и спасброскам.</p>"
+      "value": "<p>You bless up to three creatures of your choice within range. Whenever a target makes an attack roll or a saving throw before the spell ends, the target can roll 1d4 and add the number rolled to the attack roll or saving throw.</p>\n<p><strong>At Higher Levels.</strong> When you cast this spell using a spell slot of 2nd level or higher, you can target one additional creature for each slot level above 1st.</p>"
     },
     "source": {
       "rules": "2014",
-      "book": "SRD 5.1",
+      "book": "PHB",
       "license": "CC-BY-4.0"
     },
     "activation": {
@@ -200,7 +200,16 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "paladinSpell": true
+      "paladinSpell": true,
+      "contentLocale": {
+        "name": "Благословение",
+        "description": "<p>До трёх существ в пределах дальности получают 1к4 к каждому броску атаки и спасброску до окончания заклинания. За каждый круг ячейки выше 1-го можно выбрать ещё одно существо.</p>",
+        "oldDescription": "8d4b91a3",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "dnd5eactivity000": "Сотворить"
+        }
+      }
     }
   },
   "_key": "!items!DlaPalSpell00001"

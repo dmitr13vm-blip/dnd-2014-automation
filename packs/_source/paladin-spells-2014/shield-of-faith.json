@@ -4,11 +4,11 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">The chosen creature gains +2 AC while you concentrate.</p><p lang=\"ru\">Выбранное существо получает +2 к КД, пока ты концентрируешься.</p>"
+      "value": "<p>A shimmering field appears and surrounds a creature of your choice within range, granting it a +2 bonus to AC for the duration.</p>"
     },
     "source": {
       "rules": "2014",
-      "book": "SRD 5.1",
+      "book": "PHB",
       "license": "CC-BY-4.0"
     },
     "activation": {
@@ -135,7 +135,16 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "paladinSpell": true
+      "paladinSpell": true,
+      "contentLocale": {
+        "name": "Щит веры",
+        "description": "<p>Выбранное существо получает +2 к КД, пока ты концентрируешься.</p>",
+        "oldDescription": "c891328d",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "dnd5eactivity000": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/magic/defensive/shield-barrier-deflect-gold.webp",

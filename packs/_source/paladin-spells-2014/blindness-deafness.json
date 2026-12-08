@@ -4,11 +4,11 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">A creature that fails its Constitution save becomes blinded or deafened.</p><p lang=\"ru\">Существо, провалившее спасбросок Телосложения, становится ослеплённым или оглохшим.</p>"
+      "value": "<p>You can blind or deafen a foe. Choose one creature that you can see within range to make a Constitution saving throw. If it fails, the target is either &amp;Reference[blinded] or &amp;Reference[deafened] (your choice) for the duration. At the end of each of its turns, the target can make a Constitution saving throw. On a success, the spell ends.</p><p><strong>At Higher Levels.</strong> When you cast this spell using a spell slot of 3rd level or higher, you can target one additional creature for each slot level above 2nd.</p>"
     },
     "source": {
       "rules": "2014",
-      "book": "SRD 5.1",
+      "book": "PHB",
       "license": "CC-BY-4.0"
     },
     "activation": {
@@ -157,7 +157,16 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "paladinSpell": false
+      "paladinSpell": false,
+      "contentLocale": {
+        "name": "Слепота/глухота",
+        "description": "<p>Существо, провалившее спасбросок Телосложения, становится ослеплённым или оглохшим.</p>",
+        "oldDescription": "aae59a64",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "zwGBVh0vhNLbZI0K": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/magic/perception/eye-slit-orange.webp",

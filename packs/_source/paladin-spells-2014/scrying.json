@@ -4,10 +4,10 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Observe a creature or place remotely while concentrating. An unwilling creature may resist with a Wisdom save.</p><p lang=\"ru\">Наблюдай за существом или местом на расстоянии. Несогласное существо может сопротивляться спасброском Мудрости.</p>"
+      "value": "<p>You can see and hear a particular creature you choose that is on the same plane of existence as you. The target must make a Wisdom saving throw, which is modified by how well you know the target and the sort of physical connection you have to it. If a target knows you're casting this spell, it can fail the saving throw voluntarily if it wants to be observed.</p><table border=\"1\"><tbody><tr><td><p><strong>Knowledge</strong></p></td><td><p><strong>Save Modifier</strong></p></td></tr><tr><td><p>Secondhand (you have heard of the target)</p></td><td><p>+5</p></td></tr><tr><td><p>Firsthand (you have met the target)</p></td><td><p>+0</p></td></tr><tr><td><p>Familiar (you know the target well)</p></td><td><p>-5</p></td></tr></tbody></table><table border=\"1\"><tbody><tr><td><p><strong>Connection</strong></p></td><td><p><strong>Save Modifier</strong></p></td></tr><tr><td><p>Likeness or picture</p></td><td><p>-2</p></td></tr><tr><td><p>Possession or garment</p></td><td><p>-4</p></td></tr><tr><td><p>Body part, lock of hair, bit of nail, or the like</p></td><td><p>-10</p></td></tr></tbody></table><p>On a successful save, the target isn't affected, and you can't use this spell against it again for 24 hours.</p><p>On a failed save, the spell creates an Invisible sensor within 10 feet of the target. You can see and hear through the sensor as if you were there. The sensor moves with the target, remaining within 10 feet of it for the Duration. A creature that can see Invisile Objects sees the sensor as a luminous orb about the size of your fist.</p><p>Instead of targeting a creature, you can choose a location you have seen before as the target of this spell. When you do, the sensor appears at that location and doesn't move.</p><section id=\"secret-7CHPfTUfUEUSvvtS\" class=\"secret\"><p><strong>Foundry Note</strong></p><p>You can use the two activities (Configure Knowledge &amp; Configure Connection) to adjust the difficulty of the saving throw of this spell.</p></section>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -353,7 +353,18 @@
   "flags": {
     "dnd-2014-automation": {
       "paladinSpell": false,
-      "paladinOptionalSpell": false
+      "paladinOptionalSpell": false,
+      "contentLocale": {
+        "name": "Наблюдение",
+        "description": "<p>Наблюдай за существом или местом на расстоянии. Несогласное существо может сопротивляться спасброском Мудрости.</p>",
+        "oldDescription": "8a795092",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "ALmQH6xe1eXP4yfS": "Сотворить",
+          "73BiojjOcZK3adzP": "Указать степень знакомства с целью",
+          "pemgwXnFsWoWUR2e": "Указать связь с целью"
+        }
+      }
     }
   },
   "img": "icons/commodities/treasure/crystal-ball-blue-purple.webp",

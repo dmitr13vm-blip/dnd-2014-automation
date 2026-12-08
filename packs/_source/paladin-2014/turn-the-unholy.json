@@ -7,12 +7,12 @@
   "system": {
     "identifier": "turn-the-unholy",
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
     "description": {
-      "value": "<p lang=\"en\">Fiends and undead nearby make a Wisdom saving throw or flee for up to a minute.</p><p lang=\"ru\">Исчадия и нежить поблизости совершают спасбросок Мудрости, иначе обращаются в бегство на срок до минуты.</p>"
+      "value": "<p>As an action, you present your holy symbol and speak a prayer censuring fiends and undead, using your Channel Divinity. Each fiend or undead that can see or hear you within 30 feet of you must make a Wisdom saving throw. If the creature fails its saving throw, it is turned for 1 minute or until it takes damage.</p><p>A turned creature must spend its turns trying to move as far away from you as it can, and it can't willingly move to a space within 30 feet of you. It also can’t take reactions. For its action, it can use only the Dash action or try to escape from an effect that prevents it from moving. If there's nowhere to move, the creature can use the Dodge action.</p>"
     },
     "type": {
       "value": "class",
@@ -37,7 +37,16 @@
   "effects": [],
   "flags": {
     "dnd-2014-automation": {
-      "paladinChannel": "turn-the-unholy"
+      "paladinChannel": "turn-the-unholy",
+      "contentLocale": {
+        "name": "Изгнание нечестивых",
+        "description": "<p>Действием предъяви священный символ и произнеси молитву. Каждое исчадие и каждая нежить в пределах 30 футов, способные видеть или слышать тебя, совершают спасбросок Мудрости. При провале существо обращено в бегство на 1 минуту или до получения урона.</p><p>Обращённое существо тратит ходы, чтобы удаляться от тебя, не может добровольно подойти ближе 30 футов и лишается реакций. Действием оно может только совершить Рывок или попытаться избавиться от эффекта, мешающего двигаться. Если двигаться некуда, оно может использовать Уклонение.</p>",
+        "oldDescription": "5e667561",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "DlaChannelAb0002": "Изгнание нечестивых"
+        }
+      }
     }
   }
 }

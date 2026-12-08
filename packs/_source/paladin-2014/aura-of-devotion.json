@@ -7,11 +7,12 @@
   "system": {
     "identifier": "aura-of-devotion",
     "source": {
-      "book": "Player's Handbook (2014)",
-      "rules": "2014"
+      "book": "PHB",
+      "rules": "2014",
+      "license": "CC-BY-4.0"
     },
     "description": {
-      "value": "<p lang=\"en\">While conscious, protect yourself and friendly creatures within 10 feet from being charmed. The aura extends to 30 feet at level 18.</p><p lang=\"ru\"><strong>Аура преданности.</strong> Пока ты в сознании, ты и дружественные существа в 10 футах защищены от очарования. На 18-м уровне радиус 30 футов.</p>"
+      "value": "<p>Starting at 7th level, you and friendly creatures within 10 feet of you can't be charmed while you are conscious.</p><p>At 18th level, the range of this aura increases to 30 feet.</p>"
     },
     "type": {
       "value": "class",
@@ -28,6 +29,12 @@
         "key": "aura-of-devotion",
         "level": 7,
         "oath": "oath-of-devotion"
+      },
+      "contentLocale": {
+        "name": "Аура преданности",
+        "description": "<p><strong>Аура преданности.</strong> Пока ты в сознании, ты и дружественные существа в 10 футах защищены от очарования. На 18-м уровне радиус 30 футов.</p>",
+        "oldDescription": "09da76a3",
+        "oldBook": "Player's Handbook (2014)"
       }
     }
   }

@@ -1,14 +1,14 @@
 {
   "_id": "DlaGearWpn000010",
-  "name": "Spear · Копьё",
+  "name": "Spear",
   "type": "weapon",
   "img": "icons/weapons/polearms/spear-flared-green.webp",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">2014 weapon. Use its attack activity with a target selected.</p><p lang=\"ru\">Оружие 2014. Выбери цель и используй действие атаки.</p>"
+      "value": "<p>A gleaming steel point mouted atop a stout wooden haft, the spear may be wielded in one hand or two and can puncture through the heaviest armor with deadly force.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -176,7 +176,14 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "legacyWeapon": "spear"
+      "legacyWeapon": "spear",
+      "contentLocale": {
+        "name": "Копьё",
+        "description": "<p>Оружие 2014. Выбери цель и используй действие атаки.</p>",
+        "oldDescription": "5348bf4d",
+        "oldName": "Spear · Копьё",
+        "oldBook": "SRD 5.1"
+      }
     }
   },
   "_key": "!items!DlaGearWpn000010"

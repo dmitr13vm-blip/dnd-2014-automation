@@ -7,11 +7,11 @@
   "system": {
     "identifier": "supernatural-resistance",
     "source": {
-      "book": "Dungeon Master's Guide (2014)",
+      "book": "DMG",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">Resist bludgeoning, piercing and slashing damage dealt by nonmagical weapons.</p><p lang=\"ru\"><strong>Сверхъестественное сопротивление.</strong> Получи сопротивление дробящему, колющему и рубящему урону немагическим оружием.</p>"
+      "value": "<p>Resist bludgeoning, piercing and slashing damage dealt by nonmagical weapons.</p>"
     },
     "type": {
       "value": "class",
@@ -28,6 +28,12 @@
         "key": "supernatural-resistance",
         "level": 15,
         "oath": "oathbreaker"
+      },
+      "contentLocale": {
+        "name": "Сверхъестественное сопротивление",
+        "description": "<p><strong>Сверхъестественное сопротивление.</strong> Получи сопротивление дробящему, колющему и рубящему урону немагическим оружием.</p>",
+        "oldDescription": "8c51924a",
+        "oldBook": "Dungeon Master's Guide (2014)"
       }
     }
   }

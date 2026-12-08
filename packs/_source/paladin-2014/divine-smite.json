@@ -7,12 +7,12 @@
   "system": {
     "identifier": "divine-smite",
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
     "description": {
-      "value": "<p lang=\"en\">After hitting with a melee weapon attack, you may expend one spell slot for 2d8 bonus radiant damage at slot level 1 plus 1d8 per higher level, capped at 5d8. Add 1d8 against a fiend or undead, allowing up to 6d8.</p><p lang=\"ru\"><strong>Божественная кара.</strong> После попадания рукопашной атакой оружием можно потратить одну ячейку, чтобы нанести дополнительно 2d8 урона излучением за ячейку 1-го круга и ещё 1d8 за каждый круг выше, максимум 5d8. Против исчадий и нежити добавь 1d8, до 6d8.</p>"
+      "value": "<p>Starting at 2nd level, when you hit a creature with a melee weapon attack, you can expend one spell slot to deal radiant damage to the target, in addition to the weapon's damage.</p><p>The extra damage is 2d8 for a 1st-level spell slot, plus 1d8 for each spell level higher than 1st, to a maximum of 5d8. The damage increases by 1d8 if the target is an undead or a fiend.</p>"
     },
     "type": {
       "value": "class",
@@ -23,5 +23,15 @@
       "level": 2
     }
   },
-  "effects": []
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Божественная кара",
+        "description": "<p><strong>Божественная кара.</strong> После попадания рукопашной атакой оружием можно потратить одну ячейку, чтобы нанести дополнительно 2d8 урона излучением за ячейку 1-го круга и ещё 1d8 за каждый круг выше, максимум 5d8. Против исчадий и нежити добавь 1d8, до 6d8.</p>",
+        "oldDescription": "e9aa5317",
+        "oldBook": "SRD 5.1"
+      }
+    }
+  }
 }

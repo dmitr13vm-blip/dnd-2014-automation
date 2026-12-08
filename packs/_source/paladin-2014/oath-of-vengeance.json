@@ -8,7 +8,7 @@
     "identifier": "oath-of-vengeance",
     "classIdentifier": "paladin",
     "source": {
-      "book": "Player's Handbook (2014)",
+      "book": "PHB",
       "rules": "2014"
     },
     "advancement": [
@@ -80,11 +80,20 @@
         },
         "value": {}
       }
-    ]
+    ],
+    "description": {
+      "value": "<p>Paladins of Vengeance pursue grave wrongdoers, prioritize the greatest evil, and help those harmed by foes they failed to stop. Their Channel Divinity options are Abjure Enemy and Vow of Enmity. At 7th, 15th, and 20th level they gain Relentless Avenger, Soul of Vengeance, and Avenging Angel.</p>"
+    }
   },
   "flags": {
     "dnd-2014-automation": {
-      "paladinOath": "oath-of-vengeance"
+      "paladinOath": "oath-of-vengeance",
+      "contentLocale": {
+        "name": "Клятва мести",
+        "description": "<p>Паладины Клятвы мести преследуют виновников тяжких злодеяний, направляют силы против величайшего зла и помогают жертвам тех, кого не смогли остановить. Варианты Божественного канала — «Отречение от врага» и «Обет вражды». На 7-м, 15-м и 20-м уровнях они получают «Неумолимого мстителя», «Душу мести» и «Ангела-мстителя».</p>",
+        "oldDescription": "811c9dc5",
+        "oldBook": "Player's Handbook (2014)"
+      }
     }
   }
 }

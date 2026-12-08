@@ -4,10 +4,10 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Create bright light in a 60-foot radius and dim light for another 60 feet for an hour. It can dispel magical darkness made with a spell of level 3 or lower.</p><p lang=\"ru\">На час создай яркий свет на 60 футов и тусклый ещё на 60. Он рассеивает тьму от заклинания не выше 3-го круга.</p>"
+      "value": "<p>A 60-foot-radius sphere of light spreads out from a point you choose within range. The sphere is bright and sheds dim for an additional 60 feet.</p><p>If you chose a point on an object you are holding or one that isn't being worn or carried, the light shines from the object and moves with it. Completely covering the affected object with an opaque object, such as a bowl or a helm, blocks the light.</p><p>If any of this spell's area overlaps with an area of darkness created by a spell of 3rd level or lower, the spell that created the darkness is dispelled.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -214,7 +214,17 @@
   "flags": {
     "dnd-2014-automation": {
       "paladinSpell": true,
-      "paladinOptionalSpell": false
+      "paladinOptionalSpell": false,
+      "contentLocale": {
+        "name": "Дневной свет",
+        "description": "<p>На час создай яркий свет на 60 футов и тусклый ещё на 60. Он рассеивает тьму от заклинания не выше 3-го круга.</p>",
+        "oldDescription": "99ea5633",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "dnd5eactivity000": "Сотворить",
+          "SrAIyQ5bcIehzgmX": "Сотворить дневной свет на предмете"
+        }
+      }
     }
   },
   "img": "icons/magic/light/explosion-star-glow-yellow.webp",

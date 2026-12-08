@@ -4,10 +4,10 @@
   "img": "systems/dnd5e/icons/svg/items/loot.svg",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">A piece of starting gear.</p><p lang=\"ru\">Предмет стартового снаряжения.</p>"
+      "value": "<p>A leather hide sewn into an enclosed skin which can contain up to 4 pints of liquid. It weighs 5 pounds when full; a pint of water is approximately 1 pound.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -136,7 +136,13 @@
   "effects": [],
   "flags": {
     "dnd-2014-automation": {
-      "gearChild": "priests-pack"
+      "gearChild": "priests-pack",
+      "contentLocale": {
+        "name": "Бурдюк",
+        "description": "<p>Бурдюк вмещает до четырёх пинт жидкости.</p>",
+        "oldDescription": "82d85e9b",
+        "oldBook": "SRD 5.1"
+      }
     }
   },
   "_id": "DlaBag0100000009",

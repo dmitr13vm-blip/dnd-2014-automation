@@ -4,10 +4,10 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Protect against the first fall to 0 HP from damage or the first direct death effect within eight hours.</p><p lang=\"ru\">На восемь часов защити цель от первого падения до 0 хитов от урона или первого эффекта мгновенной смерти.</p>"
+      "value": "<p>You touch a creature and grant it a measure of protection from death.</p><p>The first time the target would drop to 0 hit points as a result of taking damage, the target instead drops to 1 hit point, and the spell ends.</p><p>If the spell is still in effect when the target is subjected to an effect that would kill it instantaneously without dealing damage, that effect is instead negated against the target, and the spell ends.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -130,7 +130,16 @@
   "flags": {
     "dnd-2014-automation": {
       "paladinSpell": true,
-      "paladinOptionalSpell": false
+      "paladinOptionalSpell": false,
+      "contentLocale": {
+        "name": "Защита от смерти",
+        "description": "<p>На восемь часов защити цель от первого падения до 0 хитов от урона или первого эффекта мгновенной смерти.</p>",
+        "oldDescription": "672918d9",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "dnd5eactivity000": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/magic/life/ankh-shadow-green.webp",

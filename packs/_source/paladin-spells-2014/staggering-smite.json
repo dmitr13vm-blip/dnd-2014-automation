@@ -5,7 +5,7 @@
   "system": {
     "source": {
       "rules": "2014",
-      "book": "Player's Handbook (2014)"
+      "book": "PHB"
     },
     "level": 4,
     "school": "evo",
@@ -46,7 +46,7 @@
     "prepared": 0,
     "ability": "cha",
     "description": {
-      "value": "<p lang=\"en\">The next melee weapon hit adds 4d6 psychic damage. A failed Wisdom save imposes disadvantage on attacks and ability checks and prevents reactions until the end of the target’s next turn.</p><p lang=\"ru\">Следующее попадание рукопашным оружием добавляет 4к6 психического урона. При провале спасброска Мудрости цель получает помеху к атакам и проверкам и лишается реакций до конца следующего хода.</p>"
+      "value": "<p>The next melee weapon hit adds 4d6 psychic damage. A failed Wisdom save imposes disadvantage on attacks and ability checks and prevents reactions until the end of the target’s next turn.</p>"
     }
   },
   "effects": [],
@@ -55,7 +55,13 @@
   "flags": {
     "dnd-2014-automation": {
       "paladinSpell": true,
-      "paladinOptionalSpell": false
+      "paladinOptionalSpell": false,
+      "contentLocale": {
+        "name": "Ошеломляющая кара",
+        "description": "<p>Следующее попадание рукопашным оружием добавляет 4к6 психического урона. При провале спасброска Мудрости цель получает помеху к атакам и проверкам и лишается реакций до конца следующего хода.</p>",
+        "oldDescription": "e01afd6f",
+        "oldBook": "Player's Handbook (2014)"
+      }
     }
   }
 }

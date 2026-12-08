@@ -7,11 +7,11 @@
   "system": {
     "identifier": "relentless-avenger",
     "source": {
-      "book": "Player's Handbook (2014)",
+      "book": "PHB",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">After hitting with an opportunity attack, you may immediately move up to half your speed as part of the reaction. This movement provokes no opportunity attacks.</p><p lang=\"ru\"><strong>Неумолимый мститель.</strong> После попадания провоцированной атакой можешь сразу переместиться на половину скорости частью той же реакции. Это перемещение не провоцирует атак.</p>"
+      "value": "<p>After hitting with an opportunity attack, you may immediately move up to half your speed as part of the reaction. This movement provokes no opportunity attacks.</p>"
     },
     "type": {
       "value": "class",
@@ -44,6 +44,12 @@
         "key": "relentless-avenger",
         "level": 7,
         "oath": "oath-of-vengeance"
+      },
+      "contentLocale": {
+        "name": "Неумолимый мститель",
+        "description": "<p><strong>Неумолимый мститель.</strong> После попадания провоцированной атакой можешь сразу переместиться на половину скорости частью той же реакции. Это перемещение не провоцирует атак.</p>",
+        "oldDescription": "a1ef49df",
+        "oldBook": "Player's Handbook (2014)"
       }
     }
   }

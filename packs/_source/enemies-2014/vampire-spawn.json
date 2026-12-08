@@ -1,6 +1,6 @@
 {
   "_id": "DlaVampSpawn0001",
-  "name": "Vampire Spawn · Порождение вампира",
+  "name": "Vampire Spawn",
   "type": "npc",
   "img": "modules/dnd-2014-automation/assets/vampire-spawn.png",
   "system": {
@@ -133,7 +133,7 @@
     },
     "details": {
       "biography": {
-        "value": "<p lang=\"en\">A hungry CR 5 undead stalker. Claws can wound or seize a creature, and its bite punishes a creature that cannot get away.</p><p lang=\"ru\">Голодная нежить, опасность 5. Когтями порождение ранит или хватает жертву, а укус опасен для тех, кто не может вырваться.</p>"
+        "value": "<p>Medium undead, neutral evil. Armor Class 15 (natural armor); Hit Points 82 (11d8 + 33); Speed 30 ft. Darkvision 60 ft., passive Perception 13. Languages: the languages it knew in life. Challenge 5 (1,800 XP).</p>"
       },
       "alignment": "Neutral Evil",
       "race": null,
@@ -518,13 +518,14 @@
     },
     "tools": {},
     "source": {
-      "book": "SRD 5.1",
+      "book": "MM",
       "rules": "2014",
-      "license": "CC-BY-4.0"
+      "license": "CC-BY-4.0",
+      "page": "298"
     }
   },
   "prototypeToken": {
-    "name": "Vampire Spawn · Порождение вампира",
+    "name": "Vampire Spawn",
     "displayName": 20,
     "actorLink": false,
     "width": 1,
@@ -623,12 +624,13 @@
       "img": "icons/creatures/abilities/mouth-teeth-long-red.webp",
       "system": {
         "description": {
-          "value": "<p lang=\"en\">Bite a willing, grappled, incapacitated, or restrained creature. Necrotic damage can drain its maximum hit points and restore the spawn’s health.</p><p lang=\"ru\">Укус согласной, схваченной, недееспособной или опутанной цели. Некротический урон может уменьшить её максимум хитов и исцелить порождение.</p>"
+          "value": "<p><em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one willing creature, or a creature that is grappled by the vampire, incapacitated, or restrained. <em>Hit:</em> 6 (1d6 + 3) piercing damage plus 7 (2d6) necrotic damage. The target's hit point maximum is reduced by an amount equal to the necrotic damage taken, and the vampire regains hit points equal to that amount. The reduction lasts until the target finishes a long rest. The target dies if this effect reduces its hit point maximum to 0.</p>"
         },
         "source": {
-          "book": "SRD 5.1",
+          "book": "MM",
           "rules": "2014",
-          "license": "CC-BY-4.0"
+          "license": "CC-BY-4.0",
+          "page": "298"
         },
         "quantity": 1,
         "weight": {
@@ -815,166 +817,6 @@
             },
             "_id": "Y3OF7ilrZH7nRDlp",
             "name": ""
-          },
-          "3FbaxFQNuHI6AlSX": {
-            "type": "heal",
-            "name": "Regain Hit Points (Vampire)",
-            "_id": "3FbaxFQNuHI6AlSX",
-            "img": "",
-            "sort": 300000,
-            "activation": {
-              "type": "special",
-              "override": false,
-              "condition": "When a creature takes necrotic damage from this attack."
-            },
-            "consumption": {
-              "scaling": {
-                "allowed": true,
-                "max": ""
-              },
-              "spellSlot": true,
-              "targets": []
-            },
-            "duration": {
-              "units": "inst",
-              "concentration": false,
-              "override": false
-            },
-            "effects": [],
-            "flags": {},
-            "range": {
-              "units": "spec",
-              "override": true,
-              "special": ""
-            },
-            "target": {
-              "template": {
-                "contiguous": false,
-                "stationary": false,
-                "units": "ft",
-                "type": ""
-              },
-              "affects": {
-                "choice": false,
-                "type": "self",
-                "special": ""
-              },
-              "override": false,
-              "prompt": true
-            },
-            "uses": {
-              "spent": 0,
-              "recovery": [],
-              "max": ""
-            },
-            "visibility": {
-              "level": {
-                "min": null,
-                "max": null
-              },
-              "requireAttunement": false,
-              "requireIdentification": false,
-              "requireMagic": false,
-              "identifier": ""
-            },
-            "healing": {
-              "types": [
-                "healing"
-              ],
-              "custom": {
-                "enabled": false
-              },
-              "scaling": {
-                "number": 1,
-                "mode": ""
-              },
-              "number": null,
-              "denomination": null,
-              "bonus": "@scaling"
-            }
-          },
-          "OQqEseoTQUACafjS": {
-            "type": "damage",
-            "name": "Drain Maximum Hit Points (Target)",
-            "_id": "OQqEseoTQUACafjS",
-            "img": "",
-            "sort": 250000,
-            "activation": {
-              "type": "special",
-              "override": false,
-              "condition": "When a creature takes necrotic damage from this attack."
-            },
-            "consumption": {
-              "scaling": {
-                "allowed": false
-              },
-              "spellSlot": true,
-              "targets": []
-            },
-            "duration": {
-              "units": "inst",
-              "concentration": false,
-              "override": false
-            },
-            "effects": [],
-            "flags": {},
-            "range": {
-              "units": "self",
-              "override": false
-            },
-            "target": {
-              "template": {
-                "contiguous": false,
-                "stationary": false,
-                "units": "ft",
-                "type": ""
-              },
-              "affects": {
-                "choice": false,
-                "type": "creature",
-                "count": "1",
-                "special": ""
-              },
-              "override": false,
-              "prompt": true
-            },
-            "uses": {
-              "spent": 0,
-              "recovery": [],
-              "max": ""
-            },
-            "visibility": {
-              "level": {
-                "min": null,
-                "max": null
-              },
-              "requireAttunement": false,
-              "requireIdentification": false,
-              "requireMagic": false,
-              "identifier": ""
-            },
-            "damage": {
-              "critical": {
-                "allow": false
-              },
-              "parts": [
-                {
-                  "custom": {
-                    "enabled": false,
-                    "formula": ""
-                  },
-                  "number": null,
-                  "denomination": null,
-                  "bonus": "@scaling",
-                  "types": [
-                    "maximum"
-                  ],
-                  "scaling": {
-                    "number": 1
-                  }
-                }
-              ]
-            }
           }
         },
         "attuned": false,
@@ -985,7 +827,20 @@
       },
       "effects": [],
       "sort": 100000,
-      "flags": {},
+      "flags": {
+        "dnd-2014-automation": {
+          "contentLocale": {
+            "name": "Укус",
+            "description": "<p><em>Рукопашная атака оружием:</em> +6 к попаданию, досягаемость 5 фт., одно согласное, недееспособное или опутанное существо либо существо, схваченное этим вампиром. <em>Попадание:</em> 6 (1к6 + 3) колющего урона и 7 (2к6) некротического урона. Максимум хитов цели уменьшается на величину полученного некротического урона, а вампир восстанавливает столько же хитов. Снижение длится до окончания продолжительного отдыха цели. Цель умирает, если этот эффект уменьшает максимум её хитов до 0.</p>",
+            "oldDescription": "05b7181d",
+            "oldBook": "SRD 5.1",
+            "retiredActivities": [
+              "3FbaxFQNuHI6AlSX",
+              "OQqEseoTQUACafjS"
+            ]
+          }
+        }
+      },
       "_key": "!actors.items!DlaVampSpawn0001.HebvJc2NqYvdR79s"
     },
     {
@@ -995,12 +850,13 @@
       "img": "icons/skills/melee/strike-slashes-red.webp",
       "system": {
         "description": {
-          "value": "<p lang=\"en\">Hit with claws, or grapple instead of dealing the claw damage. The escape DC is 13.</p><p lang=\"ru\">Ударь когтями или вместо урона схвати цель. Сл высвобождения 13.</p>"
+          "value": "<p><em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one creature. <em>Hit:</em> 8 (2d4 + 3) slashing damage. Instead of dealing damage, the vampire can grapple the target (escape DC 13).</p>"
         },
         "source": {
-          "book": "SRD 5.1",
+          "book": "MM",
           "rules": "2014",
-          "license": "CC-BY-4.0"
+          "license": "CC-BY-4.0",
+          "page": "298"
         },
         "quantity": 1,
         "weight": {
@@ -1186,7 +1042,16 @@
       },
       "effects": [],
       "sort": 50000,
-      "flags": {},
+      "flags": {
+        "dnd-2014-automation": {
+          "contentLocale": {
+            "name": "Когти",
+            "description": "<p><em>Рукопашная атака оружием:</em> +6 к попаданию, досягаемость 5 фт., одно существо. <em>Попадание:</em> 8 (2к4 + 3) рубящего урона. Вместо нанесения урона вампир может схватить цель (Сл высвобождения 13).</p>",
+            "oldDescription": "f58c2bed",
+            "oldBook": "SRD 5.1"
+          }
+        }
+      },
       "_key": "!actors.items!DlaVampSpawn0001.DY9MW3aTF5T5zhpo"
     },
     {
@@ -1196,12 +1061,13 @@
       "img": "icons/skills/melee/blade-tips-double-blue.webp",
       "system": {
         "description": {
-          "value": "<p lang=\"en\">Make two attacks. At most one of them can be a bite.</p><p lang=\"ru\">Соверши две атаки, не более одного укуса.</p>"
+          "value": "<p>The vampire makes two attacks, only one of which can be a bite attack.</p>"
         },
         "source": {
-          "book": "SRD 5.1",
+          "book": "MM",
           "rules": "2014",
-          "license": "CC-BY-4.0"
+          "license": "CC-BY-4.0",
+          "page": "298"
         },
         "uses": {
           "max": "",
@@ -1286,7 +1152,16 @@
       },
       "effects": [],
       "sort": 0,
-      "flags": {},
+      "flags": {
+        "dnd-2014-automation": {
+          "contentLocale": {
+            "name": "Мультиатака",
+            "description": "<p>Вампир совершает две атаки, и только одна из них может быть укусом.</p>",
+            "oldDescription": "cf1bef29",
+            "oldBook": "SRD 5.1"
+          }
+        }
+      },
       "_key": "!actors.items!DlaVampSpawn0001.Q9tHfkUiN6f1sguc"
     },
     {
@@ -1296,12 +1171,13 @@
       "img": "icons/magic/life/heart-cross-green.webp",
       "system": {
         "description": {
-          "value": "<p lang=\"en\">Recover 10 HP at the start of the turn unless suppressed by the creature’s weaknesses or recent radiant or holy-water damage.</p><p lang=\"ru\">В начале хода восстанови 10 хитов, если регенерацию не подавили слабости, недавний урон излучением или святая вода.</p>"
+          "value": "<p>The vampire regains 10 hit points at the start of its turn if it has at least 1 hit point and isn't in sunlight or running water. If the vampire takes radiant damage or damage from holy water, this trait doesn't function at the start of the vampire's next turn.</p>"
         },
         "source": {
-          "book": "SRD 5.1",
+          "book": "MM",
           "rules": "2014",
-          "license": "CC-BY-4.0"
+          "license": "CC-BY-4.0",
+          "page": "298"
         },
         "uses": {
           "max": "",
@@ -1413,7 +1289,19 @@
       },
       "effects": [],
       "sort": 100000,
-      "flags": {},
+      "flags": {
+        "dnd-2014-automation": {
+          "contentLocale": {
+            "name": "Регенерация",
+            "description": "<p>В начале своего хода вампир восстанавливает 10 хитов, если у него остался хотя бы 1 хит и он находится вне солнечного света и проточной воды. После получения урона излучением или от святой воды эта особенность не срабатывает в начале следующего хода вампира.</p>",
+            "oldDescription": "5f4f55f1",
+            "oldBook": "SRD 5.1",
+            "activities": {
+              "pGwOWm6umxeSdbMO": "Восстановить хиты"
+            }
+          }
+        }
+      },
       "_key": "!actors.items!DlaVampSpawn0001.wzRyhY2I1U0ytB7D"
     },
     {
@@ -1423,12 +1311,13 @@
       "img": "icons/magic/light/explosion-star-glow-silhouette.webp",
       "system": {
         "description": {
-          "value": "<p lang=\"en\">Sunlight and running water harm it. It cannot enter a residence without invitation, and a stake can destroy it while incapacitated in its resting place.</p><p lang=\"ru\">Солнечный свет и проточная вода вредят порождению. В жилище оно входит по приглашению. Кол уничтожает его, если оно недееспособно в своём месте упокоения.</p>"
+          "value": "<p>The vampire has the following flaws:</p><p><em>Forbiddance.</em> The vampire can't enter a residence without an invitation from one of the occupants.</p><p><em>Harmed by Running Water.</em> The vampire takes 20 acid damage when it ends its turn in running water.</p><p><em>Stake to the Heart.</em> The vampire is destroyed if a piercing weapon made of wood is driven into its heart while it is incapacitated in its resting place.</p><p><em>Sunlight Hypersensitivity.</em> The vampire takes 20 radiant damage when it starts its turn in sunlight. While in sunlight, it has disadvantage on attack rolls and ability checks.</p>"
         },
         "source": {
-          "book": "SRD 5.1",
+          "book": "MM",
           "rules": "2014",
-          "license": "CC-BY-4.0"
+          "license": "CC-BY-4.0",
+          "page": "298"
         },
         "uses": {
           "max": "",
@@ -1618,7 +1507,20 @@
       },
       "effects": [],
       "sort": 400000,
-      "flags": {},
+      "flags": {
+        "dnd-2014-automation": {
+          "contentLocale": {
+            "name": "Слабости вампира",
+            "description": "<p>У вампира есть следующие слабости:</p><p><strong>Запрет.</strong> Вампир не может войти в жилище без приглашения кого-либо из его обитателей.</p><p><strong>Вред от проточной воды.</strong> Если вампир заканчивает ход в проточной воде, он получает 20 урона кислотой.</p><p><strong>Кол в сердце.</strong> Вампир уничтожается, если деревянное колющее оружие вонзают ему в сердце, пока он недееспособен в месте своего упокоения.</p><p><strong>Уязвимость к солнечному свету.</strong> Если вампир начинает ход на солнечном свету, он получает 20 урона излучением. На солнечном свету он совершает с помехой броски атаки и проверки характеристик.</p>",
+            "oldDescription": "e8cc5307",
+            "oldBook": "SRD 5.1",
+            "activities": {
+              "zTY3HiiTYj5yJ7Io": "Урон от проточной воды",
+              "3lO6XvaimPKCB5te": "Уязвимость к солнечному свету"
+            }
+          }
+        }
+      },
       "_key": "!actors.items!DlaVampSpawn0001.lLAigtCvoIuj0TM9"
     },
     {
@@ -1628,12 +1530,13 @@
       "img": "systems/dnd5e/icons/svg/movement/climb.svg",
       "system": {
         "description": {
-          "value": "<p lang=\"en\">Climb walls and ceilings without an ability check.</p><p lang=\"ru\">Перемещайся по стенам и потолку без проверки характеристики.</p>"
+          "value": "<p>The vampire can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.</p>"
         },
         "source": {
-          "book": "SRD 5.1",
+          "book": "MM",
           "rules": "2014",
-          "license": "CC-BY-4.0"
+          "license": "CC-BY-4.0",
+          "page": "298"
         },
         "uses": {
           "max": "",
@@ -1661,7 +1564,16 @@
       },
       "effects": [],
       "sort": 300000,
-      "flags": {},
+      "flags": {
+        "dnd-2014-automation": {
+          "contentLocale": {
+            "name": "Паучье лазание",
+            "description": "<p>Вампир лазает по трудным поверхностям, в том числе по потолку вниз головой, без проверок характеристик.</p>",
+            "oldDescription": "4a06a868",
+            "oldBook": "SRD 5.1"
+          }
+        }
+      },
       "_key": "!actors.items!DlaVampSpawn0001.5yLwUhN95b3XXY4J"
     }
   ],
@@ -1669,7 +1581,15 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "testEnemy": "vampire-spawn"
+      "testEnemy": "vampire-spawn",
+      "contentLocale": {
+        "name": "Порождение вампира",
+        "description": "<p>Средняя нежить, нейтрально-злая. КД 15 (природный доспех), хиты 82 (11к8 + 33), скорость 30 фт. Тёмное зрение 60 фт., пассивная Внимательность 13. Понимает языки, которые знала при жизни. Опасность 5 (1 800 опыта).</p>",
+        "oldDescription": "2dc306aa",
+        "oldName": "Vampire Spawn · Порождение вампира",
+        "oldBook": "SRD 5.1",
+        "languages": "языки, которые знало при жизни"
+      }
     }
   },
   "_key": "!actors!DlaVampSpawn0001"

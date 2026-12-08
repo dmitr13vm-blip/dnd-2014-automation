@@ -1,14 +1,14 @@
 {
   "_id": "DlaGearKit000002",
-  "name": "Chain Mail · Кольчуга",
+  "name": "Chain Mail",
   "type": "equipment",
   "img": "icons/equipment/chest/breastplate-metal-scaled-grey.webp",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Standard equipment from the 2014 rules.</p><p lang=\"ru\">Стандартное снаряжение из правил 2014 года.</p>"
+      "value": "<p>Made of interlocking metal rings, chain mail includes a layer of quilted fabric worn underneath the mail to prevent chafing and to cushion the impact of blows. The suit includes gauntlets.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -68,7 +68,14 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "gearKey": "chain-mail"
+      "gearKey": "chain-mail",
+      "contentLocale": {
+        "name": "Кольчуга",
+        "description": "<p>Кольчуга — тяжёлый доспех из переплетённых металлических колец с подкладкой. Она даёт КД 16 и помеху к Скрытности. При Силе меньше 13 тяжёлый доспех уменьшает скорость на 10 футов.</p>",
+        "oldDescription": "257053fc",
+        "oldName": "Chain Mail · Кольчуга",
+        "oldBook": "SRD 5.1"
+      }
     }
   },
   "_key": "!items!DlaGearKit000002"

@@ -1,11 +1,11 @@
 {
-  "name": "Circle Of Power",
+  "name": "Circle of Power",
   "type": "spell",
   "img": "systems/dnd5e/icons/svg/items/spell.svg",
   "system": {
     "source": {
       "rules": "2014",
-      "book": "Player's Handbook (2014)"
+      "book": "PHB"
     },
     "level": 5,
     "school": "abj",
@@ -46,7 +46,7 @@
     "prepared": 0,
     "ability": "cha",
     "description": {
-      "value": "<p lang=\"en\">Allied creatures in the 30-foot aura have advantage on saves against spells and magical effects. Successful qualifying damage saves prevent the damage.</p><p lang=\"ru\">Союзники в 30 футах получают преимущество на спасброски против заклинаний и магии. Успешный спасбросок, обычно делящий урон, предотвращает урон.</p>"
+      "value": "<p>For the duration, you and friendly creatures within 30 feet of you have advantage on saving throws against spells and other magical effects. When an effect normally deals half damage if such a saving throw succeeds, a creature in the aura instead takes no damage on a success.</p>"
     }
   },
   "effects": [],
@@ -55,7 +55,14 @@
   "flags": {
     "dnd-2014-automation": {
       "paladinSpell": true,
-      "paladinOptionalSpell": false
+      "paladinOptionalSpell": false,
+      "contentLocale": {
+        "name": "Круг силы",
+        "description": "<p>До конца заклинания ты и дружественные существа в пределах 30 футов получаете преимущество на спасброски от заклинаний и других магических эффектов. Если успешный спасбросок от такого эффекта обычно оставляет половину урона, существо в ауре при успехе совсем не получает урон.</p>",
+        "oldDescription": "1033f38a",
+        "oldName": "Circle Of Power",
+        "oldBook": "Player's Handbook (2014)"
+      }
     }
   }
 }

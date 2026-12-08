@@ -7,11 +7,11 @@
   "system": {
     "identifier": "soul-of-vengeance",
     "source": {
-      "book": "Player's Handbook (2014)",
+      "book": "PHB",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">When a creature under your Vow of Enmity makes an attack, you may use your reaction for a melee weapon attack against it if within reach.</p><p lang=\"ru\"><strong>Душа отмщения.</strong> Когда цель твоего Обета вражды атакует, можешь реакцией ударить её рукопашным оружием в пределах досягаемости.</p>"
+      "value": "<p>When a creature under your Vow of Enmity makes an attack, you may use your reaction for a melee weapon attack against it if within reach.</p>"
     },
     "type": {
       "value": "class",
@@ -28,6 +28,12 @@
         "key": "soul-of-vengeance",
         "level": 15,
         "oath": "oath-of-vengeance"
+      },
+      "contentLocale": {
+        "name": "Душа мести",
+        "description": "<p><strong>Душа отмщения.</strong> Когда цель твоего Обета вражды атакует, можешь реакцией ударить её рукопашным оружием в пределах досягаемости.</p>",
+        "oldDescription": "0100c04e",
+        "oldBook": "Player's Handbook (2014)"
       }
     }
   }

@@ -7,11 +7,11 @@
   "system": {
     "identifier": "vigilant-rebuke",
     "source": {
-      "book": "Tasha's Cauldron of Everything",
+      "book": "TCE",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">After you or a visible creature within 30 feet succeeds on an Intelligence, Wisdom or Charisma save, you may react to deal 2d8 plus your Charisma modifier force damage to the source creature.</p><p lang=\"ru\"><strong>Бдительный отпор.</strong> После успешного спасброска Интеллекта, Мудрости или Харизмы у тебя или видимой цели в 30 футах можешь реакцией нанести источнику 2к8 + модификатор Харизмы урона силовым полем.</p>"
+      "value": "<p>After you or a visible creature within 30 feet succeeds on an Intelligence, Wisdom or Charisma save, you may react to deal 2d8 plus your Charisma modifier force damage to the source creature.</p>"
     },
     "type": {
       "value": "class",
@@ -28,6 +28,12 @@
         "key": "vigilant-rebuke",
         "level": 15,
         "oath": "oath-of-the-watchers"
+      },
+      "contentLocale": {
+        "name": "Бдительное возмездие",
+        "description": "<p><strong>Бдительный отпор.</strong> После успешного спасброска Интеллекта, Мудрости или Харизмы у тебя или видимой цели в 30 футах можешь реакцией нанести источнику 2к8 + модификатор Харизмы урона силовым полем.</p>",
+        "oldDescription": "f3fc0593",
+        "oldBook": "Tasha's Cauldron of Everything"
       }
     }
   }

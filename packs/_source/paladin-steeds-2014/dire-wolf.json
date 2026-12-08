@@ -133,7 +133,7 @@
     },
     "details": {
       "biography": {
-        "value": "<p>A greater steed summoned by a paladin. Its creature type is selected when it is summoned.</p><p>Дух-скакун паладина. Тип духа выбирается при призыве.</p>"
+        "value": "<p>A greater steed summoned by a paladin. Its creature type is selected when it is summoned.</p>"
       },
       "alignment": "Unaligned",
       "race": null,
@@ -511,7 +511,7 @@
     },
     "tools": {},
     "source": {
-      "book": "SRD 5.1",
+      "book": "MM",
       "rules": "2014",
       "license": "CC-BY-4.0"
     }
@@ -616,11 +616,11 @@
       "img": "icons/creatures/mammals/wolf-howl-moon-forest-blue.webp",
       "system": {
         "description": {
-          "value": "<p>Keen Hearing and Smell · spirit steed</p>"
+          "value": "<p>The monster has advantage on Wisdom (Perception) checks that rely on hearing or smell.</p>"
         },
         "source": {
           "custom": "",
-          "book": "",
+          "book": "MM",
           "page": "",
           "license": "CC-BY-4.0",
           "rules": "2014",
@@ -652,7 +652,15 @@
       },
       "effects": [],
       "sort": -250000,
-      "flags": {},
+      "flags": {
+        "dnd-2014-automation": {
+          "contentLocale": {
+            "name": "Острый слух и нюх",
+            "description": "<p>Зверь совершает с преимуществом проверки Мудрости (Внимательность), полагающиеся на слух или обоняние.</p>",
+            "oldDescription": "af86a3ca"
+          }
+        }
+      },
       "_key": "!actors.items!DlaPalSteed00009.NRlHsFbRwfBjeJ5J"
     },
     {
@@ -662,11 +670,11 @@
       "img": "icons/creatures/abilities/paw-print-orange.webp",
       "system": {
         "description": {
-          "value": "<p>Pack Tactics · spirit steed</p>"
+          "value": "<p>The monster has advantage on an attack roll against a creature if at least one of the monster's allies is within 5 feet of the creature and the ally isn't incapacitated.</p>"
         },
         "source": {
           "custom": "",
-          "book": "",
+          "book": "MM",
           "page": "",
           "license": "CC-BY-4.0",
           "rules": "2014",
@@ -698,7 +706,15 @@
       },
       "effects": [],
       "sort": 100000,
-      "flags": {},
+      "flags": {
+        "dnd-2014-automation": {
+          "contentLocale": {
+            "name": "Тактика стаи",
+            "description": "<p>Зверь получает преимущество на атаку по существу, если рядом с целью (до 5 фт.) находится хотя бы один дееспособный союзник зверя.</p>",
+            "oldDescription": "70612215"
+          }
+        }
+      },
       "_key": "!actors.items!DlaPalSteed00009.AI3YgTGff9DoeVoQ"
     },
     {
@@ -708,11 +724,11 @@
       "img": "icons/creatures/abilities/mouth-teeth-rows-red.webp",
       "system": {
         "description": {
-          "value": "<p>Bite · spirit steed</p>"
+          "value": "<p>[[/attack extended]]. [[/damage extended]].</p><p>If the target is a creature, it must succeed on a [[/save]] saving throw or be knocked &amp;Reference[prone].</p>"
         },
         "source": {
           "custom": "",
-          "book": "",
+          "book": "MM",
           "page": "",
           "license": "CC-BY-4.0",
           "rules": "2014",
@@ -994,12 +1010,32 @@
       },
       "effects": [],
       "sort": 0,
-      "flags": {},
+      "flags": {
+        "dnd-2014-automation": {
+          "contentLocale": {
+            "name": "Укус",
+            "description": "<p>Дальность 5 фт. При попадании — 10 (2к6 + 3) колющего урона. Цель совершает спасбросок Силы Сл 13, иначе падает ничком.</p>",
+            "oldDescription": "c1ce2927",
+            "activities": {
+              "3lI4GEtZEEPgehgy": "Спасбросок от сбивания с ног"
+            }
+          }
+        }
+      },
       "_key": "!actors.items!DlaPalSteed00009.1F65EMViOLPak90j"
     }
   ],
   "effects": [],
   "sort": 0,
-  "flags": {},
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Лютый волк",
+        "description": "<p>Дух-скакун паладина. Тип духа выбирается при призыве.</p>",
+        "oldDescription": "76699e25",
+        "oldBook": "SRD 5.1"
+      }
+    }
+  },
   "_key": "!actors!DlaPalSteed00009"
 }

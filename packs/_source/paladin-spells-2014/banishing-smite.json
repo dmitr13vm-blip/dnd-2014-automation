@@ -5,7 +5,7 @@
   "system": {
     "source": {
       "rules": "2014",
-      "book": "Player's Handbook (2014)"
+      "book": "PHB"
     },
     "level": 5,
     "school": "abj",
@@ -46,7 +46,7 @@
     "prepared": 0,
     "ability": "cha",
     "description": {
-      "value": "<p lang=\"en\">The next weapon hit deals 5d10 additional force damage. A target left with 50 HP or fewer is banished.</p><p lang=\"ru\">Следующее попадание оружием наносит 5к10 дополнительного силового урона. Цель с 50 или менее оставшимися хитами изгоняется.</p>"
+      "value": "<p>Your next weapon hit during the spell adds 5d10 force damage. If the hit leaves the target with 50 hit points or fewer, it is banished. A creature native to another plane goes home. A creature native to this plane goes to a harmless demiplane, is incapacitated there, and returns when the spell ends. It returns to the space it left or the nearest unoccupied space.</p>"
     }
   },
   "effects": [],
@@ -55,7 +55,13 @@
   "flags": {
     "dnd-2014-automation": {
       "paladinSpell": true,
-      "paladinOptionalSpell": false
+      "paladinOptionalSpell": false,
+      "contentLocale": {
+        "name": "Изгоняющая кара",
+        "description": "<p>Следующее попадание атакой оружием до конца заклинания наносит дополнительно 5к10 урона силовым полем. Если после попадания у цели остаётся 50 хитов или меньше, она изгоняется. Уроженец другого плана возвращается на свой план. Уроженец этого плана попадает в безопасный демиплан, где он недееспособен. По окончании заклинания он возвращается в прежнюю или ближайшую свободную клетку.</p>",
+        "oldDescription": "1397a58c",
+        "oldBook": "Player's Handbook (2014)"
+      }
     }
   }
 }

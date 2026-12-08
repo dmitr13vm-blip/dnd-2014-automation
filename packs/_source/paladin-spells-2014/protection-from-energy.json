@@ -4,10 +4,10 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Touch a willing creature to grant resistance to one selected energy damage type while concentrating.</p><p lang=\"ru\">Коснувшись согласной цели, дай сопротивление одному выбранному виду урона энергией на время концентрации.</p>"
+      "value": "<p>For the duration, the willing creature you touch has resistance to one damage type of your choice: acid, cold, fire, lightning, or thunder.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -166,7 +166,16 @@
   "flags": {
     "dnd-2014-automation": {
       "paladinSpell": false,
-      "paladinOptionalSpell": false
+      "paladinOptionalSpell": false,
+      "contentLocale": {
+        "name": "Защита от энергии",
+        "description": "<p>Коснувшись согласной цели, дай сопротивление одному выбранному виду урона энергией на время концентрации.</p>",
+        "oldDescription": "e1dc90a2",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "RavTrvsFDKAO6eCY": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/magic/defensive/shield-barrier-flaming-pentagon-purple-orange.webp",

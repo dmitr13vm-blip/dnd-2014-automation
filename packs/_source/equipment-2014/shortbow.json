@@ -1,14 +1,14 @@
 {
   "_id": "DlaGearWpn000013",
-  "name": "Shortbow · Короткий лук",
+  "name": "Shortbow",
   "type": "weapon",
   "img": "icons/weapons/bows/shortbow-leather.webp",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">2014 weapon. Use its attack activity with a target selected.</p><p lang=\"ru\">Оружие 2014. Выбери цель и используй действие атаки.</p>"
+      "value": "<p>This two handed bow is somewhat smaller than the traditional longbow variant, making it well suited for rapid attacks while on the move or mounted from horseback.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -186,7 +186,14 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "legacyWeapon": "shortbow"
+      "legacyWeapon": "shortbow",
+      "contentLocale": {
+        "name": "Короткий лук",
+        "description": "<p>Оружие 2014. Выбери цель и используй действие атаки.</p>",
+        "oldDescription": "5348bf4d",
+        "oldName": "Shortbow · Короткий лук",
+        "oldBook": "SRD 5.1"
+      }
     }
   },
   "_key": "!items!DlaGearWpn000013"

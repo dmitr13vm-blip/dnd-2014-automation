@@ -1,14 +1,14 @@
 {
   "_id": "DlaGearWpn000019",
-  "name": "Greatsword · Двуручный меч",
+  "name": "Greatsword",
   "type": "weapon",
   "img": "icons/weapons/swords/greatsword-crossguard-steel.webp",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">2014 weapon. Use its attack activity with a target selected.</p><p lang=\"ru\">Оружие 2014. Выбери цель и используй действие атаки.</p>"
+      "value": "<p>A mighty two-handed blade is over four feet long an almost five inches wide. This weapon requires extensive martial training but those proficient in its use are formidable warriors.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -183,7 +183,14 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "legacyWeapon": "greatsword"
+      "legacyWeapon": "greatsword",
+      "contentLocale": {
+        "name": "Двуручный меч",
+        "description": "<p>Оружие 2014. Выбери цель и используй действие атаки.</p>",
+        "oldDescription": "5348bf4d",
+        "oldName": "Greatsword · Двуручный меч",
+        "oldBook": "SRD 5.1"
+      }
     }
   },
   "_key": "!items!DlaGearWpn000019"

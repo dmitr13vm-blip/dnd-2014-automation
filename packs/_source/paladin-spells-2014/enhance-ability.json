@@ -4,11 +4,11 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Touch a creature to improve one of its abilities temporarily.</p><p lang=\"ru\">Коснись существа, чтобы временно усилить одну из его характеристик.</p>"
+      "value": "<p>You touch a creature and bestow upon it a magical enhancement. Choose one of the following effects; the target gains that effect until the spell ends.</p><ul><li><p><strong>Bear's Endurance</strong>. The target has advantage on Constitution Checks. It also gains 2d6 Temporary Hit Points, which are lost when the spell ends.</p></li><li><p><strong>Bull's Strength</strong>. The target has advantage on Strength Checks, and his or her carrying capacity doubles.</p></li><li><p><strong>Cat's Grace</strong>. The target has advantage on Dexterity Checks. It also doesn't take damage from Falling 20 feet or less if it isn't Incapacitated.</p></li><li><p><strong>Eagle's Splendor</strong>. The target has advantage on Charisma Checks.</p></li><li><p><strong>Fox's Cunning</strong>. The target has advantage on Intelligence Checks.</p></li><li><p><strong>Owl's Wisdom</strong>. The target has advantage on Wisdom Checks.</p></li></ul><p><strong>At Higher Levels.</strong> When you cast this spell using a spell slot of 3rd level or higher, you can target one additional creature for each slot level above 2nd.</p>"
     },
     "source": {
       "rules": "2014",
-      "book": "SRD 5.1",
+      "book": "PHB",
       "license": "CC-BY-4.0"
     },
     "activation": {
@@ -149,7 +149,16 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "paladinSpell": false
+      "paladinSpell": false,
+      "contentLocale": {
+        "name": "Улучшение характеристики",
+        "description": "<p>Коснись существа, чтобы временно усилить одну из его характеристик.</p>",
+        "oldDescription": "5c3a3464",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "38V0wnjhbPgl3No8": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/magic/control/buff-strength-muscle-damage-orange.webp",

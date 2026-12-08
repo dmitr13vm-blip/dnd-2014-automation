@@ -7,11 +7,11 @@
   "system": {
     "identifier": "aura-of-warding",
     "source": {
-      "book": "Player's Handbook (2014)",
+      "book": "PHB",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">You and friendly creatures in 10 feet resist damage from spells, or in 30 feet from level 18.</p><p lang=\"ru\"><strong>Аура оберега.</strong> Ты и дружественные существа в 10 футах получаете сопротивление урону заклинаний. На 18-м уровне радиус 30 футов.</p>"
+      "value": "<p>You and friendly creatures in 10 feet resist damage from spells, or in 30 feet from level 18.</p>"
     },
     "type": {
       "value": "class",
@@ -28,6 +28,12 @@
         "key": "aura-of-warding",
         "level": 7,
         "oath": "oath-of-the-ancients"
+      },
+      "contentLocale": {
+        "name": "Аура оберега",
+        "description": "<p><strong>Аура оберега.</strong> Ты и дружественные существа в 10 футах получаете сопротивление урону заклинаний. На 18-м уровне радиус 30 футов.</p>",
+        "oldDescription": "02672505",
+        "oldBook": "Player's Handbook (2014)"
       }
     }
   }

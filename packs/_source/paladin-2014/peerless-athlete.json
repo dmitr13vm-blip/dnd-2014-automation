@@ -7,11 +7,11 @@
   "system": {
     "identifier": "peerless-athlete",
     "source": {
-      "book": "Tasha’s Cauldron of Everything",
+      "book": "TCE",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">For ten minutes gain advantage on Athletics and Acrobatics, increased jumping distance and doubled carrying limits.</p><p lang=\"ru\">На десять минут получи преимущество к Атлетике и Акробатике, увеличенную дальность прыжка и двойную грузоподъёмность.</p>"
+      "value": "<p>As a bonus action, you can use Channel Divinity to gain advantage on Strength (Athletics) and Dexterity (Acrobatics) checks for ten minutes. During this time you can carry, push, drag, and lift twice as much as normal, and your long and high jumps extend by up to 10 feet, spending movement as usual.</p>"
     },
     "type": {
       "value": "class",
@@ -36,7 +36,16 @@
   "effects": [],
   "flags": {
     "dnd-2014-automation": {
-      "paladinChannel": "peerless-athlete"
+      "paladinChannel": "peerless-athlete",
+      "contentLocale": {
+        "name": "Непревзойдённый атлет",
+        "description": "<p>Бонусным действием можешь потратить Божественный канал, чтобы на 10 минут получить преимущество на проверки Силы (Атлетика) и Ловкости (Акробатика). Вдвое увеличивается вес, который ты можешь нести, толкать, тащить и поднимать. Длина и высота прыжка увеличиваются до 10 футов, перемещение расходуется как обычно.</p>",
+        "oldDescription": "c5ab5fc0",
+        "oldBook": "Tasha’s Cauldron of Everything",
+        "activities": {
+          "DlaChannelAb0015": "Непревзойдённый атлет"
+        }
+      }
     }
   }
 }

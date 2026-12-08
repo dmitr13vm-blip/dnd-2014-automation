@@ -7,11 +7,11 @@
   "system": {
     "identifier": "blind-fighting",
     "source": {
-      "book": "Tasha’s Cauldron of Everything",
+      "book": "TCE",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">Gain blindsight out to 10 feet.</p><p lang=\"ru\">Получи слепое зрение в пределах 10 футов.</p>"
+      "value": "<p>You have blindsight to 10 feet. Within that range you can perceive anything that is not behind total cover, including when you are blinded or in darkness. You can perceive an invisible creature within that range unless it successfully hides from you.</p>"
     },
     "type": {
       "value": "class",
@@ -22,7 +22,13 @@
   "flags": {
     "dnd-2014-automation": {
       "optionalPaladinFeature": true,
-      "paladinStyle": "blind-fighting"
+      "paladinStyle": "blind-fighting",
+      "contentLocale": {
+        "name": "Слепой бой",
+        "description": "<p>У тебя слепое зрение на 10 футов. В этом радиусе ты воспринимаешь всё вне полного укрытия, даже в темноте или если ослеплён. Ты также воспринимаешь невидимое существо, если ему не удалось от тебя спрятаться.</p>",
+        "oldDescription": "84903960",
+        "oldBook": "Tasha’s Cauldron of Everything"
+      }
     }
   },
   "effects": [

@@ -8,7 +8,7 @@
     "identifier": "oath-of-the-ancients",
     "classIdentifier": "paladin",
     "source": {
-      "book": "Player's Handbook (2014)",
+      "book": "PHB",
       "rules": "2014"
     },
     "advancement": [
@@ -80,11 +80,20 @@
         },
         "value": {}
       }
-    ]
+    ],
+    "description": {
+      "value": "<p>Paladins of the Ancients nurture hope, protect life and beauty, find joy, and encourage those around them. Their Channel Divinity options are Nature’s Wrath and Turn the Faithless. At 7th, 15th, and 20th level they gain Aura of Warding, Undying Sentinel, and Elder Champion.</p>"
+    }
   },
   "flags": {
     "dnd-2014-automation": {
-      "paladinOath": "oath-of-the-ancients"
+      "paladinOath": "oath-of-the-ancients",
+      "contentLocale": {
+        "name": "Клятва древних",
+        "description": "<p>Паладины Клятвы древних поддерживают надежду, защищают жизнь и красоту, радуются миру и вдохновляют окружающих. Варианты Божественного канала — «Гнев природы» и «Изгнание неверных». На 7-м, 15-м и 20-м уровнях они получают «Ауру оберега», «Бессмертного стража» и «Древнего защитника».</p>",
+        "oldDescription": "811c9dc5",
+        "oldBook": "Player's Handbook (2014)"
+      }
     }
   }
 }

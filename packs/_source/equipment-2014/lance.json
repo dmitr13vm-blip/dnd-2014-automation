@@ -1,14 +1,14 @@
 {
   "_id": "DlaGearWpn000021",
-  "name": "Lance · Длинное копьё",
+  "name": "Lance",
   "type": "weapon",
   "img": "icons/weapons/polearms/spear-simple-engraved.webp",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Attacks against a creature within 5 feet have disadvantage. A rider can wield this weapon in one hand; otherwise it requires two.</p><p lang=\"ru\">Помеха по цели в пределах 5 футов. Верхом копьё можно держать в одной руке, без скакуна нужны две.</p>"
+      "value": "<p>A shining steel tip to puncture the hardiest of foe's defences, driven in by the force of a galloping steed. Although best suited for mounted combat, the lance can be brought to lethal effect on foot in the right hands.</p>\n<p><strong>Special</strong>. You have disadvantage when you use a lance to attack a target within 5 feet of you. Also, a lance requires two hands to wield when you aren't mounted.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -183,7 +183,14 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "legacyWeapon": "lance"
+      "legacyWeapon": "lance",
+      "contentLocale": {
+        "name": "Длинное копьё",
+        "description": "<p>Помеха по цели в пределах 5 футов. Верхом копьё можно держать в одной руке, без скакуна нужны две.</p>",
+        "oldDescription": "13af95a8",
+        "oldName": "Lance · Длинное копьё",
+        "oldBook": "SRD 5.1"
+      }
     }
   },
   "_key": "!items!DlaGearWpn000021"

@@ -8,10 +8,10 @@
     "identifier": "thunderous-smite",
     "source": {
       "rules": "2014",
-      "book": "Player's Handbook (2014)"
+      "book": "PHB"
     },
     "description": {
-      "value": "<p lang=\"en\">Your next melee weapon hit while concentrating adds thunder damage. The target must resist being pushed and knocked prone.</p><p lang=\"ru\">Следующее попадание рукопашным оружием при концентрации наносит урон звуком. Цель должна устоять против толчка и падения.</p>"
+      "value": "<p>Your first melee weapon hit during the spell deals 2d6 extra thunder damage, audible within 300 feet. If the target is a creature, it must succeed on a Strength save or be pushed 10 feet away from you and knocked prone.</p>"
     },
     "level": 1,
     "method": "spell",
@@ -53,7 +53,13 @@
   },
   "flags": {
     "dnd-2014-automation": {
-      "paladinSpell": true
+      "paladinSpell": true,
+      "contentLocale": {
+        "name": "Громовая кара",
+        "description": "<p>Первое попадание рукопашной атакой оружием до конца заклинания наносит дополнительно 2к6 урона звуком. Грохот слышно в пределах 300 футов. Если цель — существо, то при провале спасброска Силы её отталкивает на 10 футов от тебя и сбивает с ног.</p>",
+        "oldDescription": "5756a190",
+        "oldBook": "Player's Handbook (2014)"
+      }
     }
   },
   "effects": []

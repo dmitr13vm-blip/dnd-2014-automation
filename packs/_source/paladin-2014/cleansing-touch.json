@@ -7,12 +7,12 @@
   "system": {
     "identifier": "cleansing-touch",
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
     "description": {
-      "value": "<p lang=\"en\">Spend an action to end one spell on yourself or on a willing creature that you touch. Uses equal your Charisma modifier (minimum one) and return after a long rest.</p><p lang=\"ru\"><strong>Очищающее касание.</strong> Действием закончи одно заклинание на себе или на согласном существе, которого касаешься. Число применений равно модификатору Харизмы (минимум одно). Они восстанавливаются после продолжительного отдыха.</p>"
+      "value": "<p>Beginning at 14th level, you can use your action to end one spell on yourself or on one willing creature that you touch.</p><p>You can use this feature a number of times equal to your Charisma modifier (a minimum of once). You regain expended uses when you finish a long rest.</p>"
     },
     "type": {
       "value": "class",
@@ -56,6 +56,12 @@
       "paladinLate": {
         "key": "cleansing-touch",
         "level": 14
+      },
+      "contentLocale": {
+        "name": "Очищающее касание",
+        "description": "<p><strong>Очищающее касание.</strong> Действием закончи одно заклинание на себе или на согласном существе, которого касаешься. Число применений равно модификатору Харизмы (минимум одно). Они восстанавливаются после продолжительного отдыха.</p>",
+        "oldDescription": "cfd5084a",
+        "oldBook": "SRD 5.1"
       }
     }
   }

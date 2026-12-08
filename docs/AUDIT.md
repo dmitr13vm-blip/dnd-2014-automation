@@ -26,7 +26,7 @@
 
 ## Источник правил
 
-This work includes material from the System Reference Document 5.1 by Wizards of the Coast LLC. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License. The module uses summarized and translated descriptions and adds its own Foundry configuration and automation. [System Reference Document 5.1](https://dnd.wizards.com/resources/systems-reference-document) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode)
+This work includes material from the System Reference Document 5.1 by Wizards of the Coast LLC. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License. The module reproduces and formats licensed English rules text, provides Russian translations and adaptations, and adds Foundry configuration and automation. [System Reference Document 5.1](https://dnd.wizards.com/resources/systems-reference-document) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode)
 
 
 ## Паладин до 6-го уровня в 0.0.5
@@ -45,3 +45,10 @@ This work includes material from the System Reference Document 5.1 by Wizards of
 Особенности базового класса и девяти официальных клятв правил 2014 года сверены с Player’s Handbook (2014), Dungeon Master’s Guide (2014), Sword Coast Adventurer’s Guide, Xanathar’s Guide to Everything и Tasha’s Cauldron of Everything. Статические описания в пакете кратко изложены своими словами. Правила 2024 года и Unearthed Arcana в эту прогрессию не входят. [Базовый класс](https://dnd5e.wikidot.com/paladin) · [SRD 5.1](https://dnd.wizards.com/resources/systems-reference-document)
 
 Данные развития 7-го, 15-го и 20-го уровней добавлены в существующие компендии. У уже импортированных героев модуль дополняет продвижения клятвы и недостающие особенности. Заклинания клятв подготовлены вплоть до 5-го круга. Для них добавлены независимые документы с нативными активностями. Заклинания с сюжетным выбором, такими как прорицание и принуждение, сохраняют выбор у ведущего. Часть заклинаний использует штатные карточки спасбросков, шаблоны и ручное применение эффектов. Для аур паладина и условных реакций используются игровые события сцены и боя.
+
+
+## Источники и локализация в 0.0.10
+
+Поле источника указывает на книгу правил. PHB соответствует Player’s Handbook (2014), MM — Monster Manual (2014), DMG — Dungeon Master’s Guide (2014), SCAG — Sword Coast Adventurer’s Guide, XGE — Xanathar’s Guide to Everything, TCE — Tasha’s Cauldron of Everything. Английский текст порождения вампира приведён по SRD 5.1. Описания из материалов за пределами открытой лицензии изложены своими словами. [Порождение вампира](https://5thsrd.org/gamemaster_rules/monsters/vampire_spawn/)
+
+Два последовательных укуса, лечение после сопротивления цели, повторное применение одной карточки и смена языка старой копии проверены на ядре Foundry 14.369 и D&D 5e 6.1.2 в изолированной среде. Язык сохраняется на клиенте. Переключатель меняет отображаемые поля, а связи документов и сохранённые данные актёров остаются доступны из обоих вариантов языка.

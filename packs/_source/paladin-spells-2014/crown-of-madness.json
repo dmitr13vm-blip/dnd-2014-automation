@@ -8,10 +8,10 @@
     "identifier": "crown-of-madness",
     "source": {
       "rules": "2014",
-      "book": "Player's Handbook (2014)"
+      "book": "PHB"
     },
     "description": {
-      "value": "<p lang=\"en\">A humanoid that fails a Wisdom save is charmed and can be commanded to attack a target.</p><p lang=\"ru\">Гуманоид, проваливший спасбросок Мудрости, очарован и может получить приказ атаковать цель.</p>"
+      "value": "<p>A humanoid you can see within range makes a Wisdom save. On a failure it is charmed by you for the duration. Before moving on each turn, it must use its action to make a melee attack against a creature you mentally select, other than itself. It acts normally if you choose no creature or the chosen creature is out of reach. On later turns, you must spend your action to keep control or the spell ends. The target repeats the save at the end of each of its turns and ends the spell on a success.</p>"
     },
     "level": 2,
     "method": "spell",
@@ -62,7 +62,13 @@
   },
   "flags": {
     "dnd-2014-automation": {
-      "paladinSpell": false
+      "paladinSpell": false,
+      "contentLocale": {
+        "name": "Корона безумия",
+        "description": "<p>Видимый гуманоид в пределах дальности совершает спасбросок Мудрости. При провале он очарован тобой до конца заклинания. Перед перемещением в свой ход он тратит действие на рукопашную атаку по мысленно выбранному тобой существу, кроме себя. Если ты никого не выбрал или цель вне досягаемости, он действует как обычно. В следующие ходы ты тратишь своё действие, чтобы удержать контроль, иначе заклинание заканчивается. В конце каждого хода гуманоид повторяет спасбросок и заканчивает заклинание при успехе.</p>",
+        "oldDescription": "da3b48b5",
+        "oldBook": "Player's Handbook (2014)"
+      }
     }
   },
   "effects": []

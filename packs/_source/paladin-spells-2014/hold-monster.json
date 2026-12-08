@@ -4,10 +4,10 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Paralyze a creature that fails its Wisdom save. It may retry at the end of each turn.</p><p lang=\"ru\">Парализуй цель при провале спасброска Мудрости. Она повторяет спасбросок в конце хода.</p>"
+      "value": "<p>Choose a creature that you can see within range. The target must succeed on a Wisdom saving throw or be &amp;Reference[Paralyzed] for the duration. This spell has no effect on undead. At the end of each of its turns, the target can make another Wisdom saving throw. On a success, the spell ends on the target.</p><p><strong>At Higher Levels.</strong> When you cast this spell using a spell slot of 6th level or higher, you can target one additional creature for each slot level above 5th. The creatures must be within 30 feet of each other when you target them.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -153,7 +153,16 @@
   "flags": {
     "dnd-2014-automation": {
       "paladinSpell": false,
-      "paladinOptionalSpell": false
+      "paladinOptionalSpell": false,
+      "contentLocale": {
+        "name": "Удержание чудовища",
+        "description": "<p>Парализуй цель при провале спасброска Мудрости. Она повторяет спасбросок в конце хода.</p>",
+        "oldDescription": "a4a92a5d",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "dFpKVSjb8Qm2BNTl": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/magic/control/debuff-chains-shackles-movement-purple.webp",

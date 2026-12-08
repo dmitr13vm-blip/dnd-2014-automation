@@ -5,7 +5,7 @@
   "system": {
     "source": {
       "rules": "2014",
-      "book": "Player's Handbook (2014)"
+      "book": "PHB"
     },
     "level": 3,
     "school": "trs",
@@ -46,7 +46,7 @@
     "prepared": 0,
     "ability": "cha",
     "description": {
-      "value": "<p lang=\"en\">Enchant a nonmagical weapon with an attack bonus and extra acid, cold, fire, lightning or thunder damage. The bonuses rise with higher slots.</p><p lang=\"ru\">Зачаруй немагическое оружие. Оно получает бонус атаки и дополнительный урон кислотой, холодом, огнём, электричеством или звуком. Сильные ячейки увеличивают бонусы.</p>"
+      "value": "<p>Touch a nonmagical weapon and choose acid, cold, fire, lightning, or thunder. For the duration it counts as magical, gives +1 to attack rolls, and deals 1d4 extra damage of the chosen type on a hit. With a 5th- or 6th-level slot, the bonus is +2 and the extra damage is 2d4. With a slot of 7th level or higher, they become +3 and 3d4.</p>"
     }
   },
   "effects": [],
@@ -55,7 +55,13 @@
   "flags": {
     "dnd-2014-automation": {
       "paladinSpell": true,
-      "paladinOptionalSpell": false
+      "paladinOptionalSpell": false,
+      "contentLocale": {
+        "name": "Стихийное оружие",
+        "description": "<p>Коснись немагического оружия и выбери кислоту, холод, огонь, электричество или звук. До конца заклинания оружие считается магическим, даёт +1 к атакам и при попадании наносит дополнительно 1к4 урона выбранного типа. С ячейкой 5-го или 6-го круга значения становятся +2 и 2к4. С ячейкой 7-го круга и выше — +3 и 3к4.</p>",
+        "oldDescription": "94076fc3",
+        "oldBook": "Player's Handbook (2014)"
+      }
     }
   }
 }

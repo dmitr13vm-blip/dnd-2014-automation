@@ -7,11 +7,11 @@
   "system": {
     "identifier": "abjure-extraplanar",
     "source": {
-      "book": "Tasha’s Cauldron of Everything",
+      "book": "TCE",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">Turn aberrations, celestials, elementals, fey, and fiends that can hear you.</p><p lang=\"ru\">Обрати в бегство аберраций, небожителей, элементалей, фей и исчадий, которые тебя слышат.</p>"
+      "value": "<p>As an action, each aberration, celestial, elemental, fey, or fiend within 30 feet that can hear you must make a Wisdom save. A failure turns it for one minute or until it takes damage. It spends its turns trying to get as far from you as possible, cannot willingly move within 30 feet of you, and has no reactions. It can only Dash or try to free itself from an impediment to movement. If it has nowhere to go, it can Dodge.</p>"
     },
     "type": {
       "value": "class",
@@ -36,7 +36,16 @@
   "effects": [],
   "flags": {
     "dnd-2014-automation": {
-      "paladinChannel": "abjure-extraplanar"
+      "paladinChannel": "abjure-extraplanar",
+      "contentLocale": {
+        "name": "Изгнание инопланарных",
+        "description": "<p>Действием заставь всех аберраций, небожителей, элементалей, фей и исчадий в пределах 30 футов, слышащих тебя, совершить спасбросок Мудрости. При провале существо обращено в бегство на 1 минуту или до получения урона. Оно старается удалиться от тебя, не приближается добровольно ближе 30 футов и лишается реакций. Действием оно может совершить Рывок или освободиться от того, что мешает двигаться. Если двигаться некуда, оно может использовать Уклонение.</p>",
+        "oldDescription": "c411d269",
+        "oldBook": "Tasha’s Cauldron of Everything",
+        "activities": {
+          "DlaChannelAb0018": "Изгнание инопланарных"
+        }
+      }
     }
   }
 }

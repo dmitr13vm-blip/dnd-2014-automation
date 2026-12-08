@@ -7,11 +7,11 @@
   "system": {
     "identifier": "rebuke-the-violent",
     "source": {
-      "book": "Xanathar’s Guide to Everything",
+      "book": "XGE",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">When an attacker wounds someone else, use your reaction to reflect damage as radiant damage with a Wisdom save for half.</p><p lang=\"ru\">Если нападающий ранил кого-то другого, реакцией отрази нанесённый урон излучением. Спасбросок Мудрости уменьшает урон вдвое.</p>"
+      "value": "<p>When an attacker within 30 feet of you deals damage with an attack against someone other than you, you can use your reaction and Channel Divinity. The attacker makes a Wisdom save, taking radiant damage equal to the damage it dealt on a failure, or half as much on a success.</p>"
     },
     "type": {
       "value": "class",
@@ -36,7 +36,16 @@
   "effects": [],
   "flags": {
     "dnd-2014-automation": {
-      "paladinChannel": "rebuke-the-violent"
+      "paladinChannel": "rebuke-the-violent",
+      "contentLocale": {
+        "name": "Упрёк жестокому",
+        "description": "<p>Когда нападающий в пределах 30 футов от тебя атакой наносит урон кому-то другому, можешь реакцией потратить Божественный канал. Нападающий совершает спасбросок Мудрости. При провале он получает урон излучением, равный нанесённому урону, при успехе — половину.</p>",
+        "oldDescription": "0b0c9947",
+        "oldBook": "Xanathar’s Guide to Everything",
+        "activities": {
+          "DlaChannelAb0014": "Упрёк жестокому"
+        }
+      }
     }
   }
 }

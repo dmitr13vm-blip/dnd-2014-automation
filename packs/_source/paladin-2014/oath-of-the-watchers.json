@@ -8,7 +8,7 @@
     "identifier": "oath-of-the-watchers",
     "classIdentifier": "paladin",
     "source": {
-      "book": "Tasha’s Cauldron of Everything",
+      "book": "TCE",
       "rules": "2014"
     },
     "advancement": [
@@ -80,11 +80,20 @@
         },
         "value": {}
       }
-    ]
+    ],
+    "description": {
+      "value": "<p>Paladins of the Watchers defend mortal realms against extraplanar dangers. They prize vigilance, loyalty to their comrades, and discipline against temptation. Their Channel Divinity options are Watcher’s Will and Abjure Extraplanar. At 7th, 15th, and 20th level they gain Aura of the Sentinel, Vigilant Rebuke, and Mortal Bulwark.</p>"
+    }
   },
   "flags": {
     "dnd-2014-automation": {
-      "paladinOath": "oath-of-the-watchers"
+      "paladinOath": "oath-of-the-watchers",
+      "contentLocale": {
+        "name": "Клятва дозорных",
+        "description": "<p>Паладины Клятвы дозорных защищают мир смертных от угроз с других планов. Они ценят бдительность, верность товарищам и стойкость перед искушением. Варианты Божественного канала — «Воля дозорного» и «Изгнание инопланарных». На 7-м, 15-м и 20-м уровнях они получают «Ауру часового», «Бдительное возмездие» и «Оплот смертных».</p>",
+        "oldDescription": "811c9dc5",
+        "oldBook": "Tasha’s Cauldron of Everything"
+      }
     }
   }
 }

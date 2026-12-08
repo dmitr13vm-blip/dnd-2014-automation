@@ -4,11 +4,11 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Your next weapon hit while concentrating deals extra radiant damage and makes the target glow visibly.</p><p lang=\"ru\">Следующее попадание оружием во время концентрации наносит дополнительный урон излучением и выдаёт цель свечением.</p>"
+      "value": "<p>The next time you hit a creature with a weapon attack before this spell ends, the weapon gleams with astral radiance as you strike. The attack deals an extra 2d6 radiant damage to the target, which becomes visible if it's invisible, and the target sheds dim in a 5-foot radius and can't become invisible until the spell ends.</p><p><strong>At Higher Levels.</strong> When you cast this spell using a spell slot of 3rd level or higher, the extra damage increases by 1d6 for each slot level above 2nd.</p>"
     },
     "source": {
       "rules": "2014",
-      "book": "SRD 5.1",
+      "book": "PHB",
       "license": "CC-BY-4.0"
     },
     "activation": {
@@ -71,7 +71,13 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "paladinSpell": true
+      "paladinSpell": true,
+      "contentLocale": {
+        "name": "Клеймящая кара",
+        "description": "<p>Следующее попадание оружием во время концентрации наносит дополнительный урон излучением и выдаёт цель свечением.</p>",
+        "oldDescription": "9fc4ce94",
+        "oldBook": "SRD 5.1"
+      }
     }
   },
   "img": "systems/dnd5e/icons/svg/items/spell.svg",

@@ -7,11 +7,11 @@
   "system": {
     "identifier": "protective-spirit",
     "source": {
-      "book": "Xanathar's Guide to Everything",
+      "book": "XGE",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">At the end of your combat turn, while capable and below half HP, recover 1d6 plus half your paladin level HP.</p><p lang=\"ru\"><strong>Защитный дух.</strong> В конце своего хода в бою, пока ты дееспособен и у тебя меньше половины хитов, восстанови 1к6 + половина уровня паладина хитов.</p>"
+      "value": "<p>At the end of your combat turn, while capable and below half HP, recover 1d6 plus half your paladin level HP.</p>"
     },
     "type": {
       "value": "class",
@@ -28,6 +28,12 @@
         "key": "protective-spirit",
         "level": 15,
         "oath": "oath-of-redemption"
+      },
+      "contentLocale": {
+        "name": "Дух-защитник",
+        "description": "<p><strong>Защитный дух.</strong> В конце своего хода в бою, пока ты дееспособен и у тебя меньше половины хитов, восстанови 1к6 + половина уровня паладина хитов.</p>",
+        "oldDescription": "1bb098b3",
+        "oldBook": "Xanathar's Guide to Everything"
       }
     }
   }

@@ -1,11 +1,11 @@
 {
-  "name": "Aura Of Purity",
+  "name": "Aura of Purity",
   "type": "spell",
   "img": "systems/dnd5e/icons/svg/items/spell.svg",
   "system": {
     "source": {
       "rules": "2014",
-      "book": "Player's Handbook (2014)"
+      "book": "PHB"
     },
     "level": 4,
     "school": "abj",
@@ -46,7 +46,7 @@
     "prepared": 0,
     "ability": "cha",
     "description": {
-      "value": "<p lang=\"en\">Nonhostile creatures within 30 feet resist poison damage, are protected from disease, and have advantage against several conditions.</p><p lang=\"ru\">Невраждебные существа в 30 футах сопротивляются ядовитому урону и болезням и получают преимущество в спасбросках от ряда состояний.</p>"
+      "value": "<p>For the duration, you and other nonhostile creatures within 30 feet of you cannot become diseased and have resistance to poison damage. You have advantage on saves against effects that blind, charm, deafen, frighten, paralyze, poison, or stun.</p>"
     }
   },
   "effects": [],
@@ -55,7 +55,14 @@
   "flags": {
     "dnd-2014-automation": {
       "paladinSpell": true,
-      "paladinOptionalSpell": false
+      "paladinOptionalSpell": false,
+      "contentLocale": {
+        "name": "Аура очищения",
+        "description": "<p>До конца заклинания ты и другие невраждебные существа в пределах 30 футов не можете заболеть и получаете сопротивление урону ядом. Вы совершаете с преимуществом спасброски против эффектов, вызывающих ослепление, очарование, глухоту, испуг, паралич, отравление или ошеломление.</p>",
+        "oldDescription": "99e29576",
+        "oldName": "Aura Of Purity",
+        "oldBook": "Player's Handbook (2014)"
+      }
     }
   }
 }

@@ -7,11 +7,11 @@
   "system": {
     "identifier": "avenging-angel",
     "source": {
-      "book": "Player's Handbook (2014)",
+      "book": "PHB",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">Transform for one hour and fly at 60 feet. An enemy entering or starting a turn within 30 feet for the first time in battle makes a Wisdom save. A failure frightens it for one minute or until damaged. Attacks against that frightened creature have advantage.</p><p lang=\"ru\"><strong>Ангел отмщения.</strong> На час получи полёт 60 футов. Враг при первом за бой входе или начале хода в 30 футах совершает спасбросок Мудрости. При провале он испуган на минуту или до урона. Атаки по нему совершаются с преимуществом.</p>"
+      "value": "<p>Transform for one hour and fly at 60 feet. An enemy entering or starting a turn within 30 feet for the first time in battle makes a Wisdom save. A failure frightens it for one minute or until damaged. Attacks against that frightened creature have advantage.</p>"
     },
     "type": {
       "value": "class",
@@ -55,6 +55,12 @@
         "key": "avenging-angel",
         "level": 20,
         "oath": "oath-of-vengeance"
+      },
+      "contentLocale": {
+        "name": "Ангел-мститель",
+        "description": "<p><strong>Ангел отмщения.</strong> На час получи полёт 60 футов. Враг при первом за бой входе или начале хода в 30 футах совершает спасбросок Мудрости. При провале он испуган на минуту или до урона. Атаки по нему совершаются с преимуществом.</p>",
+        "oldDescription": "f7a70bbb",
+        "oldBook": "Player's Handbook (2014)"
       }
     }
   }

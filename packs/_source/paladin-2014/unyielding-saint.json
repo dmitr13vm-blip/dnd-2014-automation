@@ -7,11 +7,11 @@
   "system": {
     "identifier": "unyielding-saint",
     "source": {
-      "book": "Sword Coast Adventurer's Guide",
+      "book": "SCAG",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">Gain advantage on saving throws to avoid being paralyzed or stunned.</p><p lang=\"ru\"><strong>Несгибаемый святой.</strong> Совершай с преимуществом спасброски против паралича и ошеломления.</p>"
+      "value": "<p>Gain advantage on saving throws to avoid being paralyzed or stunned.</p>"
     },
     "type": {
       "value": "class",
@@ -28,6 +28,12 @@
         "key": "unyielding-saint",
         "level": 15,
         "oath": "oath-of-the-crown"
+      },
+      "contentLocale": {
+        "name": "Несгибаемый святой",
+        "description": "<p><strong>Несгибаемый святой.</strong> Совершай с преимуществом спасброски против паралича и ошеломления.</p>",
+        "oldDescription": "107788dd",
+        "oldBook": "Sword Coast Adventurer's Guide"
       }
     }
   }

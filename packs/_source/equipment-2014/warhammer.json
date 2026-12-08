@@ -1,14 +1,14 @@
 {
   "_id": "DlaGearWpn000031",
-  "name": "Warhammer · Боевой молот",
+  "name": "Warhammer",
   "type": "weapon",
   "img": "icons/weapons/hammers/hammer-drilling-spiked.webp",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">2014 weapon. Use its attack activity with a target selected.</p><p lang=\"ru\">Оружие 2014. Выбери цель и используй действие атаки.</p>"
+      "value": "<p>A heavy metal hammer capable of being wielded with a single hand with a shield or in two hands to deliver crushing concussive blows.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -175,7 +175,14 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "legacyWeapon": "warhammer"
+      "legacyWeapon": "warhammer",
+      "contentLocale": {
+        "name": "Боевой молот",
+        "description": "<p>Оружие 2014. Выбери цель и используй действие атаки.</p>",
+        "oldDescription": "5348bf4d",
+        "oldName": "Warhammer · Боевой молот",
+        "oldBook": "SRD 5.1"
+      }
     }
   },
   "_key": "!items!DlaGearWpn000031"

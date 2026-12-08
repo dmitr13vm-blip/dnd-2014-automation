@@ -4,11 +4,11 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">During concentration, perceive nearby poisons, venomous creatures, and diseases.</p><p lang=\"ru\">Пока длится концентрация, обнаруживай яд, ядовитых существ и болезни поблизости.</p>"
+      "value": "<p>For the duration, you can sense the presence and location of poisons, poisonous creatures, and diseases within 30 feet of you. You also identify the kind of poison, poisonous creature, or disease in each case.</p><p>The spell can penetrate most barriers, but it is blocked by 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt.</p>"
     },
     "source": {
       "rules": "2014",
-      "book": "SRD 5.1",
+      "book": "PHB",
       "license": "CC-BY-4.0"
     },
     "activation": {
@@ -131,7 +131,16 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "paladinSpell": true
+      "paladinSpell": true,
+      "contentLocale": {
+        "name": "Обнаружение яда и болезни",
+        "description": "<p>Пока длится концентрация, обнаруживай яд, ядовитых существ и болезни поблизости.</p>",
+        "oldDescription": "361d9aff",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "dnd5eactivity000": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/skills/wounds/blood-cells-disease-green.webp",

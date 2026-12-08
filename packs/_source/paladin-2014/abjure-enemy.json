@@ -7,11 +7,11 @@
   "system": {
     "identifier": "abjure-enemy",
     "source": {
-      "book": "Player's Handbook (2014)",
+      "book": "PHB",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">A visible creature within 60 feet makes a Wisdom saving throw. Fiends and undead have disadvantage.</p><p lang=\"ru\">Видимое существо в пределах 60 футов совершает спасбросок Мудрости. Исчадия и нежить бросают с помехой.</p>"
+      "value": "<p>As an action, choose a creature you can see within 60 feet and give a denunciation using your holy symbol. Unless immune to fear, it makes a Wisdom save; fiends and undead roll with disadvantage. On a failure it is frightened for one minute or until it takes damage, and its speed is 0 with no speed bonuses. On a success, its speed is halved for one minute or until it takes damage.</p>"
     },
     "type": {
       "value": "class",
@@ -36,7 +36,16 @@
   "effects": [],
   "flags": {
     "dnd-2014-automation": {
-      "paladinChannel": "abjure-enemy"
+      "paladinChannel": "abjure-enemy",
+      "contentLocale": {
+        "name": "Отречение от врага",
+        "description": "<p>Действием предъяви священный символ и обличи видимое существо в пределах 60 футов. Если оно не иммунно к испугу, оно совершает спасбросок Мудрости. Исчадия и нежить бросают с помехой. При провале цель испугана на 1 минуту или до получения урона. Её скорость равна 0, и она не получает бонусов к скорости. При успехе скорость уменьшается вдвое на 1 минуту или до получения урона.</p>",
+        "oldDescription": "1feda385",
+        "oldBook": "Player's Handbook (2014)",
+        "activities": {
+          "DlaChannelAb0005": "Отречение от врага"
+        }
+      }
     }
   }
 }

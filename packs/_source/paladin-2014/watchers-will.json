@@ -7,11 +7,11 @@
   "system": {
     "identifier": "watchers-will",
     "source": {
-      "book": "Tasha’s Cauldron of Everything",
+      "book": "TCE",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">Grant chosen creatures advantage on Intelligence, Wisdom, and Charisma saves for one minute.</p><p lang=\"ru\">Дай выбранным существам преимущество на спасброски Интеллекта, Мудрости и Харизмы на одну минуту.</p>"
+      "value": "<p>As an action, choose creatures you can see within 30 feet, up to your Charisma modifier (minimum one). You and the chosen creatures have advantage on Intelligence, Wisdom, and Charisma saving throws for one minute.</p>"
     },
     "type": {
       "value": "class",
@@ -36,7 +36,16 @@
   "effects": [],
   "flags": {
     "dnd-2014-automation": {
-      "paladinChannel": "watchers-will"
+      "paladinChannel": "watchers-will",
+      "contentLocale": {
+        "name": "Воля дозорного",
+        "description": "<p>Действием выбери видимых существ в пределах 30 футов. Их число не может превышать твой модификатор Харизмы, минимум одно существо. Ты и выбранные существа получаете преимущество на спасброски Интеллекта, Мудрости и Харизмы на 1 минуту.</p>",
+        "oldDescription": "cedcafa4",
+        "oldBook": "Tasha’s Cauldron of Everything",
+        "activities": {
+          "DlaChannelAb0017": "Воля дозорного"
+        }
+      }
     }
   }
 }

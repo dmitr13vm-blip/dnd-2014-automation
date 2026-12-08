@@ -1,14 +1,14 @@
 {
   "_id": "DlaGearWpn000017",
-  "name": "Glaive · Глефа",
+  "name": "Glaive",
   "type": "weapon",
   "img": "icons/weapons/polearms/glaive-simple.webp",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">2014 weapon. Use its attack activity with a target selected.</p><p lang=\"ru\">Оружие 2014. Выбери цель и используй действие атаки.</p>"
+      "value": "<p>A large blade mounted on the end of a tall shaft. This polearm provides the ability to attack with deadly efficiency from greater range than typical melee weapons.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -185,7 +185,14 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "legacyWeapon": "glaive"
+      "legacyWeapon": "glaive",
+      "contentLocale": {
+        "name": "Глефа",
+        "description": "<p>Оружие 2014. Выбери цель и используй действие атаки.</p>",
+        "oldDescription": "5348bf4d",
+        "oldName": "Glaive · Глефа",
+        "oldBook": "SRD 5.1"
+      }
     }
   },
   "_key": "!items!DlaGearWpn000017"

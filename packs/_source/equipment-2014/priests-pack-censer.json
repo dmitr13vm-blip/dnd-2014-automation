@@ -4,10 +4,10 @@
   "img": "systems/dnd5e/icons/svg/items/loot.svg",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">A piece of starting gear.</p><p lang=\"ru\">Предмет стартового снаряжения.</p>"
+      "value": "<p>Usually used in conjunction with blocks of incense to perfume the air.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -36,7 +36,13 @@
   "effects": [],
   "flags": {
     "dnd-2014-automation": {
-      "gearChild": "priests-pack"
+      "gearChild": "priests-pack",
+      "contentLocale": {
+        "name": "Кадило",
+        "description": "<p>Сосуд для сжигания благовоний.</p>",
+        "oldDescription": "82d85e9b",
+        "oldBook": "SRD 5.1"
+      }
     }
   },
   "_id": "DlaBag0100000005",

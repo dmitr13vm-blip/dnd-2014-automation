@@ -1,12 +1,12 @@
 import { measureWithin } from "../geometry.mjs";
+import { moduleText } from "../content-language.mjs";
 import { resolveRollToken } from "../saving-throws.mjs";
 import { MODULE, PALADIN_PACK, paladinLevel } from "./rules.mjs";
 
 const operations = new Set();
 
 export function local(key, data) {
-  const id = `DLA.Paladin.${key}`;
-  return data ? game.i18n.format(id, data) : game.i18n.localize(id);
+  return moduleText(`Paladin.${key}`, data);
 }
 
 export function warn(key, data) {

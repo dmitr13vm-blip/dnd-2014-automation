@@ -133,7 +133,7 @@
     },
     "details": {
       "biography": {
-        "value": "<p>A spirit summoned by a paladin. A spirit’s form uses these statistics with the creature type chosen at casting.</p><p>Дух, призванный паладином. Используй параметры формы с типом существа, выбранным при призыве.</p>"
+        "value": "<p>A spirit summoned by a paladin. A spirit’s form uses these statistics with the creature type chosen at casting.</p>"
       },
       "alignment": "Unaligned",
       "race": null,
@@ -512,7 +512,7 @@
     "tools": {},
     "source": {
       "rules": "2014",
-      "book": "SRD 5.1",
+      "book": "MM",
       "license": "CC-BY-4.0"
     }
   },
@@ -616,11 +616,11 @@
       "img": "icons/svg/pawprint.svg",
       "system": {
         "description": {
-          "value": "<p>Hooves · SRD 5.1</p>"
+          "value": "<p>[[/attack extended]]. [[/damage extended]].</p>"
         },
         "source": {
           "custom": "",
-          "book": "",
+          "book": "MM",
           "page": "",
           "license": "CC-BY-4.0",
           "rules": "2014",
@@ -809,12 +809,29 @@
       },
       "effects": [],
       "sort": 0,
-      "flags": {},
+      "flags": {
+        "dnd-2014-automation": {
+          "contentLocale": {
+            "name": "Копыта",
+            "description": "<p>Дальность 5 фт. При попадании — 7 (2к4 + 2) дробящего урона.</p>",
+            "oldDescription": "f0afcc2a"
+          }
+        }
+      },
       "_key": "!actors.items!DlaPalSteed00002.bDVZoB8Y0b3nkveO"
     }
   ],
   "effects": [],
   "sort": 0,
-  "flags": {},
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Пони",
+        "description": "<p>Дух, призванный паладином. Используй параметры формы с типом существа, выбранным при призыве.</p>",
+        "oldDescription": "0aa472b2",
+        "oldBook": "SRD 5.1"
+      }
+    }
+  },
   "_key": "!actors!DlaPalSteed00002"
 }

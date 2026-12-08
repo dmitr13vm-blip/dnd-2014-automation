@@ -1,14 +1,14 @@
 {
   "_id": "DlaGearWpn000033",
-  "name": "Blowgun · Духовая трубка",
+  "name": "Blowgun",
   "type": "weapon",
   "img": "icons/commodities/wood/log-rough-hickory-brown.webp",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">2014 weapon. Use its attack activity with a target selected.</p><p lang=\"ru\">Оружие 2014. Выбери цель и используй действие атаки.</p>"
+      "value": "<p>A primitive, but deadly, weapon favored by tribes and guerrila fighters. The darts fired from this gun can puncture and deliver lethal doses of venom.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -186,7 +186,14 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "legacyWeapon": "blowgun"
+      "legacyWeapon": "blowgun",
+      "contentLocale": {
+        "name": "Духовая трубка",
+        "description": "<p>Оружие 2014. Выбери цель и используй действие атаки.</p>",
+        "oldDescription": "5348bf4d",
+        "oldName": "Blowgun · Духовая трубка",
+        "oldBook": "SRD 5.1"
+      }
     }
   },
   "_key": "!items!DlaGearWpn000033"

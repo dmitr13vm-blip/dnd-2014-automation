@@ -7,11 +7,11 @@
   "system": {
     "identifier": "control-undead",
     "source": {
-      "book": "Dungeon Master's Guide (2014)",
+      "book": "DMG",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">Control a sufficiently weak undead for up to 24 hours after it fails a Wisdom save.</p><p lang=\"ru\">Подчини достаточно слабую нежить на срок до 24 часов после провала её спасброска Мудрости.</p>"
+      "value": "<p>As an action, choose an undead creature you can see within 30 feet whose challenge rating is lower than your paladin level. It makes a Wisdom save. On a failure it follows your commands for 24 hours, or until you use this Channel Divinity option again.</p>"
     },
     "type": {
       "value": "class",
@@ -36,7 +36,16 @@
   "effects": [],
   "flags": {
     "dnd-2014-automation": {
-      "paladinChannel": "control-undead"
+      "paladinChannel": "control-undead",
+      "contentLocale": {
+        "name": "Подчинение нежити",
+        "description": "<p>Действием выбери видимую нежить в пределах 30 футов с показателем опасности ниже твоего уровня паладина. Она совершает спасбросок Мудрости. При провале она подчиняется твоим приказам 24 часа или до следующего применения этого варианта Божественного канала.</p>",
+        "oldDescription": "e01580a7",
+        "oldBook": "Dungeon Master's Guide (2014)",
+        "activities": {
+          "DlaChannelAb0007": "Подчинение нежити"
+        }
+      }
     }
   }
 }

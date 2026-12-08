@@ -22,6 +22,10 @@
       "WeaponDamage": {
         "Name": "Automatic weapon damage",
         "Hint": "Rolls and applies damage on a weapon hit and when using Divine Smite. The active GM can apply it to any target."
+      },
+      "ContentLanguage": {
+        "Name": "Module content language",
+        "Hint": "Sets the language of module names, descriptions, and prompts for this client. Foundry reloads after a change."
       }
     },
     "Paladin": {

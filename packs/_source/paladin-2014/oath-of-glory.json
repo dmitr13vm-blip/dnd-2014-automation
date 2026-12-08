@@ -8,7 +8,7 @@
     "identifier": "oath-of-glory",
     "classIdentifier": "paladin",
     "source": {
-      "book": "Tasha’s Cauldron of Everything",
+      "book": "TCE",
       "rules": "2014"
     },
     "advancement": [
@@ -80,11 +80,20 @@
         },
         "value": {}
       }
-    ]
+    ],
+    "description": {
+      "value": "<p>Paladins of Glory pursue heroic deeds, welcome trials, and discipline body and soul so they and their allies can live up to their potential. Their Channel Divinity options are Peerless Athlete and Inspiring Smite. At 7th, 15th, and 20th level they gain Aura of Alacrity, Glorious Defense, and Living Legend.</p>"
+    }
   },
   "flags": {
     "dnd-2014-automation": {
-      "paladinOath": "oath-of-glory"
+      "paladinOath": "oath-of-glory",
+      "contentLocale": {
+        "name": "Клятва славы",
+        "description": "<p>Паладины Клятвы славы стремятся к подвигам, принимают испытания и воспитывают тело и дух, чтобы раскрыть свой потенциал и помочь союзникам раскрыть их собственный. Варианты Божественного канала — «Непревзойдённый атлет» и «Вдохновляющая кара». На 7-м, 15-м и 20-м уровнях они получают «Ауру стремительности», «Славную защиту» и «Живую легенду».</p>",
+        "oldDescription": "811c9dc5",
+        "oldBook": "Tasha’s Cauldron of Everything"
+      }
     }
   }
 }

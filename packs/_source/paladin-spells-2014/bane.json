@@ -4,11 +4,11 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Creatures that fail a Charisma save subtract a d4 from attack rolls and saving throws during concentration.</p><p lang=\"ru\">Провалившие спасбросок Харизмы вычитают d4 из атак и спасбросков, пока длится концентрация.</p>"
+      "value": "<p>Up to three creatures of your choice that you can see within range must make Charisma saving throws. Whenever a target that fails this saving throw makes an attack roll or a saving throw before the spell ends, the target must roll a d4 and subtract the number rolled from the attack roll or saving throw.</p>\n<p><strong>At Higher Levels.</strong> When you cast this spell using a spell slot of 2nd level or higher, you can target one additional creature for each slot level above 1st.</p>"
     },
     "source": {
       "rules": "2014",
-      "book": "SRD 5.1",
+      "book": "PHB",
       "license": "CC-BY-4.0"
     },
     "activation": {
@@ -141,7 +141,16 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "paladinSpell": false
+      "paladinSpell": false,
+      "contentLocale": {
+        "name": "Порча",
+        "description": "<p>Провалившие спасбросок Харизмы вычитают d4 из атак и спасбросков, пока длится концентрация.</p>",
+        "oldDescription": "693737a2",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "dnd5eactivity000": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/magic/symbols/rune-sigil-white-pink.webp",

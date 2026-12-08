@@ -7,11 +7,12 @@
   "system": {
     "identifier": "purity-of-spirit",
     "source": {
-      "book": "Player's Handbook (2014)",
-      "rules": "2014"
+      "book": "PHB",
+      "rules": "2014",
+      "license": "CC-BY-4.0"
     },
     "description": {
-      "value": "<p lang=\"en\">You are continually protected as by Protection from Evil and Good.</p><p lang=\"ru\"><strong>Чистота духа.</strong> На тебе постоянно действует защита от зла и добра.</p>"
+      "value": "<p>Beginning at 15th level, you are always under the effects of a <strong><em>protection from evil and good</em></strong> spell.</p>"
     },
     "type": {
       "value": "class",
@@ -28,6 +29,12 @@
         "key": "purity-of-spirit",
         "level": 15,
         "oath": "oath-of-devotion"
+      },
+      "contentLocale": {
+        "name": "Чистота духа",
+        "description": "<p><strong>Чистота духа.</strong> На тебе постоянно действует защита от зла и добра.</p>",
+        "oldDescription": "1aea563c",
+        "oldBook": "Player's Handbook (2014)"
       }
     }
   }

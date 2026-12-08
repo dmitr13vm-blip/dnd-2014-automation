@@ -5,7 +5,7 @@
   "system": {
     "source": {
       "rules": "2014",
-      "book": "Player's Handbook (2014)"
+      "book": "PHB"
     },
     "level": 3,
     "school": "evo",
@@ -46,7 +46,7 @@
     "prepared": 0,
     "ability": "cha",
     "description": {
-      "value": "<p lang=\"en\">Your next melee weapon hit adds 3d8 radiant damage. A failed Constitution save blinds the target, with repeat saves at turn end.</p><p lang=\"ru\">Следующее попадание рукопашным оружием добавляет 3к8 излучением. При провале спасброска Телосложения цель ослеплена и повторяет спасбросок в конце хода.</p>"
+      "value": "<p>Your first melee weapon hit during the spell deals 3d8 extra radiant damage. The target makes a Constitution saving throw or is blinded for the duration. A blinded target repeats the save at the end of each of its turns, ending the effect on itself on a success.</p>"
     }
   },
   "effects": [],
@@ -55,7 +55,13 @@
   "flags": {
     "dnd-2014-automation": {
       "paladinSpell": true,
-      "paladinOptionalSpell": false
+      "paladinOptionalSpell": false,
+      "contentLocale": {
+        "name": "Ослепляющая кара",
+        "description": "<p>Первое попадание рукопашной атакой оружием до конца заклинания наносит дополнительно 3к8 урона излучением. Цель совершает спасбросок Телосложения. При провале она ослеплена до конца заклинания. В конце каждого своего хода ослеплённая цель повторяет спасбросок и прекращает эффект на себе при успехе.</p>",
+        "oldDescription": "45772a78",
+        "oldBook": "Player's Handbook (2014)"
+      }
     }
   }
 }

@@ -7,12 +7,12 @@
   "system": {
     "identifier": "channel-divinity",
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
     "description": {
-      "value": "<p lang=\"en\">Your oath defines your Channel Divinity options. After using one, finish a short or long rest before using Channel Divinity again. Option saving throws use your paladin spell save DC.</p><p lang=\"ru\"><strong>Божественный канал.</strong> Варианты Божественного канала определяет клятва. После применения любого варианта способность восстанавливается по окончании короткого или продолжительного отдыха. Для спасбросков используется Сл твоих заклинаний паладина.</p>"
+      "value": "<p>Your oath allows you to channel divine energy to fuel magical effects. Each Channel Divinity option provided by your oath explains how to use it.</p><p>When you use your Channel Divinity, you choose which option to use. You must then finish a short or long rest to use your Channel Divinity again.</p><p>Some Channel Divinity effects require saving throws. When you use such an effect from this class, the DC equals your paladin spell save DC.</p><section class=\"secret foundry-note\" id=\"secret-zMJG0jvMiZEEkLfI\"><p><strong>Foundry Note</strong></p><p>Use this to track all the various uses of Channel Divinity for the paladin.</p></section>"
     },
     "type": {
       "value": "class",
@@ -40,5 +40,18 @@
       ]
     }
   },
-  "effects": []
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Божественный канал",
+        "description": "<p><strong>Божественный канал.</strong> Варианты Божественного канала определяет клятва. После применения любого варианта способность восстанавливается по окончании короткого или продолжительного отдыха. Для спасбросков используется Сл твоих заклинаний паладина.</p>",
+        "oldDescription": "30dcca4f",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "DlaChannelDiv001": "Божественный канал"
+        }
+      }
+    }
+  }
 }

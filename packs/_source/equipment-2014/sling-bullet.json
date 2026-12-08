@@ -1,14 +1,14 @@
 {
   "_id": "DlaGearKit000006",
-  "name": "Sling Bullet · Снаряды для пращи",
+  "name": "Sling Bullet",
   "type": "consumable",
   "img": "icons/commodities/stone/paver-cobbles-blue.webp",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Standard equipment from the 2014 rules.</p><p lang=\"ru\">Стандартное снаряжение из правил 2014 года.</p>"
+      "value": "<p>A hardened pebble of stone, bone, or metal which can be flung at high velocity using a sling.</p><section class=\"secret foundry-note\" id=\"secret-nfge79saW8cFjJrx\"><p><strong>Foundry Note</strong></p><p>It will usually be impossible to buy one sling bullet because they are worth less than a copper piece (5 bullets = 1 cp).</p></section>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -64,7 +64,14 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "gearKey": "sling-bullet"
+      "gearKey": "sling-bullet",
+      "contentLocale": {
+        "name": "Снаряды для пращи",
+        "description": "<p>Эти снаряды служат боеприпасами для пращи.</p>",
+        "oldDescription": "257053fc",
+        "oldName": "Sling Bullet · Снаряды для пращи",
+        "oldBook": "SRD 5.1"
+      }
     }
   },
   "_key": "!items!DlaGearKit000006"

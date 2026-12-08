@@ -4,11 +4,11 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Add a d4 to one saving throw before the spell ends.</p><p lang=\"ru\">Добавь d4 к одному спасброску, пока действует заклинание.</p>"
+      "value": "<p>You touch one willing creature. Once before the spell ends, the target can roll a d4 and add the number rolled to one saving throw of its choice. It can roll the die before or after making the saving throw. The spell then ends.</p>"
     },
     "source": {
       "rules": "2014",
-      "book": "SRD 5.1",
+      "book": "PHB",
       "license": "CC-BY-4.0"
     },
     "activation": {
@@ -134,7 +134,16 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "blessedWarriorSpell": true
+      "blessedWarriorSpell": true,
+      "contentLocale": {
+        "name": "Сопротивление",
+        "description": "<p>Добавь d4 к одному спасброску, пока действует заклинание.</p>",
+        "oldDescription": "eaacf9ae",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "dnd5eactivity000": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/magic/defensive/armor-shield-barrier-steel.webp",

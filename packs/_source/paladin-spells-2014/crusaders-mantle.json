@@ -1,11 +1,11 @@
 {
-  "name": "Crusader’S Mantle",
+  "name": "Crusader’s Mantle",
   "type": "spell",
   "img": "systems/dnd5e/icons/svg/items/spell.svg",
   "system": {
     "source": {
       "rules": "2014",
-      "book": "Player's Handbook (2014)"
+      "book": "PHB"
     },
     "level": 3,
     "school": "evo",
@@ -46,7 +46,7 @@
     "prepared": 0,
     "ability": "cha",
     "description": {
-      "value": "<p lang=\"en\">Nonhostile creatures within 30 feet, including you, deal an extra 1d4 radiant damage with weapon hits during concentration.</p><p lang=\"ru\">Пока длится концентрация, невраждебные существа в 30 футах, включая тебя, добавляют 1к4 излучением при попадании оружием.</p>"
+      "value": "<p>For the duration, nonhostile creatures in your 30-foot aura, including you, deal 1d4 extra radiant damage when they hit with a weapon attack.</p>"
     }
   },
   "effects": [],
@@ -55,7 +55,14 @@
   "flags": {
     "dnd-2014-automation": {
       "paladinSpell": true,
-      "paladinOptionalSpell": false
+      "paladinOptionalSpell": false,
+      "contentLocale": {
+        "name": "Мантия крестоносца",
+        "description": "<p>До конца заклинания ты и другие невраждебные существа в ауре радиусом 30 футов наносите дополнительно 1к4 урона излучением при каждом попадании атакой оружием.</p>",
+        "oldDescription": "be8e0600",
+        "oldName": "Crusader’S Mantle",
+        "oldBook": "Player's Handbook (2014)"
+      }
     }
   }
 }

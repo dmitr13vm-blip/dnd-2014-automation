@@ -7,12 +7,12 @@
   "system": {
     "identifier": "extra-attack",
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
     "description": {
-      "value": "<p lang=\"en\">When you take the Attack action on your turn, you can make two attacks.</p><p lang=\"ru\"><strong>Дополнительная атака.</strong> Когда ты совершаешь действие «Атака» в свой ход, можешь атаковать дважды.</p>"
+      "value": "<p>You can attack twice, instead of once, whenever you take the Attack action on your turn.</p>"
     },
     "type": {
       "value": "class",
@@ -34,5 +34,18 @@
       }
     }
   },
-  "effects": []
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Дополнительная атака",
+        "description": "<p><strong>Дополнительная атака.</strong> Когда ты совершаешь действие «Атака» в свой ход, можешь атаковать дважды.</p>",
+        "oldDescription": "a64f2609",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "DlaExtraAttack01": "Действие «Атака»"
+        }
+      }
+    }
+  }
 }

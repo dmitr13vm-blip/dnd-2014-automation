@@ -5,7 +5,7 @@
   "system": {
     "source": {
       "rules": "2014",
-      "book": "Xanathar's Guide to Everything"
+      "book": "XGE"
     },
     "level": 5,
     "school": "evo",
@@ -103,7 +103,7 @@
     "prepared": 0,
     "ability": "cha",
     "description": {
-      "value": "<p lang=\"en\">A weapon glows and deals 2d8 extra radiant damage. You may dismiss the spell as a bonus action to release a burst that harms and blinds chosen creatures.</p><p lang=\"ru\">Оружие светится и наносит дополнительно 2к8 излучением. Можно закончить заклинание бонусным действием и выпустить вспышку, которая ранит и ослепляет выбранные цели.</p>"
+      "value": "<p>Touch a weapon. For the duration it becomes magical, sheds bright light for 30 feet and dim light for another 30, and deals 2d8 extra radiant damage on weapon hits. As a bonus action, you can end the spell in a burst. Creatures you choose that you can see within 30 feet of the weapon make Constitution saves. Failure deals 4d8 radiant damage and blinds for one minute. Success halves the damage and avoids blindness. A creature can repeat the save at the end of each turn to end its blindness.</p>"
     }
   },
   "effects": [
@@ -131,7 +131,16 @@
   "flags": {
     "dnd-2014-automation": {
       "paladinSpell": true,
-      "paladinOptionalSpell": true
+      "paladinOptionalSpell": true,
+      "contentLocale": {
+        "name": "Святое оружие",
+        "description": "<p>Коснись оружия. До конца заклинания оно становится магическим, даёт яркий свет на 30 футов и тусклый ещё на 30, а его попадания наносят дополнительно 2к8 урона излучением. Бонусным действием можешь закончить заклинание вспышкой. Выбранные видимые существа в пределах 30 футов от оружия совершают спасбросок Телосложения. При провале они получают 4к8 урона излучением и ослеплены на 1 минуту. При успехе урон уменьшается вдвое и ослепления нет. В конце каждого своего хода существо может повторить спасбросок, чтобы закончить ослепление.</p>",
+        "oldDescription": "f4bb1253",
+        "oldBook": "Xanathar's Guide to Everything",
+        "activities": {
+          "DlaTierHolyBurst": "Рассеять вспышкой излучения"
+        }
+      }
     }
   }
 }

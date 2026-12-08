@@ -7,11 +7,11 @@
   "system": {
     "identifier": "dreadful-aspect",
     "source": {
-      "book": "Dungeon Master's Guide (2014)",
+      "book": "DMG",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">Visible creatures that can see you may become frightened in a 30-foot radius.</p><p lang=\"ru\">Видящие тебя существа в радиусе 30 футов могут быть испуганы.</p>"
+      "value": "<p>As an action, choose any number of creatures within 30 feet that can see you. Each makes a Wisdom save, becoming frightened of you for one minute on a failure. At the end of its turn, an affected creature more than 30 feet from you can repeat the save and end the effect on a success.</p>"
     },
     "type": {
       "value": "class",
@@ -36,7 +36,16 @@
   "effects": [],
   "flags": {
     "dnd-2014-automation": {
-      "paladinChannel": "dreadful-aspect"
+      "paladinChannel": "dreadful-aspect",
+      "contentLocale": {
+        "name": "Ужасающий облик",
+        "description": "<p>Действием выбери любое число существ в пределах 30 футов, которые тебя видят. Каждое совершает спасбросок Мудрости. При провале оно боится тебя 1 минуту. Если оно завершает ход дальше 30 футов от тебя, то может повторить спасбросок и закончить эффект при успехе.</p>",
+        "oldDescription": "cc52f5a2",
+        "oldBook": "Dungeon Master's Guide (2014)",
+        "activities": {
+          "DlaChannelAb0008": "Ужасающий облик"
+        }
+      }
     }
   }
 }

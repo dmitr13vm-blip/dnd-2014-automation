@@ -7,12 +7,12 @@
   "system": {
     "identifier": "protection",
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
     "description": {
-      "value": "<p lang=\"en\">While wielding a shield, use your reaction when a creature you can see attacks someone else within 5 feet of you. That attack has disadvantage.</p><p lang=\"ru\">С щитом реакцией поймай момент, когда видимое существо атакует кого-то рядом с тобой (до 5 футов). Эта атака получает помеху.</p>"
+      "value": "<p>When a creature you can see attacks a target other than you that is within 5 feet of you, you can use your reaction to impose disadvantage on the attack roll. You must be wielding a shield.</p>"
     },
     "type": {
       "value": "class",
@@ -37,7 +37,16 @@
   "effects": [],
   "flags": {
     "dnd-2014-automation": {
-      "paladinStyle": "protection"
+      "paladinStyle": "protection",
+      "contentLocale": {
+        "name": "Защита",
+        "description": "<p>С щитом реакцией поймай момент, когда видимое существо атакует кого-то рядом с тобой (до 5 футов). Эта атака получает помеху.</p>",
+        "oldDescription": "21c16d88",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "DlaShieldReact01": "Использовать реакцию со щитом"
+        }
+      }
     }
   }
 }

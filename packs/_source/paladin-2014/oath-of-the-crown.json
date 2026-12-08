@@ -8,7 +8,7 @@
     "identifier": "oath-of-the-crown",
     "classIdentifier": "paladin",
     "source": {
-      "book": "Sword Coast Adventurer's Guide",
+      "book": "SCAG",
       "rules": "2014"
     },
     "advancement": [
@@ -80,11 +80,20 @@
         },
         "value": {}
       }
-    ]
+    ],
+    "description": {
+      "value": "<p>Paladins of the Crown protect civilization and hold to law, loyalty, courage, and personal responsibility. Their Channel Divinity options are Champion Challenge and Turn the Tide. At 7th, 15th, and 20th level they gain Divine Allegiance, Unyielding Saint, and Exalted Champion.</p>"
+    }
   },
   "flags": {
     "dnd-2014-automation": {
-      "paladinOath": "oath-of-the-crown"
+      "paladinOath": "oath-of-the-crown",
+      "contentLocale": {
+        "name": "Клятва короны",
+        "description": "<p>Паладины Клятвы короны защищают цивилизацию, чтят закон, верность, храбрость и личную ответственность. Варианты Божественного канала — «Вызов защитника» и «Перелом хода битвы». На 7-м, 15-м и 20-м уровнях они получают «Божественную верность», «Несгибаемого святого» и «Возвышенного защитника».</p>",
+        "oldDescription": "811c9dc5",
+        "oldBook": "Sword Coast Adventurer's Guide"
+      }
     }
   }
 }

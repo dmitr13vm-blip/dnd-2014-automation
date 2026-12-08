@@ -133,7 +133,7 @@
     },
     "details": {
       "biography": {
-        "value": "<p>A spirit summoned by a paladin. A spirit’s form uses these statistics with the creature type chosen at casting.</p><p>Дух, призванный паладином. Используй параметры формы с типом существа, выбранным при призыве.</p>"
+        "value": "<p>A spirit summoned by a paladin. A spirit’s form uses these statistics with the creature type chosen at casting.</p>"
       },
       "alignment": "Unaligned",
       "race": null,
@@ -512,7 +512,7 @@
     "tools": {},
     "source": {
       "rules": "2014",
-      "book": "SRD 5.1",
+      "book": "MM",
       "license": "CC-BY-4.0"
     }
   },
@@ -616,11 +616,11 @@
       "img": "icons/svg/pawprint.svg",
       "system": {
         "description": {
-          "value": "<p>Bite · SRD 5.1</p>"
+          "value": "<p>[[/attack extended]]. [[/damage extended]].</p>"
         },
         "source": {
           "custom": "",
-          "book": "",
+          "book": "MM",
           "page": "",
           "license": "CC-BY-4.0",
           "rules": "2014",
@@ -809,12 +809,29 @@
       },
       "effects": [],
       "sort": 0,
-      "flags": {},
+      "flags": {
+        "dnd-2014-automation": {
+          "contentLocale": {
+            "name": "Укус",
+            "description": "<p>Дальность 5 фт. При попадании — 2 (1к4) дробящего урона.</p>",
+            "oldDescription": "bc1ea6f4"
+          }
+        }
+      },
       "_key": "!actors.items!DlaPalSteed00003.XY89jRSGIvqLmLmw"
     }
   ],
   "effects": [],
   "sort": 0,
-  "flags": {},
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Верблюд",
+        "description": "<p>Дух, призванный паладином. Используй параметры формы с типом существа, выбранным при призыве.</p>",
+        "oldDescription": "0aa472b2",
+        "oldBook": "SRD 5.1"
+      }
+    }
+  },
   "_key": "!actors!DlaPalSteed00003"
 }

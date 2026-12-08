@@ -7,11 +7,11 @@
   "system": {
     "identifier": "living-legend",
     "source": {
-      "book": "Tasha's Cauldron of Everything",
+      "book": "TCE",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">For a minute gain advantage on Charisma checks. Once per own turn you may turn a missed weapon attack into a hit. You may react to reroll a failed save and use the new result. Spend a fifth-level slot to repeat before a long rest.</p><p lang=\"ru\"><strong>Живая легенда.</strong> На минуту получи преимущество на проверки Харизмы. Раз за свой ход можешь превратить промах оружием в попадание. Реакцией можешь перебросить проваленный спасбросок и принять новый результат. До отдыха повторы требуют ячейки 5-го круга.</p>"
+      "value": "<p>For a minute gain advantage on Charisma checks. Once per own turn you may turn a missed weapon attack into a hit. You may react to reroll a failed save and use the new result. Spend a fifth-level slot to repeat before a long rest.</p>"
     },
     "type": {
       "value": "class",
@@ -55,6 +55,12 @@
         "key": "living-legend",
         "level": 20,
         "oath": "oath-of-glory"
+      },
+      "contentLocale": {
+        "name": "Живая легенда",
+        "description": "<p><strong>Живая легенда.</strong> На минуту получи преимущество на проверки Харизмы. Раз за свой ход можешь превратить промах оружием в попадание. Реакцией можешь перебросить проваленный спасбросок и принять новый результат. До отдыха повторы требуют ячейки 5-го круга.</p>",
+        "oldDescription": "779a37cf",
+        "oldBook": "Tasha's Cauldron of Everything"
       }
     }
   }

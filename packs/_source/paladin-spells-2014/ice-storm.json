@@ -4,10 +4,10 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Hail deals bludgeoning and cold damage with a Dexterity save for half and leaves difficult terrain briefly.</p><p lang=\"ru\">Град наносит дробящий и холодный урон. Спасбросок Ловкости даёт половину, а область ненадолго становится труднопроходимой.</p>"
+      "value": "<p>A hail of rock-hard ice pounds to the ground in a 20-foot-radius, 40-foot-high Cylinder centered on a point within range. Each creature in the cylinder must make a Dexterity saving throw. A creature takes 2d8 bludgeoning damage and 4d6 cold damage on a failed save, or half as much damage on a successful one.</p><p>Hailstones turn the storm's area of effect into difficult until the end of your next turn.</p><p><strong>At Higher Levels.</strong> When you cast this spell using a spell slot of 5th level or higher, the bludgeoning damage increases by 1d8 for each slot level above 4th.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -179,7 +179,16 @@
   "flags": {
     "dnd-2014-automation": {
       "paladinSpell": false,
-      "paladinOptionalSpell": false
+      "paladinOptionalSpell": false,
+      "contentLocale": {
+        "name": "Град",
+        "description": "<p>Град наносит дробящий и холодный урон. Спасбросок Ловкости даёт половину, а область ненадолго становится труднопроходимой.</p>",
+        "oldDescription": "b5445299",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "CdKCQ6unSd91abIb": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/magic/water/projectiles-ice-faceted-shard-salvo-gray.webp",

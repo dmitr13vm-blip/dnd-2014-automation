@@ -1,14 +1,14 @@
 {
   "_id": "DlaGearWpn000015",
-  "name": "Battleaxe · Боевой топор",
+  "name": "Battleaxe",
   "type": "weapon",
   "img": "icons/weapons/axes/axe-battle-black.webp",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">2014 weapon. Use its attack activity with a target selected.</p><p lang=\"ru\">Оружие 2014. Выбери цель и используй действие атаки.</p>"
+      "value": "<p>A stout crescent blade mounted on a thick shaft wrapped in a sturdy grip. This axe is large enough to be wielded with two hands and is adorned with a spike upon the back-side of the blade.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -176,7 +176,14 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "legacyWeapon": "battleaxe"
+      "legacyWeapon": "battleaxe",
+      "contentLocale": {
+        "name": "Боевой топор",
+        "description": "<p>Оружие 2014. Выбери цель и используй действие атаки.</p>",
+        "oldDescription": "5348bf4d",
+        "oldName": "Battleaxe · Боевой топор",
+        "oldBook": "SRD 5.1"
+      }
     }
   },
   "_key": "!items!DlaGearWpn000015"

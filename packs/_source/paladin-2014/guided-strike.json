@@ -7,11 +7,11 @@
   "system": {
     "identifier": "guided-strike",
     "source": {
-      "book": "Xanathar’s Guide to Everything",
+      "book": "XGE",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">Add +10 to one attack roll after seeing it, before the outcome is resolved.</p><p lang=\"ru\">Добавь +10 к одной атаке после броска, пока ведущий не объявил результат.</p>"
+      "value": "<p>After rolling an attack and before the DM declares whether it hits, you can use Channel Divinity to add +10 to the roll.</p>"
     },
     "type": {
       "value": "class",
@@ -32,7 +32,16 @@
   "effects": [],
   "flags": {
     "dnd-2014-automation": {
-      "paladinChannel": "guided-strike"
+      "paladinChannel": "guided-strike",
+      "contentLocale": {
+        "name": "Направленный удар",
+        "description": "<p>После броска атаки, пока ведущий не объявил результат, можешь использовать Божественный канал, чтобы прибавить к броску +10.</p>",
+        "oldDescription": "d2e2e950",
+        "oldBook": "Xanathar’s Guide to Everything",
+        "activities": {
+          "DlaChannelAb0012": "Направленный удар"
+        }
+      }
     }
   }
 }

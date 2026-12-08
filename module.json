@@ -2,7 +2,7 @@
   "id": "dnd-2014-automation",
   "title": "D&D 2014 Automation",
   "description": "D&D 5e 2014 automation with the complete Paladin progression, independent compendiums, and native damage dialogs.",
-  "version": "0.0.9",
+  "version": "0.0.10",
   "compatibility": {
     "minimum": "14.369"
   },
@@ -46,7 +46,6 @@
       "flags": {
         "dnd5e": {
           "rulesVersion": "legacy",
-          "sourceBook": "SRD 5.1",
           "types": [
             "class",
             "feat",
@@ -85,8 +84,7 @@
       "system": "dnd5e",
       "flags": {
         "dnd5e": {
-          "rulesVersion": "legacy",
-          "sourceBook": "SRD 5.1"
+          "rulesVersion": "legacy"
         }
       }
     },
@@ -97,5 +95,17 @@
       "type": "Actor",
       "system": "dnd5e"
     }
-  ]
+  ],
+  "flags": {
+    "dnd5e": {
+      "sourceBooks": {
+        "PHB": "Player's Handbook (2014)",
+        "DMG": "Dungeon Master's Guide (2014)",
+        "MM": "Monster Manual (2014)",
+        "SCAG": "Sword Coast Adventurer's Guide",
+        "XGE": "Xanathar's Guide to Everything",
+        "TCE": "Tasha's Cauldron of Everything"
+      }
+    }
+  }
 }

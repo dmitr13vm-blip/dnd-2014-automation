@@ -7,11 +7,11 @@
   "system": {
     "identifier": "natures-wrath",
     "source": {
-      "book": "Player's Handbook (2014)",
+      "book": "PHB",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">A creature within 10 feet chooses a Strength or Dexterity saving throw against restraining vines.</p><p lang=\"ru\">Существо в пределах 10 футов выбирает спасбросок Силы или Ловкости против опутывающих лоз.</p>"
+      "value": "<p>As an action, choose a creature you can see within 10 feet. It chooses a Strength or Dexterity save. On a failure, spectral vines restrain it. It repeats its choice of save at the end of each of its turns, freeing itself on a success.</p>"
     },
     "type": {
       "value": "class",
@@ -36,7 +36,16 @@
   "effects": [],
   "flags": {
     "dnd-2014-automation": {
-      "paladinChannel": "natures-wrath"
+      "paladinChannel": "natures-wrath",
+      "contentLocale": {
+        "name": "Гнев природы",
+        "description": "<p>Действием выбери видимое существо в пределах 10 футов. Оно выбирает спасбросок Силы или Ловкости. При провале призрачные лозы опутывают его. В конце каждого своего хода оно снова выбирает и совершает один из этих спасбросков, освобождаясь при успехе.</p>",
+        "oldDescription": "5811330c",
+        "oldBook": "Player's Handbook (2014)",
+        "activities": {
+          "DlaChannelAb0003": "Гнев природы"
+        }
+      }
     }
   }
 }

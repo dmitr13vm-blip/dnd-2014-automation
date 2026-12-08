@@ -4,10 +4,10 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Protect yourself from supernatural attackers and choose whether to break their control or dismiss a creature from another plane.</p><p lang=\"ru\">Защити себя от сверхъестественных нападающих. Можно прекратить их контроль или изгнать существо с другого плана.</p>"
+      "value": "<p>Shimmering energy surrounds and protects you from fey, undead, and creatures originating from beyond the Material Plane. For the duration, celestials, elementals, fey, fiends, and undead have disadvantage on attack rolls against you.</p><p>You can end the spell early by using either of the following special functions.</p><p><strong>Break Enchantment</strong>. As your action, you touch a creature you can reach that is Charmed, Frightened, or possessed by a celestial, an elemental, a fey, a fiend, or an undead. The creature you touch is no longer charmed, frightened, or possessed by such creatures.</p><p><strong>Dismissal</strong>. As your action, make a melee spell attack against a celestial, an elemental, a fey, a fiend, or an undead you can reach. On a hit, you attempt to drive the creature back to its home plane. The creature must succeed on a Charisma saving throw or be sent back to its home plane (if it isn't there already). If they aren't on their home plane, undead are sent to the Shadowfell, and fey are sent to the Feywild.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -357,7 +357,19 @@
   "flags": {
     "dnd-2014-automation": {
       "paladinSpell": true,
-      "paladinOptionalSpell": false
+      "paladinOptionalSpell": false,
+      "contentLocale": {
+        "name": "Рассеивание добра и зла",
+        "description": "<p>Защити себя от сверхъестественных нападающих. Можно прекратить их контроль или изгнать существо с другого плана.</p>",
+        "oldDescription": "4ca3d7b5",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "5nYzFGATnggEH6oq": "Снять чары",
+          "xlms51P5nGb9Rbc0": "Атака при изгнании",
+          "vtFdULsqeSCfhN7T": "Спасбросок против изгнания",
+          "knKM6trrjVLF3EOQ": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/magic/symbols/fleur-de-lis-yellow.webp",

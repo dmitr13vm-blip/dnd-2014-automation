@@ -29,7 +29,11 @@ test("module registers the native save hook and applies it with graphics off onl
   const settings = new Map([["dnd5e.rulesVersion", "legacy"]]);
   const moduleId = "dnd-2014-automation";
   const installed = { id: moduleId, active: true, version: "0.0.3" };
+  class Document {
+    prepareDerivedData() {}
+  }
   const globals = {
+    CONFIG: Object.fromEntries(["Actor", "Item", "Token"].map(type => [type, { documentClass: class extends Document {} }])),
     Hooks: {
       on: add,
       once: add

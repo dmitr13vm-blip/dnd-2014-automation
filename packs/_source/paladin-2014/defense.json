@@ -7,12 +7,12 @@
   "system": {
     "identifier": "defense",
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
     "description": {
-      "value": "<p lang=\"en\">Gain +1 AC while wearing light, medium, or heavy armor.</p><p lang=\"ru\">Доспех даёт +1 к КД, пока он надет.</p>"
+      "value": "<p>While you are wearing armor, you gain a +1 bonus to AC</p>"
     },
     "type": {
       "value": "class",
@@ -45,7 +45,13 @@
   ],
   "flags": {
     "dnd-2014-automation": {
-      "paladinStyle": "defense"
+      "paladinStyle": "defense",
+      "contentLocale": {
+        "name": "Оборона",
+        "description": "<p>Доспех даёт +1 к КД, пока он надет.</p>",
+        "oldDescription": "a755a98b",
+        "oldBook": "SRD 5.1"
+      }
     }
   }
 }

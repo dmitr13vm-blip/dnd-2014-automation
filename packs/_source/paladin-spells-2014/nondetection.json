@@ -4,10 +4,10 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Protect a target from divination and magical scrying for eight hours.</p><p lang=\"ru\">На восемь часов защити цель от прорицания и магического наблюдения.</p>"
+      "value": "<p>For the Duration, you hide a target that you touch from Divination magic. The target can be a willing creature or a place or an object no larger than 10 feet in any dimension. The target can't be targeted by any divination magic or perceived through magical scrying sensors.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -138,7 +138,16 @@
   "flags": {
     "dnd-2014-automation": {
       "paladinSpell": false,
-      "paladinOptionalSpell": false
+      "paladinOptionalSpell": false,
+      "contentLocale": {
+        "name": "Необнаружимость",
+        "description": "<p>На восемь часов защити цель от прорицания и магического наблюдения.</p>",
+        "oldDescription": "5c22a5fb",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "2NuVawqLGZyCNlFT": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/magic/perception/shadow-stealth-eyes-purple.webp",

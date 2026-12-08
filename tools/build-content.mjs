@@ -1,0 +1,41 @@
+import { mkdir, readFile, readdir, writeFile } from "node:fs/promises";
+
+const root = new URL("../", import.meta.url);
+const read = async path => JSON.parse(await readFile(new URL(path, root), "utf8"));
+const manifest = await read("module.json");
+
+function describe(doc) {
+  const { name, description, oldName, oldDescription, oldBook, activities, oldActivities, languages, retiredActivities } =
+    doc.flags[manifest.id].contentLocale;
+  const system = doc.system;
+  return {
+    key: `${doc.type}:${system.identifier}`,
+    names: { en: doc.name, ru: name },
+    descriptions: { en: (system.description ?? system.details.biography).value, ru: description },
+    previous: { name: oldName, description: oldDescription, book: oldBook },
+    source: system.source,
+    languages,
+    retiredActivities,
+    activities: Object.fromEntries(Object.entries(system.activities ?? {}).map(([id, activity]) => [
+      id, { type: activity.type, en: activity.name || "", ru: activities?.[id], previous: oldActivities?.[id] }
+    ])),
+    items: doc.items && Object.fromEntries(doc.items.map(item => [item._id, describe(item)]))
+  };
+}
+
+const content = {};
+for (const pack of manifest.packs) {
+  const path = `packs/_source/${pack.name}/`;
+  content[pack.name] = {};
+  for (const file of (await readdir(new URL(path, root))).sort()) {
+    if (!file.endsWith(".json")) continue;
+    const doc = await read(path + file);
+    content[pack.name][doc._id] = describe(doc);
+  }
+}
+
+const messages = { en: (await read("lang/en.json")).DLA, ru: (await read("lang/ru.json")).DLA };
+const output = new URL("scripts/generated/", root);
+await mkdir(output, { recursive: true });
+await writeFile(new URL("content.mjs", output),
+  `// Generated from the compendium sources and language files by tools/build-content.mjs.\nexport const content = ${JSON.stringify(content)};\nexport const messages = ${JSON.stringify(messages)};\n`);

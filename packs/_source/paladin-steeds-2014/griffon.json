@@ -133,7 +133,7 @@
     },
     "details": {
       "biography": {
-        "value": "<p>A greater steed summoned by a paladin. Its creature type is selected when it is summoned.</p><p>Дух-скакун паладина. Тип духа выбирается при призыве.</p>"
+        "value": "<p>A greater steed summoned by a paladin. Its creature type is selected when it is summoned.</p>"
       },
       "alignment": "Unaligned",
       "race": null,
@@ -511,7 +511,7 @@
     },
     "tools": {},
     "source": {
-      "book": "SRD 5.1",
+      "book": "MM",
       "rules": "2014",
       "license": "CC-BY-4.0"
     }
@@ -616,11 +616,11 @@
       "img": "icons/skills/melee/blade-tips-triple-steel.webp",
       "system": {
         "description": {
-          "value": "<p>Multiattack · spirit steed</p>"
+          "value": "<p>The griffon makes two attacks: one with its [[/item .T2JS1VEL7U2s92Fj]]{beak} and one with its [[/item .ldVEDIAP2PHxLHsL]]{claws}.</p>"
         },
         "source": {
           "custom": "",
-          "book": "",
+          "book": "MM",
           "page": "",
           "license": "CC-BY-4.0",
           "rules": "2014",
@@ -712,7 +712,15 @@
       },
       "effects": [],
       "sort": 0,
-      "flags": {},
+      "flags": {
+        "dnd-2014-automation": {
+          "contentLocale": {
+            "name": "Мультиатака",
+            "description": "<p>Скакун совершает по одной атаке каждым из двух видов оружия из своего статблока.</p>",
+            "oldDescription": "e84dcf20"
+          }
+        }
+      },
       "_key": "!actors.items!DlaPalSteed00006.wF7eGWgo8AZNTcyg"
     },
     {
@@ -722,11 +730,11 @@
       "img": "icons/commodities/bones/beak-hooked-red.webp",
       "system": {
         "description": {
-          "value": "<p>Beak · spirit steed</p>"
+          "value": "<p>[[/attack extended]]. [[/damage extended]].</p>"
         },
         "source": {
           "custom": "",
-          "book": "",
+          "book": "MM",
           "page": "",
           "license": "CC-BY-4.0",
           "rules": "2014",
@@ -915,7 +923,15 @@
       },
       "effects": [],
       "sort": 0,
-      "flags": {},
+      "flags": {
+        "dnd-2014-automation": {
+          "contentLocale": {
+            "name": "Клюв",
+            "description": "<p>Дальность 5 фт. При попадании — 8 (1к8 + 4) колющего урона.</p>",
+            "oldDescription": "83896b1e"
+          }
+        }
+      },
       "_key": "!actors.items!DlaPalSteed00006.T2JS1VEL7U2s92Fj"
     },
     {
@@ -925,11 +941,11 @@
       "img": "icons/commodities/claws/claw-bird-pink.webp",
       "system": {
         "description": {
-          "value": "<p>Claws · spirit steed</p>"
+          "value": "<p>[[/attack extended]]. [[/damage extended]].</p>"
         },
         "source": {
           "custom": "",
-          "book": "",
+          "book": "MM",
           "page": "",
           "license": "CC-BY-4.0",
           "rules": "2014",
@@ -1118,7 +1134,15 @@
       },
       "effects": [],
       "sort": 0,
-      "flags": {},
+      "flags": {
+        "dnd-2014-automation": {
+          "contentLocale": {
+            "name": "Когти",
+            "description": "<p>Дальность 5 фт. При попадании — 11 (2к6 + 4) рубящего урона.</p>",
+            "oldDescription": "06a6ba9b"
+          }
+        }
+      },
       "_key": "!actors.items!DlaPalSteed00006.ldVEDIAP2PHxLHsL"
     },
     {
@@ -1128,11 +1152,11 @@
       "img": "icons/creatures/mammals/wolf-howl-moon-forest-blue.webp",
       "system": {
         "description": {
-          "value": "<p>Keen Sight · spirit steed</p>"
+          "value": "<p>The monster has advantage on Wisdom (Perception) checks that rely on sight.</p>"
         },
         "source": {
           "custom": "",
-          "book": "",
+          "book": "MM",
           "page": "",
           "license": "CC-BY-4.0",
           "rules": "2014",
@@ -1164,12 +1188,29 @@
       },
       "effects": [],
       "sort": -200000,
-      "flags": {},
+      "flags": {
+        "dnd-2014-automation": {
+          "contentLocale": {
+            "name": "Острое зрение",
+            "description": "<p>Зверь совершает с преимуществом проверки Мудрости (Внимательность), полагающиеся на зрение.</p>",
+            "oldDescription": "efdacf0b"
+          }
+        }
+      },
       "_key": "!actors.items!DlaPalSteed00006.gY3iqkWeFeI00n8V"
     }
   ],
   "effects": [],
   "sort": 0,
-  "flags": {},
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Грифон",
+        "description": "<p>Дух-скакун паладина. Тип духа выбирается при призыве.</p>",
+        "oldDescription": "76699e25",
+        "oldBook": "SRD 5.1"
+      }
+    }
+  },
   "_key": "!actors!DlaPalSteed00006"
 }

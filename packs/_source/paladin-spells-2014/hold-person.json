@@ -4,11 +4,11 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">A humanoid that fails its Wisdom save is paralyzed during concentration and can repeat the save.</p><p lang=\"ru\">Гуманоид, проваливший спасбросок Мудрости, парализован во время концентрации и может повторять спасбросок.</p>"
+      "value": "<p>Choose a humanoid that you can see within range. The target must succeed on a Wisdom saving throw or be &amp;Reference[paralyzed] for the duration. At the end of each of its turns, the target can make another Wisdom saving throw. On a success, the spell ends on the target.</p><p><strong>Higher Levels. </strong>When you cast this spell using a spell slot of 3rd level or higher, you can target one additional humanoid for each slot level above 2nd. The humanoids must be within 30 feet of each other when you target them.</p>"
     },
     "source": {
       "rules": "2014",
-      "book": "SRD 5.1",
+      "book": "PHB",
       "license": "CC-BY-4.0"
     },
     "activation": {
@@ -142,7 +142,16 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "paladinSpell": false
+      "paladinSpell": false,
+      "contentLocale": {
+        "name": "Удержание личности",
+        "description": "<p>Гуманоид, проваливший спасбросок Мудрости, парализован во время концентрации и может повторять спасбросок.</p>",
+        "oldDescription": "f14f0d21",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "dnd5eactivity000": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/magic/control/debuff-chains-shackle-movement-red.webp",

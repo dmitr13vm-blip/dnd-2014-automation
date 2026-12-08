@@ -4,11 +4,11 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">A visible creature makes a Dexterity save against radiant damage.</p><p lang=\"ru\">Видимое существо совершает спасбросок Ловкости против урона излучением.</p>"
+      "value": "<p>Flame-like radiance descends on a creature that you can see within range. The target must succeed on a Dexterity saving throw or take 1d8 radiant damage. The target gains no benefit from cover for this saving throw.</p><p>The spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).</p>"
     },
     "source": {
       "rules": "2014",
-      "book": "SRD 5.1",
+      "book": "PHB",
       "license": "CC-BY-4.0"
     },
     "activation": {
@@ -148,7 +148,16 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "blessedWarriorSpell": true
+      "blessedWarriorSpell": true,
+      "contentLocale": {
+        "name": "Священное пламя",
+        "description": "<p>Видимое существо совершает спасбросок Ловкости против урона излучением.</p>",
+        "oldDescription": "8c1124cf",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "dnd5eactivity000": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/magic/light/beam-strike-village-yellow.webp",

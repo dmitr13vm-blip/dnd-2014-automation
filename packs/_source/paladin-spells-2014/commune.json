@@ -4,10 +4,10 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Ask your deity up to three questions answerable in brief.</p><p lang=\"ru\">Задай божеству до трёх вопросов, на которые можно ответить кратко.</p>"
+      "value": "<p>You contact your deity or a divine proxy and ask up to three questions that can be answered with a yes or no. You must ask your questions before the spell ends. You receive a correct answer for each question.</p><p>Divine beings aren't necessarily omniscient, so you might receive \"unclear\" as an answer if a question pertains to information that lies beyond the deity's knowledge. In a case where a one-word answer could be misleading or contrary to the deity's interests, the DM might offer a short phrase as an answer instead.</p><p>If you cast the spell two or more times before finishing your next long rest, there is a cumulative 25 percent chance for each casting after the first that you get no answer. The DM makes this roll in secret.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -133,7 +133,16 @@
   "flags": {
     "dnd-2014-automation": {
       "paladinSpell": false,
-      "paladinOptionalSpell": false
+      "paladinOptionalSpell": false,
+      "contentLocale": {
+        "name": "Общение",
+        "description": "<p>Задай божеству до трёх вопросов, на которые можно ответить кратко.</p>",
+        "oldDescription": "203325cb",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "0C0RsE07sDVMp6pA": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/commodities/treasure/token-engraved-yellow-glowing.webp",

@@ -133,7 +133,7 @@
     },
     "details": {
       "biography": {
-        "value": "<p>A greater steed summoned by a paladin. Its creature type is selected when it is summoned.</p><p>Дух-скакун паладина. Тип духа выбирается при призыве.</p>"
+        "value": "<p>A greater steed summoned by a paladin. Its creature type is selected when it is summoned.</p>"
       },
       "alignment": "Chaotic Good",
       "race": null,
@@ -511,7 +511,7 @@
     },
     "tools": {},
     "source": {
-      "book": "SRD 5.1",
+      "book": "MM",
       "rules": "2014",
       "license": "CC-BY-4.0"
     }
@@ -616,11 +616,11 @@
       "img": "icons/commodities/bones/hooves-cloven-brown.webp",
       "system": {
         "description": {
-          "value": "<p>Hooves · spirit steed</p>"
+          "value": "<p>[[/attack extended]]. [[/damage extended]].</p>"
         },
         "source": {
           "custom": "",
-          "book": "",
+          "book": "MM",
           "page": "",
           "license": "CC-BY-4.0",
           "rules": "2014",
@@ -809,12 +809,29 @@
       },
       "effects": [],
       "sort": 0,
-      "flags": {},
+      "flags": {
+        "dnd-2014-automation": {
+          "contentLocale": {
+            "name": "Копыта",
+            "description": "<p>Дальность 5 фт. При попадании — 11 (2к6 + 4) дробящего урона.</p>",
+            "oldDescription": "421ec7f1"
+          }
+        }
+      },
       "_key": "!actors.items!DlaPalSteed00007.1HxBbZFsegOJ0cgu"
     }
   ],
   "effects": [],
   "sort": 0,
-  "flags": {},
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Пегас",
+        "description": "<p>Дух-скакун паладина. Тип духа выбирается при призыве.</p>",
+        "oldDescription": "76699e25",
+        "oldBook": "SRD 5.1"
+      }
+    }
+  },
   "_key": "!actors!DlaPalSteed00007"
 }

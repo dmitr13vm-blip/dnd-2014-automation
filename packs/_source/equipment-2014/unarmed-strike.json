@@ -1,14 +1,14 @@
 {
   "_id": "DlaGearWpn000038",
-  "name": "Unarmed Strike · Безоружный удар",
+  "name": "Unarmed Strike",
   "type": "weapon",
   "img": "icons/skills/melee/unarmed-punch-fist.webp",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">A melee weapon attack with no weapon. It deals 1 + Strength modifier bludgeoning damage.</p><p lang=\"ru\">Рукопашная атака без оружия. Наносит дробящий урон 1 + модификатор Силы.</p>"
+      "value": "<p>A  punch, kick, head-butt, or similar forceful blow (none of which count as weapons). On a hit, an unarmed strike deals bludgeoning damage equal to 1 + your Strength modifier. You are proficient with your unarmed strikes.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -180,7 +180,14 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "legacyWeapon": "unarmed-strike"
+      "legacyWeapon": "unarmed-strike",
+      "contentLocale": {
+        "name": "Безоружный удар",
+        "description": "<p>Безоружным ударом может быть удар кулаком, ногой, головой и т. п. При попадании он наносит дробящий урон, равный 1 + модификатор Силы. Ты владеешь своими безоружными ударами.</p>",
+        "oldDescription": "dff42a11",
+        "oldName": "Unarmed Strike · Безоружный удар",
+        "oldBook": "SRD 5.1"
+      }
     }
   },
   "_key": "!items!DlaGearWpn000038"

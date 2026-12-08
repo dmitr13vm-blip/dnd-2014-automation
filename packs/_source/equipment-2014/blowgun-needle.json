@@ -1,14 +1,14 @@
 {
   "_id": "DlaGearKit000007",
-  "name": "Blowgun Needle · Иглы для духовой трубки",
+  "name": "Blowgun Needle",
   "type": "consumable",
   "img": "icons/skills/ranged/dart-thrown-poison-green.webp",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Standard equipment from the 2014 rules.</p><p lang=\"ru\">Стандартное снаряжение из правил 2014 года.</p>"
+      "value": "<p>This ammunition is designed to be fired through a blowgun using the force of the wielders lungs. These needles are frequently tipped with deadly or crippling venoms.</p>"
     },
     "source": {
-      "book": "SRD 5.1",
+      "book": "PHB",
       "rules": "2014",
       "license": "CC-BY-4.0"
     },
@@ -67,7 +67,14 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "gearKey": "blowgun-needle"
+      "gearKey": "blowgun-needle",
+      "contentLocale": {
+        "name": "Иглы для духовой трубки",
+        "description": "<p>Эти иглы служат боеприпасами для духовой трубки.</p>",
+        "oldDescription": "257053fc",
+        "oldName": "Blowgun Needle · Иглы для духовой трубки",
+        "oldBook": "SRD 5.1"
+      }
     }
   },
   "_key": "!items!DlaGearKit000007"

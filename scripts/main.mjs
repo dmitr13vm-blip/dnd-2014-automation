@@ -7,10 +7,11 @@ import { applySavingThrowAuras, savingThrowAuraBonus } from "./saving-throws.mjs
 import { SaveSheetDisplay } from "./save-sheet-display.mjs";
 import { AuraVisuals } from "./aura-visuals.mjs";
 import { registerPaladinHooks } from "./paladin/register.mjs";
+import { contentLanguage, moduleText, registerContentLanguage } from "./content-language.mjs";
 
 const MODULE = "dnd-2014-automation";
 const AURAS = [auraOfProtection];
-const tr = key => game.i18n.localize(`DLA.${key}`);
+const tr = moduleText;
 const rulesVersion = () => game.system.id === "dnd5e" ? game.settings.get("dnd5e", "rulesVersion") : null;
 const supported = () => rulesVersion() === "legacy";
 const enabled = () => supported() && game.settings.get(MODULE, "auras");
@@ -26,7 +27,7 @@ const saveSheets = new SaveSheetDisplay({
     const speaker = ChatMessage.getSpeaker({ actor });
     return savingThrowAuraBonus(auraOfProtection, actor, speaker, sceneForSpeaker(speaker), CONST.TOKEN_DISPOSITIONS);
   },
-  explain: (aura, base) => game.i18n.format("DLA.Aura.SaveModifier", { aura, base })
+  explain: (aura, base) => moduleText("Aura.SaveModifier", { aura, base })
 });
 const visuals = new AuraVisuals({
   auras: AURAS,
@@ -150,6 +151,7 @@ Hooks.once("init", () => {
   });
 
   if (game.system.id !== "dnd5e") return;
+  registerContentLanguage();
   registerChatModeCompatibility();
   Hooks.on("dnd5e.preRollSavingThrowV2", (config, _dialog, message) => {
     if (!enabled()) return;
@@ -173,6 +175,7 @@ Hooks.once("ready", () => {
       foundry: game.version,
       isGM: game.user.isGM,
       language: game.i18n.lang,
+      contentLanguage: contentLanguage(),
       module: installed.version,
       rulesVersion: rulesVersion(),
       system: game.system.id,

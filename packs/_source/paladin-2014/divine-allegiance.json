@@ -7,11 +7,11 @@
   "system": {
     "identifier": "divine-allegiance",
     "source": {
-      "book": "Sword Coast Adventurer's Guide",
+      "book": "SCAG",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">Use your reaction to take damage intended for another creature within 5 feet. You cannot reduce or prevent the transferred damage.</p><p lang=\"ru\"><strong>Божественная верность.</strong> Реакцией прими на себя урон другого существа в 5 футах. Перенесённый урон нельзя уменьшить или предотвратить.</p>"
+      "value": "<p>Use your reaction to take damage intended for another creature within 5 feet. You cannot reduce or prevent the transferred damage.</p>"
     },
     "type": {
       "value": "class",
@@ -28,6 +28,12 @@
         "key": "divine-allegiance",
         "level": 7,
         "oath": "oath-of-the-crown"
+      },
+      "contentLocale": {
+        "name": "Божественная верность",
+        "description": "<p><strong>Божественная верность.</strong> Реакцией прими на себя урон другого существа в 5 футах. Перенесённый урон нельзя уменьшить или предотвратить.</p>",
+        "oldDescription": "b3085b47",
+        "oldBook": "Sword Coast Adventurer's Guide"
       }
     }
   }

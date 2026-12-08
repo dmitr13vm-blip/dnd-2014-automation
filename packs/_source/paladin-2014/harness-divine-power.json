@@ -7,11 +7,11 @@
   "system": {
     "identifier": "harness-divine-power",
     "source": {
-      "book": "Tasha’s Cauldron of Everything",
+      "book": "TCE",
       "rules": "2014"
     },
     "description": {
-      "value": "<p lang=\"en\">Expend Channel Divinity to recover a spell slot of a permitted level.</p><p lang=\"ru\">Потрать Божественный канал, чтобы восстановить ячейку допустимого круга.</p>"
+      "value": "<p>Starting at level 3, you may spend a use of Channel Divinity as a bonus action while touching your holy symbol to regain one expended spell slot. The slot's level can be at most half your proficiency bonus, rounded up. You can use this feature once at paladin level 3, twice at level 7, and three times at level 15, with all uses returning on a long rest.</p>"
     },
     "type": {
       "value": "class",
@@ -42,7 +42,16 @@
   },
   "flags": {
     "dnd-2014-automation": {
-      "optionalPaladinFeature": true
+      "optionalPaladinFeature": true,
+      "contentLocale": {
+        "name": "Направление божественной силы",
+        "description": "<p>С 3-го уровня бонусным действием коснись священного символа и потрать применение Божественного канала, чтобы восстановить одну ячейку. Круг ячейки не может превышать половину бонуса мастерства с округлением вверх. Особенность доступна один раз с 3-го уровня паладина, дважды с 7-го и трижды с 15-го. Все применения возвращаются после продолжительного отдыха.</p>",
+        "oldDescription": "3a28f064",
+        "oldBook": "Tasha’s Cauldron of Everything",
+        "activities": {
+          "DlaHarnessPower2": "Направить божественную силу"
+        }
+      }
     }
   },
   "effects": []

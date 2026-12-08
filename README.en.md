@@ -1,4 +1,4 @@
-# D&D 2014 Automation 0.0.9
+# D&D 2014 Automation 0.0.10
 
 This first prototype targets Foundry VTT 14.369 and D&D 5e 6.1.2 with the 2014 (Legacy) rules. It ships its own 2014 Paladin class and shows Aura of Protection in the standard saving throw workflow and character sheet. English and Russian UI translations are provided.
 
@@ -9,6 +9,10 @@ Published releases can be installed from the stable manifest and updated in Foun
 Back up the installed module folder outside `Data/modules/` and shut down the test world. Replace `Data/modules/dnd-2014-automation/` with the folder from the ZIP. Restart Foundry, verify that D&D 2014 Automation is active, and reload each connected client.
 
 Inspect runtime diagnostics in the browser console with `game.modules.get("dnd-2014-automation").api.diagnostics()`.
+
+## Content language
+
+Open **Game Settings → Configure Settings → D&D 2014 Automation → Module content language**. Choose **English** or **Русский**, save, and reload when Foundry prompts. The selection applies to this client and changes the module’s compendium and imported content, including names, descriptions, and module prompts. Custom names and descriptions are preserved. Source labels show the original rulebooks. The module uses open English material from SRD 5.1 and original wording for rules outside that license.
 
 ## Paladin levels 1–6
 
@@ -28,6 +32,6 @@ Combat starts and ends automatically show and hide graphics. The token HUD butto
 
 From the source repository, run `npm ci --ignore-scripts`, `npm run build:packs`, and `npm test`. The new compendium and sheet display have yet to be verified in the target Foundry world. Exact release target checks, additional scenarios and replacement notes are in the [Russian guide](README.md).
 
-The vampire spawn offers a damage-or-grapple choice on a claw hit. Its bite heals the spawn and drains maximum HP based on actual necrotic damage. Regeneration runs at turn start, with suppression from radiant damage, holy water, and marked scene regions. Name scene regions with `[sunlight]`, `[running-water]`, `[residence]`, or `[resting-place]` to enable the matching weakness. The GM confirms invitations and staking in the spawn's sheet.
+The vampire spawn offers a damage-or-grapple choice on a claw hit. Each bite heals the spawn and reduces the target’s maximum HP by the necrotic damage taken after resistance and immunity. The reduction stacks, lasts until a long rest, and kills a target whose maximum HP drops to 0. Regeneration runs at turn start, with suppression from radiant damage, holy water, and marked scene regions. Name scene regions with `[sunlight]`, `[running-water]`, `[residence]`, or `[resting-place]` to enable the matching weakness. The GM confirms invitations and staking in the spawn's sheet.
 
 Weapon damage opens the standard D&D 5e dialog after a hit. It accepts a situational bonus and the player's normal or critical selection. The Paladin class and all nine 2014-era oaths include progression through level 20, with optional choices for reactions and limited features. Subclass spells unlock through fifth level.

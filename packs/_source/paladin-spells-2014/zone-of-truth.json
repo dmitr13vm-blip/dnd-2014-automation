@@ -4,11 +4,11 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Creatures in the ward make Charisma saves. Those who fail cannot deliberately lie while inside.</p><p lang=\"ru\">Существа в зоне совершают спасброски Харизмы. Провалившие спасбросок не могут намеренно лгать внутри зоны.</p>"
+      "value": "<p>You create a magical zone that guards against deception in a 15-foot-radius sphere centered on a point of your choice within range. Until the spell ends, a creature that enters the spell's area for the first time on a turn or starts its turn there must make a Charisma saving throw. On a failed save, a creature can't speak a deliberate lie while in the radius. You know whether each creature succeeds or fails on its saving throw.</p>\n        <p>An affected creature is aware of the spell and can thus avoid answering questions to which it would normally respond with a lie. Such a creature can be evasive in its answers as long as it remains within the boundaries of the truth.</p>"
     },
     "source": {
       "rules": "2014",
-      "book": "SRD 5.1",
+      "book": "PHB",
       "license": "CC-BY-4.0"
     },
     "activation": {
@@ -196,7 +196,17 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "paladinSpell": true
+      "paladinSpell": true,
+      "contentLocale": {
+        "name": "Область истины",
+        "description": "<p>Существа в зоне совершают спасброски Харизмы. Провалившие спасбросок не могут намеренно лгать внутри зоны.</p>",
+        "oldDescription": "4526c4ba",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "dnd5eactivity000": "Спасбросок при входе в зону",
+          "edM4PYnJzZgalBZZ": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/magic/light/circle-window-clock-blue.webp",

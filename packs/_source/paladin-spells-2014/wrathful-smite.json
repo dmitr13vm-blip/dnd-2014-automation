@@ -8,10 +8,10 @@
     "identifier": "wrathful-smite",
     "source": {
       "rules": "2014",
-      "book": "Player's Handbook (2014)"
+      "book": "PHB"
     },
     "description": {
-      "value": "<p lang=\"en\">Your next melee weapon hit while concentrating adds psychic damage and can frighten the target.</p><p lang=\"ru\">Следующее попадание рукопашным оружием при концентрации наносит психический урон и может испугать цель.</p>"
+      "value": "<p>Your next melee weapon hit during the spell deals 1d6 extra psychic damage. A creature it hits makes a Wisdom save. On failure it is frightened of you until the spell ends. A frightened creature can spend its action making a Wisdom check against your spell save DC. Success ends this spell.</p>"
     },
     "level": 1,
     "method": "spell",
@@ -53,7 +53,13 @@
   },
   "flags": {
     "dnd-2014-automation": {
-      "paladinSpell": true
+      "paladinSpell": true,
+      "contentLocale": {
+        "name": "Гневная кара",
+        "description": "<p>Следующее попадание рукопашной атакой оружием до конца заклинания наносит дополнительно 1к6 психического урона. Существо при попадании совершает спасбросок Мудрости. При провале оно боится тебя до конца заклинания. Испуганное существо может действием совершить проверку Мудрости против Сл твоих заклинаний. При успехе заклинание заканчивается.</p>",
+        "oldDescription": "dcd5ab84",
+        "oldBook": "Player's Handbook (2014)"
+      }
     }
   },
   "effects": []

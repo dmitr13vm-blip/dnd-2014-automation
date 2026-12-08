@@ -4,11 +4,11 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p lang=\"en\">Remove poison and disease from nonmagical food and drink within the area.</p><p lang=\"ru\">Удали яд и болезни из немагической еды и питья в области.</p>"
+      "value": "<p>All nonmagical food and drink within a 5-foot-radius sphere centered on a point of your choice within range is purified and rendered free of poison and disease.</p>"
     },
     "source": {
       "rules": "2014",
-      "book": "SRD 5.1",
+      "book": "PHB",
       "license": "CC-BY-4.0"
     },
     "activation": {
@@ -126,7 +126,16 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "paladinSpell": true
+      "paladinSpell": true,
+      "contentLocale": {
+        "name": "Очищение пищи и питья",
+        "description": "<p>Удали яд и болезни из немагической еды и питья в области.</p>",
+        "oldDescription": "3500e962",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "dnd5eactivity000": "Сотворить"
+        }
+      }
     }
   },
   "img": "icons/consumables/food/cooked-ribs-rack-glazed-bones-brown-white.webp",
