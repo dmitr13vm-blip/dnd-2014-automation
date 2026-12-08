@@ -1,3 +1,4 @@
+import { inheritedRollMode } from "./chat-mode.mjs";
 import { measureWithin } from "./geometry.mjs";
 import { local, noTotalCover, readDocument, runOnce, warn } from "./paladin/foundry.mjs";
 import { MODULE } from "./paladin/rules.mjs";
@@ -7,12 +8,6 @@ const damageQueues = new Map();
 
 export function autoWeaponDamage() {
   return game.settings?.get(MODULE, "autoWeaponDamage") ?? false;
-}
-
-export function inheritedRollMode(message) {
-  if (message.blind) return "blindroll";
-  if (message.whisper?.length === 1 && message.whisper[0] === message.author?.id) return "selfroll";
-  return message.whisper?.length ? "gmroll" : "publicroll";
 }
 
 function sourceToken(speaker) {

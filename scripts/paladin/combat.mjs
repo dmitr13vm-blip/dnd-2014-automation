@@ -1,4 +1,5 @@
-import { attackHits, autoWeaponDamage, inheritedRollMode } from "../weapon-combat.mjs";
+import { inheritedRollMode } from "../chat-mode.mjs";
+import { attackHits, autoWeaponDamage } from "../weapon-combat.mjs";
 import {
   MODULE, creatureKind, duelingApplies, equipped, greatWeaponApplies, isMeleeWeapon,
   legacyFeature, paladinLevel, rerollWeaponDice, smiteDice, spellSlots, styleItem

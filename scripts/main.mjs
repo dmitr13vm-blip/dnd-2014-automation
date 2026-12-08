@@ -1,3 +1,4 @@
+import { registerChatModeCompatibility } from "./chat-mode.mjs";
 import { registerWeaponCombat } from "./weapon-combat.mjs";
 import { auraOfProtection } from "./aura-of-protection.mjs";
 import { applySavingThrowAuras, savingThrowAuraBonus } from "./saving-throws.mjs";
@@ -147,6 +148,7 @@ Hooks.once("init", () => {
   });
 
   if (game.system.id !== "dnd5e") return;
+  registerChatModeCompatibility();
   Hooks.on("dnd5e.preRollSavingThrowV2", (config, _dialog, message) => {
     if (!enabled()) return;
     const scene = sceneForSpeaker(message?.data?.speaker);

@@ -2,7 +2,7 @@
   "id": "dnd-2014-automation",
   "title": "D&D 2014 Automation",
   "description": "D&D 5e 2014 combat automation with independent Paladin, equipment and enemy compendiums.",
-  "version": "0.0.6",
+  "version": "0.0.7",
   "compatibility": {
     "minimum": "14.369"
   },

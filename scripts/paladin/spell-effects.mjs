@@ -1,3 +1,4 @@
+import { inheritedRollMode } from "../chat-mode.mjs";
 import { MODULE, isMeleeWeapon } from "./rules.mjs";
 import { activeToken, form, local, readDocument, select, sendNotice, targetTokens, warn } from "./foundry.mjs";
 
@@ -98,7 +99,7 @@ async function spellDamage(message, target, pending, rule) {
   }] }, { configure: false }, { data: {
     speaker: message.speaker, type: "damage", flavor: local(`SpellEffect.${pending.spell}`),
     system: { origin: message.id, targets: [target] }
-  }, rollMode: message.blind ? "blindroll" : message.whisper?.length ? "gmroll" : "publicroll" });
+  }, rollMode: inheritedRollMode(message) });
 }
 
 export async function resolveSpellSmite(message) {

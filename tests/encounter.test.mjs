@@ -182,7 +182,7 @@ test("a native weapon hit rolls critical damage once and the GM applies it via t
     async rollDamage(config, dialog, message) {
       assert.deepEqual(config, { ability: "str", attackMode: "oneHanded", ammunition: undefined, isCritical: true });
       assert.deepEqual(dialog, { configure: false });
-      assert.equal(message.rollMode, "gmroll");
+      assert.equal(message.rollMode, "gm");
       assert.deepEqual(message.data.system.targets, [hit]);
       messages.set("damage", {
         id: "damage", type: "damage", author: attacker, isOwner: true, system: message.data.system,
