@@ -1,0 +1,27 @@
+{
+  "_id": "DlaPalFeat000011",
+  "_key": "!items!DlaPalFeat000011",
+  "name": "Aura of Courage",
+  "type": "feat",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "identifier": "aura-of-courage",
+    "source": {
+      "book": "SRD 5.1",
+      "rules": "2014",
+      "license": "CC-BY-4.0"
+    },
+    "description": {
+      "value": "<p lang=\"en\">While you are conscious, you and friendly creatures within 10 feet cannot become frightened. At paladin level 18, the radius is 30 feet.</p><p lang=\"ru\"><strong>Аура отваги.</strong> Пока ты в сознании, ты и дружественные существа в пределах 10 футов не можете быть испуганы. На 18-м уровне паладина радиус увеличивается до 30 футов.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Paladin 10",
+    "prerequisites": {
+      "level": 10
+    }
+  },
+  "effects": []
+}

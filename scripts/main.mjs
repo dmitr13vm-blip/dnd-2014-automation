@@ -1,0 +1,163 @@
+import { auraOfProtection } from "./aura-of-protection.mjs";
+import { applySavingThrowAuras, savingThrowAuraBonus } from "./saving-throws.mjs";
+import { SaveSheetDisplay } from "./save-sheet-display.mjs";
+import { AuraVisuals } from "./aura-visuals.mjs";
+
+const MODULE = "dnd-2014-automation";
+const AURAS = [auraOfProtection];
+const tr = key => game.i18n.localize(`DLA.${key}`);
+const rulesVersion = () => game.system.id === "dnd5e" ? game.settings.get("dnd5e", "rulesVersion") : null;
+const supported = () => rulesVersion() === "legacy";
+const enabled = () => supported() && game.settings.get(MODULE, "auras");
+const quality = () => game.settings.get(MODULE, "auraGraphics");
+function sceneForSpeaker(speaker) {
+  const sceneId = speaker?.scene;
+  return (sceneId && game.scenes.get(sceneId)) || (canvas?.ready ? canvas.scene : game.scenes.viewed);
+}
+
+const saveSheets = new SaveSheetDisplay({
+  bonusFor(actor) {
+    if (!enabled()) return 0;
+    const speaker = ChatMessage.getSpeaker({ actor });
+    return savingThrowAuraBonus(auraOfProtection, actor, speaker, sceneForSpeaker(speaker), CONST.TOKEN_DISPOSITIONS);
+  },
+  explain: (aura, base) => game.i18n.format("DLA.Aura.SaveModifier", { aura, base })
+});
+const visuals = new AuraVisuals({
+  auras: AURAS,
+  enabled,
+  quality,
+  combat: () => Boolean(game.combats.active?.started)
+});
+
+function syncHudButton(button) {
+  const hint = tr(visuals.showing ? "Aura.Hide" : "Aura.Show");
+  button.title = hint;
+  button.setAttribute("aria-label", hint);
+  button.setAttribute("aria-pressed", String(visuals.showing));
+}
+
+function renderAuraButton(app, html) {
+  if (!enabled() || quality() === "off" || app.object?.document?.parent !== canvas.scene) return;
+  if (html.querySelector(".dla-aura-toggle")) return;
+
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "control-icon dla-aura-toggle";
+  button.innerHTML = '<i class="fa-solid fa-circle-dot" aria-hidden="true"></i>';
+  syncHudButton(button);
+  button.addEventListener("click", event => {
+    event.stopPropagation();
+    visuals.toggle();
+    syncHudButton(button);
+  });
+  (html.querySelector(".col.right") ?? html).append(button);
+}
+
+function refreshHud() {
+  const hud = canvas?.hud?.token;
+  if (hud?.rendered) hud.render();
+}
+
+function refreshGraphics() {
+  visuals.refreshAll();
+  refreshHud();
+}
+
+function registerVisualHooks() {
+  Hooks.on("renderTokenHUD", renderAuraButton);
+  Hooks.on("canvasReady", () => {
+    visuals.syncCombat();
+    visuals.refreshAll();
+  });
+  Hooks.on("canvasTearDown", () => visuals.clear());
+  for (const hook of ["drawToken", "refreshToken"]) Hooks.on(hook, token => visuals.queue(token));
+  Hooks.on("destroyToken", token => visuals.remove(token.id));
+  Hooks.on("updateToken", token => visuals.queue(token.object));
+  Hooks.on("sightRefresh", () => visuals.refreshSight());
+
+  const refreshActor = actor => {
+    visuals.refreshActor(actor);
+    if (actor && canvas?.hud?.token?.object?.actor === actor) refreshHud();
+  };
+  Hooks.on("updateActor", refreshActor);
+  for (const operation of ["create", "update", "delete"]) {
+    Hooks.on(`${operation}Item`, item => refreshActor(item.actor));
+    Hooks.on(`${operation}ActiveEffect`, effect => {
+      const parent = effect.parent;
+      refreshActor(parent?.documentName === "Actor" ? parent : parent?.actor);
+    });
+  }
+
+  Hooks.on("updateScene", (scene, changes) => {
+    if (scene !== canvas.scene || !changes.grid) return;
+    visuals.clear();
+    visuals.refreshAll();
+  });
+  for (const hook of ["createCombat", "updateCombat", "deleteCombat"]) {
+    Hooks.on(hook, () => {
+      visuals.syncCombat();
+      refreshHud();
+    });
+  }
+}
+
+Hooks.once("init", () => {
+  game.settings.register(MODULE, "auras", {
+    name: "DLA.Settings.Auras.Name",
+    hint: "DLA.Settings.Auras.Hint",
+    scope: "world",
+    config: true,
+    type: Boolean,
+    default: true,
+    onChange: () => {
+      refreshGraphics();
+      saveSheets.queue();
+    }
+  });
+  game.settings.register(MODULE, "auraGraphics", {
+    name: "DLA.Settings.Graphics.Name",
+    hint: "DLA.Settings.Graphics.Hint",
+    scope: "client",
+    config: true,
+    type: String,
+    choices: Object.fromEntries(["off", "low", "medium", "high"].map(key => [key, `DLA.Settings.Graphics.${key}`])),
+    default: "medium",
+    onChange: refreshGraphics
+  });
+
+  if (game.system.id !== "dnd5e") return;
+  Hooks.on("dnd5e.preRollSavingThrowV2", (config, _dialog, message) => {
+    if (!enabled()) return;
+    const scene = sceneForSpeaker(message?.data?.speaker);
+    applySavingThrowAuras(AURAS, config, message, scene, CONST.TOKEN_DISPOSITIONS);
+  });
+  registerVisualHooks();
+  saveSheets.register(Hooks);
+});
+
+Hooks.once("ready", () => {
+  const installed = game.modules.get(MODULE);
+  installed.api = {
+    diagnostics: () => ({
+      activeOtherModules: [...game.modules.values()].filter(module => module.active && module.id !== MODULE)
+        .map(module => module.id),
+      foundry: game.version,
+      isGM: game.user.isGM,
+      language: game.i18n.lang,
+      module: installed.version,
+      rulesVersion: rulesVersion(),
+      system: game.system.id,
+      systemVersion: game.system.version,
+      aurasEnabled: enabled(),
+      auraGraphics: quality()
+    })
+  };
+  if (supported()) {
+    visuals.syncCombat();
+    visuals.refreshAll();
+  } else {
+    ui.notifications.warn(tr("UnsupportedRules"));
+  }
+  console.info(`${MODULE} | ready`);
+});

@@ -1,0 +1,27 @@
+{
+  "_id": "DlaPalFeat000006",
+  "_key": "!items!DlaPalFeat000006",
+  "name": "Divine Health",
+  "type": "feat",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "identifier": "divine-health",
+    "source": {
+      "book": "SRD 5.1",
+      "rules": "2014",
+      "license": "CC-BY-4.0"
+    },
+    "description": {
+      "value": "<p lang=\"en\">You are immune to disease.</p><p lang=\"ru\"><strong>Божественное здоровье.</strong> Ты получаешь иммунитет к болезням.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Paladin 3",
+    "prerequisites": {
+      "level": 3
+    }
+  },
+  "effects": []
+}

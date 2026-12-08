@@ -1,0 +1,27 @@
+{
+  "_id": "DlaPalFeat000005",
+  "_key": "!items!DlaPalFeat000005",
+  "name": "Divine Smite",
+  "type": "feat",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "identifier": "divine-smite",
+    "source": {
+      "book": "SRD 5.1",
+      "rules": "2014",
+      "license": "CC-BY-4.0"
+    },
+    "description": {
+      "value": "<p lang=\"en\">After hitting with a melee weapon attack, you may expend one spell slot for 2d8 bonus radiant damage at slot level 1 plus 1d8 per higher level, capped at 5d8. Add 1d8 against a fiend or undead, allowing up to 6d8.</p><p lang=\"ru\"><strong>Божественная кара.</strong> После попадания рукопашной атакой оружием можно потратить одну ячейку, чтобы нанести дополнительно 2d8 урона излучением за ячейку 1-го круга и ещё 1d8 за каждый круг выше, максимум 5d8. Против исчадий и нежити добавь 1d8, до 6d8.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Paladin 2",
+    "prerequisites": {
+      "level": 2
+    }
+  },
+  "effects": []
+}

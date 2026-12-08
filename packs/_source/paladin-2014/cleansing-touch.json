@@ -1,0 +1,27 @@
+{
+  "_id": "DlaPalFeat000013",
+  "_key": "!items!DlaPalFeat000013",
+  "name": "Cleansing Touch",
+  "type": "feat",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "identifier": "cleansing-touch",
+    "source": {
+      "book": "SRD 5.1",
+      "rules": "2014",
+      "license": "CC-BY-4.0"
+    },
+    "description": {
+      "value": "<p lang=\"en\">Spend an action to end one spell on yourself or on a willing creature that you touch. Uses equal your Charisma modifier (minimum one) and return after a long rest.</p><p lang=\"ru\"><strong>Очищающее касание.</strong> Действием закончи одно заклинание на себе или на согласном существе, которого касаешься. Число применений равно модификатору Харизмы (минимум одно). Они восстанавливаются после продолжительного отдыха.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Paladin 14",
+    "prerequisites": {
+      "level": 14
+    }
+  },
+  "effects": []
+}

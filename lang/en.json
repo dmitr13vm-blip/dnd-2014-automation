@@ -1,0 +1,24 @@
+{
+  "DLA": {
+    "UnsupportedRules": "D&D 2014 Automation requires the D&D 5e system with 2014 (Legacy) rules.",
+    "Aura": {
+      "Show": "Show auras on this client",
+      "Hide": "Hide auras on this client",
+      "SaveModifier": "Aura of Protection {aura}. Base {base}."
+    },
+    "Settings": {
+      "Auras": {
+        "Name": "Automatic auras",
+        "Hint": "Enables aura mechanics and allows aura graphics in this world."
+      },
+      "Graphics": {
+        "Name": "Aura graphics",
+        "Hint": "Controls aura visuals on this client. Saving throw bonuses still apply with graphics off.",
+        "off": "Off",
+        "low": "Low — static outline",
+        "medium": "Medium — pulsing area",
+        "high": "High — pulsing area and particles"
+      }
+    }
+  }
+}

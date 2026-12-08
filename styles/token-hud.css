@@ -1,0 +1,10 @@
+#token-hud button.dla-aura-toggle {
+  display: grid;
+  place-items: center;
+  color: #eee3c5;
+}
+
+#token-hud button.dla-aura-toggle[aria-pressed="true"] {
+  color: #f6c750;
+  border-color: #f6c750;
+}

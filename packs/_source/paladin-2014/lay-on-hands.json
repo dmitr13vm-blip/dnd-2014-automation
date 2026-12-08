@@ -1,0 +1,27 @@
+{
+  "_id": "DlaPalFeat000002",
+  "_key": "!items!DlaPalFeat000002",
+  "name": "Lay on Hands",
+  "type": "feat",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "identifier": "lay-on-hands",
+    "source": {
+      "book": "SRD 5.1",
+      "rules": "2014",
+      "license": "CC-BY-4.0"
+    },
+    "description": {
+      "value": "<p lang=\"en\">As an action, touch a creature and spend healing points from a pool of five times your paladin level. You may instead spend five points per disease or poison you remove. The pool refills on a long rest. This has no effect on undead or constructs.</p><p lang=\"ru\"><strong>Наложение рук.</strong> Действием коснись существа и потрать очки из запаса лечения, равного пятикратному уровню паладина. За каждую излеченную болезнь или нейтрализованный яд вместо этого можно потратить пять очков. Запас восстанавливается после продолжительного отдыха. На нежить и конструктов способность не действует.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Paladin 1",
+    "prerequisites": {
+      "level": 1
+    }
+  },
+  "effects": []
+}

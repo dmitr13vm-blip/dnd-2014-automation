@@ -1,0 +1,58 @@
+{
+  "id": "dnd-2014-automation",
+  "title": "D&D 2014 Automation",
+  "description": "D&D 5e 2014 automation with an independent Paladin compendium.",
+  "version": "0.0.3",
+  "compatibility": {
+    "minimum": "14.369"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "6.1.2"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/token-hud.css",
+    "styles/save-sheet.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "ru",
+      "name": "Русский",
+      "path": "lang/ru.json"
+    }
+  ],
+  "packs": [
+    {
+      "name": "paladin-2014",
+      "label": "Paladin (2014)",
+      "path": "packs/paladin-2014",
+      "type": "Item",
+      "system": "dnd5e",
+      "flags": {
+        "dnd5e": {
+          "rulesVersion": "legacy",
+          "sourceBook": "SRD 5.1",
+          "types": [
+            "class",
+            "feat"
+          ]
+        }
+      }
+    }
+  ]
+}

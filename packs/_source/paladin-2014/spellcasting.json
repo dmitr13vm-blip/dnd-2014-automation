@@ -1,0 +1,27 @@
+{
+  "_id": "DlaPalFeat000004",
+  "_key": "!items!DlaPalFeat000004",
+  "name": "Spellcasting",
+  "type": "feat",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "identifier": "spellcasting",
+    "source": {
+      "book": "SRD 5.1",
+      "rules": "2014",
+      "license": "CC-BY-4.0"
+    },
+    "description": {
+      "value": "<p lang=\"en\">Paladin spells use Charisma. Prepare up to your Charisma modifier plus half your paladin level rounded down, with a minimum of one. Choose from paladin spells of levels for which you have slots. You can revise the list after a long rest and use a holy symbol as a focus.</p><p lang=\"ru\"><strong>Использование заклинаний.</strong> Заклинания паладина используют Харизму. Подготовь число заклинаний, равное модификатору Харизмы плюс половина уровня паладина с округлением вниз, минимум одно. Выбирай заклинания паладина тех кругов, для которых есть ячейки. Список можно менять после продолжительного отдыха. Священный символ может служить фокусировкой.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Paladin 2",
+    "prerequisites": {
+      "level": 2
+    }
+  },
+  "effects": []
+}

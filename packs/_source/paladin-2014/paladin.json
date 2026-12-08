@@ -1,0 +1,362 @@
+{
+  "_id": "DlaPaladin2014XX",
+  "_key": "!items!DlaPaladin2014XX",
+  "name": "Paladin (2014)",
+  "type": "class",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "identifier": "paladin",
+    "source": {
+      "book": "SRD 5.1",
+      "rules": "2014",
+      "license": "CC-BY-4.0"
+    },
+    "description": {
+      "value": "<p lang=\"en\">A 2014 paladin gains a d10 Hit Die per level and Wisdom and Charisma saving throw proficiency when taking paladin as the first class. Your oath grants further features at levels 3, 7, 15 and 20. Your paladin auras reach 30 feet at level 18.</p><p lang=\"en\"><strong>Starting equipment.</strong> Choose one martial weapon and a shield or two martial weapons, five javelins or one simple melee weapon, and a priest’s pack or an explorer’s pack. You also receive chain mail and a holy symbol.</p><p lang=\"ru\"><strong>Паладин 2014.</strong> Кость хитов d10. Если это твой первый класс, ты владеешь спасбросками Мудрости и Харизмы. Клятва даёт дополнительные способности на 3-м, 7-м, 15-м и 20-м уровнях. На 18-м уровне радиус аур паладина достигает 30 футов.</p><p lang=\"ru\"><strong>Стартовое снаряжение.</strong> Выбери воинское оружие и щит или два воинских оружия, пять дротиков или одно простое рукопашное оружие, набор священника или путешественника. Также получаешь кольчугу и священный символ.</p>"
+    },
+    "levels": 1,
+    "hd": {
+      "denomination": "d10",
+      "spent": 0
+    },
+    "primaryAbility": {
+      "value": [
+        "str",
+        "cha"
+      ],
+      "all": true
+    },
+    "spellcasting": {
+      "progression": "half",
+      "ability": "cha",
+      "preparation": {
+        "formula": "max(1, @abilities.cha.mod + floor(@classes.paladin.levels / 2))"
+      }
+    },
+    "advancement": [
+      {
+        "_id": "DlaAdvPal0000001",
+        "type": "HitPoints",
+        "configuration": {},
+        "value": {}
+      },
+      {
+        "_id": "DlaAdvPal0000002",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "armor:lgt",
+            "armor:med",
+            "armor:hvy",
+            "armor:shl"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 1,
+        "classRestriction": "primary"
+      },
+      {
+        "_id": "DlaAdvPal0000003",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "armor:lgt",
+            "armor:med",
+            "armor:shl"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 1,
+        "classRestriction": "secondary"
+      },
+      {
+        "_id": "DlaAdvPal0000004",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "weapon:sim",
+            "weapon:mar"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 1
+      },
+      {
+        "_id": "DlaAdvPal0000005",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "saves:wis",
+            "saves:cha"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 1,
+        "classRestriction": "primary"
+      },
+      {
+        "_id": "DlaAdvPal0000006",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "skills:ath",
+                "skills:ins",
+                "skills:itm",
+                "skills:med",
+                "skills:per",
+                "skills:rel"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 1,
+        "classRestriction": "primary"
+      },
+      {
+        "_id": "DlaAdvPal0000007",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "ci:diseased"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 3
+      },
+      {
+        "_id": "DlaAdvPal0000008",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPalFeat000001",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPalFeat000002",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 1
+      },
+      {
+        "_id": "DlaAdvPal0000009",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPalFeat000003",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPalFeat000004",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPalFeat000005",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 2
+      },
+      {
+        "_id": "DlaAdvPal0000010",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPalFeat000006",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPalFeat000007",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPalFeat000008",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 3
+      },
+      {
+        "_id": "DlaAdvPal0000011",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPalFeat000009",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 5
+      },
+      {
+        "_id": "DlaAdvPal0000012",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPalFeat000010",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 6
+      },
+      {
+        "_id": "DlaAdvPal0000013",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPalFeat000011",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 10
+      },
+      {
+        "_id": "DlaAdvPal0000014",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPalFeat000012",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 11
+      },
+      {
+        "_id": "DlaAdvPal0000015",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPalFeat000013",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 14
+      },
+      {
+        "_id": "DlaAdvPal0000016",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "cap": 2
+        },
+        "value": {},
+        "level": 4
+      },
+      {
+        "_id": "DlaAdvPal0000017",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "cap": 2
+        },
+        "value": {},
+        "level": 8
+      },
+      {
+        "_id": "DlaAdvPal0000018",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "cap": 2
+        },
+        "value": {},
+        "level": 12
+      },
+      {
+        "_id": "DlaAdvPal0000019",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "cap": 2
+        },
+        "value": {},
+        "level": 16
+      },
+      {
+        "_id": "DlaAdvPal0000020",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "cap": 2
+        },
+        "value": {},
+        "level": 19
+      },
+      {
+        "_id": "DlaAdvPal0000021",
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "aura-radius",
+          "type": "distance",
+          "distance": {
+            "units": "ft"
+          },
+          "scale": {
+            "6": {
+              "value": 10
+            },
+            "18": {
+              "value": 30
+            }
+          }
+        },
+        "value": {},
+        "title": "Aura Radius"
+      }
+    ]
+  },
+  "effects": []
+}

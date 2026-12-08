@@ -1,0 +1,27 @@
+{
+  "_id": "DlaPalFeat000003",
+  "_key": "!items!DlaPalFeat000003",
+  "name": "Fighting Style",
+  "type": "feat",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "identifier": "fighting-style",
+    "source": {
+      "book": "SRD 5.1",
+      "rules": "2014",
+      "license": "CC-BY-4.0"
+    },
+    "description": {
+      "value": "<p lang=\"en\">Choose a fighting style from Defense, Dueling, Great Weapon Fighting and Protection. Each fighting style can be chosen only once.</p><p lang=\"ru\"><strong>Боевой стиль.</strong> Выбери один боевой стиль из «Обороны», «Дуэлянта», «Сражения большим оружием» и «Защиты». Каждый стиль можно выбрать только один раз.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Paladin 2",
+    "prerequisites": {
+      "level": 2
+    }
+  },
+  "effects": []
+}

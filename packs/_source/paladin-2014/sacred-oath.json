@@ -1,0 +1,27 @@
+{
+  "_id": "DlaPalFeat000007",
+  "_key": "!items!DlaPalFeat000007",
+  "name": "Sacred Oath",
+  "type": "feat",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "identifier": "sacred-oath",
+    "source": {
+      "book": "SRD 5.1",
+      "rules": "2014",
+      "license": "CC-BY-4.0"
+    },
+    "description": {
+      "value": "<p lang=\"en\">Choose a sacred oath. The oath supplies its spells and features at the levels specified by the subclass.</p><p lang=\"ru\"><strong>Священная клятва.</strong> Выбери священную клятву. Её заклинания и способности открываются на уровнях, указанных в подклассе.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Paladin 3",
+    "prerequisites": {
+      "level": 3
+    }
+  },
+  "effects": []
+}

@@ -1,0 +1,27 @@
+{
+  "_id": "DlaPalFeat000009",
+  "_key": "!items!DlaPalFeat000009",
+  "name": "Extra Attack",
+  "type": "feat",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "identifier": "extra-attack",
+    "source": {
+      "book": "SRD 5.1",
+      "rules": "2014",
+      "license": "CC-BY-4.0"
+    },
+    "description": {
+      "value": "<p lang=\"en\">When you take the Attack action on your turn, you can make two attacks.</p><p lang=\"ru\"><strong>Дополнительная атака.</strong> Когда ты совершаешь действие «Атака» в свой ход, можешь атаковать дважды.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Paladin 5",
+    "prerequisites": {
+      "level": 5
+    }
+  },
+  "effects": []
+}

@@ -1,0 +1,10 @@
+.dnd5e.sheet .dla-adjusted-save {
+  color: inherit;
+  font-weight: 700;
+  text-decoration: underline dotted;
+  text-underline-offset: 0.18em;
+}
+
+.dnd5e.sheet .dla-native-save[hidden] {
+  display: none;
+}

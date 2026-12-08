@@ -1,0 +1,11 @@
+{
+  "name": "dnd-2014-automation",
+  "private": true,
+  "scripts": {
+    "build:packs": "node tools/build-packs.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "3.0.5"
+  }
+}
