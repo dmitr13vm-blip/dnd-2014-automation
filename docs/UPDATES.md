@@ -18,3 +18,16 @@
 Адрес репозитория берётся из GitHub Actions. Foundry должен иметь доступ к обоим файлам по HTTPS. [Поля манифеста Foundry](https://foundryvtt.com/article/module-development/) · [Ссылки на файлы последнего релиза GitHub](https://docs.github.com/en/repositories/releasing-projects-on-github/linking-to-releases)
 
 Для локальной проверки сборки используйте `npm ci --ignore-scripts`, затем `npm run build:packs` и `npm test`. Соберите файлы выпуска командой `python3 tools/build-release.py --repository OWNER/REPO --tag v0.0.3`, подставив фактический репозиторий и версию.
+
+## Приватный репозиторий и отдельный сервер обновлений
+
+Для обновления из приватного репозитория настройте раздачу двух готовых файлов отдельно. Foundry должен иметь доступ к манифесту и архиву по HTTPS. Для закрытой раздачи на Beget можно ограничить этот каталог сетевым адресом, с которого обращается сервер Foundry. Проверьте доступ именно с сервера Foundry до переключения манифеста.
+
+Укажите базовый адрес каталога в переменной репозитория GitHub Actions `FOUNDRY_UPDATE_BASE_URL` или передайте его локальному сборщику аргументом `--update-base-url`. Если базовый адрес `https://updates.example.org/dnd-2014-automation`, для выпуска `v0.0.3` разместите файлы так.
+
+| Файл сборки | Путь относительно адреса каталога |
+| --- | --- |
+| `dist/dnd-2014-automation.zip` | `releases/v0.0.3/dnd-2014-automation.zip` |
+| `dist/module.json` | `module.json` |
+
+Загружайте сначала ZIP по адресу версии. Дождитесь доступности ZIP и затем обновите манифест. Ссылка `https://updates.example.org/dnd-2014-automation/module.json` остаётся постоянной. GitHub Actions публикует файлы как вложения приватного релиза. Доставку на Beget нужно подключить отдельно после настройки доступа к каталогу.

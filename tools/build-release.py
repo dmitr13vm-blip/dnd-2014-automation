@@ -1,7 +1,9 @@
 import argparse
 import json
+import os
 import re
 from pathlib import Path
+from urllib.parse import urlsplit
 from zipfile import ZIP_DEFLATED, ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -9,7 +11,28 @@ SEMVER = re.compile(r"(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)")
 REPOSITORY = re.compile(r"[a-zA-Z0-9][a-zA-Z0-9-]*/[a-zA-Z0-9_.-]+")
 
 
-def build_release(repository, tag, output):
+def update_urls(repository_url, tag, archive_name, update_base_url):
+    if not update_base_url:
+        return (
+            f"{repository_url}/releases/latest/download/module.json",
+            f"{repository_url}/releases/download/{tag}/{archive_name}",
+        )
+
+    endpoint = urlsplit(update_base_url)
+    if (
+        endpoint.scheme != "https"
+        or not endpoint.hostname
+        or endpoint.username is not None
+        or endpoint.query
+        or endpoint.fragment
+    ):
+        raise ValueError("update base URL must be HTTPS without credentials, query, or fragment")
+
+    base = update_base_url.rstrip("/")
+    return f"{base}/module.json", f"{base}/releases/{tag}/{archive_name}"
+
+
+def build_release(repository, tag, output, update_base_url=None):
     if not REPOSITORY.fullmatch(repository):
         raise ValueError("repository must be in OWNER/REPO format")
 
@@ -20,11 +43,8 @@ def build_release(repository, tag, output):
 
     base = f"https://github.com/{repository}"
     archive_name = f"{manifest['id']}.zip"
-    manifest.update(
-        url=base,
-        manifest=f"{base}/releases/latest/download/module.json",
-        download=f"{base}/releases/download/{tag}/{archive_name}",
-    )
+    manifest_url, download_url = update_urls(base, tag, archive_name, update_base_url)
+    manifest.update(url=base, manifest=manifest_url, download=download_url)
     manifest_text = json.dumps(manifest, ensure_ascii=False, indent=2) + "\n"
 
     paths = {
@@ -65,10 +85,15 @@ def main():
     parser = argparse.ArgumentParser(description="Build Foundry VTT release assets for GitHub.")
     parser.add_argument("--repository", required=True, help="GitHub repository in OWNER/REPO format")
     parser.add_argument("--tag", required=True, help="Git tag vX.Y.Z matching module.json")
+    parser.add_argument(
+        "--update-base-url",
+        default=os.getenv("FOUNDRY_UPDATE_BASE_URL"),
+        help="HTTPS update directory outside GitHub, also set by FOUNDRY_UPDATE_BASE_URL",
+    )
     parser.add_argument("--output", type=Path, default=ROOT / "dist")
     args = parser.parse_args()
     try:
-        build_release(args.repository, args.tag, args.output)
+        build_release(args.repository, args.tag, args.output, args.update_base_url)
     except ValueError as error:
         parser.error(str(error))
 

@@ -36,6 +36,8 @@ jobs:
           npm test
 
       - name: Package release assets
+        env:
+          FOUNDRY_UPDATE_BASE_URL: ${{ vars.FOUNDRY_UPDATE_BASE_URL }}
         run: python3 tools/build-release.py --repository "$GITHUB_REPOSITORY" --tag "$GITHUB_REF_NAME"
 
       - name: Publish the release
