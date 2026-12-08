@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalSpell00055",
   "type": "spell",
   "name": "Ensnaring Strike",
-  "img": "icons/svg/book.svg",
+  "img": "systems/dnd5e/icons/svg/items/spell.svg",
   "system": {
     "identifier": "ensnaring-strike",
     "source": {

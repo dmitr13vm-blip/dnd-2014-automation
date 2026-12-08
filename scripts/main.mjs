@@ -1,5 +1,7 @@
+import { registerAppearanceHooks } from "./item-appearance.mjs";
+import { registerVampireHooks } from "./vampire-spawn.mjs";
 import { registerChatModeCompatibility } from "./chat-mode.mjs";
-import { registerWeaponCombat } from "./weapon-combat.mjs";
+import { registerWeaponCombat, waitForAttack } from "./weapon-combat.mjs";
 import { auraOfProtection } from "./aura-of-protection.mjs";
 import { applySavingThrowAuras, savingThrowAuraBonus } from "./saving-throws.mjs";
 import { SaveSheetDisplay } from "./save-sheet-display.mjs";
@@ -157,6 +159,8 @@ Hooks.once("init", () => {
   registerVisualHooks();
   saveSheets.register(Hooks);
   registerWeaponCombat(supported);
+  registerVampireHooks(supported, waitForAttack);
+  registerAppearanceHooks();
   registerPaladinHooks(supported);
 });
 

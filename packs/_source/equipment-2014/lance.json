@@ -2,7 +2,7 @@
   "_id": "DlaGearWpn000021",
   "name": "Lance · Длинное копьё",
   "type": "weapon",
-  "img": "icons/svg/sword.svg",
+  "img": "icons/weapons/polearms/spear-simple-engraved.webp",
   "system": {
     "description": {
       "value": "<p lang=\"en\">Attacks against a creature within 5 feet have disadvantage. A rider can wield this weapon in one hand; otherwise it requires two.</p><p lang=\"ru\">Помеха по цели в пределах 5 футов. Верхом копьё можно держать в одной руке, без скакуна нужны две.</p>"

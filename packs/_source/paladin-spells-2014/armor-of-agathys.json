@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalSpell00056",
   "type": "spell",
   "name": "Armor of Agathys",
-  "img": "icons/svg/book.svg",
+  "img": "systems/dnd5e/icons/svg/items/spell.svg",
   "system": {
     "identifier": "armor-of-agathys",
     "source": {

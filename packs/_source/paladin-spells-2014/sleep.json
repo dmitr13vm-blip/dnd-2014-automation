@@ -2,7 +2,7 @@
   "_id": "DlaPalSpell00039",
   "name": "Sleep",
   "type": "spell",
-  "img": "icons/svg/book.svg",
+  "img": "icons/magic/control/sleep-bubble-purple.webp",
   "system": {
     "description": {
       "value": "<p lang=\"en\">Creatures fall asleep from a rolled pool of affected hit points, lowest current HP first.</p><p lang=\"ru\">Существа засыпают в пределах выпавшего запаса хитов, начиная с существа с наименьшими текущими хитами.</p>"

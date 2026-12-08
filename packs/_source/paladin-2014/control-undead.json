@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOathAb0007",
   "name": "Control Undead",
   "type": "feat",
-  "img": "icons/svg/sword.svg",
+  "img": "systems/dnd5e/icons/svg/damage/necrotic.svg",
   "system": {
     "identifier": "control-undead",
     "source": {

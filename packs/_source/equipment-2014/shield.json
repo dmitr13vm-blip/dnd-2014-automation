@@ -2,7 +2,7 @@
   "_id": "DlaGearKit000001",
   "name": "Shield · Щит",
   "type": "equipment",
-  "img": "icons/svg/shield.svg",
+  "img": "icons/equipment/shield/round-wooden-boss-steel-brown.webp",
   "system": {
     "description": {
       "value": "<p lang=\"en\">Standard equipment from the 2014 rules.</p><p lang=\"ru\">Стандартное снаряжение из правил 2014 года.</p>"

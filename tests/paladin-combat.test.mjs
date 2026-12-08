@@ -1,7 +1,8 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import { canSmite, configureAttack, divineSmite } from "../scripts/paladin/combat.mjs";
+import { configureAttack } from "../scripts/paladin/combat.mjs";
+import { rollWeaponDamage } from "../scripts/weapon-combat.mjs";
 import { MODULE } from "../scripts/paladin/rules.mjs";
 
 function scopedGlobals(values, callback) {
@@ -65,10 +66,10 @@ test("Protection disadvantages one matching attack and ignores a spent reaction"
   });
 });
 
-test("Divine Smite on a critical hit spends the chosen slot once and posts radiant damage", async () => {
+test("a confirmed Divine Smite queues critical radiant dice in the weapon damage message", async () => {
   const actor = {
     isOwner: true, uuid: "Actor.paladin", classes: { paladin: { system: { levels: 5 } } },
-    itemTypes: { feat: [{ system: { identifier: "divine-smite", source: { rules: "2014" } } }] },
+
     system: { spells: { spell2: { value: 1 } } },
     async update(changes) {
       for (const [path, value] of Object.entries(changes)) setProperty(this, path, value);
@@ -86,26 +87,41 @@ test("Divine Smite on a critical hit spends the chosen slot once and posts radia
     async setFlag(_namespace, key, value) { flags[key] = value; }
   };
   const posted = [];
-  const prepared = [];
+  let configureDamage;
+  let cancel = true;
+  const activity = {
+    type: "attack", actor, item: { type: "weapon", name: "Longsword", getFlag: () => undefined,
+      system: { attackType: "melee" } },
+    getActionType: () => "mwak",
+    async rollDamage(config, _dialog, chat) {
+      configureDamage = config;
+      posted.push({ getFlag: (_scope,key) => chat.data.flags[MODULE][key] });
+    }
+  };
   await scopedGlobals({
     game: { user: { id: "player" }, i18n: { localize: key => key, format: key => key },
-      time: { worldTime: 0 }, combats: {} },
-    foundry: { applications: { api: { DialogV2: { wait: async () => ({
-      get: key => ({ slot: "spell2", target: target.token })[key]
-    }) } } } },
-    CONFIG: { Dice: { DamageRoll: { async build(config) { prepared.push(config.rolls[0]); return [{ total: 34 }]; } } } },
-    ChatMessage: { async create(data) { posted.push(data); } },
+      settings: { get: () => true }, messages: posted, time: { worldTime: 0 }, combats: {} },
+    foundry: { applications: { api: { DialogV2: { wait: async () => {
+      assert.equal(posted.length, 0);
+      assert.equal(actor.system.spells.spell2.value, 1);
+      return cancel ? null : new Map([["slot","spell2"]]);
+    } } } } },
     fromUuidSync: () => ({ actor: { system: { details: { type: { value: "fiend" } } } } }),
     ui: { notifications: { warn() {} } }
   }, async () => {
-    assert.equal(canSmite(message), true);
-    await divineSmite(message);
-    await divineSmite(message);
+    await rollWeaponDamage(message, activity);
+    assert.equal(actor.system.spells.spell2.value, 1);
+    assert.equal(configureDamage.rolls, undefined);
+    posted.length = 0;
+    cancel = false;
+    await rollWeaponDamage(message, activity);
+    await rollWeaponDamage(message, activity);
     assert.equal(actor.system.spells.spell2.value, 0);
     assert.equal(posted.length, 1);
-    assert.deepEqual(prepared[0].parts, ["4d8"]);
-    assert.equal(prepared[0].options.isCritical, true);
-    assert.equal(prepared[0].options.type, "radiant");
-    assert.equal(canSmite(message), false);
+    assert.deepEqual(configureDamage.rolls[0].parts, ["4d8"]);
+    assert.equal(configureDamage.isCritical, true);
+    assert.equal(configureDamage.rolls[0].options.type, "radiant");
+    assert.equal(flags.smiteUsed, true);
+    assert.equal(posted[0].getFlag(MODULE, "smiteReceipt").actor, actor.uuid);
   });
 });

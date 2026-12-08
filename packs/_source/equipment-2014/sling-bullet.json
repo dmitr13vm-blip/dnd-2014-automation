@@ -2,7 +2,7 @@
   "_id": "DlaGearKit000006",
   "name": "Sling Bullet · Снаряды для пращи",
   "type": "consumable",
-  "img": "icons/svg/item-bag.svg",
+  "img": "icons/commodities/stone/paver-cobbles-blue.webp",
   "system": {
     "description": {
       "value": "<p lang=\"en\">Standard equipment from the 2014 rules.</p><p lang=\"ru\">Стандартное снаряжение из правил 2014 года.</p>"

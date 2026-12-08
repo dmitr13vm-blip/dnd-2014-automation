@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOath000004",
   "name": "Oathbreaker",
   "type": "subclass",
-  "img": "icons/svg/sword.svg",
+  "img": "systems/dnd5e/icons/svg/subclass.svg",
   "system": {
     "identifier": "oathbreaker",
     "classIdentifier": "paladin",

@@ -1,4 +1,4 @@
-# D&D 2014 Automation 0.0.7
+# D&D 2014 Automation 0.0.8
 
 This first prototype targets Foundry VTT 14.369 and D&D 5e 6.1.2 with the 2014 (Legacy) rules. It ships its own 2014 Paladin class and shows Aura of Protection in the standard saving throw workflow and character sheet. English and Russian UI translations are provided.
 
@@ -14,7 +14,7 @@ Inspect runtime diagnostics in the browser console with `game.modules.get("dnd-2
 
 Open your paladin sheet to choose starting gear. **Weapons & Equipment (2014)** also contains all 37 standard weapons, ammunition, and an unarmed strike. Place **Vampire Spawn** from **Enemies (2014)** on the scene. Hover over the enemy and press **T**, then use the equipped weapon’s Attack activity. Foundry checks the attack against AC and its damage rules. The module rolls weapon damage on a hit and the active GM applies it. When no GM is online, the attacker can apply automatic damage to targets they own.
 
-After a melee weapon hit, a level 2 or higher paladin can choose **Divine Smite** on the attack card. You can turn automatic damage off in the module settings. Level 3 opens the native Sacred Oath choice. Divine Sense is blocked by closed walls and total cover. Open Lay on Hands to choose the target and treatment. Protection is declared before the matching attack. Optional Tasha features are a world setting.
+After a melee weapon hit, the **Divine Smite** dialog lets a level 2 or higher paladin spend a spell slot before damage. Radiant and weapon damage share the same damage card. You can turn automatic damage off in the module settings. Level 3 opens the native Sacred Oath choice. Divine Sense is blocked by closed walls and total cover. Open Lay on Hands to choose the target and treatment. Protection is declared before the matching attack. Optional Tasha features are a world setting.
 
 The paladin, oath options, level 1–2 spells and Find Steed profiles come from packs built with the module. Native spell activities still use the GM's judgment for orders, forced movement and individual ongoing conditions. The new workflows are covered by automated checks and still need a live Foundry playtest.
 
@@ -27,3 +27,5 @@ Actors without a resolved token receive their own eligible aura. With multiple l
 Combat starts and ends automatically show and hide graphics. The token HUD button overrides the current state until the next transition. The client graphics setting controls this client's display. The world `Automatic auras` setting controls mechanics.
 
 From the source repository, run `npm ci --ignore-scripts`, `npm run build:packs`, and `npm test`. The new compendium and sheet display have yet to be verified in the target Foundry world. Exact release target checks, additional scenarios and replacement notes are in the [Russian guide](README.md).
+
+The vampire spawn offers a damage-or-grapple choice on a claw hit. Its bite heals the spawn and drains maximum HP based on actual necrotic damage. Regeneration runs at turn start, with suppression from radiant damage, holy water, and marked scene regions. Name scene regions with `[sunlight]`, `[running-water]`, `[residence]`, or `[resting-place]` to enable the matching weakness. The GM confirms invitations and staking in the spawn's sheet.

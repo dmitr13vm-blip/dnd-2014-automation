@@ -1,7 +1,7 @@
 {
   "name": "Priest's Pack · Набор священника",
   "type": "container",
-  "img": "icons/svg/item-bag.svg",
+  "img": "systems/dnd5e/icons/svg/items/container.svg",
   "system": {
     "description": {
       "value": "<p lang=\"en\">A backpack of starting supplies.</p><p lang=\"ru\">Рюкзак со стартовыми припасами.</p>"

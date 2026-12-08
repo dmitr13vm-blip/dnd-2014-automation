@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalFeat000007",
   "name": "Sacred Oath",
   "type": "feat",
-  "img": "icons/svg/item-bag.svg",
+  "img": "systems/dnd5e/icons/svg/subclass.svg",
   "system": {
     "identifier": "sacred-oath",
     "source": {

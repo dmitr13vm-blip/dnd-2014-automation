@@ -137,7 +137,7 @@
       "blessedWarriorSpell": true
     }
   },
-  "img": "icons/svg/book.svg",
+  "img": "icons/magic/defensive/armor-shield-barrier-steel.webp",
   "effects": [
     {
       "name": "Resistance",

@@ -158,7 +158,29 @@
       "NeedAmmunition": "Add compatible ammunition to your inventory first.",
       "TargetHasCover": "The target has total cover.",
       "DamageApplied": "Damage applied to the target.",
-      "NetRestrained": "Restrained by a net"
+      "NetRestrained": "Restrained by a net",
+      "SmitePrompt": "You hit {target}. Spend a spell slot to add radiant damage?",
+      "SkipSmite": "Continue without smite",
+      "SmiteDice": "{dice}d8 radiant",
+      "VampireBite": "Bite",
+      "VampireClaws": "Claws",
+      "VampireClawsHit": "Claws hit {target}",
+      "VampireClawsDamage": "Deal slashing damage",
+      "VampireClawsGrapple": "Grapple the target",
+      "VampireGrip": "Grappled by vampire spawn",
+      "VampireEscape": "Escape vampire grapple (DC 13)",
+      "VampireAthletics": "Strength (Athletics)",
+      "VampireAcrobatics": "Dexterity (Acrobatics)",
+      "VampireChooseTarget": "Choose one target for the vampire's attack.",
+      "VampireBiteTarget": "The bite requires a willing, restrained, incapacitated, or grappled-by-this-vampire target.",
+      "VampireAskWilling": "Is {target} willing to be bitten? Confirm only if the target is willing.",
+      "VampireMultiattack": "Vampire Multiattack · Attack {step} of 2",
+      "VampireControls": "Vampire weaknesses and grapples",
+      "VampireBlockRegeneration": "Suppress regeneration at the next turn start",
+      "VampireRelease": "Release a grappled creature",
+      "VampireInvite": "Grant or revoke the resident's invitation",
+      "VampireInvitationNeeded": "The vampire requires an invitation to enter this residence.",
+      "VampireStake": "Drive a wooden stake through the vampire's heart"
     }
   }
 }

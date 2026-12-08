@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalStyle00003",
   "name": "Great Weapon Fighting",
   "type": "feat",
-  "img": "icons/svg/sword.svg",
+  "img": "icons/weapons/swords/greatsword-crossguard-steel.webp",
   "system": {
     "identifier": "great-weapon-fighting",
     "source": {

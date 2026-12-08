@@ -1,7 +1,7 @@
 {
   "name": "Blanket",
   "type": "loot",
-  "img": "icons/svg/item-bag.svg",
+  "img": "systems/dnd5e/icons/svg/items/loot.svg",
   "system": {
     "description": {
       "value": "<p lang=\"en\">A piece of starting gear.</p><p lang=\"ru\">Предмет стартового снаряжения.</p>"

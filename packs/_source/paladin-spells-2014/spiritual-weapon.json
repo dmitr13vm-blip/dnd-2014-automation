@@ -2,7 +2,7 @@
   "_id": "DlaPalSpell00032",
   "name": "Spiritual Weapon",
   "type": "spell",
-  "img": "icons/svg/book.svg",
+  "img": "icons/weapons/hammers/hammer-double-glowing-yellow.webp",
   "system": {
     "description": {
       "value": "<p lang=\"en\">Conjure a spectral weapon that you can use to make melee spell attacks.</p><p lang=\"ru\">Вызови призрачное оружие, которым можно совершать рукопашные атаки заклинанием.</p>"

@@ -1,8 +1,5 @@
-import { inheritedRollMode } from "../chat-mode.mjs";
-import { attackHits, autoWeaponDamage } from "../weapon-combat.mjs";
 import {
-  MODULE, creatureKind, duelingApplies, equipped, greatWeaponApplies, isMeleeWeapon,
-  legacyFeature, paladinLevel, rerollWeaponDice, smiteDice, spellSlots, styleItem
+  MODULE, duelingApplies, equipped, greatWeaponApplies, paladinLevel, rerollWeaponDice, styleItem
 } from "./rules.mjs";
 import { activeToken, form, local, noTotalCover, readDocument, select, targetTokens, warn } from "./foundry.mjs";
 
@@ -140,73 +137,6 @@ export function addSacredWeaponAttack(process, roll) {
   if (!actor || !isSacredWeapon(actor, item)) return;
   roll.data.dlaSacredWeapon = Math.max(1, actor.system.abilities.cha.mod);
   roll.parts.push("@dlaSacredWeapon");
-}
-
-function smiteAttack(message) {
-  if (message.type !== "attack" || !message.isContentVisible || !(game.user.isGM || message.author?.id === game.user.id)) {
-    return null;
-  }
-  if (!game.user.isGM && message.system.displayResult === false) return null;
-  const activity = message.getAssociatedActivity();
-  const actor = message.getAssociatedActor();
-  if (!actor?.isOwner || paladinLevel(actor) < 2 || !legacyFeature(actor, "divine-smite")
-    || !isMeleeWeapon(activity?.item) || activity.getActionType(message.system.mode) !== "mwak"
-    || message.getFlag(MODULE, "smiteUsed")) return null;
-  const targets = attackHits(message);
-  if (!targets.length || !spellSlots(actor).length) return null;
-  return { actor, activity, targets };
-}
-
-export function canSmite(message) {
-  return Boolean(smiteAttack(message));
-}
-
-export async function divineSmite(message) {
-  const attack = smiteAttack(message);
-  if (!attack) return warn("SmiteUnavailable");
-  const { actor, targets } = attack;
-  const slots = spellSlots(actor);
-  const choice = await form(local("DivineSmite"),
-    select("target", local("Target"), targets.map(target => [target.token, target.name]))
-    + select("slot", local("Slot"), slots.map(slot => [slot.key,
-      `${slot.key === "pact" ? local("PactSlot") : local("Slot")} ${slot.level} · ${slot.value}`])));
-  if (!choice) return;
-  const slot = spellSlots(actor).find(value => value.key === choice.get("slot"));
-  const target = targets.find(value => value.token === choice.get("target"));
-  if (!slot || !target || !smiteAttack(message)) return warn("SmiteUnavailable");
-
-  const kind = creatureKind(readDocument(target.token)?.actor ?? readDocument(target.actor));
-  const options = { type: "radiant", isCritical: Boolean(message.rolls[0]?.isCritical), properties: ["mgc"] };
-  const damage = { create: false, data: {
-    type: "damage",
-    flavor: local("DivineSmite"),
-    speaker: message.speaker,
-    system: { origin: message.id, targets: [target] },
-    flags: { [MODULE]: { smiteReceipt: { actor: actor.uuid, time: game.time.worldTime,
-      combat: game.combats.active?.id ?? null, round: game.combats.active?.round, turn: game.combats.active?.turn } } }
-  }, rollMode: inheritedRollMode(message) };
-  if (autoWeaponDamage()) damage.data.flags[MODULE].automaticDamage = { attack: message.id, kind: "smite" };
-  const rolls = await CONFIG.Dice.DamageRoll.build({ rolls: [{ parts: [`${smiteDice(slot.level, kind)}d8`],
-    data: {}, options }] }, { configure: false }, damage);
-  if (!rolls.length) return;
-
-  const fresh = spellSlots(actor).find(value => value.key === slot.key);
-  if (!fresh || message.getFlag(MODULE, "smiteUsed")) return warn("SmiteUnavailable");
-  await actor.update({ [`system.spells.${slot.key}.value`]: fresh.value - 1 });
-  try {
-    await message.setFlag(MODULE, "smiteUsed", true);
-  } catch (error) {
-    await actor.update({ [`system.spells.${slot.key}.value`]: fresh.value });
-    throw error;
-  }
-  try {
-    await ChatMessage.create(damage.data);
-  } catch (error) {
-    await message.unsetFlag(MODULE, "smiteUsed");
-    const current = actor.system.spells[slot.key].value;
-    await actor.update({ [`system.spells.${slot.key}.value`]: current + 1 });
-    throw error;
-  }
 }
 
 export function smiteReceipt(actor) {

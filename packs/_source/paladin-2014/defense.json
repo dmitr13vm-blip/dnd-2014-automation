@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalStyle00001",
   "name": "Defense",
   "type": "feat",
-  "img": "icons/svg/sword.svg",
+  "img": "icons/equipment/shield/heater-steel-boss-red.webp",
   "system": {
     "identifier": "defense",
     "source": {

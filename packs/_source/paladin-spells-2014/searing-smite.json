@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalSpell00051",
   "type": "spell",
   "name": "Searing Smite",
-  "img": "icons/svg/book.svg",
+  "img": "systems/dnd5e/icons/svg/items/spell.svg",
   "system": {
     "identifier": "searing-smite",
     "source": {

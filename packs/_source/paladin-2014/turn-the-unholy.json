@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOathAb0002",
   "name": "Turn the Unholy",
   "type": "feat",
-  "img": "icons/svg/sword.svg",
+  "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
   "system": {
     "identifier": "turn-the-unholy",
     "source": {

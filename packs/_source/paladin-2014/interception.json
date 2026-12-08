@@ -3,7 +3,7 @@
   "_id": "DlaPalStyle00007",
   "name": "Interception",
   "type": "feat",
-  "img": "icons/svg/shield.svg",
+  "img": "icons/skills/melee/shield-block-bash-blue.webp",
   "system": {
     "identifier": "interception",
     "source": {

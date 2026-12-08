@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOath000003",
   "name": "Oath of Vengeance",
   "type": "subclass",
-  "img": "icons/svg/sword.svg",
+  "img": "systems/dnd5e/icons/svg/subclass.svg",
   "system": {
     "identifier": "oath-of-vengeance",
     "classIdentifier": "paladin",

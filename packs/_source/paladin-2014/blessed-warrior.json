@@ -3,7 +3,7 @@
   "_id": "DlaPalStyle00006",
   "name": "Blessed Warrior",
   "type": "feat",
-  "img": "icons/svg/shield.svg",
+  "img": "icons/magic/holy/angel-wings-gray.webp",
   "system": {
     "identifier": "blessed-warrior",
     "source": {

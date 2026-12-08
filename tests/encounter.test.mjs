@@ -199,7 +199,7 @@ test("a native weapon hit rolls critical damage once and the GM applies it via t
   messages.set("attack", attack);
   await scopedGlobals({
     CONFIG: { DND5E: { healingTypes: {} } }, dnd5e: { dice: { aggregateDamageRolls: rolls => rolls } },
-    game: { user: attacker, users: { activeGM: gm }, messages },
+    game: { user: attacker, users: { activeGM: gm }, settings: { get: () => true }, messages },
     Hooks: { on: (hook, fn) => handlers.set(hook, fn) },
     fromUuidSync: uuid => uuid === hit.token ? { actor: target } : null
   }, async () => {

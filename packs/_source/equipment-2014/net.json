@@ -2,7 +2,7 @@
   "_id": "DlaGearWpn000037",
   "name": "Net · Сеть",
   "type": "weapon",
-  "img": "icons/svg/sword.svg",
+  "img": "icons/tools/fishing/net-simple-brown.webp",
   "system": {
     "description": {
       "value": "<p lang=\"en\">A hit restrains a Large or smaller creature with a form. A DC 10 Strength check as an action frees a creature. The net has AC 10 and is destroyed by 5 slashing damage. Throwing a net uses the only attack of that action.</p><p lang=\"ru\">Попадание опутывает существо крупного размера или меньше, имеющее форму. Действием можно освободить существо, пройдя проверку Силы Сл 10. У сети КД 10, она рвётся от 5 рубящего урона. Бросок сети занимает единственную атаку этого действия.</p>"

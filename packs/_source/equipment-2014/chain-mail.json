@@ -2,7 +2,7 @@
   "_id": "DlaGearKit000002",
   "name": "Chain Mail · Кольчуга",
   "type": "equipment",
-  "img": "icons/svg/shield.svg",
+  "img": "icons/equipment/chest/breastplate-metal-scaled-grey.webp",
   "system": {
     "description": {
       "value": "<p lang=\"en\">Standard equipment from the 2014 rules.</p><p lang=\"ru\">Стандартное снаряжение из правил 2014 года.</p>"

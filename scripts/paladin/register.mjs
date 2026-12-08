@@ -3,7 +3,7 @@ import { MODULE, PALADIN_PACK, paladinLevel } from "./rules.mjs";
 import { local, runOnce, warn } from "./foundry.mjs";
 import { approveHealing, chooseOath, chooseStyle, divineSense, extraAttack, layOnHands, updateSenses } from "./actions.mjs";
 import {
-  activateProtection, addSacredWeaponAttack, canSmite, configureAttack, divineSmite, syncDefense, updateWeaponDamage
+  activateProtection, addSacredWeaponAttack, configureAttack, syncDefense, updateWeaponDamage
 } from "./combat.mjs";
 import {
   activeOathEffects, addEmissaryBonus, channelDivinity, maintainOathEffects, oathSaveBonus, oathSkillBonus,
@@ -125,8 +125,6 @@ export function registerPaladinHooks(supported) {
     if (!supported()) return;
     if (canSpellSmite(message)) button(html, "ResolveSmiteSpell", "spell-smite", () =>
       runOnce(`${message.getAssociatedActor().uuid}.smite-spell`, () => resolveSpellSmite(message)));
-    if (canSmite(message)) button(html, "DivineSmite", "smite", () =>
-      runOnce(`${message.getAssociatedActor().uuid}.smite`, () => divineSmite(message)));
     if (game.user.isGM && message.getFlag(MODULE, "healingRequest") && !message.getFlag(MODULE, "healingApplied")) {
       button(html, "ApplyTreatment", "treatment", () => runOnce(`${message.id}.treatment`, () => approveHealing(message)));
     }

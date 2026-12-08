@@ -125,7 +125,7 @@
       "blessedWarriorSpell": true
     }
   },
-  "img": "icons/svg/book.svg",
+  "img": "icons/magic/light/torch-fire-hand-orange.webp",
   "effects": [],
   "_key": "!items!DlaPalSpell00106"
 }

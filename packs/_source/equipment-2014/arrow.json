@@ -2,7 +2,7 @@
   "_id": "DlaGearKit000004",
   "name": "Arrow · Стрелы",
   "type": "consumable",
-  "img": "icons/svg/item-bag.svg",
+  "img": "icons/weapons/ammunition/arrows-broadhead-white.webp",
   "system": {
     "description": {
       "value": "<p lang=\"en\">Standard equipment from the 2014 rules.</p><p lang=\"ru\">Стандартное снаряжение из правил 2014 года.</p>"

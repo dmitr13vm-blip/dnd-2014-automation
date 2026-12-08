@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOathAb0009",
   "name": "Champion Challenge",
   "type": "feat",
-  "img": "icons/svg/sword.svg",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
   "system": {
     "identifier": "champion-challenge",
     "source": {

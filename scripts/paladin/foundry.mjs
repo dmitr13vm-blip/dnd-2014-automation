@@ -20,14 +20,14 @@ export function escape(text) {
   })[char]);
 }
 
-export async function form(title, content) {
+export async function form(title, content, { cancelLabel=local("Cancel"), modal=false }={}) {
   return foundry.applications.api.DialogV2.wait({
     window: { title },
-    content, rejectClose: false,
+    content, modal, rejectClose: false,
     buttons: [
       { action: "apply", label: local("Confirm"), default: true,
         callback: (_event, button) => new FormData(button.form) },
-      { action: "cancel", label: local("Cancel"), callback: () => null }
+      { action: "cancel", label: cancelLabel, callback: () => null }
     ]
   });
 }
@@ -47,6 +47,15 @@ export async function runOnce(key, action) {
   } finally {
     operations.delete(key);
   }
+}
+
+export function enqueue(queue, key, action) {
+  const last = queue.get(key);
+  const pending = (last ?? Promise.resolve()).catch(() => {}).then(action);
+  queue.set(key, pending);
+  return pending.finally(() => {
+    if (queue.get(key) === pending) queue.delete(key);
+  });
 }
 
 export function activeToken(actor) {

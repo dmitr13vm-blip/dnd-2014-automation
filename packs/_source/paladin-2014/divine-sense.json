@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalFeat000001",
   "name": "Divine Sense",
   "type": "feat",
-  "img": "icons/svg/item-bag.svg",
+  "img": "icons/magic/perception/eye-slit-orange.webp",
   "system": {
     "identifier": "divine-sense",
     "source": {

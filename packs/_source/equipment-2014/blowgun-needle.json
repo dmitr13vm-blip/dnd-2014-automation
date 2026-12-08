@@ -2,7 +2,7 @@
   "_id": "DlaGearKit000007",
   "name": "Blowgun Needle · Иглы для духовой трубки",
   "type": "consumable",
-  "img": "icons/svg/item-bag.svg",
+  "img": "icons/skills/ranged/dart-thrown-poison-green.webp",
   "system": {
     "description": {
       "value": "<p lang=\"en\">Standard equipment from the 2014 rules.</p><p lang=\"ru\">Стандартное снаряжение из правил 2014 года.</p>"

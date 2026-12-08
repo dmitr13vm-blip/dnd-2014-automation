@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOath000001",
   "name": "Oath of Devotion",
   "type": "subclass",
-  "img": "icons/svg/sword.svg",
+  "img": "systems/dnd5e/icons/svg/subclass.svg",
   "system": {
     "identifier": "oath-of-devotion",
     "classIdentifier": "paladin",

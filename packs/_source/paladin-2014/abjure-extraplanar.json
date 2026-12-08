@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOathAb0018",
   "name": "Abjure Extraplanar",
   "type": "feat",
-  "img": "icons/svg/sword.svg",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
   "system": {
     "identifier": "abjure-extraplanar",
     "source": {

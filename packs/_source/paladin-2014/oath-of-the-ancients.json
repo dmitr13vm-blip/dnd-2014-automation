@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOath000002",
   "name": "Oath of the Ancients",
   "type": "subclass",
-  "img": "icons/svg/sword.svg",
+  "img": "systems/dnd5e/icons/svg/subclass.svg",
   "system": {
     "identifier": "oath-of-the-ancients",
     "classIdentifier": "paladin",

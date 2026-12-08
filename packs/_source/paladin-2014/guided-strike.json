@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOathAb0012",
   "name": "Guided Strike",
   "type": "feat",
-  "img": "icons/svg/sword.svg",
+  "img": "icons/magic/light/beam-rays-orange.webp",
   "system": {
     "identifier": "guided-strike",
     "source": {

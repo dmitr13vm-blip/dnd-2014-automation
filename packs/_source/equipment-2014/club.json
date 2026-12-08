@@ -2,7 +2,7 @@
   "_id": "DlaGearWpn000001",
   "name": "Club · Дубинка",
   "type": "weapon",
-  "img": "icons/svg/sword.svg",
+  "img": "icons/weapons/clubs/club-banded-brown.webp",
   "system": {
     "description": {
       "value": "<p lang=\"en\">2014 weapon. Use its attack activity with a target selected.</p><p lang=\"ru\">Оружие 2014. Выбери цель и используй действие атаки.</p>"

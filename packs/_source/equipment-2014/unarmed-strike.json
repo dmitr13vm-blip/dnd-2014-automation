@@ -2,7 +2,7 @@
   "_id": "DlaGearWpn000038",
   "name": "Unarmed Strike · Безоружный удар",
   "type": "weapon",
-  "img": "icons/svg/sword.svg",
+  "img": "icons/skills/melee/unarmed-punch-fist.webp",
   "system": {
     "description": {
       "value": "<p lang=\"en\">A melee weapon attack with no weapon. It deals 1 + Strength modifier bludgeoning damage.</p><p lang=\"ru\">Рукопашная атака без оружия. Наносит дробящий урон 1 + модификатор Силы.</p>"

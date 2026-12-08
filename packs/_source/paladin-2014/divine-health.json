@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalFeat000006",
   "name": "Divine Health",
   "type": "feat",
-  "img": "icons/svg/item-bag.svg",
+  "img": "icons/magic/life/heart-cross-strong-green.webp",
   "system": {
     "identifier": "divine-health",
     "source": {

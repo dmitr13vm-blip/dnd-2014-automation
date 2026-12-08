@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalFeat000008",
   "name": "Channel Divinity",
   "type": "feat",
-  "img": "icons/svg/item-bag.svg",
+  "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
   "system": {
     "identifier": "channel-divinity",
     "source": {

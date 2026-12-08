@@ -74,7 +74,7 @@
       "paladinSpell": true
     }
   },
-  "img": "icons/svg/book.svg",
+  "img": "systems/dnd5e/icons/svg/items/spell.svg",
   "effects": [],
   "_key": "!items!DlaPalSpell00013"
 }

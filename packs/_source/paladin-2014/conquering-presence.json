@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOathAb0011",
   "name": "Conquering Presence",
   "type": "feat",
-  "img": "icons/svg/sword.svg",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
   "system": {
     "identifier": "conquering-presence",
     "source": {

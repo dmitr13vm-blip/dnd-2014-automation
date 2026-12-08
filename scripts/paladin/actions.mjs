@@ -1,3 +1,4 @@
+import { waitForAttack } from "../weapon-combat.mjs";
 import {
   MODULE, STYLES, healingCost, isHolySenseKind, isLayOnHandsTarget, paladinLevel
 } from "./rules.mjs";
@@ -259,6 +260,7 @@ export async function extraAttack(actor) {
     const attack = activities[Number(choice.get("activity"))];
     const rolls = await attack?.rollAttack();
     if (!rolls?.length) return;
+    await waitForAttack(rolls[0].parent);
     const weapon = attack.item;
     if (weapon.getFlag(MODULE, "legacyWeapon") === "net") return;
     activities = activities.filter(next => next.item.getFlag(MODULE, "legacyWeapon") !== "net"

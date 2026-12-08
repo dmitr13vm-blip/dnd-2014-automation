@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalStyle00002",
   "name": "Dueling",
   "type": "feat",
-  "img": "icons/svg/sword.svg",
+  "img": "icons/weapons/swords/sword-guard-bronze.webp",
   "system": {
     "identifier": "dueling",
     "source": {

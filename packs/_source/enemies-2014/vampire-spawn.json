@@ -85,7 +85,7 @@
       },
       "movement": {
         "burrow": 0,
-        "climb": 0,
+        "climb": 30,
         "fly": 0,
         "swim": 0,
         "walk": 30,
@@ -620,7 +620,7 @@
       "_id": "HebvJc2NqYvdR79s",
       "name": "Bite",
       "type": "weapon",
-      "img": "icons/svg/sword.svg",
+      "img": "icons/creatures/abilities/mouth-teeth-long-red.webp",
       "system": {
         "description": {
           "value": "<p lang=\"en\">Bite a willing, grappled, incapacitated, or restrained creature. Necrotic damage can drain its maximum hit points and restore the spawn’s health.</p><p lang=\"ru\">Укус согласной, схваченной, недееспособной или опутанной цели. Некротический урон может уменьшить её максимум хитов и исцелить порождение.</p>"
@@ -992,7 +992,7 @@
       "_id": "DY9MW3aTF5T5zhpo",
       "name": "Claws",
       "type": "weapon",
-      "img": "icons/svg/sword.svg",
+      "img": "icons/skills/melee/strike-slashes-red.webp",
       "system": {
         "description": {
           "value": "<p lang=\"en\">Hit with claws, or grapple instead of dealing the claw damage. The escape DC is 13.</p><p lang=\"ru\">Ударь когтями или вместо урона схвати цель. Сл высвобождения 13.</p>"
@@ -1193,7 +1193,7 @@
       "_id": "Q9tHfkUiN6f1sguc",
       "name": "Multiattack",
       "type": "feat",
-      "img": "icons/svg/aura.svg",
+      "img": "icons/skills/melee/blade-tips-double-blue.webp",
       "system": {
         "description": {
           "value": "<p lang=\"en\">Make two attacks. At most one of them can be a bite.</p><p lang=\"ru\">Соверши две атаки, не более одного укуса.</p>"
@@ -1293,7 +1293,7 @@
       "_id": "wzRyhY2I1U0ytB7D",
       "name": "Regeneration",
       "type": "feat",
-      "img": "icons/svg/aura.svg",
+      "img": "icons/magic/life/heart-cross-green.webp",
       "system": {
         "description": {
           "value": "<p lang=\"en\">Recover 10 HP at the start of the turn unless suppressed by the creature’s weaknesses or recent radiant or holy-water damage.</p><p lang=\"ru\">В начале хода восстанови 10 хитов, если регенерацию не подавили слабости, недавний урон излучением или святая вода.</p>"
@@ -1420,7 +1420,7 @@
       "_id": "lLAigtCvoIuj0TM9",
       "name": "Vampire Weaknesses",
       "type": "feat",
-      "img": "icons/svg/aura.svg",
+      "img": "icons/magic/light/explosion-star-glow-silhouette.webp",
       "system": {
         "description": {
           "value": "<p lang=\"en\">Sunlight and running water harm it. It cannot enter a residence without invitation, and a stake can destroy it while incapacitated in its resting place.</p><p lang=\"ru\">Солнечный свет и проточная вода вредят порождению. В жилище оно входит по приглашению. Кол уничтожает его, если оно недееспособно в своём месте упокоения.</p>"
@@ -1625,7 +1625,7 @@
       "_id": "5yLwUhN95b3XXY4J",
       "name": "Spider Climb",
       "type": "feat",
-      "img": "icons/svg/aura.svg",
+      "img": "systems/dnd5e/icons/svg/movement/climb.svg",
       "system": {
         "description": {
           "value": "<p lang=\"en\">Climb walls and ceilings without an ability check.</p><p lang=\"ru\">Перемещайся по стенам и потолку без проверки характеристики.</p>"

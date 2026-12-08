@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOath000007",
   "name": "Oath of Redemption",
   "type": "subclass",
-  "img": "icons/svg/sword.svg",
+  "img": "systems/dnd5e/icons/svg/subclass.svg",
   "system": {
     "identifier": "oath-of-redemption",
     "classIdentifier": "paladin",

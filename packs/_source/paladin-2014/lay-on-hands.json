@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalFeat000002",
   "name": "Lay on Hands",
   "type": "feat",
-  "img": "icons/svg/item-bag.svg",
+  "img": "icons/magic/life/heart-cross-green.webp",
   "system": {
     "identifier": "lay-on-hands",
     "source": {

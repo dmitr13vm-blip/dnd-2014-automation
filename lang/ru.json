@@ -158,7 +158,29 @@
       "NeedAmmunition": "Сначала добавь в инвентарь подходящие боеприпасы.",
       "TargetHasCover": "Цель за полным укрытием.",
       "DamageApplied": "Урон применён к цели.",
-      "NetRestrained": "Опутан сетью"
+      "NetRestrained": "Опутан сетью",
+      "SmitePrompt": "Попадание по цели «{target}». Потратить ячейку и добавить урон излучением?",
+      "SkipSmite": "Продолжить без кары",
+      "SmiteDice": "{dice}к8 излучением",
+      "VampireBite": "Укус",
+      "VampireClaws": "Когти",
+      "VampireClawsHit": "Когти попали по цели «{target}»",
+      "VampireClawsDamage": "Нанести рубящий урон",
+      "VampireClawsGrapple": "Схватить цель",
+      "VampireGrip": "Схвачен порождением вампира",
+      "VampireEscape": "Вырваться из захвата вампира (Сл 13)",
+      "VampireAthletics": "Сила (Атлетика)",
+      "VampireAcrobatics": "Ловкость (Акробатика)",
+      "VampireChooseTarget": "Выбери одну цель для атаки вампира.",
+      "VampireBiteTarget": "Для укуса нужна согласная, опутанная, недееспособная или схваченная этим вампиром цель.",
+      "VampireAskWilling": "Подтверди, что цель «{target}» согласна на укус.",
+      "VampireMultiattack": "Мультиатака вампира · удар {step} из 2",
+      "VampireControls": "Слабости и захваты вампира",
+      "VampireBlockRegeneration": "Подавить регенерацию в начале следующего хода",
+      "VampireRelease": "Отпустить схваченное существо",
+      "VampireInvite": "Применить или отозвать приглашение жильца",
+      "VampireInvitationNeeded": "Вампиру нужно приглашение, чтобы войти в жилище.",
+      "VampireStake": "Пронзить сердце вампира деревянным колом"
     }
   }
 }

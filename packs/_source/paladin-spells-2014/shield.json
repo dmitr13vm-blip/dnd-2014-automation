@@ -2,7 +2,7 @@
   "_id": "DlaPalSpell00031",
   "name": "Shield",
   "type": "spell",
-  "img": "icons/svg/book.svg",
+  "img": "icons/magic/defensive/barrier-shield-dome-blue-purple.webp",
   "system": {
     "description": {
       "value": "<p lang=\"en\">React to a hit or magic missile with a temporary shield that raises AC by 5.</p><p lang=\"ru\">Среагируй на попадание или волшебную стрелу временным щитом, увеличивающим КД на 5.</p>"

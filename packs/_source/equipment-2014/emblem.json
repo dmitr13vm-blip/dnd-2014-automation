@@ -2,7 +2,7 @@
   "_id": "DlaGearKit000003",
   "name": "Emblem · Священный символ",
   "type": "equipment",
-  "img": "icons/svg/item-bag.svg",
+  "img": "icons/sundries/flags/banner-symbol-sun-gold-red.webp",
   "system": {
     "description": {
       "value": "<p lang=\"en\">Standard equipment from the 2014 rules.</p><p lang=\"ru\">Стандартное снаряжение из правил 2014 года.</p>"

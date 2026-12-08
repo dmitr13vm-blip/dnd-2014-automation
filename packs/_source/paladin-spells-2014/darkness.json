@@ -217,7 +217,7 @@
       "paladinSpell": false
     }
   },
-  "img": "icons/svg/book.svg",
+  "img": "icons/magic/unholy/orb-rays-blue.webp",
   "effects": [
     {
       "type": "enchantment",

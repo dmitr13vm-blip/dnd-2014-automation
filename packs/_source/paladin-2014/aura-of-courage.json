@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalFeat000011",
   "name": "Aura of Courage",
   "type": "feat",
-  "img": "icons/svg/aura.svg",
+  "img": "icons/magic/defensive/shield-barrier-glowing-blue.webp",
   "system": {
     "identifier": "aura-of-courage",
     "source": {

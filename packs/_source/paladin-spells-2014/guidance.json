@@ -136,7 +136,7 @@
       "blessedWarriorSpell": true
     }
   },
-  "img": "icons/svg/book.svg",
+  "img": "icons/magic/sonic/explosion-impact-shock-wave.webp",
   "effects": [
     {
       "name": "Guidance",

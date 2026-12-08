@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOath000008",
   "name": "Oath of Glory",
   "type": "subclass",
-  "img": "icons/svg/sword.svg",
+  "img": "systems/dnd5e/icons/svg/subclass.svg",
   "system": {
     "identifier": "oath-of-glory",
     "classIdentifier": "paladin",

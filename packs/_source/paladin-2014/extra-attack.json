@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalFeat000009",
   "name": "Extra Attack",
   "type": "feat",
-  "img": "icons/svg/item-bag.svg",
+  "img": "icons/skills/melee/blade-tips-double-blue.webp",
   "system": {
     "identifier": "extra-attack",
     "source": {

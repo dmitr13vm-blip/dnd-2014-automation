@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOath000005",
   "name": "Oath of the Crown",
   "type": "subclass",
-  "img": "icons/svg/sword.svg",
+  "img": "systems/dnd5e/icons/svg/subclass.svg",
   "system": {
     "identifier": "oath-of-the-crown",
     "classIdentifier": "paladin",

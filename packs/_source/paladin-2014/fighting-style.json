@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalFeat000003",
   "name": "Fighting Style",
   "type": "feat",
-  "img": "icons/svg/item-bag.svg",
+  "img": "icons/skills/melee/swords-parry-block-blue.webp",
   "system": {
     "identifier": "fighting-style",
     "source": {

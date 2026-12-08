@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOathAb0014",
   "name": "Rebuke the Violent",
   "type": "feat",
-  "img": "icons/svg/sword.svg",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
   "system": {
     "identifier": "rebuke-the-violent",
     "source": {

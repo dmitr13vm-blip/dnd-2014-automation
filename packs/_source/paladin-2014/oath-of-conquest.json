@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOath000006",
   "name": "Oath of Conquest",
   "type": "subclass",
-  "img": "icons/svg/sword.svg",
+  "img": "systems/dnd5e/icons/svg/subclass.svg",
   "system": {
     "identifier": "oath-of-conquest",
     "classIdentifier": "paladin",

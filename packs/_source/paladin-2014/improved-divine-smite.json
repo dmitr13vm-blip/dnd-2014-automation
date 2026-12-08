@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalFeat000012",
   "name": "Improved Divine Smite",
   "type": "feat",
-  "img": "icons/svg/item-bag.svg",
+  "img": "systems/dnd5e/icons/svg/damage/radiant.svg",
   "system": {
     "identifier": "improved-divine-smite",
     "source": {

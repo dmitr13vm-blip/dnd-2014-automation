@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalFeat000005",
   "name": "Divine Smite",
   "type": "feat",
-  "img": "icons/svg/item-bag.svg",
+  "img": "icons/magic/light/beam-rays-orange.webp",
   "system": {
     "identifier": "divine-smite",
     "source": {

@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalStyle00004",
   "name": "Protection",
   "type": "feat",
-  "img": "icons/svg/sword.svg",
+  "img": "icons/equipment/shield/heater-steel-segmented-purple.webp",
   "system": {
     "identifier": "protection",
     "source": {

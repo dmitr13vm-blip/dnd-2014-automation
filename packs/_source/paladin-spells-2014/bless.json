@@ -2,7 +2,7 @@
   "_id": "DlaPalSpell00001",
   "name": "Bless",
   "type": "spell",
-  "img": "icons/svg/book.svg",
+  "img": "icons/magic/symbols/runes-carved-stone-yellow.webp",
   "system": {
     "description": {
       "value": "<p lang=\"en\">Choose three creatures to add a d4 to their attacks and saves during concentration.</p><p lang=\"ru\">Выбери трёх существ. Пока длится концентрация, они добавляют d4 к атакам и спасброскам.</p>"

@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalFeat000013",
   "name": "Cleansing Touch",
   "type": "feat",
-  "img": "icons/svg/item-bag.svg",
+  "img": "icons/magic/holy/meditation-chi-focus-blue.webp",
   "system": {
     "identifier": "cleansing-touch",
     "source": {
