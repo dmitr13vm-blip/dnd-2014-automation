@@ -1,0 +1,152 @@
+{
+  "_id": "DlaPalSpell00259",
+  "name": "Otiluke’s Resilient Sphere",
+  "type": "spell",
+  "system": {
+    "description": {
+      "value": "<p lang=\"en\">Enclose a Large or smaller creature or object in a force sphere. An unwilling creature can resist with a Dexterity save.</p><p lang=\"ru\">Заключи существо не больше крупного или предмет в силовую сферу. Несогласная цель сопротивляется спасброском Ловкости.</p>"
+    },
+    "source": {
+      "book": "SRD 5.1",
+      "rules": "2014",
+      "license": "CC-BY-4.0"
+    },
+    "activation": {
+      "type": "action",
+      "condition": "",
+      "value": 1
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "",
+        "contiguous": false,
+        "type": ""
+      }
+    },
+    "range": {
+      "value": "30",
+      "units": "ft",
+      "special": ""
+    },
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "level": 4,
+    "school": "evo",
+    "materials": {
+      "value": "A hemispherical piece of clear crystal and a matching hemispherical piece of gum arabic",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "save",
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [
+          {
+            "_id": "tMUWOKD27zNJgv99",
+            "onSave": false,
+            "level": {
+              "min": null,
+              "max": null
+            }
+          }
+        ],
+        "range": {
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "save": {
+          "ability": "dex",
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "bonus": ""
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "sort": 0,
+        "name": "Cast",
+        "img": "",
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        }
+      }
+    },
+    "identifier": "otilukes-resilient-sphere",
+    "method": "spell",
+    "prepared": 0,
+    "ability": "cha"
+  },
+  "sort": 0,
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinSpell": false,
+      "paladinOptionalSpell": false
+    }
+  },
+  "img": "icons/commodities/gems/pearl-swirl-teal.webp",
+  "effects": [],
+  "_key": "!items!DlaPalSpell00259"
+}

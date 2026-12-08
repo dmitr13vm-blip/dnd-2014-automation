@@ -1,0 +1,61 @@
+{
+  "_id": "DlaPLate00000006",
+  "_key": "!items!DlaPLate00000006",
+  "name": "Elder Champion",
+  "img": "systems/dnd5e/icons/svg/activity/transform.svg",
+  "type": "feat",
+  "system": {
+    "identifier": "elder-champion",
+    "source": {
+      "book": "Player's Handbook (2014)",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">Transform for one minute. Regain 10 HP at the start of your turn. You may cast action paladin spells as bonus actions. Enemies within 10 feet have disadvantage on saves against your paladin spells and Channel Divinity.</p><p lang=\"ru\"><strong>Древний защитник.</strong> На минуту преобразись. В начале хода восстанавливай 10 хитов. Можешь творить заклинания паладина за бонусное действие вместо обычного. У врагов в 10 футах помеха на спасброски против этих заклинаний и Божественного канала.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Paladin 20",
+    "prerequisites": {
+      "level": 20
+    },
+    "activities": {
+      "DlaPAct000000006": {
+        "_id": "DlaPAct000000006",
+        "type": "utility",
+        "name": "",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": []
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinLate": {
+        "key": "elder-champion",
+        "level": 20,
+        "oath": "oath-of-the-ancients"
+      }
+    }
+  }
+}

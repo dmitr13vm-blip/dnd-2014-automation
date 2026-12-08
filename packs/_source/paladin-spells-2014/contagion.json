@@ -1,0 +1,400 @@
+{
+  "_id": "DlaPalSpell00222",
+  "name": "Contagion",
+  "type": "spell",
+  "system": {
+    "description": {
+      "value": "<p lang=\"en\">A melee spell attack exposes the target to a disease chosen by the caster, resolved through Constitution saves.</p><p lang=\"ru\">Рукопашная атака заклинанием подвергает цель выбранной болезни. Её ход определяют спасброски Телосложения.</p>"
+    },
+    "source": {
+      "book": "SRD 5.1",
+      "rules": "2014",
+      "license": "CC-BY-4.0"
+    },
+    "activation": {
+      "type": "action",
+      "condition": "",
+      "value": 1
+    },
+    "duration": {
+      "value": "7",
+      "units": "day"
+    },
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "",
+        "contiguous": false,
+        "type": ""
+      }
+    },
+    "range": {
+      "units": "touch",
+      "special": ""
+    },
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "level": 5,
+    "school": "nec",
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "properties": [
+      "vocal",
+      "somatic"
+    ],
+    "activities": {
+      "dSOAotUiZwU8xIlV": {
+        "type": "attack",
+        "name": "Cast",
+        "_id": "dSOAotUiZwU8xIlV",
+        "img": "",
+        "sort": 100000,
+        "activation": {
+          "type": "action",
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "value": "",
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [
+          {
+            "_id": "sZYUpIcA0Ixip7bo",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "_id": "rdL5guwwTuCvTU1v",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "_id": "9qsScAIMMLwDDkJl",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "_id": "egrhxJgirkl5YnuZ",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "_id": "1VXYcPSs43a4CHkf",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "_id": "6Ha38CDFwGGbDbQz",
+            "level": {}
+          }
+        ],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          },
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "attack": {
+          "critical": {
+            "threshold": null
+          },
+          "flat": false,
+          "type": {
+            "value": "melee",
+            "classification": ""
+          },
+          "ability": "",
+          "bonus": ""
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        }
+      },
+      "WWmYQQAcFBcp9BgI": {
+        "type": "save",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": true,
+          "condition": "At the end of each of the target's turns while they are incubating a disease."
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": "<p>At the end of each of the target's turns, it must make a Constitution saving throw. After failing three of these saving throws, the disease's effects last for the duration, and the creature stops making these saves. After succeeding on three of these saving throws, the creature recovers from the disease, and the spell ends.</p><p>Since this spell induces a natural disease in its target, any effect that removes a disease or otherwise ameliorates a disease's effects apply to it.</p>"
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": true
+        },
+        "effects": [
+          {
+            "_id": "LhWesCC0aYGqzgk3",
+            "level": {},
+            "onSave": false
+          },
+          {
+            "_id": "NVfW1Rp0QTgISmDW",
+            "level": {},
+            "onSave": false
+          }
+        ],
+        "range": {
+          "override": true,
+          "units": "spec",
+          "special": ""
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft",
+            "stationary": false,
+            "type": ""
+          },
+          "affects": {
+            "choice": false,
+            "count": "1",
+            "type": "creature",
+            "special": ""
+          },
+          "override": true
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "bonus": "",
+          "visible": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "sort": 300000,
+        "name": "Disease Save",
+        "img": "",
+        "flags": {},
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          },
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "_id": "WWmYQQAcFBcp9BgI"
+      },
+      "JHDzsuyXxSyhdNM6": {
+        "type": "utility",
+        "name": "Apply Disease",
+        "_id": "JHDzsuyXxSyhdNM6",
+        "img": "",
+        "sort": 400000,
+        "activation": {
+          "type": "special",
+          "override": true,
+          "condition": "When a creature under the effects of this spell fails three of their saving throws."
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "value": "",
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "day",
+          "concentration": false,
+          "override": true,
+          "value": "7"
+        },
+        "effects": [
+          {
+            "_id": "i7n9jGZ51Scdwwia",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "_id": "hZkALiwlSPABBDSk",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "_id": "1VOSXuEvObGjy3nZ",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "_id": "S3eSD4rmdbYajX2l",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "_id": "GCyWrky8VpY2W8PA",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "_id": "nnfr2kBR5ByV6rdT",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          }
+        ],
+        "flags": {},
+        "range": {
+          "units": "spec",
+          "override": true,
+          "special": ""
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft",
+            "type": ""
+          },
+          "affects": {
+            "choice": false,
+            "type": "creature",
+            "count": "1",
+            "special": ""
+          },
+          "override": true,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          },
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false,
+          "name": "",
+          "formula": ""
+        }
+      }
+    },
+    "identifier": "contagion",
+    "method": "spell",
+    "prepared": 0,
+    "ability": "cha"
+  },
+  "sort": 0,
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinSpell": false,
+      "paladinOptionalSpell": false
+    }
+  },
+  "img": "icons/skills/wounds/blood-cells-disease-green.webp",
+  "effects": [],
+  "_key": "!items!DlaPalSpell00222"
+}

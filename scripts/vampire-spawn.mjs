@@ -1,5 +1,6 @@
+import { activePower } from "./paladin/progression.mjs";
 import { measureWithin } from "./geometry.mjs";
-import { activeToken, enqueue, escape, form, local, readDocument, runOnce, select, warn } from "./paladin/foundry.mjs";
+import { activeToken, enqueue, escape, form, local, noTotalCover, readDocument, runOnce, select, warn } from "./paladin/foundry.mjs";
 import { MODULE } from "./paladin/rules.mjs";
 
 const DAMAGE = Symbol("vampireDamage");
@@ -58,7 +59,8 @@ function regionsAt(token, kind, position) {
 }
 
 function isInSunlight(token) {
-  return regionsAt(token, "sunlight").length > 0;
+  return regionsAt(token, "sunlight").length > 0 || [...(token?.parent?.tokens ?? [])].some(source =>
+    activePower(source.actor, "holy-nimbus") && measureWithin(source, token, 30) && noTotalCover(source, token));
 }
 
 function isInRunningWater(token) {
@@ -248,10 +250,12 @@ function prepareVampireDamage(actor, amount, changes, options) {
   const hp = actor.system.attributes.hp;
   const tempMax = "system.attributes.hp.tempmax";
   const hpValue = "system.attributes.hp.value";
-  changes[tempMax] = (changes[tempMax] ?? hp.tempmax ?? 0) - bite.amount;
-  const maximum = Math.max(0, hp.max + changes[tempMax]);
-  changes[hpValue] = Math.min(changes[hpValue] ?? hp.value, maximum);
-  bite.killed = maximum === 0;
+  if (!options.dlaPaladinProtectMaximum) {
+    changes[tempMax] = (changes[tempMax] ?? hp.tempmax ?? 0) - bite.amount;
+    const maximum = Math.max(0, hp.max + changes[tempMax]);
+    changes[hpValue] = Math.min(changes[hpValue] ?? hp.value, maximum);
+    bite.killed = maximum === 0;
+  }
 }
 
 async function finishBite(victim, bite) {

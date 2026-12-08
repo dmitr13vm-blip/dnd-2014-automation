@@ -31,6 +31,54 @@
           "optional": false
         },
         "value": {}
+      },
+      {
+        "_id": "DlaPLAdv00000016",
+        "type": "ItemGrant",
+        "title": "Aura of the Guardian",
+        "level": 7,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPLate00000016",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {}
+      },
+      {
+        "_id": "DlaPLAdv00000017",
+        "type": "ItemGrant",
+        "title": "Protective Spirit",
+        "level": 15,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPLate00000017",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {}
+      },
+      {
+        "_id": "DlaPLAdv00000018",
+        "type": "ItemGrant",
+        "title": "Emissary of Redemption",
+        "level": 20,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPLate00000018",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {}
       }
     ]
   },

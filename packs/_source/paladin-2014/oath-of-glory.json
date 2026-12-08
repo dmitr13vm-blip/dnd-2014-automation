@@ -31,6 +31,54 @@
           "optional": false
         },
         "value": {}
+      },
+      {
+        "_id": "DlaPLAdv00000019",
+        "type": "ItemGrant",
+        "title": "Aura of Alacrity",
+        "level": 7,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPLate00000019",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {}
+      },
+      {
+        "_id": "DlaPLAdv00000020",
+        "type": "ItemGrant",
+        "title": "Glorious Defense",
+        "level": 15,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPLate00000020",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {}
+      },
+      {
+        "_id": "DlaPLAdv00000021",
+        "type": "ItemGrant",
+        "title": "Living Legend",
+        "level": 20,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPLate00000021",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {}
       }
     ]
   },

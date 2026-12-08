@@ -1,3 +1,4 @@
+import { activePower } from "./progression.mjs";
 import { waitForAttack } from "../weapon-combat.mjs";
 import {
   MODULE, STYLES, healingCost, isHolySenseKind, isLayOnHandsTarget, paladinLevel
@@ -253,8 +254,9 @@ export async function extraAttack(actor) {
   });
   if (!activities.length) return warn("NoWeapon");
 
-  for (const index of [1, 2]) {
-    const choice = await form(local("AttackNumber", { index }), select("activity", local("Weapon"),
+  const count = activePower(actor, "invincible-conqueror") ? 3 : 2;
+  for (let index = 1; index <= count; index++) {
+    const choice = await form(local("AttackNumber", { index, count }), select("activity", local("Weapon"),
       activities.map((attack, i) => [i, `${attack.item.name} · ${attack.name}`])));
     if (!choice) return;
     const attack = activities[Number(choice.get("activity"))];

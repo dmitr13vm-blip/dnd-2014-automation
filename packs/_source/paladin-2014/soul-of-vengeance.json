@@ -1,0 +1,34 @@
+{
+  "_id": "DlaPLate00000008",
+  "_key": "!items!DlaPLate00000008",
+  "name": "Soul of Vengeance",
+  "img": "systems/dnd5e/icons/svg/activity/attack.svg",
+  "type": "feat",
+  "system": {
+    "identifier": "soul-of-vengeance",
+    "source": {
+      "book": "Player's Handbook (2014)",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">When a creature under your Vow of Enmity makes an attack, you may use your reaction for a melee weapon attack against it if within reach.</p><p lang=\"ru\"><strong>Душа отмщения.</strong> Когда цель твоего Обета вражды атакует, можешь реакцией ударить её рукопашным оружием в пределах досягаемости.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Paladin 15",
+    "prerequisites": {
+      "level": 15
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinLate": {
+        "key": "soul-of-vengeance",
+        "level": 15,
+        "oath": "oath-of-vengeance"
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "name": "Aura Of Purity",
+  "type": "spell",
+  "img": "systems/dnd5e/icons/svg/items/spell.svg",
+  "system": {
+    "source": {
+      "rules": "2014",
+      "book": "Player's Handbook (2014)"
+    },
+    "level": 4,
+    "school": "abj",
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "duration": {
+      "units": "minute",
+      "value": "10"
+    },
+    "range": {
+      "units": "self",
+      "value": ""
+    },
+    "target": {
+      "affects": {
+        "type": "self",
+        "count": "1"
+      }
+    },
+    "properties": [
+      "vocal",
+      "concentration"
+    ],
+    "activities": {
+      "DlaTierSpellCast": {
+        "_id": "DlaTierSpellCast",
+        "type": "utility",
+        "consumption": {
+          "spellSlot": true,
+          "targets": []
+        }
+      }
+    },
+    "identifier": "aura-of-purity",
+    "method": "spell",
+    "prepared": 0,
+    "ability": "cha",
+    "description": {
+      "value": "<p lang=\"en\">Nonhostile creatures within 30 feet resist poison damage, are protected from disease, and have advantage against several conditions.</p><p lang=\"ru\">Невраждебные существа в 30 футах сопротивляются ядовитому урону и болезням и получают преимущество в спасбросках от ряда состояний.</p>"
+    }
+  },
+  "effects": [],
+  "_id": "DlaPalSpell00203",
+  "_key": "!items!DlaPalSpell00203",
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinSpell": true,
+      "paladinOptionalSpell": false
+    }
+  }
+}

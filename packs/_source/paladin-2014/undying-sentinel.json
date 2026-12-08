@@ -1,0 +1,45 @@
+{
+  "_id": "DlaPLate00000005",
+  "_key": "!items!DlaPLate00000005",
+  "name": "Undying Sentinel",
+  "img": "systems/dnd5e/icons/svg/hit-points.svg",
+  "type": "feat",
+  "system": {
+    "identifier": "undying-sentinel",
+    "source": {
+      "book": "Player's Handbook (2014)",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">Once between long rests, choose to stay at 1 HP when damage would reduce you to 0 without killing you outright. Age brings no drawbacks, and magic cannot age you.</p><p lang=\"ru\"><strong>Бессмертный страж.</strong> Раз за продолжительный отдых можешь остаться с 1 хитом, если иначе упал бы до 0 без мгновенной смерти. Старение не ослабляет тебя, и магия не может состарить тебя.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Paladin 15",
+    "prerequisites": {
+      "level": 15
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinLate": {
+        "key": "undying-sentinel",
+        "level": 15,
+        "oath": "oath-of-the-ancients"
+      }
+    }
+  }
+}

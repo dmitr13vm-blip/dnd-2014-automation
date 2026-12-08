@@ -1,0 +1,34 @@
+{
+  "_id": "DlaPLate00000013",
+  "_key": "!items!DlaPLate00000013",
+  "name": "Aura of Conquest",
+  "img": "systems/dnd5e/icons/svg/statuses/frightened.svg",
+  "type": "feat",
+  "system": {
+    "identifier": "aura-of-conquest",
+    "source": {
+      "book": "Xanathar's Guide to Everything",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">While capable, emanate 10 feet through openings, extending to 30 at level 18. Creatures frightened of you inside have zero speed and take psychic damage equal to half your paladin level at turn start.</p><p lang=\"ru\"><strong>Аура завоевания.</strong> Пока ты дееспособен, в радиусе 10 футов существа, испуганные тобой, теряют скорость и в начале хода получают психический урон в половину уровня паладина. Полное укрытие блокирует ауру, на 18-м уровне радиус 30 футов.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Paladin 7",
+    "prerequisites": {
+      "level": 7
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinLate": {
+        "key": "aura-of-conquest",
+        "level": 7,
+        "oath": "oath-of-conquest"
+      }
+    }
+  }
+}

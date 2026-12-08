@@ -158,10 +158,10 @@ Hooks.once("init", () => {
   });
   registerVisualHooks();
   saveSheets.register(Hooks);
+  registerPaladinHooks(supported);
   registerWeaponCombat(supported);
   registerVampireHooks(supported, waitForAttack);
   registerAppearanceHooks();
-  registerPaladinHooks(supported);
 });
 
 Hooks.once("ready", () => {

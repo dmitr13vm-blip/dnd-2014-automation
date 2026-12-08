@@ -1,4 +1,3 @@
-import { inheritedRollMode } from "../chat-mode.mjs";
 import { MODULE, isMeleeWeapon } from "./rules.mjs";
 import { activeToken, form, local, readDocument, select, sendNotice, targetTokens, warn } from "./foundry.mjs";
 
@@ -7,7 +6,10 @@ const SMITES = {
   "thunderous-smite": { type: "thunder", sides: 6, base: 2, save: "str", status: "prone" },
   "wrathful-smite": { type: "psychic", sides: 6, base: 1, save: "wis", status: "frightened" },
   "branding-smite": { type: "radiant", sides: 6, base: 2, scaling: true, ranged: true },
-  "ensnaring-strike": { save: "str", status: "restrained", ranged: true }
+  "ensnaring-strike": { save: "str", status: "restrained", ranged: true },
+  "blinding-smite": { type: "radiant", sides: 8, base: 3, save: "con", status: "blinded" },
+  "staggering-smite": { type: "psychic", sides: 6, base: 4, save: "wis", status: "noReactions" },
+  "banishing-smite": { type: "force", sides: 10, base: 5, ranged: true }
 };
 
 function isOurSpell(item) {
@@ -65,12 +67,10 @@ function pendingSmite(message) {
   const rule = SMITES[pending?.spell];
   if (!rule || pending.expires <= game.time.worldTime || !actor.effects.has(pending.effect)) return null;
   if (!rule.ranged && (!isMeleeWeapon(activity.item) || activity.getActionType(message.system.mode) !== "mwak")) return null;
-  const targets = message.system.evaluatedTargets.filter(target => !target.isMiss);
+  const resolution = message.getFlag(MODULE, "paladinAttackResolution");
+  const targets = message.system.evaluatedTargets.filter(target => !resolution?.misses.includes(target.token)
+    && (!target.isMiss || resolution?.hits.includes(target.token)));
   return targets.length ? { actor, pending, rule, targets } : null;
-}
-
-export function canSpellSmite(message) {
-  return Boolean(pendingSmite(message));
 }
 
 async function targetEffect(target, actor, pending, status) {
@@ -89,54 +89,53 @@ function resolvedEffect(pending, actor, name, status) {
   };
 }
 
-async function spellDamage(message, target, pending, rule) {
+function spellRider(pending, rule) {
   if (!rule.type) return;
   const dice = rule.base + (rule.scaling ? pending.scaling : 0);
-  await CONFIG.Dice.DamageRoll.build({ rolls: [{
-    parts: [`${dice}d${rule.sides}`],
-    data: {},
-    options: { type: rule.type, properties: ["mgc"], isCritical: Boolean(message.rolls[0]?.isCritical) }
-  }] }, { configure: false }, { data: {
-    speaker: message.speaker, type: "damage", flavor: local(`SpellEffect.${pending.spell}`),
-    system: { origin: message.id, targets: [target] }
-  }, rollMode: inheritedRollMode(message) });
+  return { parts: [`${dice}d${rule.sides}`], data: {},
+    options: { type: rule.type, types: [rule.type], properties: ["mgc"] } };
 }
 
-export async function resolveSpellSmite(message) {
-  const data = pendingSmite(message);
-  if (!data) return;
-  const { actor, pending, rule, targets } = data;
-  let target = targets[0];
-  if (targets.length > 1) {
-    const choice = await form(local(`SpellEffect.${pending.spell}`), select("target", local("Target"),
-      targets.map(entry => [entry.token, entry.name])));
-    target = targets.find(entry => entry.token === choice?.get("target"));
-  }
-  if (!target || actor.getFlag(MODULE, "pendingSmite")?.effect !== pending.effect || !actor.effects.has(pending.effect)) return;
-  const token = readDocument(target.token);
-  if (!token?.actor?.isOwner) return warn("OathNeedsGM");
+export function prepareSpellRider(attack, targets) {
+  const data = pendingSmite(attack);
+  if (!data || targets.length !== 1) return;
+  const target = targets[0];
+  return { ...data, target, roll: spellRider(data.pending, data.rule) };
+}
 
-  await actor.unsetFlag(MODULE, "pendingSmite");
-  await spellDamage(message, target, pending, rule);
-  const lingering = ["searing-smite", "branding-smite"].includes(pending.spell);
-  if (lingering) await targetEffect(token, actor, pending);
-  if (rule.save) {
-    const large = ["lg", "huge", "grg"].includes(token.actor.system.traits.size);
-    const advantage = pending.spell === "ensnaring-strike" && large;
-    const [save] = await token.actor.rollSavingThrow({ ability: rule.save, target: pending.dc,
-      rolls: [{ options: { advantage } }] }) ?? [];
-    if (!save) return;
-    if (save.total < pending.dc) {
-      if (rule.status === "prone") {
-        await token.actor.toggleStatusEffect("prone", { active: true });
-        await sendNotice(actor, `<p>${local("ThunderPush")}</p>`);
-      } else {
-        await targetEffect(token, actor, pending, rule.status);
-        return;
-      }
-    }
-    await actor.endConcentration(pending.effect);
+export async function resolveSpellHit(message, victim) {
+  const receipt = message?.getFlag?.(MODULE, "spellSmiteReceipt");
+  if (!receipt || !victim.isOwner || victim.getFlag(MODULE, `spellSmiteEffects.${message.id}`)) return;
+  const target = readDocument(receipt.token);
+  const actor = readDocument(receipt.actor);
+  const pending = receipt.pending;
+  const rule = SMITES[pending.spell];
+  if (!rule || !actor?.effects.has(pending.effect) || target?.actor.uuid !== victim.uuid) return;
+  await victim.setFlag(MODULE, `spellSmiteEffects.${message.id}`, true);
+  if (["searing-smite", "branding-smite"].includes(pending.spell)) {
+    await targetEffect(target, actor, pending);
   }
+  if (pending.spell === "banishing-smite" && victim.system.attributes.hp.value <= 50 && target.isOwner) {
+    await targetEffect(target, actor, { ...pending, banishedToken: target.uuid, priorHidden: target.hidden }, "incapacitated");
+    await target.update({ hidden: true });
+    return;
+  }
+  if (!rule.save) return;
+  const large = ["lg", "huge", "grg"].includes(victim.system.traits.size);
+  const advantage = pending.spell === "ensnaring-strike" && large;
+  const [save] = await victim.rollSavingThrow({ ability: rule.save, target: pending.dc,
+    rolls: [{ options: { advantage } }] }, {}, { data: { system: { origin: message.id } } }) ?? [];
+  if (!save) return;
+  if (save.total < pending.dc) {
+    if (rule.status === "prone") {
+      await victim.toggleStatusEffect("prone", { active: true });
+      await sendNotice(actor, `<p>${local("ThunderPush")}</p>`);
+    } else {
+      await targetEffect(target, actor, pending, rule.status);
+      return;
+    }
+  }
+  if (actor.isOwner) await actor.endConcentration(pending.effect);
 }
 
 function spellMarks(actor) {
@@ -168,6 +167,31 @@ export async function processSpellTurn(actor) {
       await actor.applyDamage([{ type: "piercing", value: damage.total }], { only: "damage" });
     }
   }
+}
+
+export async function endSpellTurn(actor) {
+  for (const effect of spellMarks(actor)) {
+    const data = effect.getFlag(MODULE, "spellMark");
+    if (data.spell === "blinding-smite") {
+      const [save] = await actor.rollSavingThrow({ ability: "con", target: data.dc }) ?? [];
+      if (save?.total >= data.dc) await effect.delete();
+    }
+    if (data.spell === "staggering-smite") {
+      if (data.passedTurn) await effect.delete();
+      else await effect.setFlag(MODULE, "spellMark", { ...data, passedTurn: true });
+    }
+  }
+}
+
+export function staggered(actor) {
+  return actor && spellMarks(actor).some(effect => effect.getFlag(MODULE, "spellMark")?.spell === "staggering-smite");
+}
+
+export async function restoreBanished(effect, userId) {
+  if (game.user.id !== userId) return;
+  const data = effect.getFlag(MODULE, "spellMark");
+  const token = readDocument(data?.banishedToken);
+  if (token?.isOwner && token.hidden && !data.priorHidden) await token.update({ hidden: false });
 }
 
 export function resolveSpellConcentration(effect) {

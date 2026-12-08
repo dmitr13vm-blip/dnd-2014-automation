@@ -31,6 +31,54 @@
           "optional": false
         },
         "value": {}
+      },
+      {
+        "_id": "DlaPLAdv00000007",
+        "type": "ItemGrant",
+        "title": "Relentless Avenger",
+        "level": 7,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPLate00000007",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {}
+      },
+      {
+        "_id": "DlaPLAdv00000008",
+        "type": "ItemGrant",
+        "title": "Soul of Vengeance",
+        "level": 15,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPLate00000008",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {}
+      },
+      {
+        "_id": "DlaPLAdv00000009",
+        "type": "ItemGrant",
+        "title": "Avenging Angel",
+        "level": 20,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPLate00000009",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {}
       }
     ]
   },

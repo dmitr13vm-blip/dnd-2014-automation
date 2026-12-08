@@ -1,0 +1,175 @@
+{
+  "_id": "DlaPalSpell00261",
+  "name": "Protection from Energy",
+  "type": "spell",
+  "system": {
+    "description": {
+      "value": "<p lang=\"en\">Touch a willing creature to grant resistance to one selected energy damage type while concentrating.</p><p lang=\"ru\">Коснувшись согласной цели, дай сопротивление одному выбранному виду урона энергией на время концентрации.</p>"
+    },
+    "source": {
+      "book": "SRD 5.1",
+      "rules": "2014",
+      "license": "CC-BY-4.0"
+    },
+    "activation": {
+      "type": "action",
+      "condition": "",
+      "value": 1
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "",
+        "contiguous": false,
+        "type": ""
+      }
+    },
+    "range": {
+      "units": "touch",
+      "special": ""
+    },
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "level": 3,
+    "school": "abj",
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "concentration"
+    ],
+    "activities": {
+      "RavTrvsFDKAO6eCY": {
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [
+          {
+            "_id": "e0Ibmfgv8aTzvxiE",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "_id": "u8CWVEZ9xQXeg7EU",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "_id": "Md45M3QzPeWi5GsR",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "_id": "mpQ2ucBu1e2zw56V",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "_id": "Bi9lRQMuk1qVlWes",
+            "level": {}
+          }
+        ],
+        "range": {
+          "override": false,
+          "units": "self"
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "sort": 100000,
+        "name": "Cast",
+        "img": "",
+        "flags": {},
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          },
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "_id": "RavTrvsFDKAO6eCY"
+      }
+    },
+    "identifier": "protection-from-energy",
+    "method": "spell",
+    "prepared": 0,
+    "ability": "cha"
+  },
+  "sort": 0,
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinSpell": false,
+      "paladinOptionalSpell": false
+    }
+  },
+  "img": "icons/magic/defensive/shield-barrier-flaming-pentagon-purple-orange.webp",
+  "effects": [],
+  "_key": "!items!DlaPalSpell00261"
+}

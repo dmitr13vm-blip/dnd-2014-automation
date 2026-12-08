@@ -1,6 +1,11 @@
+import { registerHigherSpellHooks } from "./higher-spells.mjs";
+import { registerDecisions } from "./decisions.mjs";
+import { permanentAlacrity, registerHighLevelHooks } from "./high-level.mjs";
+import { activePower, isPaladinSpell, lateActivation, lateFeature, restorePowerLight, syncLateProgression } from "./progression.mjs";
+import { opportunityAttack, registerLateReactions } from "./reactions.mjs";
 import { addEquipmentButton, offerStartingOptions, openNativeOath } from "./starting-options.mjs";
 import { MODULE, PALADIN_PACK, paladinLevel } from "./rules.mjs";
-import { local, runOnce, warn } from "./foundry.mjs";
+import { activeToken, form, local, noTotalCover, runOnce, select, targetTokens, warn } from "./foundry.mjs";
 import { approveHealing, chooseOath, chooseStyle, divineSense, extraAttack, layOnHands, updateSenses } from "./actions.mjs";
 import {
   activateProtection, addSacredWeaponAttack, configureAttack, syncDefense, updateWeaponDamage
@@ -11,8 +16,8 @@ import {
 } from "./oaths.mjs";
 import { preparePaladinSpells, syncOathSpells } from "./spellbook.mjs";
 import {
-  canSpellSmite, configureDuelAttack, endDuelOnAttack, processSpellTurn, registerSpellUse,
-  resolveSpellConcentration, resolveSpellSmite
+  configureDuelAttack, endDuelOnAttack, endSpellTurn, processSpellTurn, registerSpellUse,
+  restoreBanished, resolveSpellConcentration, resolveSpellHit, staggered
 } from "./spell-effects.mjs";
 
 import { blessedWarrior, ensureHarness, harnessDivinePower, interception, paladinOptions, reduceInterceptedDamage } from "./optional.mjs";
@@ -55,6 +60,8 @@ async function hydrateFeatures(actor) {
     if (Object.keys(update).length > 1) updates.push(update);
   }
   if (updates.length) await actor.updateEmbeddedDocuments("Item", updates);
+  await syncLateProgression(actor);
+  await permanentAlacrity(actor);
   await syncOathSpells(actor);
   await ensureHarness(actor);
   await syncDefense(actor);
@@ -81,10 +88,44 @@ function button(html, label, key, callback) {
 }
 
 export function registerPaladinHooks(supported) {
-  Hooks.on("dnd5e.preUseActivity", activity => {
+  registerDecisions(supported);
+  registerHighLevelHooks(supported);
+  registerHigherSpellHooks(supported);
+  registerLateReactions(supported);
+
+  Hooks.on("dnd5e.preUseActivity", (activity, usage, dialog, message) => {
     if (!supported() || !activity.actor) return;
-    if (activity.activation?.type === "reaction" && activeOathEffects(activity.actor)
-      .some(effect => effect.getFlag(MODULE, "oath").key === "turned")) return warn("TurnedReaction");
+    if (activity.activation?.type === "reaction" && (staggered(activity.actor) || activeOathEffects(activity.actor)
+      .some(effect => effect.getFlag(MODULE, "oath").key === "turned"))) return warn("TurnedReaction");
+    const late = activity.item.getFlag(MODULE, "paladinLate")?.key;
+    if (late === "dread-lord" && activity.type === "attack") {
+      const source = activeToken(activity.actor);
+      const target = [...game.user.targets][0]?.document;
+      if (!activePower(activity.actor, late) || !source || !target || !noTotalCover(source, target)
+        || !targetTokens(source, 30).includes(target)) return warn("DreadShadowUnavailable");
+      return;
+    }
+    const lateAction = lateActivation(activity) ?? (late === "relentless-avenger" && lateFeature(activity.actor, late)
+      ? () => opportunityAttack(activity.actor) : null);
+    if (lateAction) {
+      if (!activity.actor.isOwner) return false;
+      void runOnce(`${activity.actor.uuid}.paladin-late-action`, lateAction);
+      return false;
+    }
+    if (isPaladinSpell(activity.item) && activity.activation?.type === "action"
+      && activePower(activity.actor, "elder-champion")) {
+      if (usage.dlaElderCastingTime === "bonus") {
+        activity.updateSource({ activation: { type: "bonus", value: 1, override: true } });
+      } else if (!usage.dlaElderCastingTime) {
+        void runOnce(`${activity.actor.uuid}.elder-casting-time`, async () => {
+          const choice = await form(local("Late.elder-champion"), select("time", local("CastingTime"),
+            [["action", local("Action")], ["bonus", local("BonusAction")]]));
+          const time = choice?.get("time");
+          if (time) await activity.use({ ...usage, dlaElderCastingTime: time }, dialog, message);
+        });
+        return false;
+      }
+    }
     const channel = activity.item.getFlag(MODULE, "paladinChannel");
     const action = actions[activity.id] ?? (channel && [3, () => channelDivinity(activity.item, channel)]);
     if (!action) return;
@@ -119,12 +160,12 @@ export function registerPaladinHooks(supported) {
   Hooks.on("deleteActiveEffect", (effect, _options, userId) => {
     if (!supported()) return;
     resolveSpellConcentration(effect);
+    void runOnce(`${effect.uuid}.banished-return`, () => restoreBanished(effect, userId));
     void runOnce(`${effect.uuid}.light-restore`, () => restoreSacredLight(effect, userId));
+    void runOnce(`${effect.uuid}.power-light-restore`, () => restorePowerLight(effect, userId));
   });
   Hooks.on("renderChatMessageHTML", (message, html) => {
     if (!supported()) return;
-    if (canSpellSmite(message)) button(html, "ResolveSmiteSpell", "spell-smite", () =>
-      runOnce(`${message.getAssociatedActor().uuid}.smite-spell`, () => resolveSpellSmite(message)));
     if (game.user.isGM && message.getFlag(MODULE, "healingRequest") && !message.getFlag(MODULE, "healingApplied")) {
       button(html, "ApplyTreatment", "treatment", () => runOnce(`${message.id}.treatment`, () => approveHealing(message)));
     }
@@ -158,6 +199,10 @@ export function registerPaladinHooks(supported) {
       }
       if (["class", "subclass"].includes(item.type)) {
         void runOnce(`${actor.uuid}.oath-spells`, () => syncOathSpells(actor));
+        if (args.at(-1) === game.user.id) void runOnce(`${actor.uuid}.paladin-progression`, async () => {
+          await syncLateProgression(actor);
+          await permanentAlacrity(actor);
+        });
       }
       if (["feat", "equipment"].includes(item.type)) {
         void runOnce(`${actor.uuid}.defense`, () => syncDefense(actor));
@@ -173,7 +218,10 @@ export function registerPaladinHooks(supported) {
     updateSenses();
     const previous = combat.combatants.get(combat.previous?.combatantId)?.actor;
     if (!game.user.isGM || game.users.activeGM?.id !== game.user.id) return;
-    if (previous?.isOwner) void runOnce(`${previous.uuid}.repeat-save`, () => onTurnEnd(previous));
+    if (previous?.isOwner) void runOnce(`${previous.uuid}.repeat-save`, async () => {
+      await onTurnEnd(previous);
+      await endSpellTurn(previous);
+    });
     const current = combat.combatant?.actor;
     if (current?.isOwner) void runOnce(`${current.uuid}.spell-turn`, () => processSpellTurn(current));
   });
@@ -193,7 +241,17 @@ export function registerPaladinHooks(supported) {
       changes[`flags.${MODULE}.interceptionsUsed.${options.dlaInterception}`] = true;
     }
   });
-  Hooks.on("dnd5e.applyDamage", (actor, amount) => {
-    if (supported()) void runOnce(`${actor.uuid}.oath-damage`, () => onOathDamage(actor, amount));
+  Hooks.on("dnd5e.applyDamage", (actor, amount, options) => {
+    if (!supported()) return;
+    void runOnce(`${actor.uuid}.oath-damage`, () => onOathDamage(actor, amount));
+    const message = options.originatingMessage ?? options.origin;
+    if (amount > 0) void runOnce(`${actor.uuid}.spell-smite-effects`, () => resolveSpellHit(message, actor));
   });
+  const staggeringDisadvantage = config => {
+    const actor = config.subject?.actor ?? config.subject;
+    if (supported() && staggered(actor)) for (const roll of config.rolls ?? []) (roll.options ??= {}).disadvantage = true;
+  };
+  Hooks.on("dnd5e.preRollAttackV2", staggeringDisadvantage);
+  Hooks.on("dnd5e.preRollAbilityCheckV2", staggeringDisadvantage);
+  Hooks.on("dnd5e.preRollSkillV2", staggeringDisadvantage);
 }

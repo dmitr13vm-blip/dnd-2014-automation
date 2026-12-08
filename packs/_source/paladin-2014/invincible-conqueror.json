@@ -1,0 +1,61 @@
+{
+  "_id": "DlaPLate00000015",
+  "_key": "!items!DlaPLate00000015",
+  "name": "Invincible Conqueror",
+  "img": "systems/dnd5e/icons/svg/activity/attack.svg",
+  "type": "feat",
+  "system": {
+    "identifier": "invincible-conqueror",
+    "source": {
+      "book": "Xanathar's Guide to Everything",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">For one minute you resist all damage, make one extra attack in your Attack action, and critically hit with melee weapons on 19 or 20.</p><p lang=\"ru\"><strong>Непобедимый завоеватель.</strong> На минуту получи сопротивление всему урону, дополнительную атаку в действии «Атака» и критический удар рукопашным оружием на 19 или 20.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Paladin 20",
+    "prerequisites": {
+      "level": 20
+    },
+    "activities": {
+      "DlaPAct000000015": {
+        "_id": "DlaPAct000000015",
+        "type": "utility",
+        "name": "",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": []
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinLate": {
+        "key": "invincible-conqueror",
+        "level": 20,
+        "oath": "oath-of-conquest"
+      }
+    }
+  }
+}

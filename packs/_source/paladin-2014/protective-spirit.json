@@ -1,0 +1,34 @@
+{
+  "_id": "DlaPLate00000017",
+  "_key": "!items!DlaPLate00000017",
+  "name": "Protective Spirit",
+  "img": "systems/dnd5e/icons/svg/activity/heal.svg",
+  "type": "feat",
+  "system": {
+    "identifier": "protective-spirit",
+    "source": {
+      "book": "Xanathar's Guide to Everything",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">At the end of your combat turn, while capable and below half HP, recover 1d6 plus half your paladin level HP.</p><p lang=\"ru\"><strong>Защитный дух.</strong> В конце своего хода в бою, пока ты дееспособен и у тебя меньше половины хитов, восстанови 1к6 + половина уровня паладина хитов.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Paladin 15",
+    "prerequisites": {
+      "level": 15
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinLate": {
+        "key": "protective-spirit",
+        "level": 15,
+        "oath": "oath-of-redemption"
+      }
+    }
+  }
+}

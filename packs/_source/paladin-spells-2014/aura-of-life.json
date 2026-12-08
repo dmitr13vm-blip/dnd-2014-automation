@@ -1,0 +1,61 @@
+{
+  "name": "Aura Of Life",
+  "type": "spell",
+  "img": "systems/dnd5e/icons/svg/items/spell.svg",
+  "system": {
+    "source": {
+      "rules": "2014",
+      "book": "Player's Handbook (2014)"
+    },
+    "level": 4,
+    "school": "abj",
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "duration": {
+      "units": "minute",
+      "value": "10"
+    },
+    "range": {
+      "units": "self",
+      "value": ""
+    },
+    "target": {
+      "affects": {
+        "type": "self",
+        "count": "1"
+      }
+    },
+    "properties": [
+      "vocal",
+      "concentration"
+    ],
+    "activities": {
+      "DlaTierSpellCast": {
+        "_id": "DlaTierSpellCast",
+        "type": "utility",
+        "consumption": {
+          "spellSlot": true,
+          "targets": []
+        }
+      }
+    },
+    "identifier": "aura-of-life",
+    "method": "spell",
+    "prepared": 0,
+    "ability": "cha",
+    "description": {
+      "value": "<p lang=\"en\">Nonhostile creatures within 30 feet resist necrotic damage and cannot have maximum HP reduced. An eligible living creature at zero HP regains 1 HP at turn start.</p><p lang=\"ru\">Невраждебные существа в 30 футах сопротивляются некротическому урону и сохраняют максимум хитов. Подходящее живое существо с 0 хитов восстанавливает 1 в начале хода.</p>"
+    }
+  },
+  "effects": [],
+  "_id": "DlaPalSpell00202",
+  "_key": "!items!DlaPalSpell00202",
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinSpell": true,
+      "paladinOptionalSpell": false
+    }
+  }
+}

@@ -31,6 +31,54 @@
           "optional": false
         },
         "value": {}
+      },
+      {
+        "_id": "DlaPLAdv00000004",
+        "type": "ItemGrant",
+        "title": "Aura of Warding",
+        "level": 7,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPLate00000004",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {}
+      },
+      {
+        "_id": "DlaPLAdv00000005",
+        "type": "ItemGrant",
+        "title": "Undying Sentinel",
+        "level": 15,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPLate00000005",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {}
+      },
+      {
+        "_id": "DlaPLAdv00000006",
+        "type": "ItemGrant",
+        "title": "Elder Champion",
+        "level": 20,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPLate00000006",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {}
       }
     ]
   },

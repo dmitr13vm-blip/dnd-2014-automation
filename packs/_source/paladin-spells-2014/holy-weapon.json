@@ -1,0 +1,137 @@
+{
+  "name": "Holy Weapon",
+  "type": "spell",
+  "img": "systems/dnd5e/icons/svg/items/spell.svg",
+  "system": {
+    "source": {
+      "rules": "2014",
+      "book": "Xanathar's Guide to Everything"
+    },
+    "level": 5,
+    "school": "evo",
+    "activation": {
+      "type": "bonus",
+      "value": 1
+    },
+    "duration": {
+      "units": "hour",
+      "value": "1"
+    },
+    "range": {
+      "units": "touch",
+      "value": ""
+    },
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      }
+    },
+    "properties": [
+      "vocal",
+      "concentration"
+    ],
+    "activities": {
+      "DlaTierSpellCast": {
+        "_id": "DlaTierSpellCast",
+        "type": "utility",
+        "consumption": {
+          "spellSlot": true,
+          "targets": []
+        }
+      },
+      "DlaTierHolyBurst": {
+        "_id": "DlaTierHolyBurst",
+        "name": "Dismiss with radiant burst",
+        "type": "save",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "type": "creature",
+            "choice": true,
+            "count": ""
+          },
+          "template": {
+            "type": "radius",
+            "size": "30",
+            "units": "ft"
+          }
+        },
+        "range": {
+          "override": true,
+          "units": "self"
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 4,
+              "denomination": 8,
+              "types": [
+                "radiant"
+              ]
+            }
+          ],
+          "onSave": "half"
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": []
+        },
+        "effects": [
+          {
+            "_id": "DlaHolyBlind0001",
+            "onSave": false
+          }
+        ]
+      }
+    },
+    "identifier": "holy-weapon",
+    "method": "spell",
+    "prepared": 0,
+    "ability": "cha",
+    "description": {
+      "value": "<p lang=\"en\">A weapon glows and deals 2d8 extra radiant damage. You may dismiss the spell as a bonus action to release a burst that harms and blinds chosen creatures.</p><p lang=\"ru\">Оружие светится и наносит дополнительно 2к8 излучением. Можно закончить заклинание бонусным действием и выпустить вспышку, которая ранит и ослепляет выбранные цели.</p>"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaHolyBlind0001",
+      "_key": "!items.effects!DlaPalSpell00250.DlaHolyBlind0001",
+      "type": "base",
+      "name": "Blinded",
+      "img": "systems/dnd5e/icons/svg/statuses/blinded.svg",
+      "statuses": [
+        "blinded"
+      ],
+      "transfer": false,
+      "duration": {
+        "units": "seconds",
+        "value": 60
+      },
+      "system": {
+        "changes": []
+      }
+    }
+  ],
+  "_id": "DlaPalSpell00250",
+  "_key": "!items!DlaPalSpell00250",
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinSpell": true,
+      "paladinOptionalSpell": true
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "_id": "DlaPLate00000021",
+  "_key": "!items!DlaPLate00000021",
+  "name": "Living Legend",
+  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "type": "feat",
+  "system": {
+    "identifier": "living-legend",
+    "source": {
+      "book": "Tasha's Cauldron of Everything",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">For a minute gain advantage on Charisma checks. Once per own turn you may turn a missed weapon attack into a hit. You may react to reroll a failed save and use the new result. Spend a fifth-level slot to repeat before a long rest.</p><p lang=\"ru\"><strong>Живая легенда.</strong> На минуту получи преимущество на проверки Харизмы. Раз за свой ход можешь превратить промах оружием в попадание. Реакцией можешь перебросить проваленный спасбросок и принять новый результат. До отдыха повторы требуют ячейки 5-го круга.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Paladin 20",
+    "prerequisites": {
+      "level": 20
+    },
+    "activities": {
+      "DlaPAct000000021": {
+        "_id": "DlaPAct000000021",
+        "type": "utility",
+        "name": "",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": []
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinLate": {
+        "key": "living-legend",
+        "level": 20,
+        "oath": "oath-of-glory"
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "_id": "DlaPLate00000019",
+  "_key": "!items!DlaPLate00000019",
+  "name": "Aura of Alacrity",
+  "img": "systems/dnd5e/icons/svg/movement/walk.svg",
+  "type": "feat",
+  "system": {
+    "identifier": "aura-of-alacrity",
+    "source": {
+      "book": "Tasha's Cauldron of Everything",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">Your walking speed increases by 10 feet. Allies beginning their turn within 5 feet of you gain the same until their turn ends if you are capable. From level 18, the radius is 10 feet.</p><p lang=\"ru\"><strong>Аура проворства.</strong> Твоя скорость ходьбы увеличивается на 10 футов. Союзники, начинающие ход в 5 футах от тебя, получают тот же бонус до конца хода, пока ты дееспособен. На 18-м уровне радиус 10 футов.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Paladin 7",
+    "prerequisites": {
+      "level": 7
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinLate": {
+        "key": "aura-of-alacrity",
+        "level": 7,
+        "oath": "oath-of-glory"
+      }
+    }
+  }
+}

@@ -3,31 +3,40 @@ import { escape, form, local, warn } from "./foundry.mjs";
 
 export const OATH_SPELLS = {
   "oath-of-devotion": [
-    ["protection-from-evil-and-good", "sanctuary"], ["lesser-restoration", "zone-of-truth"]
+    ["protection-from-evil-and-good", "sanctuary"], ["lesser-restoration", "zone-of-truth"], ["beacon-of-hope", "dispel-magic"],
+    ["freedom-of-movement", "guardian-of-faith"], ["commune", "flame-strike"]
   ],
   "oath-of-the-ancients": [
-    ["ensnaring-strike", "speak-with-animals"], ["moonbeam", "misty-step"]
+    ["ensnaring-strike", "speak-with-animals"], ["moonbeam", "misty-step"], ["plant-growth", "protection-from-energy"],
+    ["ice-storm", "stoneskin"], ["commune-with-nature", "tree-stride"]
   ],
   "oath-of-vengeance": [
-    ["bane", "hunters-mark"], ["hold-person", "misty-step"]
+    ["bane", "hunters-mark"], ["hold-person", "misty-step"], ["haste", "protection-from-energy"],
+    ["banishment", "dimension-door"], ["hold-monster", "scrying"]
   ],
   "oathbreaker": [
-    ["hellish-rebuke", "inflict-wounds"], ["crown-of-madness", "darkness"]
+    ["hellish-rebuke", "inflict-wounds"], ["crown-of-madness", "darkness"], ["animate-dead", "bestow-curse"],
+    ["blight", "confusion"], ["contagion", "dominate-person"]
   ],
   "oath-of-the-crown": [
-    ["command", "compelled-duel"], ["warding-bond", "zone-of-truth"]
+    ["command", "compelled-duel"], ["warding-bond", "zone-of-truth"], ["aura-of-vitality", "spirit-guardians"],
+    ["banishment", "guardian-of-faith"], ["circle-of-power", "geas"]
   ],
   "oath-of-conquest": [
-    ["armor-of-agathys", "command"], ["hold-person", "spiritual-weapon"]
+    ["armor-of-agathys", "command"], ["hold-person", "spiritual-weapon"], ["bestow-curse", "fear"],
+    ["dominate-beast", "stoneskin"], ["cloudkill", "dominate-person"]
   ],
   "oath-of-redemption": [
-    ["sanctuary", "sleep"], ["calm-emotions", "hold-person"]
+    ["sanctuary", "sleep"], ["calm-emotions", "hold-person"], ["counterspell", "hypnotic-pattern"],
+    ["otilukes-resilient-sphere", "stoneskin"], ["hold-monster", "wall-of-force"]
   ],
   "oath-of-glory": [
-    ["guiding-bolt", "heroism"], ["enhance-ability", "magic-weapon"]
+    ["guiding-bolt", "heroism"], ["enhance-ability", "magic-weapon"], ["haste", "protection-from-energy"],
+    ["compulsion", "freedom-of-movement"], ["commune", "flame-strike"]
   ],
   "oath-of-the-watchers": [
-    ["alarm", "detect-magic"], ["moonbeam", "see-invisibility"]
+    ["alarm", "detect-magic"], ["moonbeam", "see-invisibility"], ["counterspell", "nondetection"],
+    ["aura-of-purity", "banishment"], ["hold-monster", "scrying"]
   ]
 };
 
@@ -60,19 +69,26 @@ export async function syncOathSpells(actor) {
   const level = paladinLevel(actor);
   const subclass = actor.itemTypes.subclass.find(item => item.system.classIdentifier === "paladin");
   const oath = OATH_SPELLS[subclass?.system.identifier];
-  if (!oath || level < 3) return;
-  const keys = new Set([...oath[0], ...(level >= 5 ? oath[1] : [])]);
+  const keys = new Set((oath ?? []).flatMap((tier, i) => level >= [3, 5, 9, 13, 17][i] ? tier : []));
   const current = actor.itemTypes.spell.filter(isPaladinSpell);
   const documents = await getCatalogue();
-  const updates = [], items = [];
+  const updates = current.filter(item => item.getFlag(MODULE, "paladinOathSpell") && !keys.has(item.system.identifier))
+    .map(item => ({ _id: item.id, "system.prepared": 0, [`flags.${MODULE}.-=paladinOathSpell`]: null }));
+  const items = [];
   for (const key of keys) {
     const known = current.find(item => item.system.identifier === key);
     if (known) {
-      if (known.system.prepared !== 2) updates.push({ _id: known.id, "system.prepared": 2 });
+      if (known.system.prepared !== 2 || !known.getFlag(MODULE, "paladinOathSpell")) {
+        updates.push({ _id: known.id, "system.prepared": 2, [`flags.${MODULE}.paladinOathSpell`]: true });
+      }
       continue;
     }
     const document = documents.find(spell => spell.system.identifier === key);
-    if (document) items.push(spellData(document, 2));
+    if (document) {
+      const data = spellData(document, 2);
+      data.flags[MODULE].paladinOathSpell = true;
+      items.push(data);
+    }
   }
   if (updates.length) await actor.updateEmbeddedDocuments("Item", updates);
   if (items.length) await actor.createEmbeddedDocuments("Item", items);

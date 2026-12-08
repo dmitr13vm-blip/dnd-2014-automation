@@ -1,0 +1,61 @@
+{
+  "name": "Banishing Smite",
+  "type": "spell",
+  "img": "systems/dnd5e/icons/svg/items/spell.svg",
+  "system": {
+    "source": {
+      "rules": "2014",
+      "book": "Player's Handbook (2014)"
+    },
+    "level": 5,
+    "school": "abj",
+    "activation": {
+      "type": "bonus",
+      "value": 1
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1"
+    },
+    "range": {
+      "units": "self",
+      "value": ""
+    },
+    "target": {
+      "affects": {
+        "type": "self",
+        "count": "1"
+      }
+    },
+    "properties": [
+      "vocal",
+      "concentration"
+    ],
+    "activities": {
+      "DlaTierSpellCast": {
+        "_id": "DlaTierSpellCast",
+        "type": "utility",
+        "consumption": {
+          "spellSlot": true,
+          "targets": []
+        }
+      }
+    },
+    "identifier": "banishing-smite",
+    "method": "spell",
+    "prepared": 0,
+    "ability": "cha",
+    "description": {
+      "value": "<p lang=\"en\">The next weapon hit deals 5d10 additional force damage. A target left with 50 HP or fewer is banished.</p><p lang=\"ru\">Следующее попадание оружием наносит 5к10 дополнительного силового урона. Цель с 50 или менее оставшимися хитами изгоняется.</p>"
+    }
+  },
+  "effects": [],
+  "_id": "DlaPalSpell00205",
+  "_key": "!items!DlaPalSpell00205",
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinSpell": true,
+      "paladinOptionalSpell": false
+    }
+  }
+}

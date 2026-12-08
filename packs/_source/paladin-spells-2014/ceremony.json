@@ -1,0 +1,60 @@
+{
+  "name": "Ceremony",
+  "type": "spell",
+  "img": "systems/dnd5e/icons/svg/items/spell.svg",
+  "system": {
+    "source": {
+      "rules": "2014",
+      "book": "Xanathar's Guide to Everything"
+    },
+    "level": 1,
+    "school": "abj",
+    "activation": {
+      "type": "hour",
+      "value": 1
+    },
+    "duration": {
+      "units": "inst",
+      "value": "0"
+    },
+    "range": {
+      "units": "touch",
+      "value": ""
+    },
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      }
+    },
+    "properties": [
+      "vocal"
+    ],
+    "activities": {
+      "DlaTierSpellCast": {
+        "_id": "DlaTierSpellCast",
+        "type": "utility",
+        "consumption": {
+          "spellSlot": true,
+          "targets": []
+        }
+      }
+    },
+    "identifier": "ceremony",
+    "method": "spell",
+    "prepared": 0,
+    "ability": "cha",
+    "description": {
+      "value": "<p lang=\"en\">An hour-long rite whose blessing, consecration or restoration depends on the chosen ceremony.</p><p lang=\"ru\">Часовой обряд. Благословение, освящение или восстановление зависят от выбранного обряда.</p>"
+    }
+  },
+  "effects": [],
+  "_id": "DlaPalSpell00213",
+  "_key": "!items!DlaPalSpell00213",
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinSpell": true,
+      "paladinOptionalSpell": true
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "_id": "DlaPLate00000003",
+  "_key": "!items!DlaPLate00000003",
+  "name": "Holy Nimbus",
+  "img": "systems/dnd5e/icons/svg/damage/radiant.svg",
+  "type": "feat",
+  "system": {
+    "identifier": "holy-nimbus",
+    "source": {
+      "book": "Player's Handbook (2014)",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">For one minute, your sunlight shines brightly within 30 feet and dimly for another 30. Enemies starting their turns in the bright light take 10 radiant damage. You have advantage on saves against spells from fiends or undead.</p><p lang=\"ru\"><strong>Святой нимб.</strong> В течение минуты ты излучаешь солнечный свет на 30 футов и тусклый ещё на 30. Враги начинают ход в ярком свете с 10 урона излучением. У тебя преимущество на спасброски против заклинаний исчадий и нежити.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Paladin 20",
+    "prerequisites": {
+      "level": 20
+    },
+    "activities": {
+      "DlaPAct000000003": {
+        "_id": "DlaPAct000000003",
+        "type": "utility",
+        "name": "",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": []
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinLate": {
+        "key": "holy-nimbus",
+        "level": 20,
+        "oath": "oath-of-devotion"
+      }
+    }
+  }
+}

@@ -31,6 +31,54 @@
           "optional": false
         },
         "value": {}
+      },
+      {
+        "_id": "DlaPLAdv00000010",
+        "type": "ItemGrant",
+        "title": "Divine Allegiance",
+        "level": 7,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPLate00000010",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {}
+      },
+      {
+        "_id": "DlaPLAdv00000011",
+        "type": "ItemGrant",
+        "title": "Unyielding Saint",
+        "level": 15,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPLate00000011",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {}
+      },
+      {
+        "_id": "DlaPLAdv00000012",
+        "type": "ItemGrant",
+        "title": "Exalted Champion",
+        "level": 20,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPLate00000012",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {}
       }
     ]
   },

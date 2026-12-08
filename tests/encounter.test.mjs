@@ -181,7 +181,7 @@ test("a native weapon hit rolls critical damage once and the GM applies it via t
     type: "attack", item: { type: "weapon", getFlag: () => "longsword" }, uuid: "Activity.weapon",
     async rollDamage(config, dialog, message) {
       assert.deepEqual(config, { ability: "str", attackMode: "oneHanded", ammunition: undefined, isCritical: true });
-      assert.deepEqual(dialog, { configure: false });
+      assert.deepEqual(dialog, { configure: true, options: { defaultButton: "critical" } });
       assert.equal(message.rollMode, "gm");
       assert.deepEqual(message.data.system.targets, [hit]);
       messages.set("damage", {

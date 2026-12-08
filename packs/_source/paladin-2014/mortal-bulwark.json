@@ -1,0 +1,61 @@
+{
+  "_id": "DlaPLate00000024",
+  "_key": "!items!DlaPLate00000024",
+  "name": "Mortal Bulwark",
+  "img": "systems/dnd5e/icons/svg/statuses/invisible.svg",
+  "type": "feat",
+  "system": {
+    "identifier": "mortal-bulwark",
+    "source": {
+      "book": "Tasha's Cauldron of Everything",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">For a minute gain truesight 120 feet and advantage attacking aberrations, celestials, elementals, fey and fiends. On a damaging hit choose whether to attempt banishment with a Charisma save. Success protects that creature for 24 hours. Repower with a fifth-level slot.</p><p lang=\"ru\"><strong>Оплот смертных.</strong> На минуту получи истинное зрение 120 футов и преимущество на атаки против аберраций, небожителей, элементалей, фей и исчадий. После попадания с уроном можешь потребовать спасбросок Харизмы против изгнания. Успех защищает цель на 24 часа. Повтор стоит ячейку 5-го круга.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Paladin 20",
+    "prerequisites": {
+      "level": 20
+    },
+    "activities": {
+      "DlaPAct000000024": {
+        "_id": "DlaPAct000000024",
+        "type": "utility",
+        "name": "",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": []
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinLate": {
+        "key": "mortal-bulwark",
+        "level": 20,
+        "oath": "oath-of-the-watchers"
+      }
+    }
+  }
+}

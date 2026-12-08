@@ -69,6 +69,7 @@ test("Protection disadvantages one matching attack and ignores a spent reaction"
 test("a confirmed Divine Smite queues critical radiant dice in the weapon damage message", async () => {
   const actor = {
     isOwner: true, uuid: "Actor.paladin", classes: { paladin: { system: { levels: 5 } } },
+    getFlag: () => undefined,
 
     system: { spells: { spell2: { value: 1 } } },
     async update(changes) {
@@ -89,12 +90,14 @@ test("a confirmed Divine Smite queues critical radiant dice in the weapon damage
   const posted = [];
   let configureDamage;
   let cancel = true;
+  let closeDamage = false;
   const activity = {
     type: "attack", actor, item: { type: "weapon", name: "Longsword", getFlag: () => undefined,
       system: { attackType: "melee" } },
     getActionType: () => "mwak",
     async rollDamage(config, _dialog, chat) {
       configureDamage = config;
+      if (closeDamage) return;
       posted.push({ getFlag: (_scope,key) => chat.data.flags[MODULE][key] });
     }
   };
@@ -114,6 +117,12 @@ test("a confirmed Divine Smite queues critical radiant dice in the weapon damage
     assert.equal(configureDamage.rolls, undefined);
     posted.length = 0;
     cancel = false;
+    closeDamage = true;
+    await rollWeaponDamage(message, activity);
+    assert.equal(actor.system.spells.spell2.value, 1);
+    assert.equal(posted.length, 0);
+    assert.equal(flags.smiteUsed, undefined);
+    closeDamage = false;
     await rollWeaponDamage(message, activity);
     await rollWeaponDamage(message, activity);
     assert.equal(actor.system.spells.spell2.value, 0);

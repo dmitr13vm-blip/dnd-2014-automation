@@ -1,0 +1,61 @@
+{
+  "name": "Crusader’S Mantle",
+  "type": "spell",
+  "img": "systems/dnd5e/icons/svg/items/spell.svg",
+  "system": {
+    "source": {
+      "rules": "2014",
+      "book": "Player's Handbook (2014)"
+    },
+    "level": 3,
+    "school": "evo",
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1"
+    },
+    "range": {
+      "units": "self",
+      "value": ""
+    },
+    "target": {
+      "affects": {
+        "type": "self",
+        "count": "1"
+      }
+    },
+    "properties": [
+      "vocal",
+      "concentration"
+    ],
+    "activities": {
+      "DlaTierSpellCast": {
+        "_id": "DlaTierSpellCast",
+        "type": "utility",
+        "consumption": {
+          "spellSlot": true,
+          "targets": []
+        }
+      }
+    },
+    "identifier": "crusaders-mantle",
+    "method": "spell",
+    "prepared": 0,
+    "ability": "cha",
+    "description": {
+      "value": "<p lang=\"en\">Nonhostile creatures within 30 feet, including you, deal an extra 1d4 radiant damage with weapon hits during concentration.</p><p lang=\"ru\">Пока длится концентрация, невраждебные существа в 30 футах, включая тебя, добавляют 1к4 излучением при попадании оружием.</p>"
+    }
+  },
+  "effects": [],
+  "_id": "DlaPalSpell00225",
+  "_key": "!items!DlaPalSpell00225",
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinSpell": true,
+      "paladinOptionalSpell": false
+    }
+  }
+}

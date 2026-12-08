@@ -1,0 +1,34 @@
+{
+  "_id": "DlaPLate00000004",
+  "_key": "!items!DlaPLate00000004",
+  "name": "Aura of Warding",
+  "img": "systems/dnd5e/icons/svg/checked-shield.svg",
+  "type": "feat",
+  "system": {
+    "identifier": "aura-of-warding",
+    "source": {
+      "book": "Player's Handbook (2014)",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">You and friendly creatures in 10 feet resist damage from spells, or in 30 feet from level 18.</p><p lang=\"ru\"><strong>Аура оберега.</strong> Ты и дружественные существа в 10 футах получаете сопротивление урону заклинаний. На 18-м уровне радиус 30 футов.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Paladin 7",
+    "prerequisites": {
+      "level": 7
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinLate": {
+        "key": "aura-of-warding",
+        "level": 7,
+        "oath": "oath-of-the-ancients"
+      }
+    }
+  }
+}

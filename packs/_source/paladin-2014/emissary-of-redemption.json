@@ -1,0 +1,34 @@
+{
+  "_id": "DlaPLate00000018",
+  "_key": "!items!DlaPLate00000018",
+  "name": "Emissary of Redemption",
+  "img": "systems/dnd5e/icons/svg/damage/radiant.svg",
+  "type": "feat",
+  "system": {
+    "identifier": "emissary-of-redemption",
+    "source": {
+      "book": "Xanathar's Guide to Everything",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">Resist damage dealt by other creatures and return half an attack's received damage as radiant damage. Both benefits cease against a creature you attack, damage otherwise, or target with a spell until your next long rest.</p><p lang=\"ru\"><strong>Посланник искупления.</strong> Получи сопротивление урону других существ и возвращай нападающему половину полученного урона излучением. Обе защиты прекращаются против цели, которую ты атакуешь, ранишь иным способом или выбираешь целью заклинания, до продолжительного отдыха.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Paladin 20",
+    "prerequisites": {
+      "level": 20
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinLate": {
+        "key": "emissary-of-redemption",
+        "level": 20,
+        "oath": "oath-of-redemption"
+      }
+    }
+  }
+}

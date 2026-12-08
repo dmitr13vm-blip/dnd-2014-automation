@@ -1,0 +1,94 @@
+{
+  "name": "Aura Of Vitality",
+  "type": "spell",
+  "img": "systems/dnd5e/icons/svg/items/spell.svg",
+  "system": {
+    "source": {
+      "rules": "2014",
+      "book": "Player's Handbook (2014)"
+    },
+    "level": 3,
+    "school": "evo",
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1"
+    },
+    "range": {
+      "units": "self",
+      "value": ""
+    },
+    "target": {
+      "affects": {
+        "type": "self",
+        "count": "1"
+      }
+    },
+    "properties": [
+      "vocal",
+      "concentration"
+    ],
+    "activities": {
+      "DlaTierSpellCast": {
+        "_id": "DlaTierSpellCast",
+        "type": "utility",
+        "consumption": {
+          "spellSlot": true,
+          "targets": []
+        }
+      },
+      "DlaTierAuraHeal1": {
+        "_id": "DlaTierAuraHeal1",
+        "type": "heal",
+        "name": "Restore vitality",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "range": {
+          "override": true,
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "type": "creature",
+            "count": "1"
+          }
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": []
+        },
+        "healing": {
+          "number": 2,
+          "denomination": 6,
+          "types": [
+            "healing"
+          ]
+        }
+      }
+    },
+    "identifier": "aura-of-vitality",
+    "method": "spell",
+    "prepared": 0,
+    "ability": "cha",
+    "description": {
+      "value": "<p lang=\"en\">While you concentrate, spend a bonus action to restore 2d6 HP to one creature within 30 feet.</p><p lang=\"ru\">Пока длится концентрация, бонусным действием восстанови 2к6 хитов существу в 30 футах.</p>"
+    }
+  },
+  "effects": [],
+  "_id": "DlaPalSpell00204",
+  "_key": "!items!DlaPalSpell00204",
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinSpell": true,
+      "paladinOptionalSpell": false
+    }
+  }
+}

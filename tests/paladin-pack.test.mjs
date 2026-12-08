@@ -43,7 +43,7 @@ test("Paladin grants resolve within the module compendium, including Aura of Pro
   assert.ok(!JSON.stringify(items).includes("Compendium.dnd5e."));
 });
 
-test("every supported oath has its own Channel Divinity pair and a local tier 1â€“2 spell list", async () => {
+test("every supported oath has its own Channel Divinity pair and features through level 20 and a local tier 1â€“5 spell list", async () => {
   const { OATH_SPELLS } = await import("../scripts/paladin/spellbook.mjs");
   const { MODULE, STYLES } = await import("../scripts/paladin/rules.mjs");
   const pack = new URL("packs/_source/paladin-2014/", root);
@@ -61,8 +61,15 @@ test("every supported oath has its own Channel Divinity pair and a local tier 1â
       const feature = items.find(row => row._id === id);
       assert.ok(feature?.flags[MODULE]?.paladinChannel);
     }
+    for (const level of [7, 15, 20]) {
+      const high = subclass.system.advancement.find(item => item.level === level);
+      const feature = items.find(row => high.configuration.items[0].uuid.endsWith(`.${row._id}`));
+      assert.equal(feature.flags[MODULE].paladinLate.level, level);
+      assert.equal(feature.flags[MODULE].paladinLate.oath, identifier);
+      assert.ok(feature.img);
+    }
     const spellNames = OATH_SPELLS[identifier];
-    assert.deepEqual(spellNames.map(group => group.length), [2, 2]);
+    assert.deepEqual(spellNames.map(group => group.length), [2, 2, 2, 2, 2]);
     for (const [tier, group] of spellNames.entries()) {
       for (const id of group) {
         const spell = await json(new URL(`${id}.json`, spellPack));
@@ -77,7 +84,7 @@ test("every supported oath has its own Channel Divinity pair and a local tier 1â
     .map(item => item.system.identifier).sort(), [...STYLES].sort());
   const packFiles = await readdir(spellPack);
   const spells = await Promise.all(packFiles.map(file => json(new URL(file, spellPack))));
-  assert.equal(spells.filter(spell => spell.flags[MODULE].paladinSpell).length, 23);
+  assert.ok(spells.filter(spell => spell.flags[MODULE].paladinSpell).length >= 45);
   assert.ok(spells.every(spell => spell.system.source.rules === "2014"));
   assert.ok(!JSON.stringify(spells).includes("Compendium.dnd5e."));
 });

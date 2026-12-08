@@ -1,0 +1,45 @@
+{
+  "_id": "DlaPLate00000020",
+  "_key": "!items!DlaPLate00000020",
+  "name": "Glorious Defense",
+  "img": "systems/dnd5e/icons/svg/checked-shield.svg",
+  "type": "feat",
+  "system": {
+    "identifier": "glorious-defense",
+    "source": {
+      "book": "Tasha's Cauldron of Everything",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">React to add your Charisma modifier, minimum 1, to the AC of a hit creature you can see within 10 feet. If the hit becomes a miss, you may counter with a weapon in range. Uses equal your Charisma modifier, minimum 1, per long rest.</p><p lang=\"ru\"><strong>Славная защита.</strong> Реакцией прибавь свой модификатор Харизмы, минимум 1, к КД видимой цели попадания в 10 футах. Если атака промахнулась, можешь ответить оружием в пределах дальности. Применений за продолжительный отдых столько, сколько модификатор Харизмы, минимум одно.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Paladin 15",
+    "prerequisites": {
+      "level": 15
+    },
+    "uses": {
+      "max": "max(1, @abilities.cha.mod)",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinLate": {
+        "key": "glorious-defense",
+        "level": 15,
+        "oath": "oath-of-glory"
+      }
+    }
+  }
+}

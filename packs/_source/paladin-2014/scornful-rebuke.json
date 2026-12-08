@@ -1,0 +1,34 @@
+{
+  "_id": "DlaPLate00000014",
+  "_key": "!items!DlaPLate00000014",
+  "name": "Scornful Rebuke",
+  "img": "systems/dnd5e/icons/svg/damage/psychic.svg",
+  "type": "feat",
+  "system": {
+    "identifier": "scornful-rebuke",
+    "source": {
+      "book": "Xanathar's Guide to Everything",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">While capable, deal psychic damage equal to your Charisma modifier, minimum 1, to a creature that hits you.</p><p lang=\"ru\"><strong>Презрительный отпор.</strong> Пока ты дееспособен, попавшее по тебе существо получает психический урон в размере модификатора Харизмы, минимум 1.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Paladin 15",
+    "prerequisites": {
+      "level": 15
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinLate": {
+        "key": "scornful-rebuke",
+        "level": 15,
+        "oath": "oath-of-conquest"
+      }
+    }
+  }
+}

@@ -1,3 +1,4 @@
+import { activePower } from "./progression.mjs";
 import { MODULE, creatureKind, legacyFeature, paladinLevel } from "./rules.mjs";
 import { measureWithin, toSceneDistance } from "../geometry.mjs";
 import { reserveReaction, smiteReceipt } from "./combat.mjs";
@@ -48,7 +49,9 @@ function checkWrites(targets) {
   return true;
 }
 
-async function save(actor, ability, dc, { disadvantage=false }={}) {
+async function save(actor, ability, dc, { disadvantage=false, source, target }={}) {
+  if (source && target && activePower(source.actor, "elder-champion") && source.disposition !== target.disposition
+    && measureWithin(source, target, 10)) disadvantage = true;
   const [roll] = await actor.rollSavingThrow({
     ability, target: dc, rolls: [{ options: { disadvantage } }]
   }) ?? [];
@@ -157,7 +160,7 @@ async function abjureEnemy(item, pool, source) {
   if (!selected || !checkWrites(selected.targets) || !(await spendUses(pool, 1))) return;
   const [token] = selected.targets;
   const disadvantage = ["fiend", "undead"].includes(creatureKind(token.actor));
-  const result = await save(token.actor, "wis", paladinSaveDC(item.actor), { disadvantage });
+  const result = await save(token.actor, "wis", paladinSaveDC(item.actor), { disadvantage, source, target: token });
   if (result === null) return;
   if (!result && effectImmune(token.actor, "frightened")) return;
   await oathEffect(item, token, "abjure-enemy", {
@@ -250,7 +253,7 @@ async function controlUndead(item, pool, source) {
     && target.actor.system.details.cr < paladinLevel(item.actor));
   if (!selected || !checkWrites(selected.targets) || !(await spendUses(pool, 1))) return;
   const [token] = selected.targets;
-  if (await save(token.actor, "wis", paladinSaveDC(item.actor)) !== false) return;
+  if (await save(token.actor, "wis", paladinSaveDC(item.actor), { source, target: token }) !== false) return;
   const existing = readDocument(item.actor.getFlag(MODULE, "controlledUndead"));
   if (existing?.isOwner) {
     const effects = activeOathEffects(existing).filter(effect =>
@@ -310,7 +313,7 @@ async function rebukeViolent(item, pool, source) {
   const damage = Number(selected.choice.get("damage"));
   if (!Number.isSafeInteger(damage) || damage <= 0) return warn("InvalidTarget");
   if (!checkWrites([token]) || !(await reserveReaction(source)) || !(await spendUses(pool, 1))) return;
-  const result = await save(token.actor, "wis", paladinSaveDC(item.actor));
+  const result = await save(token.actor, "wis", paladinSaveDC(item.actor), { source, target: token });
   if (result === null) return;
   const amount = result ? Math.floor(damage / 2) : damage;
   if (amount) await token.actor.applyDamage([{ type: "radiant", value: amount }], { only: "damage" });

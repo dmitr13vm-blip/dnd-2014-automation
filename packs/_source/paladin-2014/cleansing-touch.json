@@ -21,7 +21,42 @@
     "requirements": "Paladin 14",
     "prerequisites": {
       "level": 14
+    },
+    "activities": {
+      "DlaPAct000000040": {
+        "_id": "DlaPAct000000040",
+        "type": "utility",
+        "name": "",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": []
+        }
+      }
+    },
+    "uses": {
+      "max": "max(1, @abilities.cha.mod)",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
     }
   },
-  "effects": []
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinLate": {
+        "key": "cleansing-touch",
+        "level": 14
+      }
+    }
+  }
 }

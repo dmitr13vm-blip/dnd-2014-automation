@@ -1,0 +1,61 @@
+{
+  "_id": "DlaPLate00000012",
+  "_key": "!items!DlaPLate00000012",
+  "name": "Exalted Champion",
+  "img": "systems/dnd5e/icons/svg/original-class.svg",
+  "type": "feat",
+  "system": {
+    "identifier": "exalted-champion",
+    "source": {
+      "book": "Sword Coast Adventurer's Guide",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">For an hour, resist nonmagical weapon damage. You and allies within 30 feet have advantage on Wisdom saves, and allies have advantage on death saves there. Ends if you die or are incapacitated.</p><p lang=\"ru\"><strong>Возвышенный защитник.</strong> На час получи сопротивление немагическому урону оружия. Ты и союзники в 30 футах совершаете спасброски Мудрости с преимуществом, союзники также получают преимущество к спасброскам от смерти. Завершается при смерти или недееспособности.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Paladin 20",
+    "prerequisites": {
+      "level": 20
+    },
+    "activities": {
+      "DlaPAct000000012": {
+        "_id": "DlaPAct000000012",
+        "type": "utility",
+        "name": "",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": []
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinLate": {
+        "key": "exalted-champion",
+        "level": 20,
+        "oath": "oath-of-the-crown"
+      }
+    }
+  }
+}

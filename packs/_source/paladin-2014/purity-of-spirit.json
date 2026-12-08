@@ -1,0 +1,34 @@
+{
+  "_id": "DlaPLate00000002",
+  "_key": "!items!DlaPLate00000002",
+  "name": "Purity of Spirit",
+  "img": "systems/dnd5e/icons/svg/checked-shield.svg",
+  "type": "feat",
+  "system": {
+    "identifier": "purity-of-spirit",
+    "source": {
+      "book": "Player's Handbook (2014)",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">You are continually protected as by Protection from Evil and Good.</p><p lang=\"ru\"><strong>Чистота духа.</strong> На тебе постоянно действует защита от зла и добра.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Paladin 15",
+    "prerequisites": {
+      "level": 15
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinLate": {
+        "key": "purity-of-spirit",
+        "level": 15,
+        "oath": "oath-of-devotion"
+      }
+    }
+  }
+}

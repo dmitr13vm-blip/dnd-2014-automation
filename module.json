@@ -1,8 +1,8 @@
 {
   "id": "dnd-2014-automation",
   "title": "D&D 2014 Automation",
-  "description": "D&D 5e 2014 combat automation with independent Paladin, equipment and enemy compendiums.",
-  "version": "0.0.8",
+  "description": "D&D 5e 2014 automation with the complete Paladin progression, independent compendiums, and native damage dialogs.",
+  "version": "0.0.9",
   "compatibility": {
     "minimum": "14.369"
   },

@@ -1,0 +1,61 @@
+{
+  "name": "Staggering Smite",
+  "type": "spell",
+  "img": "systems/dnd5e/icons/svg/items/spell.svg",
+  "system": {
+    "source": {
+      "rules": "2014",
+      "book": "Player's Handbook (2014)"
+    },
+    "level": 4,
+    "school": "evo",
+    "activation": {
+      "type": "bonus",
+      "value": 1
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1"
+    },
+    "range": {
+      "units": "self",
+      "value": ""
+    },
+    "target": {
+      "affects": {
+        "type": "self",
+        "count": "1"
+      }
+    },
+    "properties": [
+      "vocal",
+      "concentration"
+    ],
+    "activities": {
+      "DlaTierSpellCast": {
+        "_id": "DlaTierSpellCast",
+        "type": "utility",
+        "consumption": {
+          "spellSlot": true,
+          "targets": []
+        }
+      }
+    },
+    "identifier": "staggering-smite",
+    "method": "spell",
+    "prepared": 0,
+    "ability": "cha",
+    "description": {
+      "value": "<p lang=\"en\">The next melee weapon hit adds 4d6 psychic damage. A failed Wisdom save imposes disadvantage on attacks and ability checks and prevents reactions until the end of the target’s next turn.</p><p lang=\"ru\">Следующее попадание рукопашным оружием добавляет 4к6 психического урона. При провале спасброска Мудрости цель получает помеху к атакам и проверкам и лишается реакций до конца следующего хода.</p>"
+    }
+  },
+  "effects": [],
+  "_id": "DlaPalSpell00272",
+  "_key": "!items!DlaPalSpell00272",
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinSpell": true,
+      "paladinOptionalSpell": false
+    }
+  }
+}

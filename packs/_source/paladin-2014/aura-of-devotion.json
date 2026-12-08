@@ -1,0 +1,34 @@
+{
+  "_id": "DlaPLate00000001",
+  "_key": "!items!DlaPLate00000001",
+  "name": "Aura of Devotion",
+  "img": "systems/dnd5e/icons/svg/statuses/charmed.svg",
+  "type": "feat",
+  "system": {
+    "identifier": "aura-of-devotion",
+    "source": {
+      "book": "Player's Handbook (2014)",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">While conscious, protect yourself and friendly creatures within 10 feet from being charmed. The aura extends to 30 feet at level 18.</p><p lang=\"ru\"><strong>Аура преданности.</strong> Пока ты в сознании, ты и дружественные существа в 10 футах защищены от очарования. На 18-м уровне радиус 30 футов.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Paladin 7",
+    "prerequisites": {
+      "level": 7
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinLate": {
+        "key": "aura-of-devotion",
+        "level": 7,
+        "oath": "oath-of-devotion"
+      }
+    }
+  }
+}

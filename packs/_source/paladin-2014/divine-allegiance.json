@@ -1,0 +1,34 @@
+{
+  "_id": "DlaPLate00000010",
+  "_key": "!items!DlaPLate00000010",
+  "name": "Divine Allegiance",
+  "img": "systems/dnd5e/icons/svg/checked-shield.svg",
+  "type": "feat",
+  "system": {
+    "identifier": "divine-allegiance",
+    "source": {
+      "book": "Sword Coast Adventurer's Guide",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">Use your reaction to take damage intended for another creature within 5 feet. You cannot reduce or prevent the transferred damage.</p><p lang=\"ru\"><strong>Божественная верность.</strong> Реакцией прими на себя урон другого существа в 5 футах. Перенесённый урон нельзя уменьшить или предотвратить.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Paladin 7",
+    "prerequisites": {
+      "level": 7
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinLate": {
+        "key": "divine-allegiance",
+        "level": 7,
+        "oath": "oath-of-the-crown"
+      }
+    }
+  }
+}

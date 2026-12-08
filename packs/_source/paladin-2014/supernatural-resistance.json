@@ -1,0 +1,34 @@
+{
+  "_id": "DlaPLate00000026",
+  "_key": "!items!DlaPLate00000026",
+  "name": "Supernatural Resistance",
+  "img": "systems/dnd5e/icons/svg/checked-shield.svg",
+  "type": "feat",
+  "system": {
+    "identifier": "supernatural-resistance",
+    "source": {
+      "book": "Dungeon Master's Guide (2014)",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">Resist bludgeoning, piercing and slashing damage dealt by nonmagical weapons.</p><p lang=\"ru\"><strong>Сверхъестественное сопротивление.</strong> Получи сопротивление дробящему, колющему и рубящему урону немагическим оружием.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Paladin 15",
+    "prerequisites": {
+      "level": 15
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinLate": {
+        "key": "supernatural-resistance",
+        "level": 15,
+        "oath": "oathbreaker"
+      }
+    }
+  }
+}

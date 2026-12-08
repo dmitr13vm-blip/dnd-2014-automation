@@ -1,0 +1,61 @@
+{
+  "name": "Elemental Weapon",
+  "type": "spell",
+  "img": "systems/dnd5e/icons/svg/items/spell.svg",
+  "system": {
+    "source": {
+      "rules": "2014",
+      "book": "Player's Handbook (2014)"
+    },
+    "level": 3,
+    "school": "trs",
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "duration": {
+      "units": "hour",
+      "value": "1"
+    },
+    "range": {
+      "units": "touch",
+      "value": ""
+    },
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      }
+    },
+    "properties": [
+      "vocal",
+      "concentration"
+    ],
+    "activities": {
+      "DlaTierSpellCast": {
+        "_id": "DlaTierSpellCast",
+        "type": "utility",
+        "consumption": {
+          "spellSlot": true,
+          "targets": []
+        }
+      }
+    },
+    "identifier": "elemental-weapon",
+    "method": "spell",
+    "prepared": 0,
+    "ability": "cha",
+    "description": {
+      "value": "<p lang=\"en\">Enchant a nonmagical weapon with an attack bonus and extra acid, cold, fire, lightning or thunder damage. The bonuses rise with higher slots.</p><p lang=\"ru\">Зачаруй немагическое оружие. Оно получает бонус атаки и дополнительный урон кислотой, холодом, огнём, электричеством или звуком. Сильные ячейки увеличивают бонусы.</p>"
+    }
+  },
+  "effects": [],
+  "_id": "DlaPalSpell00239",
+  "_key": "!items!DlaPalSpell00239",
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinSpell": true,
+      "paladinOptionalSpell": false
+    }
+  }
+}

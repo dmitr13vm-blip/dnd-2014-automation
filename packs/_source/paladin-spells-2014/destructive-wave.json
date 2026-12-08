@@ -1,0 +1,123 @@
+{
+  "name": "Destructive Wave",
+  "type": "spell",
+  "img": "systems/dnd5e/icons/svg/items/spell.svg",
+  "system": {
+    "source": {
+      "rules": "2014",
+      "book": "Player's Handbook (2014)"
+    },
+    "level": 5,
+    "school": "evo",
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "duration": {
+      "units": "inst",
+      "value": "0"
+    },
+    "range": {
+      "units": "self",
+      "value": ""
+    },
+    "target": {
+      "affects": {
+        "type": "self",
+        "count": "1"
+      }
+    },
+    "properties": [
+      "vocal"
+    ],
+    "activities": {
+      "DlaTierSpellCast": {
+        "_id": "DlaTierSpellCast",
+        "type": "save",
+        "consumption": {
+          "spellSlot": true,
+          "targets": []
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 5,
+              "denomination": 6,
+              "types": [
+                "thunder"
+              ]
+            },
+            {
+              "number": 5,
+              "denomination": 6,
+              "types": [
+                "radiant",
+                "necrotic"
+              ]
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "type": "creature",
+            "choice": true,
+            "count": ""
+          },
+          "template": {
+            "type": "radius",
+            "size": "30",
+            "units": "ft"
+          }
+        },
+        "effects": [
+          {
+            "_id": "DlaDestructProne",
+            "onSave": false
+          }
+        ]
+      }
+    },
+    "identifier": "destructive-wave",
+    "method": "spell",
+    "prepared": 0,
+    "ability": "cha",
+    "description": {
+      "value": "<p lang=\"en\">Chosen creatures within 30 feet save Constitution. Failure deals 5d6 thunder and 5d6 radiant or necrotic and knocks them prone. Success halves damage.</p><p lang=\"ru\">Выбранные цели в 30 футах совершают спасбросок Телосложения. Провал даёт 5к6 звуком и 5к6 излучением или некротикой и сбивает с ног. Успех делит урон.</p>"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaDestructProne",
+      "type": "base",
+      "name": "Prone",
+      "img": "systems/dnd5e/icons/svg/statuses/prone.svg",
+      "statuses": [
+        "prone"
+      ],
+      "transfer": false,
+      "system": {
+        "changes": []
+      },
+      "_key": "!items.effects!DlaPalSpell00229.DlaDestructProne",
+      "description": ""
+    }
+  ],
+  "_id": "DlaPalSpell00229",
+  "_key": "!items!DlaPalSpell00229",
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinSpell": true,
+      "paladinOptionalSpell": false
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "_id": "DlaPLate00000011",
+  "_key": "!items!DlaPLate00000011",
+  "name": "Unyielding Saint",
+  "img": "systems/dnd5e/icons/svg/statuses/paralyzed.svg",
+  "type": "feat",
+  "system": {
+    "identifier": "unyielding-saint",
+    "source": {
+      "book": "Sword Coast Adventurer's Guide",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">Gain advantage on saving throws to avoid being paralyzed or stunned.</p><p lang=\"ru\"><strong>Несгибаемый святой.</strong> Совершай с преимуществом спасброски против паралича и ошеломления.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Paladin 15",
+    "prerequisites": {
+      "level": 15
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinLate": {
+        "key": "unyielding-saint",
+        "level": 15,
+        "oath": "oath-of-the-crown"
+      }
+    }
+  }
+}

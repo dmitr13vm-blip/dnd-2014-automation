@@ -1,0 +1,202 @@
+{
+  "name": "Find Greater Steed",
+  "type": "spell",
+  "img": "systems/dnd5e/icons/svg/items/spell.svg",
+  "system": {
+    "source": {
+      "rules": "2014",
+      "book": "Xanathar's Guide to Everything"
+    },
+    "level": 4,
+    "school": "con",
+    "activation": {
+      "type": "minute",
+      "value": 10
+    },
+    "duration": {
+      "units": "inst",
+      "value": "0"
+    },
+    "range": {
+      "units": "ft",
+      "value": "30"
+    },
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      }
+    },
+    "properties": [
+      "vocal",
+      "somatic"
+    ],
+    "activities": {
+      "DlaGreaterSteed1": {
+        "_id": "DlaGreaterSteed1",
+        "type": "summon",
+        "activation": {
+          "type": "minute",
+          "value": 10,
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "bonuses": {
+          "ac": "",
+          "hp": "",
+          "attackDamage": "",
+          "saveDamage": "",
+          "healing": "",
+          "hd": ""
+        },
+        "creatureSizes": [],
+        "creatureTypes": [
+          "celestial",
+          "fey",
+          "fiend"
+        ],
+        "match": {
+          "attacks": false,
+          "disposition": true,
+          "proficiency": false,
+          "saves": false,
+          "ability": ""
+        },
+        "profiles": [
+          {
+            "count": "",
+            "name": "Griffon",
+            "_id": "DlaGreatProf0006",
+            "uuid": "Compendium.dnd-2014-automation.paladin-steeds-2014.Actor.DlaPalSteed00006",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "count": "",
+            "name": "Pegasus",
+            "_id": "DlaGreatProf0007",
+            "uuid": "Compendium.dnd-2014-automation.paladin-steeds-2014.Actor.DlaPalSteed00007",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "count": "",
+            "name": "Peryton",
+            "_id": "DlaGreatProf0008",
+            "uuid": "Compendium.dnd-2014-automation.paladin-steeds-2014.Actor.DlaPalSteed00008",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "count": "",
+            "name": "Dire Wolf",
+            "_id": "DlaGreatProf0009",
+            "uuid": "Compendium.dnd-2014-automation.paladin-steeds-2014.Actor.DlaPalSteed00009",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "count": "",
+            "name": "Rhinoceros",
+            "_id": "DlaGreatProf0010",
+            "uuid": "Compendium.dnd-2014-automation.paladin-steeds-2014.Actor.DlaPalSteed00010",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "count": "",
+            "name": "Saber-Toothed Tiger",
+            "_id": "DlaGreatProf0011",
+            "uuid": "Compendium.dnd-2014-automation.paladin-steeds-2014.Actor.DlaPalSteed00011",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          }
+        ],
+        "summon": {
+          "identifier": "",
+          "mode": "",
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "sort": 0,
+        "name": "Summon Steed",
+        "img": "",
+        "appliedEffects": [],
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        },
+        "tempHP": "",
+        "effects": [
+          {
+            "_id": "QAbEeDGXCby1oGvV",
+            "level": {}
+          }
+        ]
+      }
+    },
+    "identifier": "find-greater-steed",
+    "method": "spell",
+    "prepared": 0,
+    "ability": "cha",
+    "description": {
+      "value": "<p lang=\"en\">Summon a loyal intelligent spirit steed, choosing an appropriate larger form.</p><p lang=\"ru\">Призови верного разумного духа-скакуна в выбранной большей форме.</p>"
+    }
+  },
+  "effects": [],
+  "_id": "DlaPalSpell00241",
+  "_key": "!items!DlaPalSpell00241",
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinSpell": true,
+      "paladinOptionalSpell": true
+    }
+  }
+}

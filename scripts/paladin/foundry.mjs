@@ -60,8 +60,8 @@ export function enqueue(queue, key, action) {
 
 export function activeToken(actor) {
   if (!actor) return null;
-  const speaker = ChatMessage.getSpeaker({ actor });
-  const scene = game.scenes.get(speaker?.scene) ?? canvas?.scene;
+  const speaker = globalThis.ChatMessage?.getSpeaker({ actor });
+  const scene = game.scenes?.get?.(speaker?.scene) ?? globalThis.canvas?.scene;
   return resolveRollToken(actor, speaker, scene);
 }
 
@@ -117,7 +117,7 @@ export function targetDescriptor(token) {
 }
 
 export function availableUses(item) {
-  return Math.max(0, item.system.uses?.value ?? 0);
+  return Math.max(0, item?.system.uses?.value ?? 0);
 }
 
 export async function spendUses(item, amount) {

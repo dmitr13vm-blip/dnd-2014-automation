@@ -65,13 +65,18 @@ function canProtect(token) {
     && !actorEffects(actor, "turned").length;
 }
 
-export async function reserveReaction(source) {
+export function reactionAvailable(source) {
+  if (!source?.actor) return false;
   const actor = source.actor;
   const cycle = reactionCycle(source);
   const mark = actor.getFlag(MODULE, "protection");
-  if (actor.getFlag(MODULE, "reactionCycle") === cycle
-    || (mark?.cycle === cycle && reactionSpent(mark.id))) return warn("ReactionSpent");
-  await actor.setFlag(MODULE, "reactionCycle", cycle);
+  return actor.getFlag(MODULE, "reactionCycle") !== cycle
+    && !(mark?.cycle === cycle && reactionSpent(mark.id));
+}
+
+export async function reserveReaction(source) {
+  if (!reactionAvailable(source)) return warn("ReactionSpent");
+  await source.actor.setFlag(MODULE, "reactionCycle", reactionCycle(source));
   return true;
 }
 

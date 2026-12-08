@@ -1,3 +1,6 @@
+import { isPaladinSpell } from "./paladin/progression.mjs";
+import { prepareSpellRider } from "./paladin/spell-effects.mjs";
+import { adjustAttack, applyDamageWithChoices } from "./paladin/reactions.mjs";
 import { offerClaws } from "./vampire-spawn.mjs";
 import { offerDivineSmite } from "./paladin/smite.mjs";
 import { inheritedRollMode } from "./chat-mode.mjs";
@@ -20,8 +23,9 @@ function sourceToken(speaker) {
 
 export function attackHits(message) {
   const source = sourceToken(message.speaker);
+  const resolution = message.getFlag?.(MODULE, "paladinAttackResolution");
   return (message.system.evaluatedTargets ?? []).filter(target => {
-    if (target.isMiss) return false;
+    if (resolution?.misses.includes(target.token) || (target.isMiss && !resolution?.hits.includes(target.token))) return false;
     const token = source && readDocument(target.token);
     return !token || noTotalCover(source, token);
   });
@@ -32,7 +36,9 @@ function netAttack(activity) {
 }
 
 function weaponAttack(activity) {
-  return activity?.type === "attack" && activity.item?.type === "weapon";
+  return activity?.type === "attack" && (activity.item?.type === "weapon"
+    || isPaladinSpell(activity.item)
+    || activity.item?.getFlag?.(MODULE, "paladinLate")?.key === "dread-lord");
 }
 
 function targetsForWeapon(attack, activity) {
@@ -67,28 +73,40 @@ function rolledDamage(attack) {
 
 export async function rollWeaponDamage(attack, activity) {
   if (!weaponAttack(activity) || netAttack(activity) || attack.author?.id !== game.user.id) return;
+  if (rolledDamage(attack)) return;
+  await adjustAttack(attack, activity);
   let targets = targetsForWeapon(attack, activity);
-  if (!targets.length || rolledDamage(attack)) return;
+  if (!targets.length) return;
 
   if (await offerClaws(attack, activity, targets[0])) return;
   const smite = await offerDivineSmite(attack, activity, targets);
-  if (!smite && !autoWeaponDamage()) return;
   if (smite) targets = [smite.target];
+  const spell = prepareSpellRider(attack, targets);
+  if (!smite && !spell && !autoWeaponDamage()) return;
   const { ability, ammunitionItem: ammunition, mode: attackMode } = attack.system;
   const flags = { automaticDamage: { attack: attack.id, kind: "weapon" } };
   const damage = { ability, ammunition, attackMode, isCritical: Boolean(attack.rolls[0]?.isCritical) };
 
+  if (spell) {
+    flags.spellSmiteReceipt = { actor: spell.actor.uuid, token: spell.target.token, pending: spell.pending };
+    if (spell.roll) damage.rolls = [spell.roll];
+  }
   if (smite) {
-    damage.rolls = [smite.roll];
+    (damage.rolls ??= []).push(smite.roll);
     flags.smiteReceipt = smite.receipt;
     await smite.actor.update({ [`system.spells.${smite.slot.key}.value`]: smite.slot.value - 1 });
   }
   try {
-    await activity.rollDamage(damage, { configure: false }, { rollMode: inheritedRollMode(attack), data: {
+    await activity.rollDamage(damage, {
+      configure: true, options: { defaultButton: damage.isCritical ? "critical" : "normal" }
+    }, { rollMode: inheritedRollMode(attack), data: {
       ...(smite ? { flavor: `${activity.item.name} · ${local("DivineSmite")}` } : {}),
       system: { origin: attack.id, targets }, flags: { [MODULE]: flags }
     } });
   } finally {
+    if (spell && rolledDamage(attack) && spell.actor.getFlag(MODULE, "pendingSmite")?.effect === spell.pending.effect) {
+      await spell.actor.unsetFlag(MODULE, "pendingSmite");
+    }
     if (smite) {
       if (rolledDamage(attack)) await attack.setFlag(MODULE, "smiteUsed", true);
       else {
@@ -164,7 +182,7 @@ export async function applyAutomaticDamage(message) {
     enqueue(damageQueues, actor.uuid, async () => {
       if (actor.getFlag(MODULE, key)) return;
       const options = message.system.getDamageApplicationOptions?.({ multiplier: 1 }) ?? { multiplier: 1 };
-      await actor.applyDamage(damages, { ...options, isDelta: true, originatingMessage: message,
+      await applyDamageWithChoices(actor, damages, { ...options, isDelta: true, originatingMessage: message,
         [DAMAGE_RECEIPT]: key });
     })));
   if (message.isOwner && actors.size && [...actors.values()].every(actor => actor.getFlag(MODULE, key))
@@ -186,10 +204,11 @@ export function registerWeaponCombat(supported) {
   });
   Hooks.on("dnd5e.postRollAttack", (rolls, { subject }) => {
     const attack = rolls[0]?.parent;
-    if (!supported() || attack?.type !== "attack" || !weaponAttack(subject) || attack.author?.id !== game.user.id
+    if (!supported() || attack?.type !== "attack" || !subject?.actor || attack.author?.id !== game.user.id
       || pendingAttacks.has(attack.id)) return;
-    const pending = enqueue(attackQueues, subject.actor?.uuid ?? attack.id,
-      () => runOnce(`${attack.id}.weapon-damage`, () => rollWeaponDamage(attack, subject)));
+    const pending = enqueue(attackQueues, subject.actor.uuid,
+      () => runOnce(`${attack.id}.weapon-damage`, () => weaponAttack(subject)
+        ? rollWeaponDamage(attack, subject) : adjustAttack(attack, subject)));
     pendingAttacks.set(attack.id, pending);
     void pending.finally(() => pendingAttacks.delete(attack.id));
   });

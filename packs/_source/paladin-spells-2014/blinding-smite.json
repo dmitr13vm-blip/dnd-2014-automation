@@ -1,0 +1,61 @@
+{
+  "name": "Blinding Smite",
+  "type": "spell",
+  "img": "systems/dnd5e/icons/svg/items/spell.svg",
+  "system": {
+    "source": {
+      "rules": "2014",
+      "book": "Player's Handbook (2014)"
+    },
+    "level": 3,
+    "school": "evo",
+    "activation": {
+      "type": "bonus",
+      "value": 1
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1"
+    },
+    "range": {
+      "units": "self",
+      "value": ""
+    },
+    "target": {
+      "affects": {
+        "type": "self",
+        "count": "1"
+      }
+    },
+    "properties": [
+      "vocal",
+      "concentration"
+    ],
+    "activities": {
+      "DlaTierSpellCast": {
+        "_id": "DlaTierSpellCast",
+        "type": "utility",
+        "consumption": {
+          "spellSlot": true,
+          "targets": []
+        }
+      }
+    },
+    "identifier": "blinding-smite",
+    "method": "spell",
+    "prepared": 0,
+    "ability": "cha",
+    "description": {
+      "value": "<p lang=\"en\">Your next melee weapon hit adds 3d8 radiant damage. A failed Constitution save blinds the target, with repeat saves at turn end.</p><p lang=\"ru\">Следующее попадание рукопашным оружием добавляет 3к8 излучением. При провале спасброска Телосложения цель ослеплена и повторяет спасбросок в конце хода.</p>"
+    }
+  },
+  "effects": [],
+  "_id": "DlaPalSpell00211",
+  "_key": "!items!DlaPalSpell00211",
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinSpell": true,
+      "paladinOptionalSpell": false
+    }
+  }
+}

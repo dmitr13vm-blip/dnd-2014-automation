@@ -1,0 +1,34 @@
+{
+  "_id": "DlaPLate00000025",
+  "_key": "!items!DlaPLate00000025",
+  "name": "Aura of Hate",
+  "img": "systems/dnd5e/icons/svg/damage/necrotic.svg",
+  "type": "feat",
+  "system": {
+    "identifier": "aura-of-hate",
+    "source": {
+      "book": "Dungeon Master's Guide (2014)",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">Yourself, fiends and undead in 10 feet gain your Charisma modifier, minimum 1, to melee weapon damage. It cannot stack with another such aura. Radius rises to 30 feet at level 18.</p><p lang=\"ru\"><strong>Аура ненависти.</strong> Ты, исчадия и нежить в 10 футах прибавляете твой модификатор Харизмы, минимум 1, к урону рукопашного оружия. Одинаковые ауры не складываются. На 18-м уровне радиус 30 футов.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Paladin 7",
+    "prerequisites": {
+      "level": 7
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinLate": {
+        "key": "aura-of-hate",
+        "level": 7,
+        "oath": "oathbreaker"
+      }
+    }
+  }
+}
