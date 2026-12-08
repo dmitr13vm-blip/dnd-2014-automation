@@ -283,6 +283,38 @@
     }
   },
   "img": "icons/magic/perception/third-eye-blue-red.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Cast",
+      "img": "icons/magic/perception/third-eye-blue-red.webp",
+      "transfer": false,
+      "_id": "4qY5z0im7iKXGiyt",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": 1,
+        "units": "minutes",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "_key": "!items.effects!DlaPalSpell00033.4qY5z0im7iKXGiyt"
+    }
+  ],
   "_key": "!items!DlaPalSpell00033"
 }

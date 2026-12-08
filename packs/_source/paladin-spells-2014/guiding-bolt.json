@@ -173,6 +173,38 @@
     }
   },
   "img": "icons/magic/light/projectile-flare-expliosion-yellow.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Guiding Bolt",
+      "img": "icons/magic/light/projectile-flare-expliosion-yellow.webp",
+      "transfer": false,
+      "_id": "hf1g2XNPqQFMw35j",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "disabled": false,
+      "duration": {
+        "value": 6,
+        "units": "seconds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "start": null,
+      "showIcon": 1,
+      "_key": "!items.effects!DlaPalSpell00035.hf1g2XNPqQFMw35j"
+    }
+  ],
   "_key": "!items!DlaPalSpell00035"
 }

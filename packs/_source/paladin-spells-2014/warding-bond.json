@@ -130,7 +130,7 @@
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {
-      "paladinSpell": false,
+      "paladinSpell": true,
       "contentLocale": {
         "name": "Охранная связь",
         "description": "<p>Защити согласное существо бонусами КД и спасбросков и сопротивлением, разделяя получаемый им урон.</p>",
@@ -139,10 +139,65 @@
         "activities": {
           "dnd5eactivity000": "Сотворить"
         }
-      }
+      },
+      "paladinOptionalSpell": true,
+      "paladinTceSpell": true
     }
   },
   "img": "icons/equipment/finger/ring-band-studded-silver.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Warding Bond",
+      "img": "icons/equipment/finger/ring-band-studded-silver.webp",
+      "transfer": false,
+      "_id": "32YeLueknbdTmm6Y",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.ac.bonus",
+            "type": "add",
+            "value": 1,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.bonuses.abilities.save",
+            "mode": 2,
+            "value": "+1",
+            "priority": null
+          },
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "ALL",
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": 1,
+        "units": "hours",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "_key": "!items.effects!DlaPalSpell00040.32YeLueknbdTmm6Y"
+    }
+  ],
   "_key": "!items!DlaPalSpell00040"
 }

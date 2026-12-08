@@ -130,7 +130,19 @@
           "saves": true,
           "ability": ""
         },
-        "profiles": [],
+        "profiles": [
+          {
+            "count": "",
+            "name": "",
+            "_id": "a37jDDLbqFatVhhK",
+            "uuid": "Compendium.dnd-2014-automation.paladin-steeds-2014.Actor.DlaSpellAlly0004",
+            "level": {
+              "min": null,
+              "max": null
+            },
+            "types": []
+          }
+        ],
         "summon": {
           "prompt": true,
           "mode": ""

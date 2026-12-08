@@ -141,6 +141,38 @@
     }
   },
   "img": "icons/creatures/abilities/wolf-howl-moon-white.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Speak with Animals",
+      "img": "icons/creatures/abilities/wolf-howl-moon-white.webp",
+      "transfer": false,
+      "_id": "5y2fw4tIHJG90LhP",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "disabled": false,
+      "duration": {
+        "value": 600,
+        "units": "seconds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "start": null,
+      "showIcon": 1,
+      "_key": "!items.effects!DlaPalSpell00021.5y2fw4tIHJG90LhP"
+    }
+  ],
   "_key": "!items!DlaPalSpell00021"
 }

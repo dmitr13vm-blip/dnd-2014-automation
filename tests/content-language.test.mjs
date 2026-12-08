@@ -6,8 +6,8 @@ import { content } from "../scripts/generated/content.mjs";
 
 const moduleId = "dnd-2014-automation";
 
-test("the content of all five compendiums has both languages and a rulebook source", () => {
-  const valid = new Set(["PHB", "MM", "DMG", "SCAG", "XGE", "TCE"]);
+test("the content of all six compendiums has both languages and a rulebook source", () => {
+  const valid = new Set(["PHB", "MM", "DMG", "SCAG", "XGE", "TCE", "ERLW", "BMT"]);
   const entries = Object.values(content).flatMap(Object.values);
   for (const entry of entries.flatMap(entry => [entry, ...Object.values(entry.items ?? {})])) {
     assert.ok(valid.has(entry.source.book), entry.key);
@@ -15,7 +15,7 @@ test("the content of all five compendiums has both languages and a rulebook sour
     assert.match(entry.names.ru, /[а-яё]/i, entry.key);
     assert.match(entry.descriptions.ru, /[а-яё]/i, entry.key);
   }
-  assert.equal(Object.keys(content).length, 5);
+  assert.equal(Object.keys(content).length, 6);
 });
 
 test("an imported module weapon localizes without altering its saved name, description, or source", () => {

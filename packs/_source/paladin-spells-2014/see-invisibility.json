@@ -142,6 +142,38 @@
     }
   },
   "img": "icons/creatures/eyes/humanoid-single-blue.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "See Invisibility",
+      "img": "icons/creatures/eyes/humanoid-single-blue.webp",
+      "transfer": false,
+      "_id": "3omf4AjcV8DOMCgO",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": 1,
+        "units": "hours",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "_key": "!items.effects!DlaPalSpell00037.3omf4AjcV8DOMCgO"
+    }
+  ],
   "_key": "!items!DlaPalSpell00037"
 }

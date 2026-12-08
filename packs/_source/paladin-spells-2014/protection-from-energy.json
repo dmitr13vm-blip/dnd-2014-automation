@@ -179,6 +179,202 @@
     }
   },
   "img": "icons/magic/defensive/shield-barrier-flaming-pentagon-purple-orange.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Protection from Acid",
+      "img": "icons/magic/acid/projectile-faceted-glob.webp",
+      "transfer": false,
+      "_id": "e0Ibmfgv8aTzvxiE",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "acid",
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": 1,
+        "units": "hours",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "_key": "!items.effects!DlaPalSpell00261.e0Ibmfgv8aTzvxiE"
+    },
+    {
+      "name": "Protection from Cold",
+      "img": "icons/magic/water/snowflake-ice-blue-white.webp",
+      "transfer": false,
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "cold",
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": 1,
+        "units": "hours",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "_id": "u8CWVEZ9xQXeg7EU",
+      "_key": "!items.effects!DlaPalSpell00261.u8CWVEZ9xQXeg7EU"
+    },
+    {
+      "name": "Protection from Fire",
+      "img": "icons/magic/fire/flame-burning-earth-yellow.webp",
+      "transfer": false,
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "fire",
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": 1,
+        "units": "hours",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "_id": "Md45M3QzPeWi5GsR",
+      "_key": "!items.effects!DlaPalSpell00261.Md45M3QzPeWi5GsR"
+    },
+    {
+      "name": "Protection from Lightning",
+      "img": "icons/magic/lightning/bolt-blue.webp",
+      "transfer": false,
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "lightning",
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": 1,
+        "units": "hours",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "_id": "mpQ2ucBu1e2zw56V",
+      "_key": "!items.effects!DlaPalSpell00261.mpQ2ucBu1e2zw56V"
+    },
+    {
+      "name": "Protection from Thunder",
+      "img": "icons/magic/sonic/explosion-shock-wave-teal.webp",
+      "transfer": false,
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "thunder",
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": 1,
+        "units": "hours",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "_id": "Bi9lRQMuk1qVlWes",
+      "_key": "!items.effects!DlaPalSpell00261.Bi9lRQMuk1qVlWes"
+    }
+  ],
   "_key": "!items!DlaPalSpell00261"
 }

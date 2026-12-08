@@ -322,6 +322,139 @@
     }
   },
   "img": "icons/magic/control/encase-creature-monster-hold.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Dominate Person: 5th Level",
+      "duration": {
+        "value": 1,
+        "units": "minutes",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "disabled": true,
+      "_id": "t7q0nA3ojHoNF0A8",
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "charmed"
+      ],
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "tint": "#ffffff",
+      "img": "icons/magic/control/encase-creature-monster-hold.webp",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "sort": 0,
+      "showIcon": 2,
+      "start": null,
+      "_key": "!items.effects!DlaPalSpell00238.t7q0nA3ojHoNF0A8"
+    },
+    {
+      "name": "Dominate Person: 6th Level",
+      "duration": {
+        "value": 10,
+        "units": "minutes",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "disabled": true,
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "charmed"
+      ],
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "tint": "#ffffff",
+      "img": "icons/magic/control/encase-creature-monster-hold.webp",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "sort": 0,
+      "showIcon": 2,
+      "start": null,
+      "_id": "OlmR2e1Mm1oevh9J",
+      "_key": "!items.effects!DlaPalSpell00238.OlmR2e1Mm1oevh9J"
+    },
+    {
+      "name": "Dominate Person: 7th Level",
+      "duration": {
+        "value": 1,
+        "units": "hours",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "disabled": true,
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "charmed"
+      ],
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "tint": "#ffffff",
+      "img": "icons/magic/control/encase-creature-monster-hold.webp",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "sort": 0,
+      "showIcon": 2,
+      "start": null,
+      "_id": "NmiqxKuk9UUWjSfU",
+      "_key": "!items.effects!DlaPalSpell00238.NmiqxKuk9UUWjSfU"
+    },
+    {
+      "name": "Dominate Person: 8th Level",
+      "duration": {
+        "value": 8,
+        "units": "hours",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "disabled": true,
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "charmed"
+      ],
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "tint": "#ffffff",
+      "img": "icons/magic/control/encase-creature-monster-hold.webp",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "sort": 0,
+      "showIcon": 2,
+      "start": null,
+      "_id": "YBuB8CsYjYrl3GXE",
+      "_key": "!items.effects!DlaPalSpell00238.YBuB8CsYjYrl3GXE"
+    }
+  ],
   "_key": "!items!DlaPalSpell00238"
 }

@@ -1,0 +1,89 @@
+{
+  "_id": "DlaBwSpell000002",
+  "_key": "!items!DlaBwSpell000002",
+  "type": "spell",
+  "name": "Word of Radiance",
+  "img": "icons/magic/light/projectile-beams-rays-yellow.webp",
+  "system": {
+    "identifier": "word-of-radiance",
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Choose any creatures you can see within 5 feet. Each takes 1d6 radiant damage on a failed Constitution save. Add a die at levels 5, 11, and 17.</p>"
+    },
+    "level": 0,
+    "school": "evo",
+    "method": "spell",
+    "ability": "cha",
+    "prepared": 2,
+    "properties": [
+      "vocal",
+      "material"
+    ],
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "duration": {
+      "units": "inst"
+    },
+    "range": {
+      "units": "ft",
+      "value": "5"
+    },
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "",
+        "choice": true
+      }
+    },
+    "activities": {
+      "DlaClerCantrip00": {
+        "_id": "DlaClerCantrip00",
+        "type": "save",
+        "consumption": {
+          "spellSlot": false,
+          "targets": []
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting"
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 6,
+              "types": [
+                "radiant"
+              ],
+              "scaling": {
+                "mode": "whole",
+                "number": 1
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "blessedWarriorSpell": true,
+      "paladinSpell": false,
+      "contentLocale": {
+        "name": "Слово сияния",
+        "description": "<p>Выбери видимых существ в пределах 5 футов. Каждое получает 1к6 урона излучением при провале спасброска Телосложения. На 5-м, 11-м и 17-м уровнях добавляется кость.</p>"
+      }
+    }
+  }
+}

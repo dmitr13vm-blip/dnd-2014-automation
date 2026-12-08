@@ -1,0 +1,47 @@
+{
+  "_id": "DlaRewardGear009",
+  "_key": "!items!DlaRewardGear009",
+  "type": "tool",
+  "name": "Dragonchess Set",
+  "img": "icons/sundries/gaming/chess-knight-white.webp",
+  "effects": [],
+  "system": {
+    "identifier": "dragonchess-set",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Dragonchess Set used in adventuring or daily life.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.5,
+      "units": "lb"
+    },
+    "price": {
+      "value": 1,
+      "denomination": "gp"
+    },
+    "type": {
+      "value": "game",
+      "baseItem": "chess"
+    },
+    "ability": "wis",
+    "activities": {
+      "DlaRewardToolAct": {
+        "_id": "DlaRewardToolAct",
+        "type": "check"
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Драконьи шахматы",
+        "description": "<p>Драконьи шахматы для приключений и повседневных дел.</p>"
+      },
+      "rewardedGamingSet": "chess"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "_id": "DlaRewardGear002",
+  "_key": "!items!DlaRewardGear002",
+  "type": "loot",
+  "name": "Ink Pen",
+  "img": "icons/tools/scribal/pen-steel-grey-brown.webp",
+  "effects": [],
+  "system": {
+    "identifier": "ink-pen",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Ink Pen used in adventuring or daily life.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0.02,
+      "denomination": "gp"
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Перо",
+        "description": "<p>Перо для приключений и повседневных дел.</p>"
+      }
+    }
+  }
+}

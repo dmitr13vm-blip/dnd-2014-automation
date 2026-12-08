@@ -155,6 +155,40 @@
     }
   },
   "img": "icons/magic/control/fear-fright-monster-grin-purple-blue.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Fear",
+      "duration": {
+        "value": 1,
+        "units": "minutes",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "disabled": true,
+      "_id": "4QpReACTSQTg2KTw",
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "frightened"
+      ],
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "tint": "#ffffff",
+      "img": "icons/magic/control/fear-fright-monster-grin-purple-blue.webp",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "sort": 0,
+      "showIcon": 2,
+      "start": null,
+      "_key": "!items.effects!DlaPalSpell00240.4QpReACTSQTg2KTw"
+    }
+  ],
   "_key": "!items!DlaPalSpell00240"
 }

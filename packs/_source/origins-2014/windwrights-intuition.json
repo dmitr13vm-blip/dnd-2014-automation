@@ -1,0 +1,33 @@
+{
+  "_id": "DlaOriginFeat004",
+  "_key": "!items!DlaOriginFeat004",
+  "type": "feat",
+  "name": "Windwright’s Intuition",
+  "img": "icons/consumables/plants/leaf-veins-glowing-green.webp",
+  "effects": [],
+  "system": {
+    "identifier": "windwrights-intuition",
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Add 1d4 to Dexterity (Acrobatics) checks and checks using navigator’s tools.</p>"
+    },
+    "type": {
+      "value": "race"
+    },
+    "properties": [
+      "trait"
+    ]
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Интуиция покорителя ветра",
+        "description": "<p>Добавляй 1к4 к проверкам Ловкости (Акробатика) и проверкам инструментами навигатора.</p>"
+      },
+      "originFeature": true
+    }
+  }
+}

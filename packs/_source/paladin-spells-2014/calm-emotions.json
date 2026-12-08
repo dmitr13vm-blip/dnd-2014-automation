@@ -156,6 +156,84 @@
     }
   },
   "img": "icons/magic/control/fear-fright-white.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Suppressed Emotions",
+      "img": "icons/magic/control/fear-fright-white.webp",
+      "transfer": false,
+      "_id": "QgkZ0wXeQ7CsDhJJ",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.ci.value",
+            "type": "add",
+            "value": "charmed",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.traits.ci.value",
+            "type": "add",
+            "value": "frightened",
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": 1,
+        "units": "minutes",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "_key": "!items.effects!DlaPalSpell00034.QgkZ0wXeQ7CsDhJJ"
+    },
+    {
+      "name": "Indifferent",
+      "img": "icons/magic/control/silhouette-aura-energy.webp",
+      "transfer": false,
+      "_id": "GgT59J1pn49xUaJW",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": 1,
+        "units": "minutes",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "_key": "!items.effects!DlaPalSpell00034.GgT59J1pn49xUaJW"
+    }
+  ],
   "_key": "!items!DlaPalSpell00034"
 }

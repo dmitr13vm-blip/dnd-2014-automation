@@ -1,0 +1,47 @@
+{
+  "_id": "DlaRewardGear010",
+  "_key": "!items!DlaRewardGear010",
+  "type": "tool",
+  "name": "Three-Dragon Ante Set",
+  "img": "icons/sundries/gaming/playing-cards.webp",
+  "effects": [],
+  "system": {
+    "identifier": "three-dragon-ante-set",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Three-Dragon Ante Set used in adventuring or daily life.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 1,
+      "denomination": "gp"
+    },
+    "type": {
+      "value": "game",
+      "baseItem": "three-dragon-ante"
+    },
+    "ability": "wis",
+    "activities": {
+      "DlaRewardToolAct": {
+        "_id": "DlaRewardToolAct",
+        "type": "check"
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Карты «Ставка трёх драконов»",
+        "description": "<p>Карты «Ставка трёх драконов» для приключений и повседневных дел.</p>"
+      },
+      "rewardedGamingSet": "three-dragon-ante"
+    }
+  }
+}

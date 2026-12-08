@@ -212,6 +212,38 @@
     }
   },
   "img": "icons/magic/holy/barrier-shield-winged-blue.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Sanctuary",
+      "img": "icons/magic/holy/barrier-shield-winged-blue.webp",
+      "transfer": false,
+      "_id": "DxExOr8qiUQ1RQbF",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "disabled": false,
+      "duration": {
+        "value": 60,
+        "units": "seconds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "start": null,
+      "showIcon": 1,
+      "_key": "!items.effects!DlaPalSpell00020.DxExOr8qiUQ1RQbF"
+    }
+  ],
   "_key": "!items!DlaPalSpell00020"
 }

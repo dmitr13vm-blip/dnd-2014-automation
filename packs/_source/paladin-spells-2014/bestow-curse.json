@@ -215,6 +215,382 @@
     }
   },
   "img": "icons/magic/unholy/hand-light-pink.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Cursed Charisma",
+      "duration": {
+        "value": 1,
+        "units": "minutes",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "disabled": false,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "img": "systems/dnd5e/icons/svg/abilities/charisma.svg",
+      "_id": "OSGSF1Zm61GXLvrC",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.abilities.cha.check.roll.mode",
+            "value": -1,
+            "priority": null,
+            "type": "add"
+          },
+          {
+            "key": "system.abilities.cha.save.roll.mode",
+            "value": -1,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "cursed"
+      ],
+      "sort": 0,
+      "showIcon": 2,
+      "start": null,
+      "_key": "!items.effects!DlaPalSpell00208.OSGSF1Zm61GXLvrC"
+    },
+    {
+      "name": "Cursed Constitution",
+      "duration": {
+        "value": 1,
+        "units": "minutes",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "disabled": false,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "img": "systems/dnd5e/icons/svg/abilities/constitution.svg",
+      "_id": "pgBN0brGeJBSc413",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.abilities.con.check.roll.mode",
+            "value": -1,
+            "priority": null,
+            "type": "add"
+          },
+          {
+            "key": "system.abilities.con.save.roll.mode",
+            "value": -1,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "cursed"
+      ],
+      "sort": 0,
+      "showIcon": 2,
+      "start": null,
+      "_key": "!items.effects!DlaPalSpell00208.pgBN0brGeJBSc413"
+    },
+    {
+      "name": "Cursed Dexterity",
+      "duration": {
+        "value": 1,
+        "units": "minutes",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "disabled": false,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "img": "systems/dnd5e/icons/svg/abilities/dexterity.svg",
+      "_id": "RoAMbIx9IUqpNREv",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.abilities.dex.check.roll.mode",
+            "value": -1,
+            "priority": null,
+            "type": "add"
+          },
+          {
+            "key": "system.abilities.dex.save.roll.mode",
+            "value": -1,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "cursed"
+      ],
+      "sort": 0,
+      "showIcon": 2,
+      "start": null,
+      "_key": "!items.effects!DlaPalSpell00208.RoAMbIx9IUqpNREv"
+    },
+    {
+      "name": "Cursed Intelligence",
+      "duration": {
+        "value": 1,
+        "units": "minutes",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "disabled": false,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "img": "systems/dnd5e/icons/svg/abilities/intelligence.svg",
+      "_id": "KCdm5KtgQkFm9L9b",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.abilities.int.check.roll.mode",
+            "value": -1,
+            "priority": null,
+            "type": "add"
+          },
+          {
+            "key": "system.abilities.int.save.roll.mode",
+            "value": -1,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "cursed"
+      ],
+      "sort": 0,
+      "showIcon": 2,
+      "start": null,
+      "_key": "!items.effects!DlaPalSpell00208.KCdm5KtgQkFm9L9b"
+    },
+    {
+      "name": "Cursed Strength",
+      "duration": {
+        "value": 1,
+        "units": "minutes",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "disabled": false,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "img": "systems/dnd5e/icons/svg/abilities/strength.svg",
+      "_id": "yO17H6NUUH6yTtJj",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.abilities.str.check.roll.mode",
+            "value": -1,
+            "priority": null,
+            "type": "add"
+          },
+          {
+            "key": "system.abilities.str.save.roll.mode",
+            "value": -1,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "cursed"
+      ],
+      "sort": 0,
+      "showIcon": 2,
+      "start": null,
+      "_key": "!items.effects!DlaPalSpell00208.yO17H6NUUH6yTtJj"
+    },
+    {
+      "name": "Cursed Wisdom",
+      "duration": {
+        "value": 1,
+        "units": "minutes",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "disabled": false,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "img": "systems/dnd5e/icons/svg/abilities/wisdom.svg",
+      "_id": "yFn5nMRayDT5pVeT",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.abilities.wis.check.roll.mode",
+            "value": -1,
+            "priority": null,
+            "type": "add"
+          },
+          {
+            "key": "system.abilities.wis.save.roll.mode",
+            "value": -1,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "cursed"
+      ],
+      "sort": 0,
+      "showIcon": 2,
+      "start": null,
+      "_key": "!items.effects!DlaPalSpell00208.yFn5nMRayDT5pVeT"
+    },
+    {
+      "name": "Cursed Attacks",
+      "img": "icons/skills/melee/sword-damaged-broken-purple.webp",
+      "transfer": false,
+      "_id": "aahOmoNF6ZsMVxUs",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "disabled": false,
+      "duration": {
+        "value": 1,
+        "units": "minutes",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [
+        "cursed"
+      ],
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "showIcon": 2,
+      "start": null,
+      "_key": "!items.effects!DlaPalSpell00208.aahOmoNF6ZsMVxUs"
+    },
+    {
+      "name": "Cursed Actions",
+      "img": "icons/magic/control/debuff-chains-shackles-movement-blue.webp",
+      "transfer": false,
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "disabled": false,
+      "duration": {
+        "value": 1,
+        "units": "minutes",
+        "expiry": "turnEnd",
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [
+        "cursed"
+      ],
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "_id": "Ebzd58ARPldBzKci",
+      "showIcon": 2,
+      "start": null,
+      "_key": "!items.effects!DlaPalSpell00208.Ebzd58ARPldBzKci"
+    },
+    {
+      "name": "Cursed Resilience",
+      "img": "icons/skills/wounds/bone-broken-marrow-red.webp",
+      "transfer": false,
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "disabled": false,
+      "duration": {
+        "value": 1,
+        "units": "minutes",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [
+        "cursed"
+      ],
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "_id": "2EP5ujWSLnkP1zV0",
+      "showIcon": 2,
+      "start": null,
+      "_key": "!items.effects!DlaPalSpell00208.2EP5ujWSLnkP1zV0"
+    }
+  ],
   "_key": "!items!DlaPalSpell00208"
 }

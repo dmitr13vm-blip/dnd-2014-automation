@@ -143,6 +143,38 @@
     }
   },
   "img": "icons/magic/light/orb-container-orange.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Protection from Evil and Good",
+      "img": "icons/magic/light/orb-container-orange.webp",
+      "transfer": false,
+      "_id": "6AM7tNmtE61BDJpv",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "disabled": false,
+      "duration": {
+        "value": 600,
+        "units": "seconds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "start": null,
+      "showIcon": 1,
+      "_key": "!items.effects!DlaPalSpell00009.6AM7tNmtE61BDJpv"
+    }
+  ],
   "_key": "!items!DlaPalSpell00009"
 }

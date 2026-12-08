@@ -1,0 +1,41 @@
+{
+  "_id": "DlaRewardGear006",
+  "_key": "!items!DlaRewardGear006",
+  "type": "container",
+  "name": "Pouch",
+  "img": "icons/containers/bags/pouch-leather-brown.webp",
+  "effects": [],
+  "system": {
+    "identifier": "pouch",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Pouch used in adventuring or daily life.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 1,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0.5,
+      "denomination": "gp"
+    },
+    "currency": {
+      "gp": 0
+    },
+    "capacity": {
+      "value": 6
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Кошель",
+        "description": "<p>Кошель для приключений и повседневных дел.</p>"
+      }
+    }
+  }
+}

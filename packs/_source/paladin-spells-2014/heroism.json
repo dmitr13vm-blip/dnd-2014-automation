@@ -213,6 +213,45 @@
     }
   },
   "img": "icons/sundries/flags/banner-sword-blue.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Heroism",
+      "img": "icons/sundries/flags/banner-sword-blue.webp",
+      "transfer": false,
+      "_id": "c4iy2EIj29eRA2qq",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.ci.value",
+            "value": "frightened",
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": 60,
+        "units": "seconds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "start": null,
+      "showIcon": 1,
+      "_key": "!items.effects!DlaPalSpell00008.c4iy2EIj29eRA2qq"
+    }
+  ],
   "_key": "!items!DlaPalSpell00008"
 }

@@ -132,7 +132,42 @@
     "prepared": 0,
     "ability": "cha"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Sleep",
+      "duration": {
+        "value": 60,
+        "units": "seconds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "disabled": false,
+      "_id": "MowBnXpRu2aG48i9",
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "incapacitated",
+        "unconscious"
+      ],
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "tint": "#ffffff",
+      "img": "icons/magic/control/sleep-bubble-purple.webp",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "sort": 0,
+      "showIcon": 2,
+      "start": null,
+      "_key": "!items.effects!DlaPalSpell00039.MowBnXpRu2aG48i9"
+    }
+  ],
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {

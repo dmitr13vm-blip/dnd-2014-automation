@@ -143,6 +143,38 @@
     }
   },
   "img": "icons/magic/life/ankh-shadow-green.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Death Ward",
+      "img": "icons/magic/life/ankh-shadow-green.webp",
+      "transfer": false,
+      "_id": "pTOjdHl8TyRdhRjl",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": 8,
+        "units": "hours",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "_key": "!items.effects!DlaPalSpell00228.pTOjdHl8TyRdhRjl"
+    }
+  ],
   "_key": "!items!DlaPalSpell00228"
 }

@@ -38,6 +38,7 @@ function netAttack(activity) {
 function weaponAttack(activity) {
   return activity?.type === "attack" && (activity.item?.type === "weapon"
     || isPaladinSpell(activity.item)
+    || activity.actor?.getFlag?.(MODULE, "spellSummon") === "spiritual-weapon"
     || activity.item?.getFlag?.(MODULE, "paladinLate")?.key === "dread-lord");
 }
 

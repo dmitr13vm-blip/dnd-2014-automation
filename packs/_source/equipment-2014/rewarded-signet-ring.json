@@ -1,0 +1,35 @@
+{
+  "_id": "DlaRewardGear004",
+  "_key": "!items!DlaRewardGear004",
+  "type": "loot",
+  "name": "Signet Ring",
+  "img": "icons/equipment/finger/ring-band-engraved-gold.webp",
+  "effects": [],
+  "system": {
+    "identifier": "signet-ring",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Signet Ring used in adventuring or daily life.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 5,
+      "denomination": "gp"
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Перстень-печатка",
+        "description": "<p>Перстень-печатка для приключений и повседневных дел.</p>"
+      }
+    }
+  }
+}

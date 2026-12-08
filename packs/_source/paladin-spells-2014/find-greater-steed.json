@@ -190,7 +190,19 @@
       "value": "<p>Summon a loyal spirit as a griffon, pegasus, peryton, dire wolf, rhinoceros, or saber-toothed tiger in an open space you can see. It uses that form’s statistics, has your choice of celestial, fey, or fiend as its type, and has Intelligence of at least 6. It understands one language you speak. You control it in combat and can communicate telepathically within one mile. While mounted, you may also affect the steed with a spell you cast that targets only yourself. The steed disappears when it reaches 0 hit points or when you dismiss it as an action. Casting again can return the same steed at full hit points. You may have only one steed bonded by this spell or Find Steed.</p>"
     }
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "QAbEeDGXCby1oGvV",
+      "_key": "!items.effects!DlaPalSpell00241.QAbEeDGXCby1oGvV",
+      "name": "Bonded Steed",
+      "type": "base",
+      "transfer": false,
+      "img": "icons/creatures/mammals/horse-portrait-brown.webp",
+      "system": {
+        "changes": []
+      }
+    }
+  ],
   "_id": "DlaPalSpell00241",
   "_key": "!items!DlaPalSpell00241",
   "flags": {

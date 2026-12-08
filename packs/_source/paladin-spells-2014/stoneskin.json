@@ -148,6 +148,63 @@
     }
   },
   "img": "icons/magic/earth/strike-fist-stone-gray.webp",
-  "effects": [],
+  "effects": [
+    {
+      "duration": {
+        "value": 1,
+        "units": "hours",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "disabled": true,
+      "_id": "cSVCA9h5OEo5lfBE",
+      "tint": "#ffffff",
+      "transfer": false,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "name": "Stoneskin",
+      "description": "",
+      "statuses": [],
+      "img": "icons/magic/earth/strike-fist-stone-gray.webp",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "value": "bludgeoning",
+            "priority": null,
+            "type": "add"
+          },
+          {
+            "key": "system.traits.dr.value",
+            "value": "piercing",
+            "priority": null,
+            "type": "add"
+          },
+          {
+            "key": "system.traits.dr.value",
+            "value": "slashing",
+            "priority": null,
+            "type": "add"
+          },
+          {
+            "key": "system.traits.dr.bypasses",
+            "value": "mgc",
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "_key": "!items.effects!DlaPalSpell00273.cSVCA9h5OEo5lfBE"
+    }
+  ],
   "_key": "!items!DlaPalSpell00273"
 }

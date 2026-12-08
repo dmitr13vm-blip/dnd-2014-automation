@@ -7,6 +7,7 @@ import { applySavingThrowAuras, savingThrowAuraBonus } from "./saving-throws.mjs
 import { SaveSheetDisplay } from "./save-sheet-display.mjs";
 import { AuraVisuals } from "./aura-visuals.mjs";
 import { registerPaladinHooks } from "./paladin/register.mjs";
+import { registerOrigins } from "./origins.mjs";
 import { contentLanguage, moduleText, registerContentLanguage } from "./content-language.mjs";
 
 const MODULE = "dnd-2014-automation";
@@ -161,6 +162,7 @@ Hooks.once("init", () => {
   registerVisualHooks();
   saveSheets.register(Hooks);
   registerPaladinHooks(supported);
+  registerOrigins(supported);
   registerWeaponCombat(supported);
   registerVampireHooks(supported, waitForAttack);
   registerAppearanceHooks();

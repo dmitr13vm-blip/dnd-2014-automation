@@ -170,6 +170,73 @@
     }
   },
   "img": "icons/magic/perception/eye-slit-orange.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Blindness",
+      "duration": {
+        "value": 1,
+        "units": "minutes",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "disabled": false,
+      "_id": "59WpbiZFULwixyvC",
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "blinded"
+      ],
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "tint": "#ffffff",
+      "img": "icons/commodities/biological/eye-brown-red.webp",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "sort": 0,
+      "showIcon": 2,
+      "start": null,
+      "_key": "!items.effects!DlaPalSpell00029.59WpbiZFULwixyvC"
+    },
+    {
+      "name": "Deafness",
+      "duration": {
+        "value": 1,
+        "units": "minutes",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "disabled": false,
+      "_id": "H0SG0oq3VfiCxBOQ",
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "deafened"
+      ],
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "tint": "#ffffff",
+      "img": "icons/commodities/biological/ear-grey-brown.webp",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "sort": 0,
+      "showIcon": 2,
+      "start": null,
+      "_key": "!items.effects!DlaPalSpell00029.H0SG0oq3VfiCxBOQ"
+    }
+  ],
   "_key": "!items!DlaPalSpell00029"
 }

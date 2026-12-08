@@ -131,6 +131,57 @@
     }
   },
   "img": "icons/skills/movement/arrow-upward-yellow.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Freedom of Movement",
+      "duration": {
+        "value": 1,
+        "units": "hours",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "disabled": true,
+      "_id": "OnWa3f4IQ3pneB5T",
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "tint": "#ffffff",
+      "img": "icons/skills/movement/arrow-upward-yellow.webp",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.di.value",
+            "value": "paralyzed",
+            "priority": null,
+            "type": "add"
+          },
+          {
+            "key": "system.traits.di.value",
+            "value": "restrained",
+            "priority": null,
+            "type": "add"
+          },
+          {
+            "key": "system.attributes.movement.ignoredDifficultTerrain",
+            "value": "all",
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "_key": "!items.effects!DlaPalSpell00244.OnWa3f4IQ3pneB5T"
+    }
+  ],
   "_key": "!items!DlaPalSpell00244"
 }

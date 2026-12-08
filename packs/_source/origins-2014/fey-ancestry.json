@@ -1,0 +1,34 @@
+{
+  "_id": "DlaOriginFeat001",
+  "_key": "!items!DlaOriginFeat001",
+  "type": "feat",
+  "name": "Fey Ancestry",
+  "img": "icons/consumables/plants/leaf-veins-glowing-green.webp",
+  "effects": [],
+  "system": {
+    "identifier": "fey-ancestry",
+    "source": {
+      "book": "PHB",
+      "rules": "2014",
+      "license": "CC-BY-4.0"
+    },
+    "description": {
+      "value": "<p>You have advantage on saves against being charmed. Magic cannot put you to sleep.</p>"
+    },
+    "type": {
+      "value": "race"
+    },
+    "properties": [
+      "trait"
+    ]
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Наследие фей",
+        "description": "<p>Ты совершаешь с преимуществом спасброски против очарования. Магия не может усыпить тебя.</p>"
+      },
+      "originFeature": true
+    }
+  }
+}

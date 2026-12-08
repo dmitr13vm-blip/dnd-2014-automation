@@ -156,6 +156,38 @@
     }
   },
   "img": "icons/commodities/gems/pearl-swirl-teal.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Encased in Resilient Sphere",
+      "img": "icons/commodities/gems/pearl-swirl-teal.webp",
+      "transfer": false,
+      "_id": "tMUWOKD27zNJgv99",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": 1,
+        "units": "minutes",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "_key": "!items.effects!DlaPalSpell00259.tMUWOKD27zNJgv99"
+    }
+  ],
   "_key": "!items!DlaPalSpell00259"
 }

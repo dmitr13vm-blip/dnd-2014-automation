@@ -98,7 +98,8 @@ test("Find Steed uses five module-owned native summon profiles", async () => {
   const actors = await Promise.all((await readdir(actorRoot)).map(file => json(new URL(file, actorRoot))));
   const prefix = "Compendium.dnd-2014-automation.paladin-steeds-2014.Actor.";
   assert.ok(activity.profiles.every(profile => actors.some(actor => profile.uuid === prefix + actor._id)));
-  assert.ok(actors.every(actor => actor.system.abilities.int.value >= 6));
+  assert.ok(actors.filter(actor => activity.profiles.some(profile => profile.uuid === prefix + actor._id))
+    .every(actor => actor.system.abilities.int.value >= 6));
   for (const actor of actors) {
     for (const item of actor.items) {
       assert.equal(item._key, `!actors.items!${actor._id}.${item._id}`);

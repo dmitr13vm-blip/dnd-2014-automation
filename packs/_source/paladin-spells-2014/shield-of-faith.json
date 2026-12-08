@@ -148,6 +148,45 @@
     }
   },
   "img": "icons/magic/defensive/shield-barrier-deflect-gold.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Shield of Faith",
+      "duration": {
+        "value": 600,
+        "units": "seconds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "disabled": true,
+      "_id": "FKDbXBUs6VJlf8ZY",
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "tint": "#ffffff",
+      "img": "icons/magic/defensive/shield-barrier-deflect-gold.webp",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.ac.bonus",
+            "value": 2,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "_key": "!items.effects!DlaPalSpell00011.FKDbXBUs6VJlf8ZY"
+    }
+  ],
   "_key": "!items!DlaPalSpell00011"
 }

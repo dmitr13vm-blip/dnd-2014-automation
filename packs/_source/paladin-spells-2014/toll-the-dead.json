@@ -1,0 +1,89 @@
+{
+  "_id": "DlaBwSpell000001",
+  "_key": "!items!DlaBwSpell000001",
+  "type": "spell",
+  "name": "Toll the Dead",
+  "img": "icons/magic/death/skull-humanoid-runes-red.webp",
+  "system": {
+    "identifier": "toll-the-dead",
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Choose a creature you can see within 60 feet. On a failed Wisdom save it takes 1d8 necrotic damage, or 1d12 if it is missing any hit points. Add a die at levels 5, 11, and 17.</p>"
+    },
+    "level": 0,
+    "school": "nec",
+    "method": "spell",
+    "ability": "cha",
+    "prepared": 2,
+    "properties": [
+      "vocal",
+      "somatic"
+    ],
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "duration": {
+      "units": "inst"
+    },
+    "range": {
+      "units": "ft",
+      "value": "60"
+    },
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": true
+      }
+    },
+    "activities": {
+      "DlaClerCantrip00": {
+        "_id": "DlaClerCantrip00",
+        "type": "save",
+        "consumption": {
+          "spellSlot": false,
+          "targets": []
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting"
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 8,
+              "types": [
+                "necrotic"
+              ],
+              "scaling": {
+                "mode": "whole",
+                "number": 1
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "blessedWarriorSpell": true,
+      "paladinSpell": false,
+      "contentLocale": {
+        "name": "Погребальный звон",
+        "description": "<p>Видимое существо в пределах 60 футов совершает спасбросок Мудрости. При провале оно получает 1к8 некротического урона или 1к12, если уже потеряло хиты. На 5-м, 11-м и 17-м уровнях добавляется кость.</p>"
+      }
+    }
+  }
+}

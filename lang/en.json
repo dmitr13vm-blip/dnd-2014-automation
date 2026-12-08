@@ -83,7 +83,7 @@
       "TurnedReaction": "Turned creatures cannot take reactions.",
       "WrongLevel": "This action requires an eligible 2014 paladin.",
       "OptionSetting": "Optional paladin features from Tasha",
-      "OptionHint": "Enables the additional fighting styles, Harness Divine Power and Martial Versatility.",
+      "OptionHint": "Enables Tasha’s additional Paladin styles, class features, and spells.",
       "OptionsDisabled": "The GM has not enabled the optional paladin features.",
       "TwoCantrips": "Choose two cantrips.",
       "NoRecoverableSlots": "There are no expended spell slots at the permitted levels.",
@@ -240,7 +240,8 @@
         "glorious-counter": "Glorious Defense · Counterattack",
         "living-legend-save": "Living Legend · Reroll save",
         "mortal-plane": "Mortal Bulwark · Plane",
-        "rebuke-the-violent": "Rebuke the Violent"
+        "rebuke-the-violent": "Rebuke the Violent",
+        "counterspell": "Counterspell"
       },
       "Prompt": {
         "undying-sentinel": "This damage would drop you to 0 HP. Spend Undying Sentinel to stay at 1 HP?",
@@ -256,8 +257,47 @@
         "mortal-bulwark": "Ask {target} for a Charisma save against banishment?",
         "mortal-plane": "Is {target} currently away from its home plane? Confirm to banish it.",
         "elder-champion": "Choose a casting time for the spell.",
-        "rebuke-the-violent": "Use your reaction and Channel Divinity to rebuke {target} for up to {amount} damage?"
-      }
+        "rebuke-the-violent": "Use your reaction and Channel Divinity to rebuke {target} for up to {amount} damage?",
+        "counterspell": "{caster} is casting {spell}. Use a reaction and a slot to try Counterspell?"
+      },
+      "SpellOption": "Choose effect",
+      "SpellNoEffect": "This spell has no applicable effect for that option.",
+      "SanctuaryBlocked": "Sanctuary stopped the attack against {target}. Choose a different target if one is available.",
+      "ShroudSlow": "Spirit Shroud: slowed",
+      "Restoration": {
+        "diseased": "Disease",
+        "blinded": "Blinded",
+        "deafened": "Deafened",
+        "paralyzed": "Paralyzed",
+        "poisoned": "Poisoned"
+      },
+      "RewardedGear": "Take Rewarded equipment",
+      "RewardedChooseGame": "Select the gaming set granted by your background.",
+      "LuckyPrompt": "Spend one luck point to roll an additional d20?",
+      "LuckyResult": "Choose which d20 to keep",
+      "LuckyOriginal": "Original roll ({value})",
+      "LuckyNew": "Luck die ({value})",
+      "FormerAlignment": "Original alignment",
+      "HuntersMarkOnHit": "Hunter’s Mark damage is rolled with the matching weapon hit.",
+      "NoCounterspell": "There is no visible spell to interrupt within 60 feet.",
+      "CounterspellSuccess": "Counterspell interrupted {spell}.",
+      "CounterspellFailed": "Counterspell did not interrupt {spell}.",
+      "GuardiansSpare": "Choose the creatures your spirit guardians will spare.",
+      "GuardiansSlow": "Spirit Guardians: halved speed",
+      "Radiant": "Radiant",
+      "Necrotic": "Necrotic",
+      "Rite": {
+        "atonement": "Atonement",
+        "bless-water": "Bless Water",
+        "coming-of-age": "Coming of Age",
+        "dedication": "Dedication",
+        "funeral-rite": "Funeral Rite",
+        "wedding": "Wedding"
+      },
+      "UseSpellD4": "Use the bonus d4 on this roll?",
+      "AttackNumberGeneric": "Make attack {index} of {total}?",
+      "GuardianPulse": "The guardian deals {amount} radiant damage to {target}.",
+      "SlotLevel": "Level {level} slot"
     }
   }
 }

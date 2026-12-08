@@ -144,6 +144,38 @@
     }
   },
   "img": "icons/skills/wounds/blood-cells-disease-green.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Detect Poison and Disease",
+      "img": "icons/skills/wounds/blood-cells-disease-green.webp",
+      "transfer": false,
+      "_id": "sU0iSYHVDqfwDwMs",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "disabled": false,
+      "duration": {
+        "value": 600,
+        "units": "seconds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "start": null,
+      "showIcon": 1,
+      "_key": "!items.effects!DlaPalSpell00006.sU0iSYHVDqfwDwMs"
+    }
+  ],
   "_key": "!items!DlaPalSpell00006"
 }

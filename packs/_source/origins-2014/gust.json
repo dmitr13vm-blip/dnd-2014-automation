@@ -1,0 +1,61 @@
+{
+  "system": {
+    "level": 0,
+    "school": "trs",
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "range": {
+      "units": "ft",
+      "value": "30"
+    },
+    "properties": [
+      "somatic"
+    ],
+    "duration": {
+      "units": "inst",
+      "value": ""
+    },
+    "activities": {
+      "DlaOriginCastAct": {
+        "_id": "DlaOriginCastAct",
+        "type": "utility",
+        "consumption": {
+          "spellSlot": false
+        }
+      }
+    },
+    "description": {
+      "value": "<p>Your choice of effect is a brief harmless wind, moving a light object, or pushing a Medium or smaller creature five feet on a failed Strength save.</p>"
+    },
+    "identifier": "gust",
+    "ability": "int",
+    "method": "innate",
+    "prepared": 2,
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    }
+  },
+  "img": "icons/magic/air/wind-swirl-gray-blue.webp",
+  "effects": [],
+  "_id": "DlaOriginSpl0022",
+  "_key": "!items!DlaOriginSpl0022",
+  "name": "Gust",
+  "type": "spell",
+  "flags": {
+    "dnd-2014-automation": {
+      "originSpell": true,
+      "contentLocale": {
+        "name": "Порыв",
+        "description": "<p>Небольшой порыв ветра может оттолкнуть Среднее или меньшее существо на 5 футов при провале спасброска Силы, сдвинуть лёгкий предмет или создать безвредный эффект.</p>"
+      }
+    }
+  }
+}

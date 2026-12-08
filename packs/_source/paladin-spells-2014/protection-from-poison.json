@@ -145,6 +145,45 @@
     }
   },
   "img": "icons/skills/toxins/symbol-poison-drop-skull-green.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Protection from Poison",
+      "duration": {
+        "value": 1,
+        "units": "hours",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "disabled": false,
+      "_id": "dNSELIYDQMBopj0Z",
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "tint": "#ffffff",
+      "img": "icons/skills/toxins/symbol-poison-drop-skull-green.webp",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "value": "poison",
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "_key": "!items.effects!DlaPalSpell00018.dNSELIYDQMBopj0Z"
+    }
+  ],
   "_key": "!items!DlaPalSpell00018"
 }

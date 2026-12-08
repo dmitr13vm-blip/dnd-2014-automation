@@ -24,11 +24,15 @@
     "target": {
       "affects": {
         "type": "creature",
-        "count": "1"
+        "count": "",
+        "choice": true
       }
     },
     "properties": [
-      "vocal"
+      "vocal",
+      "somatic",
+      "material",
+      "ritual"
     ],
     "activities": {
       "DlaTierSpellCast": {
@@ -45,7 +49,12 @@
     "prepared": 0,
     "ability": "cha",
     "description": {
-      "value": "<p>An hour-long rite whose blessing, consecration or restoration depends on the chosen ceremony.</p>"
+      "value": "<p>Perform a rite with one hour of casting. Atonement restores an earlier alignment with a DC 20 Insight check. Bless Water makes a vial of holy water. Coming of Age adds 1d4 to a young humanoid’s ability checks for 24 hours. Dedication adds 1d4 to a humanoid’s saving throws for 24 hours. Funeral Rite protects a corpse from becoming undead for seven days unless Wish intervenes. Wedding grants two willing adult humanoids +2 AC for seven days while they are within 30 feet of each other. Coming of Age and Dedication each benefit an individual once. Wedding may benefit a creature again only if widowed.</p>"
+    },
+    "materials": {
+      "value": "Powdered silver worth 25 gp, which the spell consumes",
+      "cost": 25,
+      "consumed": true
     }
   },
   "effects": [],
@@ -57,7 +66,7 @@
       "paladinOptionalSpell": true,
       "contentLocale": {
         "name": "Церемония",
-        "description": "<p>Часовой обряд. Благословение, освящение или восстановление зависят от выбранного обряда.</p>",
+        "description": "<p>Обряд занимает час. «Искупление» возвращает прежнее мировоззрение при успешной проверке Проницательности Сл 20. «Благословение воды» создаёт флакон святой воды. «Совершеннолетие» даёт молодому гуманоиду 1к4 к проверкам на 24 часа. «Посвящение» даёт гуманоиду 1к4 к спасброскам на 24 часа. «Погребение» защищает тело от превращения в нежить на семь дней, кроме воздействия «Исполнения желаний». «Свадьба» даёт двум согласным взрослым гуманоидам +2 к КД на семь дней, пока они не дальше 30 футов друг от друга. Совершеннолетие и посвящение дают бонус один раз, свадьба повторно даёт его только овдовевшему существу.</p>",
         "oldDescription": "9386e3ed",
         "oldBook": "Xanathar's Guide to Everything"
       }

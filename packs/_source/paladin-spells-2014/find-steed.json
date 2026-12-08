@@ -216,6 +216,18 @@
     }
   },
   "img": "icons/environment/creatures/horse-brown.webp",
-  "effects": [],
+  "effects": [
+    {
+      "_id": "QAbEeDGXCby1oGvV",
+      "_key": "!items.effects!DlaPalSpell00014.QAbEeDGXCby1oGvV",
+      "name": "Bonded Steed",
+      "type": "base",
+      "transfer": false,
+      "img": "icons/creatures/mammals/horse-portrait-brown.webp",
+      "system": {
+        "changes": []
+      }
+    }
+  ],
   "_key": "!items!DlaPalSpell00014"
 }

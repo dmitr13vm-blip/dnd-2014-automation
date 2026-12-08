@@ -5,8 +5,9 @@ const SETTING = "contentLanguage";
 const packNames = {
   "paladin-2014": { en: "Paladin (2014)", ru: "Паладин (2014)" },
   "paladin-spells-2014": { en: "Paladin Spells (2014)", ru: "Заклинания паладина (2014)" },
-  "paladin-steeds-2014": { en: "Paladin Steeds (2014)", ru: "Скакуны паладина (2014)" },
+  "paladin-steeds-2014": { en: "Paladin Summons (2014)", ru: "Призываемые существа паладина (2014)" },
   "equipment-2014": { en: "Weapons & Equipment (2014)", ru: "Оружие и снаряжение (2014)" },
+  "origins-2014": { en: "Species & Backgrounds (2014)", ru: "Расы и предыстории (2014)" },
   "enemies-2014": { en: "Enemies (2014)", ru: "Противники (2014)" }
 };
 const defaultActivities = {
@@ -17,7 +18,8 @@ const defaultActivities = {
 };
 
 const entries = Object.values(content).flatMap(Object.values);
-const byIdentifier = new Map(entries.map(entry => [entry.key, entry]));
+const byIdentifier = new Map(entries.slice().reverse().map(entry => [entry.key, entry]));
+const originByIdentifier = new Map(Object.values(content["origins-2014"]).map(entry => [entry.key, entry]));
 const featureNames = new Map(Object.values(content["paladin-2014"]).map(entry => [entry.names.en, entry.names.ru]));
 featureNames.set("Aura Radius", "Радиус аур");
 const effectNames = {
@@ -76,9 +78,11 @@ function entryFor(doc) {
     if (embedded) return embedded;
   }
   if (flags?.testEnemy === "vampire-spawn") return vampire;
+  const identifier = `${doc.type}:${doc.system?.identifier}`;
+  if (flags?.originSpell) return originByIdentifier.get(identifier);
   if (flags && ["contentLocale", "paladinFeature", "paladinOath", "paladinSpell", "paladinStyle",
     "paladinChannel", "paladinLate", "legacyWeapon", "gearKey"].some(key => key in flags)) {
-    return byIdentifier.get(`${doc.type}:${doc.system?.identifier}`);
+    return byIdentifier.get(identifier);
   }
 }
 

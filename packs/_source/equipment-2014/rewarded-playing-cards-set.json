@@ -1,0 +1,47 @@
+{
+  "_id": "DlaRewardGear008",
+  "_key": "!items!DlaRewardGear008",
+  "type": "tool",
+  "name": "Playing Cards",
+  "img": "icons/sundries/gaming/playing-cards.webp",
+  "effects": [],
+  "system": {
+    "identifier": "playing-cards-set",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Playing Cards used in adventuring or daily life.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0.5,
+      "denomination": "gp"
+    },
+    "type": {
+      "value": "game",
+      "baseItem": "card"
+    },
+    "ability": "wis",
+    "activities": {
+      "DlaRewardToolAct": {
+        "_id": "DlaRewardToolAct",
+        "type": "check"
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Игральные карты",
+        "description": "<p>Игральные карты для приключений и повседневных дел.</p>"
+      },
+      "rewardedGamingSet": "card"
+    }
+  }
+}

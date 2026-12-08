@@ -1,4 +1,6 @@
 import { registerHigherSpellHooks } from "./higher-spells.mjs";
+import { registerSpellAutomation } from "./spell-automation.mjs";
+import { registerSpellSummons } from "./spell-summons.mjs";
 import { registerDecisions } from "./decisions.mjs";
 import { permanentAlacrity, registerHighLevelHooks } from "./high-level.mjs";
 import { activePower, isPaladinSpell, lateActivation, lateFeature, restorePowerLight, syncLateProgression } from "./progression.mjs";
@@ -91,6 +93,8 @@ export function registerPaladinHooks(supported) {
   registerDecisions(supported);
   registerHighLevelHooks(supported);
   registerHigherSpellHooks(supported);
+  registerSpellAutomation(supported);
+  registerSpellSummons(supported);
   registerLateReactions(supported);
 
   Hooks.on("dnd5e.preUseActivity", (activity, usage, dialog, message) => {

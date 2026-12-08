@@ -1,0 +1,42 @@
+{
+  "_id": "DlaRewardFeat001",
+  "_key": "!items!DlaRewardFeat001",
+  "type": "feat",
+  "name": "Lucky",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "lucky",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>You have three luck points per long rest. Spend a point after an attack roll, ability check, or saving throw is rolled, before its outcome is decided. Roll another d20 and choose which d20 to use. You can also spend a point when an attack is made against you, and choose your d20 or the attacker’s.</p>"
+    },
+    "type": {
+      "value": "feat"
+    },
+    "activities": {},
+    "advancement": {},
+    "uses": {
+      "max": "3",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Везунчик",
+        "description": "<p>Три очка удачи за продолжительный отдых. После броска атаки, проверки или спасброска, но до объявления исхода, потрать очко, брось дополнительный к20 и выбери, какой оставить. Когда атакуют тебя, можно потратить очко, бросить к20 и выбрать свою кость или кость нападающего.</p>"
+      },
+      "originFeature": true
+    }
+  }
+}

@@ -1,4 +1,4 @@
-# D&D 2014 Automation 0.0.10
+# D&D 2014 Automation 0.0.11
 
 This first prototype targets Foundry VTT 14.369 and D&D 5e 6.1.2 with the 2014 (Legacy) rules. It ships its own 2014 Paladin class and shows Aura of Protection in the standard saving throw workflow and character sheet. English and Russian UI translations are provided.
 
@@ -13,6 +13,14 @@ Inspect runtime diagnostics in the browser console with `game.modules.get("dnd-2
 ## Content language
 
 Open **Game Settings → Configure Settings → D&D 2014 Automation → Module content language**. Choose **English** or **Русский**, save, and reload when Foundry prompts. The selection applies to this client and changes the module’s compendium and imported content, including names, descriptions, and module prompts. Custom names and descriptions are preserved. Source labels show the original rulebooks. The module uses open English material from SRD 5.1 and original wording for rules outside that license.
+
+## Spells and origins
+
+The 2014 Paladin Spells pack has 116 entries covering the PHB list, XGE and TCE additions, all nine oaths, and Blessed Warrior choices. Turn on the optional Tasha Paladin features world setting to see the five TCE additions when preparing spells. Oath spells are prepared by advancement.
+
+Select targets before casting. Foundry uses its standard roll dialogs for spell damage and healing. The module resolves supported saves, effects, and concentration links. Place persistent spell templates on the scene. The GM adjudicates spell outcomes that depend on the fiction, such as divination answers or commands.
+
+Drop a half-elf or Rewarded from **Species & Backgrounds (2014)** onto the character sheet and complete its advancement choices. Rewarded’s equipment button appears on the sheet after adding the background. The choices that expand spell lists through a dragonmark or the Magic Initiate feat are handled separately from the Paladin spellbook.
 
 ## Paladin levels 1–6
 

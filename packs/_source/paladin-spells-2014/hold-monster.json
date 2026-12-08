@@ -166,6 +166,40 @@
     }
   },
   "img": "icons/magic/control/debuff-chains-shackles-movement-purple.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Hold Monster",
+      "duration": {
+        "value": 1,
+        "units": "minutes",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "disabled": false,
+      "_id": "1nGyCW9SEQ2TusXw",
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "paralyzed"
+      ],
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "tint": "#ffffff",
+      "img": "icons/magic/control/debuff-chains-shackles-movement-purple.webp",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "sort": 0,
+      "showIcon": 2,
+      "start": null,
+      "_key": "!items.effects!DlaPalSpell00249.1nGyCW9SEQ2TusXw"
+    }
+  ],
   "_key": "!items!DlaPalSpell00249"
 }

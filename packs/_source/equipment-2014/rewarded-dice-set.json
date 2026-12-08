@@ -1,0 +1,47 @@
+{
+  "_id": "DlaRewardGear007",
+  "_key": "!items!DlaRewardGear007",
+  "type": "tool",
+  "name": "Dice Set",
+  "img": "icons/sundries/gaming/dice-runed-brown.webp",
+  "effects": [],
+  "system": {
+    "identifier": "dice-set",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Dice Set used in adventuring or daily life.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0.1,
+      "denomination": "gp"
+    },
+    "type": {
+      "value": "game",
+      "baseItem": "dice"
+    },
+    "ability": "wis",
+    "activities": {
+      "DlaRewardToolAct": {
+        "_id": "DlaRewardToolAct",
+        "type": "check"
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Кости",
+        "description": "<p>Кости для приключений и повседневных дел.</p>"
+      },
+      "rewardedGamingSet": "dice"
+    }
+  }
+}

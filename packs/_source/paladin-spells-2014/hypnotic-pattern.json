@@ -155,6 +155,72 @@
     }
   },
   "img": "icons/magic/air/air-burst-spiral-large-pink.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Hypnotic Pattern",
+      "duration": {
+        "value": 1,
+        "units": "minutes",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "disabled": true,
+      "_id": "SQnfuD2rHVcyLZ4j",
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "charmed",
+        "incapacitated"
+      ],
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "tint": "#ffffff",
+      "img": "icons/magic/air/air-burst-spiral-large-pink.webp",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.burrow",
+            "value": 0,
+            "priority": null,
+            "type": "override"
+          },
+          {
+            "key": "system.attributes.movement.climb",
+            "value": 0,
+            "priority": null,
+            "type": "override"
+          },
+          {
+            "key": "system.attributes.movement.fly",
+            "value": 0,
+            "priority": null,
+            "type": "override"
+          },
+          {
+            "key": "system.attributes.movement.swim",
+            "value": 0,
+            "priority": null,
+            "type": "override"
+          },
+          {
+            "key": "system.attributes.movement.walk",
+            "value": 0,
+            "priority": null,
+            "type": "override"
+          }
+        ]
+      },
+      "sort": 0,
+      "showIcon": 2,
+      "start": null,
+      "_key": "!items.effects!DlaPalSpell00251.SQnfuD2rHVcyLZ4j"
+    }
+  ],
   "_key": "!items!DlaPalSpell00251"
 }

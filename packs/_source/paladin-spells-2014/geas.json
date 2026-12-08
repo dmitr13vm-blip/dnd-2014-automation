@@ -171,6 +171,40 @@
     }
   },
   "img": "icons/magic/control/control-influence-puppet.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Geas",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "disabled": false,
+      "_id": "zSoZHHi7BA6IAeoj",
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "charmed"
+      ],
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "tint": "#ffffff",
+      "img": "icons/magic/control/control-influence-puppet.webp",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "sort": 0,
+      "showIcon": 2,
+      "start": null,
+      "_key": "!items.effects!DlaPalSpell00245.zSoZHHi7BA6IAeoj"
+    }
+  ],
   "_key": "!items!DlaPalSpell00245"
 }

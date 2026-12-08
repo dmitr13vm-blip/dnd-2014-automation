@@ -143,6 +143,38 @@
     }
   },
   "img": "icons/creatures/eyes/humanoid-single-purple-blue.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Detect Magic",
+      "img": "icons/creatures/eyes/humanoid-single-purple-blue.webp",
+      "transfer": false,
+      "_id": "aECXb2lVtpxEieFy",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "disabled": false,
+      "duration": {
+        "value": 600,
+        "units": "seconds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "start": null,
+      "showIcon": 1,
+      "_key": "!items.effects!DlaPalSpell00005.aECXb2lVtpxEieFy"
+    }
+  ],
   "_key": "!items!DlaPalSpell00005"
 }

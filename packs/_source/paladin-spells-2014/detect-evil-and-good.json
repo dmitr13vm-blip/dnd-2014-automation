@@ -142,6 +142,38 @@
     }
   },
   "img": "icons/creatures/unholy/demon-hairy-winged-pink.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Detect Evil and Good",
+      "img": "icons/creatures/unholy/demon-hairy-winged-pink.webp",
+      "transfer": false,
+      "_id": "FEls4EgTzNFVfue0",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "disabled": false,
+      "duration": {
+        "value": 600,
+        "units": "seconds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "start": null,
+      "showIcon": 1,
+      "_key": "!items.effects!DlaPalSpell00004.FEls4EgTzNFVfue0"
+    }
+  ],
   "_key": "!items!DlaPalSpell00004"
 }

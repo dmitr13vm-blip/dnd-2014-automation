@@ -1,0 +1,35 @@
+{
+  "_id": "DlaRewardGear001",
+  "_key": "!items!DlaRewardGear001",
+  "type": "loot",
+  "name": "Ink Bottle",
+  "img": "icons/consumables/potions/potion-bottle-corked-labeled-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "ink-bottle",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Ink Bottle used in adventuring or daily life.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 10,
+      "denomination": "gp"
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Флакон чёрных чернил",
+        "description": "<p>Флакон чёрных чернил для приключений и повседневных дел.</p>"
+      }
+    }
+  }
+}

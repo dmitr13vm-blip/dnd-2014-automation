@@ -1,0 +1,33 @@
+{
+  "_id": "DlaOriginFeat002",
+  "_key": "!items!DlaOriginFeat002",
+  "type": "feat",
+  "name": "Mask of the Wild",
+  "img": "icons/consumables/plants/leaf-veins-glowing-green.webp",
+  "effects": [],
+  "system": {
+    "identifier": "mask-of-the-wild",
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>You can attempt to hide when natural phenomena such as foliage, heavy rain, snow, or mist only lightly obscure you.</p>"
+    },
+    "type": {
+      "value": "race"
+    },
+    "properties": [
+      "trait"
+    ]
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Маскировка в дикой местности",
+        "description": "<p>Можно попытаться спрятаться, даже если листва, сильный дождь, снегопад, туман или другое природное явление лишь слегка заслоняют тебя.</p>"
+      },
+      "originFeature": true
+    }
+  }
+}

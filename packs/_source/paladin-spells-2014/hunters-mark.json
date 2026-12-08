@@ -224,6 +224,38 @@
     }
   },
   "img": "icons/skills/targeting/target-strike-gray.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Hunter's Mark",
+      "img": "icons/skills/targeting/target-strike-gray.webp",
+      "transfer": false,
+      "_id": "kvWA9VXTXLNvjBIn",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "disabled": false,
+      "duration": {
+        "value": 3600,
+        "units": "seconds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "start": null,
+      "showIcon": 1,
+      "_key": "!items.effects!DlaPalSpell00025.kvWA9VXTXLNvjBIn"
+    }
+  ],
   "_key": "!items!DlaPalSpell00025"
 }

@@ -1,0 +1,35 @@
+{
+  "_id": "DlaRewardGear005",
+  "_key": "!items!DlaRewardGear005",
+  "type": "loot",
+  "name": "Fine Clothes",
+  "img": "icons/equipment/chest/robe-collared-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "fine-clothes",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Fine Clothes used in adventuring or daily life.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 6,
+      "units": "lb"
+    },
+    "price": {
+      "value": 15,
+      "denomination": "gp"
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Хорошая одежда",
+        "description": "<p>Хорошая одежда для приключений и повседневных дел.</p>"
+      }
+    }
+  }
+}

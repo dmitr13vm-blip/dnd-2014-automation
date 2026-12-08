@@ -155,6 +155,40 @@
     }
   },
   "img": "icons/magic/control/debuff-chains-shackle-movement-red.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Hold Person",
+      "duration": {
+        "value": 1,
+        "units": "minutes",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "disabled": true,
+      "_id": "HH5YVjzxkwXpDZS0",
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "paralyzed"
+      ],
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "tint": "#ffffff",
+      "img": "icons/magic/control/debuff-chains-shackle-movement-red.webp",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "sort": 0,
+      "showIcon": 2,
+      "start": null,
+      "_key": "!items.effects!DlaPalSpell00026.HH5YVjzxkwXpDZS0"
+    }
+  ],
   "_key": "!items!DlaPalSpell00026"
 }

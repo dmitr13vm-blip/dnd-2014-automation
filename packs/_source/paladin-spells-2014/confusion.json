@@ -208,7 +208,39 @@
     "prepared": 0,
     "ability": "cha"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Confused",
+      "img": "icons/magic/air/wind-vortex-swirl-purple.webp",
+      "transfer": false,
+      "_id": "XzyaEWZwDrsUuAxr",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": 1,
+        "units": "minutes",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "_key": "!items.effects!DlaPalSpell00221.XzyaEWZwDrsUuAxr"
+    }
+  ],
   "sort": 0,
   "flags": {
     "dnd-2014-automation": {

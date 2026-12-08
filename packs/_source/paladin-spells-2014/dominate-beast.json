@@ -323,6 +323,139 @@
     }
   },
   "img": "icons/creatures/mammals/bull-horned-blue.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Dominated Beast: 4th Level",
+      "duration": {
+        "value": 1,
+        "units": "minutes",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "disabled": true,
+      "_id": "fX9KJAQYigkiCMhL",
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "charmed"
+      ],
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "tint": "#ffffff",
+      "img": "icons/creatures/mammals/bull-horned-blue.webp",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "sort": 0,
+      "showIcon": 2,
+      "start": null,
+      "_key": "!items.effects!DlaPalSpell00237.fX9KJAQYigkiCMhL"
+    },
+    {
+      "name": "Dominated Beast: 5th Level",
+      "duration": {
+        "value": 10,
+        "units": "minutes",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "disabled": true,
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "charmed"
+      ],
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "tint": "#ffffff",
+      "img": "icons/creatures/mammals/bull-horned-blue.webp",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "sort": 0,
+      "showIcon": 2,
+      "start": null,
+      "_id": "YxbwZ5OKWuDoAeeG",
+      "_key": "!items.effects!DlaPalSpell00237.YxbwZ5OKWuDoAeeG"
+    },
+    {
+      "name": "Dominated Beast: 6th Level",
+      "duration": {
+        "value": 1,
+        "units": "hours",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "disabled": true,
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "charmed"
+      ],
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "tint": "#ffffff",
+      "img": "icons/creatures/mammals/bull-horned-blue.webp",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "sort": 0,
+      "showIcon": 2,
+      "start": null,
+      "_id": "eLfg2AYO32DCtzG1",
+      "_key": "!items.effects!DlaPalSpell00237.eLfg2AYO32DCtzG1"
+    },
+    {
+      "name": "Dominated Beast: 7th Level",
+      "duration": {
+        "value": 8,
+        "units": "hours",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "disabled": true,
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "charmed"
+      ],
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "tint": "#ffffff",
+      "img": "icons/creatures/mammals/bull-horned-blue.webp",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "sort": 0,
+      "showIcon": 2,
+      "start": null,
+      "_id": "ojk5aU3AWnbZjwxB",
+      "_key": "!items.effects!DlaPalSpell00237.ojk5aU3AWnbZjwxB"
+    }
+  ],
   "_key": "!items!DlaPalSpell00237"
 }

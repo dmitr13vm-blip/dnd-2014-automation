@@ -1,0 +1,56 @@
+{
+  "_id": "DlaRewardFeat003",
+  "_key": "!items!DlaRewardFeat003",
+  "type": "feat",
+  "name": "Skilled",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "skilled",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Choose any three skill or tool proficiencies, in any combination.</p>"
+    },
+    "type": {
+      "value": "feat"
+    },
+    "activities": {},
+    "advancement": {
+      "DlaOriginTrait03": {
+        "_id": "DlaOriginTrait03",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 3,
+              "pool": [
+                "skills:*",
+                "tool:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Одарённый",
+        "description": "<p>Выбери владение любыми тремя навыками или инструментами в любом сочетании.</p>"
+      },
+      "originFeature": true
+    }
+  }
+}

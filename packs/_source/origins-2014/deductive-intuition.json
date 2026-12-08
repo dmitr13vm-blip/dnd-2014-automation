@@ -1,0 +1,33 @@
+{
+  "_id": "DlaOriginFeat003",
+  "_key": "!items!DlaOriginFeat003",
+  "type": "feat",
+  "name": "Deductive Intuition",
+  "img": "icons/consumables/plants/leaf-veins-glowing-green.webp",
+  "effects": [],
+  "system": {
+    "identifier": "deductive-intuition",
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Add 1d4 to Intelligence (Investigation) and Wisdom (Insight) checks.</p>"
+    },
+    "type": {
+      "value": "race"
+    },
+    "properties": [
+      "trait"
+    ]
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Дедуктивная интуиция",
+        "description": "<p>Добавляй 1к4 к проверкам Интеллекта (Расследование) и Мудрости (Проницательность).</p>"
+      },
+      "originFeature": true
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "_id": "DlaRewarded00001",
+  "_key": "!items!DlaRewarded00001",
+  "type": "background",
+  "name": "Rewarded",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "rewarded",
+    "source": {
+      "book": "BMT",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>A stroke of fortune turned a difficult life into a chance to adventure. Gain Insight and Persuasion, one language and one gaming set proficiency of your choice. Choose Lucky, Magic Initiate, or Skilled. Your gear includes black ink, a pen, five sheets of paper, the gaming set you know, a signet ring, fine clothing, and a pouch with 18 gp.</p>"
+    },
+    "advancement": {
+      "DlaOriginTrait05": {
+        "_id": "DlaOriginTrait05",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:ins",
+            "skills:per"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaOriginTrait06": {
+        "_id": "DlaOriginTrait06",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaOriginTrait07": {
+        "_id": "DlaOriginTrait07",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:game:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaRewardChoice0": {
+        "_id": "DlaRewardChoice0",
+        "type": "ItemChoice",
+        "configuration": {
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "allowDrops": false,
+          "type": "feat",
+          "pool": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaRewardFeat001"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaRewardFeat002"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaRewardFeat003"
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Награждённый",
+        "description": "<p>После трудной жизни тебе неожиданно улыбнулась удача и открыла путь к приключениям. Ты владеешь Проницательностью и Убеждением, одним языком и одним игровым набором по выбору. Выбери «Везунчика», «Посвящённого в магию» или «Одарённого». Ты получаешь чёрные чернила, перо, пять листов бумаги, свой игровой набор, перстень-печатку, хорошую одежду и кошель с 18 зм.</p>"
+      },
+      "rewarded": true
+    }
+  }
+}

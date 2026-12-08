@@ -7,7 +7,7 @@ const pending = new Map();
 const promptActions = new Set([
   "undying-sentinel", "divine-allegiance", "aura-of-the-guardian", "glorious-defense", "glorious-counter",
   "soul-of-vengeance", "relentless-avenger", "living-legend", "living-legend-save", "vigilant-rebuke",
-  "mortal-bulwark", "mortal-plane", "elder-champion", "rebuke-the-violent"
+  "mortal-bulwark", "mortal-plane", "elder-champion", "rebuke-the-violent", "counterspell"
 ]);
 let clientDecisions = Promise.resolve();
 

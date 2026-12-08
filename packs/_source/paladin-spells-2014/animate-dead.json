@@ -140,7 +140,30 @@
           "saves": false,
           "ability": ""
         },
-        "profiles": [],
+        "profiles": [
+          {
+            "count": "1 + @scaling.increase * 2",
+            "name": "Skeleton (bones)",
+            "_id": "kF8801zzzposi50s",
+            "uuid": "Compendium.dnd-2014-automation.paladin-steeds-2014.Actor.DlaSpellAlly0001",
+            "level": {
+              "min": null,
+              "max": null
+            },
+            "types": []
+          },
+          {
+            "count": "1 + @scaling.increase * 2",
+            "name": "Zombie (corpse)",
+            "_id": "dnyb5YF9Kl4QGRAd",
+            "uuid": "Compendium.dnd-2014-automation.paladin-steeds-2014.Actor.DlaSpellAlly0002",
+            "level": {
+              "min": null,
+              "max": null
+            },
+            "types": []
+          }
+        ],
         "summon": {
           "prompt": true,
           "mode": ""
@@ -248,6 +271,38 @@
     }
   },
   "img": "icons/magic/death/undead-skeleton-deformed-red.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Controlled Undead",
+      "img": "icons/magic/death/undead-skeleton-deformed-red.webp",
+      "transfer": false,
+      "_id": "Gz4NTcpPjakj03qY",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": 24,
+        "units": "hours",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "_key": "!items.effects!DlaPalSpell00201.Gz4NTcpPjakj03qY"
+    }
+  ],
   "_key": "!items!DlaPalSpell00201"
 }

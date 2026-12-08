@@ -1,0 +1,84 @@
+import assert from "node:assert/strict";
+import { readFile, readdir } from "node:fs/promises";
+import { test } from "node:test";
+
+import { OATH_SPELLS } from "../scripts/paladin/spellbook.mjs";
+import { saveMultiplier } from "../scripts/paladin/spell-automation.mjs";
+
+const moduleId = "dnd-2014-automation";
+const source = new URL("../packs/_source/", import.meta.url);
+
+async function documents(pack) {
+  const directory = new URL(pack + "/", source);
+  return Promise.all((await readdir(directory)).filter(file => file.endsWith(".json"))
+    .map(async file => JSON.parse(await readFile(new URL(file, directory), "utf8"))));
+}
+
+test("all PHB paladin spells, five Tasha additions and all oath tiers resolve in the module", async () => {
+  const spells = await documents("paladin-spells-2014");
+  const index = new Map(spells.map(spell => [spell.system.identifier, spell]));
+  const core = [
+    "bless command compelled-duel cure-wounds detect-evil-and-good detect-magic detect-poison-and-disease divine-favor heroism protection-from-evil-and-good purify-food-and-drink searing-smite shield-of-faith thunderous-smite wrathful-smite",
+    "aid branding-smite find-steed lesser-restoration locate-object magic-weapon protection-from-poison zone-of-truth",
+    "aura-of-vitality blinding-smite create-food-and-water crusaders-mantle daylight dispel-magic elemental-weapon magic-circle remove-curse revivify",
+    "aura-of-life aura-of-purity banishment death-ward locate-creature staggering-smite",
+    "banishing-smite circle-of-power destructive-wave dispel-evil-and-good geas raise-dead"
+  ];
+  for (const [level, row] of core.entries()) {
+    for (const key of row.split(" ")) {
+      assert.equal(index.get(key)?.flags[moduleId].paladinSpell, true, key);
+      assert.equal(index.get(key).system.level, level + 1, key);
+    }
+  }
+  for (const key of ["gentle-repose", "prayer-of-healing", "spirit-shroud", "summon-celestial", "warding-bond"]) {
+    assert.equal(index.get(key)?.flags[moduleId].paladinTceSpell, true, key);
+  }
+  for (const [indexLevel, spellsAtLevel] of Object.values(OATH_SPELLS).flatMap(oath => [...oath.entries()])) {
+    for (const key of spellsAtLevel) assert.equal(index.get(key)?.system.level, indexLevel + 1, key);
+  }
+  for (const spell of spells) {
+    const effects = new Set((spell.effects ?? []).map(effect => effect._id));
+    const activities = Object.values(spell.system.activities);
+    assert.ok(activities.length, spell.name);
+    for (const activity of activities) {
+      for (const effect of activity.effects ?? []) assert.ok(effects.has(effect._id), `${spell.name} → ${effect._id}`);
+    }
+  }
+});
+
+test("race and background advancements and summon profiles point to independent module documents", async () => {
+  const [origins, summons, spells] = await Promise.all([
+    documents("origins-2014"), documents("paladin-steeds-2014"), documents("paladin-spells-2014")
+  ]);
+  const ids = new Set(origins.map(doc => doc._id));
+  const actorIds = new Set(summons.map(doc => doc._id));
+  assert.equal(origins.filter(doc => doc.type === "race").length, 10);
+  const rewarded = origins.find(doc => doc.system.identifier === "rewarded");
+  const choices = Object.values(rewarded.system.advancement).find(entry => entry.type === "ItemChoice").configuration.pool;
+  const feats = choices.map(entry => origins.find(doc => entry.uuid.endsWith(doc._id))?.system.identifier);
+  assert.deepEqual(feats, ["lucky", "magic-initiate", "skilled"]);
+  assert.ok(origins.filter(doc => doc.type === "spell").every(doc => doc.flags[moduleId].originSpell));
+  for (const doc of origins) {
+    for (const entry of Object.values(doc.system.advancement ?? {})) {
+      for (const choice of entry.configuration.pool ?? entry.configuration.items ?? []) {
+        assert.match(choice.uuid, new RegExp(`^Compendium\\.${moduleId}\\.origins-2014\\.Item\\.`));
+        assert.ok(ids.has(choice.uuid.split(".").at(-1)), choice.uuid);
+      }
+    }
+  }
+  for (const doc of [...origins, ...spells].filter(doc => doc.type === "spell")) {
+    for (const activity of Object.values(doc.system.activities)) {
+      for (const profile of activity.profiles ?? []) {
+        assert.match(profile.uuid, new RegExp(`^Compendium\\.${moduleId}\\.paladin-steeds-2014\\.Actor\\.`));
+        assert.ok(actorIds.has(profile.uuid.split(".").at(-1)), profile.uuid);
+      }
+    }
+  }
+});
+
+test("spell damage uses the activity's native successful-save multiplier", () => {
+  assert.equal(saveMultiplier(false, "none"), 1);
+  assert.equal(saveMultiplier(true, "none"), 0);
+  assert.equal(saveMultiplier(true, "half"), 0.5);
+  assert.equal(saveMultiplier(true, "full"), 1);
+});

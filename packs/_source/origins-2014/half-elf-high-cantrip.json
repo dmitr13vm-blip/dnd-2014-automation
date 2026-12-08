@@ -1,0 +1,209 @@
+{
+  "_id": "DlaHalfElf000003",
+  "_key": "!items!DlaHalfElf000003",
+  "type": "race",
+  "name": "Half-Elf (High Elf, Cantrip)",
+  "img": "icons/consumables/plants/holly-pointy-leaf-green.webp",
+  "effects": [],
+  "system": {
+    "identifier": "half-elf-high-cantrip",
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Choose a wizard cantrip. You cast it using Intelligence. You are Medium, your walking speed is 30 feet, and you have 60-foot darkvision and Fey Ancestry. You speak Common, Elvish, and one other language of your choice.</p>"
+    },
+    "advancement": {
+      "DlaOriginGrant01": {
+        "_id": "DlaOriginGrant01",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginFeat001",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaHalfElfAsi000": {
+        "_id": "DlaHalfElfAsi000",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 2
+          },
+          "cap": 1,
+          "locked": [
+            "cha"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaOriginTrait01": {
+        "_id": "DlaOriginTrait01",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common",
+            "languages:standard:elvish"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaHalfElfSize00": {
+        "_id": "DlaHalfElfSize00",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {
+          "size": ""
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaHalfCantrip01": {
+        "_id": "DlaHalfCantrip01",
+        "type": "ItemChoice",
+        "configuration": {
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "allowDrops": false,
+          "type": "spell",
+          "pool": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0001"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0002"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0003"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0004"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0005"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0006"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0007"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0008"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0009"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0010"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0011"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0012"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0013"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0014"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0015"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0016"
+            }
+          ],
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "prepared": 2
+          },
+          "restriction": {
+            "level": "0"
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "type": {
+      "subtype": "Elf",
+      "value": "humanoid",
+      "custom": ""
+    },
+    "senses": {
+      "darkvision": 60,
+      "blindsight": null,
+      "tremorsense": null,
+      "truesight": null,
+      "units": "ft",
+      "special": ""
+    },
+    "movement": {
+      "burrow": null,
+      "climb": null,
+      "fly": null,
+      "swim": null,
+      "walk": 30,
+      "units": "ft",
+      "hover": false
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Полуэльф (высший эльф, заговор)",
+        "description": "<p>Выбери заговор волшебника. Базовая характеристика для него — Интеллект. Ты Среднего размера, твоя скорость ходьбы 30 футов. У тебя тёмное зрение на 60 футов и «Наследие фей». Ты знаешь Общий, Эльфийский и ещё один выбранный язык.</p>"
+      }
+    }
+  }
+}

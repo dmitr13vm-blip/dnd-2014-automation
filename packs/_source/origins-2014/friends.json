@@ -1,0 +1,62 @@
+{
+  "system": {
+    "level": 0,
+    "school": "enc",
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "range": {
+      "units": "self",
+      "value": ""
+    },
+    "properties": [
+      "somatic",
+      "concentration"
+    ],
+    "duration": {
+      "units": "minute",
+      "value": "1"
+    },
+    "activities": {
+      "DlaOriginCastAct": {
+        "_id": "DlaOriginCastAct",
+        "type": "utility",
+        "consumption": {
+          "spellSlot": false
+        }
+      }
+    },
+    "description": {
+      "value": "<p>You have advantage on Charisma checks directed at one nonhostile creature for up to one minute. After the spell, it recognizes that you used magic to influence it.</p>"
+    },
+    "identifier": "friends",
+    "ability": "int",
+    "method": "innate",
+    "prepared": 2,
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    }
+  },
+  "img": "icons/magic/air/wind-swirl-gray-blue.webp",
+  "effects": [],
+  "_id": "DlaOriginSpl0006",
+  "_key": "!items!DlaOriginSpl0006",
+  "name": "Friends",
+  "type": "spell",
+  "flags": {
+    "dnd-2014-automation": {
+      "originSpell": true,
+      "contentLocale": {
+        "name": "Дружба",
+        "description": "<p>На время концентрации у тебя преимущество к проверкам Харизмы, обращённым к выбранному невраждебному существу. После окончания оно понимает, что ты повлиял на него магией.</p>"
+      }
+    }
+  }
+}

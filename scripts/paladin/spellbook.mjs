@@ -103,7 +103,8 @@ export async function preparePaladinSpells(actor) {
   const existing = actor.itemTypes.spell.filter(isPaladinSpell);
   const always = new Set(existing.filter(item => item.system.prepared === 2).map(item => item.system.identifier));
   const candidates = (await getCatalogue()).filter(spell =>
-    spell.getFlag(MODULE, "paladinSpell") && spell.system.level <= maxLevel && !always.has(spell.system.identifier));
+    spell.getFlag(MODULE, "paladinSpell") && spell.system.level <= maxLevel && !always.has(spell.system.identifier)
+    && (!spell.getFlag(MODULE, "paladinTceSpell") || game.settings.get(MODULE, "paladinOptions")));
   const prepared = new Set(existing.filter(spell => spell.system.prepared === 1).map(spell => spell.system.identifier));
   const switches = candidates.map(spell => {
     const key = spell.system.identifier;

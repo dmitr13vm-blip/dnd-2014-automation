@@ -1,8 +1,8 @@
 {
   "id": "dnd-2014-automation",
   "title": "D&D 2014 Automation",
-  "description": "D&D 5e 2014 automation with the complete Paladin progression, independent compendiums, and native damage dialogs.",
-  "version": "0.0.10",
+  "description": "Independent 2014 compendiums and automation for the paladin, spells, half-elf, and Rewarded background.",
+  "version": "0.0.11",
   "compatibility": {
     "minimum": "14.369"
   },
@@ -71,7 +71,7 @@
     },
     {
       "name": "paladin-steeds-2014",
-      "label": "Paladin Steeds (2014)",
+      "label": "Paladin Summons (2014)",
       "path": "packs/paladin-steeds-2014",
       "type": "Actor",
       "system": "dnd5e"
@@ -94,6 +94,24 @@
       "path": "packs/enemies-2014",
       "type": "Actor",
       "system": "dnd5e"
+    },
+    {
+      "name": "origins-2014",
+      "label": "Species & Backgrounds (2014)",
+      "path": "packs/origins-2014",
+      "type": "Item",
+      "system": "dnd5e",
+      "flags": {
+        "dnd5e": {
+          "rulesVersion": "legacy",
+          "types": [
+            "race",
+            "background",
+            "feat",
+            "spell"
+          ]
+        }
+      }
     }
   ],
   "flags": {
@@ -104,7 +122,9 @@
         "MM": "Monster Manual (2014)",
         "SCAG": "Sword Coast Adventurer's Guide",
         "XGE": "Xanathar's Guide to Everything",
-        "TCE": "Tasha's Cauldron of Everything"
+        "TCE": "Tasha's Cauldron of Everything",
+        "ERLW": "Eberron: Rising from the Last War",
+        "BMT": "The Book of Many Things"
       }
     }
   }

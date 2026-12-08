@@ -1,0 +1,33 @@
+{
+  "_id": "DlaOriginFeat005",
+  "_key": "!items!DlaOriginFeat005",
+  "type": "feat",
+  "name": "Spells of the Mark of Detection",
+  "img": "icons/consumables/plants/leaf-veins-glowing-green.webp",
+  "effects": [],
+  "system": {
+    "identifier": "spells-of-detection",
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>In an Eberron campaign, a character with Spellcasting or Pact Magic can add Detect Magic, Detect Poison and Disease, Detect Thoughts, Find Traps, Clairvoyance, Nondetection, Arcane Eye, Divination, and Legend Lore to their class list.</p>"
+    },
+    "type": {
+      "value": "race"
+    },
+    "properties": [
+      "trait"
+    ]
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Заклинания метки Обнаружения",
+        "description": "<p>В кампании Эберрона при наличии Использования заклинаний или Магии договора в список класса добавляются «Обнаружение магии», «Обнаружение яда и болезни», «Обнаружение мыслей», «Поиск ловушек», «Ясновидение», «Необнаружимость», «Магический глаз», «Предсказание» и «Знание легенд».</p>"
+      },
+      "originFeature": true
+    }
+  }
+}

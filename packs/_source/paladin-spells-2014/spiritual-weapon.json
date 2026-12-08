@@ -118,7 +118,7 @@
           "ac": "",
           "hd": "",
           "hp": "",
-          "attackDamage": "",
+          "attackDamage": "@mod + floor((@item.level - 2) / 2)d8",
           "saveDamage": "",
           "healing": ""
         },
@@ -131,7 +131,19 @@
           "saves": false,
           "ability": ""
         },
-        "profiles": [],
+        "profiles": [
+          {
+            "count": "",
+            "name": "",
+            "_id": "PF2nMpKVeCspeYH5",
+            "uuid": "Compendium.dnd-2014-automation.paladin-steeds-2014.Actor.DlaSpellAlly0003",
+            "level": {
+              "min": null,
+              "max": null
+            },
+            "types": []
+          }
+        ],
         "summon": {
           "prompt": true,
           "mode": ""

@@ -1,0 +1,35 @@
+{
+  "_id": "DlaRewardGear003",
+  "_key": "!items!DlaRewardGear003",
+  "type": "loot",
+  "name": "Paper",
+  "img": "icons/sundries/scrolls/scroll-plain.webp",
+  "effects": [],
+  "system": {
+    "identifier": "paper",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Paper used in adventuring or daily life.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0.2,
+      "denomination": "gp"
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Лист бумаги",
+        "description": "<p>Лист бумаги для приключений и повседневных дел.</p>"
+      }
+    }
+  }
+}

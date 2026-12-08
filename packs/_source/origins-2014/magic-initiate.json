@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRewardFeat002",
+  "_key": "!items!DlaRewardFeat002",
+  "type": "feat",
+  "name": "Magic Initiate",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "magic-initiate",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Choose bard, cleric, druid, sorcerer, warlock, or wizard. Learn two cantrips and one first-level spell from that list. Cast the first-level spell once per long rest using that class’s spellcasting ability.</p>"
+    },
+    "type": {
+      "value": "feat"
+    },
+    "activities": {},
+    "advancement": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Посвящённый в магию",
+        "description": "<p>Выбери барда, жреца, друида, чародея, колдуна или волшебника. Выучи два заговора и одно заклинание 1-го круга из списка выбранного класса. Сотворяй это заклинание один раз за продолжительный отдых, используя базовую характеристику класса.</p>"
+      },
+      "originFeature": true
+    }
+  }
+}

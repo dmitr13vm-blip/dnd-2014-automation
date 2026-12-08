@@ -156,6 +156,40 @@
     }
   },
   "img": "icons/magic/control/silhouette-fall-slip-prone.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Banished",
+      "duration": {
+        "value": 1,
+        "units": "minutes",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "disabled": true,
+      "_id": "bckYDthT7sAOQBNO",
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "incapacitated"
+      ],
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "tint": "#ffffff",
+      "img": "icons/magic/control/silhouette-fall-slip-prone.webp",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "sort": 0,
+      "showIcon": 2,
+      "start": null,
+      "_key": "!items.effects!DlaPalSpell00206.bckYDthT7sAOQBNO"
+    }
+  ],
   "_key": "!items!DlaPalSpell00206"
 }
