@@ -1,0 +1,74 @@
+{
+  "_id": "DlaGearKit000005",
+  "name": "Crossbow Bolt · Арбалетные болты",
+  "type": "consumable",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": {
+      "value": "<p lang=\"en\">Standard equipment from the 2014 rules.</p><p lang=\"ru\">Стандартное снаряжение из правил 2014 года.</p>"
+    },
+    "source": {
+      "book": "SRD 5.1",
+      "rules": "2014",
+      "license": "CC-BY-4.0"
+    },
+    "quantity": 20,
+    "weight": {
+      "value": 0.075,
+      "units": "lb"
+    },
+    "price": {
+      "value": 2,
+      "denomination": "cp"
+    },
+    "attunement": "",
+    "equipped": false,
+    "rarity": "",
+    "identified": true,
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "autoDestroy": false,
+      "spent": 0
+    },
+    "damage": {
+      "base": {
+        "number": null,
+        "denomination": 0,
+        "bonus": "",
+        "types": [],
+        "custom": {
+          "enabled": false,
+          "formula": ""
+        },
+        "scaling": {
+          "mode": "",
+          "number": null,
+          "formula": ""
+        }
+      },
+      "replace": false
+    },
+    "type": {
+      "value": "ammo",
+      "subtype": "crossbowBolt"
+    },
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "properties": [],
+    "magicalBonus": null,
+    "activities": {},
+    "attuned": false,
+    "identifier": "crossbow-bolt"
+  },
+  "effects": [],
+  "sort": 0,
+  "flags": {
+    "dnd-2014-automation": {
+      "gearKey": "crossbow-bolt"
+    }
+  },
+  "_key": "!items!DlaGearKit000005"
+}

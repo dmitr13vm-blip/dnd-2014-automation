@@ -1,8 +1,8 @@
 {
   "id": "dnd-2014-automation",
   "title": "D&D 2014 Automation",
-  "description": "D&D 5e 2014 automation with an independent Paladin compendium.",
-  "version": "0.0.5",
+  "description": "D&D 5e 2014 combat automation with independent Paladin, equipment and enemy compendiums.",
+  "version": "0.0.6",
   "compatibility": {
     "minimum": "14.369"
   },
@@ -32,7 +32,7 @@
     },
     {
       "lang": "ru",
-      "name": "\u0420\u0443\u0441\u0441\u043a\u0438\u0439",
+      "name": "Русский",
       "path": "lang/ru.json"
     }
   ],
@@ -74,6 +74,26 @@
       "name": "paladin-steeds-2014",
       "label": "Paladin Steeds (2014)",
       "path": "packs/paladin-steeds-2014",
+      "type": "Actor",
+      "system": "dnd5e"
+    },
+    {
+      "name": "equipment-2014",
+      "label": "Weapons & Equipment (2014)",
+      "path": "packs/equipment-2014",
+      "type": "Item",
+      "system": "dnd5e",
+      "flags": {
+        "dnd5e": {
+          "rulesVersion": "legacy",
+          "sourceBook": "SRD 5.1"
+        }
+      }
+    },
+    {
+      "name": "enemies-2014",
+      "label": "Enemies (2014)",
+      "path": "packs/enemies-2014",
       "type": "Actor",
       "system": "dnd5e"
     }

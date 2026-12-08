@@ -212,15 +212,23 @@ export async function chooseStyle(actor) {
   if (selected.system.identifier === "blessed-warrior") await blessedWarrior(actor);
 }
 
-export async function chooseOath(actor) {
-  if (actor.itemTypes.subclass?.some(item => item.system.classIdentifier === "paladin")) return warn("OathAlreadyChosen");
+export function hasOath(actor) {
+  return actor.itemTypes.subclass?.some(item => item.system.classIdentifier === "paladin");
+}
+
+export async function chooseOathDocument() {
   const documents = (await paladinDocuments({ type: "subclass" })).filter(item =>
     item.getFlag(MODULE, "paladinOath") && (item.system.identifier !== "oathbreaker" || game.user.isGM));
   if (!documents.length) return warn("NoOaths");
   const choice = await form(local("SacredOath"), select("oath", local("SacredOath"),
     documents.map(item => [item.id, local(`Oath.${item.system.identifier}`)])));
-  const selected = documents.find(item => item.id === choice?.get("oath"));
-  if (!selected) return;
+  return documents.find(item => item.id === choice?.get("oath"));
+}
+
+export async function chooseOath(actor) {
+  if (hasOath(actor)) return warn("OathAlreadyChosen");
+  const selected = await chooseOathDocument();
+  if (!selected || hasOath(actor)) return;
 
   // Grant our package's level 3 features to an existing actor as well as native advancement on a fresh actor.
   await copyFromCompendium(actor, selected);
@@ -238,7 +246,7 @@ export async function chooseOath(actor) {
 
 export async function extraAttack(actor) {
   if (!activeToken(actor)) return warn("SelectPaladin");
-  const activities = [...actor.items].flatMap(item => {
+  let activities = [...actor.items].flatMap(item => {
     if (item.type !== "weapon" || !item.system.equipped || !item.system.quantity) return [];
     return [...item.system.activities].filter(activity => activity.type === "attack");
   });
@@ -251,5 +259,11 @@ export async function extraAttack(actor) {
     const attack = activities[Number(choice.get("activity"))];
     const rolls = await attack?.rollAttack();
     if (!rolls?.length) return;
+    const weapon = attack.item;
+    if (weapon.getFlag(MODULE, "legacyWeapon") === "net") return;
+    activities = activities.filter(next => next.item.getFlag(MODULE, "legacyWeapon") !== "net"
+      && next.item.system.quantity > 0
+      && (next.item !== weapon || !weapon.system.properties?.has("lod")));
+    if (!activities.length) return;
   }
 }

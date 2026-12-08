@@ -1,0 +1,75 @@
+{
+  "_id": "DlaGearKit000003",
+  "name": "Emblem · Священный символ",
+  "type": "equipment",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": {
+      "value": "<p lang=\"en\">Standard equipment from the 2014 rules.</p><p lang=\"ru\">Стандартное снаряжение из правил 2014 года.</p>"
+    },
+    "source": {
+      "book": "SRD 5.1",
+      "rules": "2014",
+      "license": "CC-BY-4.0"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 5,
+      "denomination": "gp"
+    },
+    "attunement": "",
+    "equipped": false,
+    "rarity": "",
+    "identified": true,
+    "cover": null,
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "armor": {
+      "value": null,
+      "dex": null,
+      "magicalBonus": null
+    },
+    "hp": {
+      "value": 0,
+      "max": 0,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "value": null,
+      "conditions": ""
+    },
+    "strength": null,
+    "proficient": null,
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    },
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "crewed": false,
+    "properties": [
+      "foc"
+    ],
+    "activities": {},
+    "attuned": false,
+    "identifier": "emblem"
+  },
+  "effects": [],
+  "sort": 0,
+  "flags": {
+    "dnd-2014-automation": {
+      "gearKey": "emblem"
+    }
+  },
+  "_key": "!items!DlaGearKit000003"
+}

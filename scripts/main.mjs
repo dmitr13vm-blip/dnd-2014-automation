@@ -1,3 +1,4 @@
+import { registerWeaponCombat } from "./weapon-combat.mjs";
 import { auraOfProtection } from "./aura-of-protection.mjs";
 import { applySavingThrowAuras, savingThrowAuraBonus } from "./saving-throws.mjs";
 import { SaveSheetDisplay } from "./save-sheet-display.mjs";
@@ -136,6 +137,15 @@ Hooks.once("init", () => {
     default: false
   });
 
+  game.settings.register(MODULE, "autoWeaponDamage", {
+    name: "DLA.Settings.WeaponDamage.Name",
+    hint: "DLA.Settings.WeaponDamage.Hint",
+    scope: "world",
+    config: true,
+    type: Boolean,
+    default: true
+  });
+
   if (game.system.id !== "dnd5e") return;
   Hooks.on("dnd5e.preRollSavingThrowV2", (config, _dialog, message) => {
     if (!enabled()) return;
@@ -144,6 +154,7 @@ Hooks.once("init", () => {
   });
   registerVisualHooks();
   saveSheets.register(Hooks);
+  registerWeaponCombat(supported);
   registerPaladinHooks(supported);
 });
 

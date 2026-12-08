@@ -1,3 +1,4 @@
+import { attackHits, autoWeaponDamage, inheritedRollMode } from "../weapon-combat.mjs";
 import {
   MODULE, creatureKind, duelingApplies, equipped, greatWeaponApplies, isMeleeWeapon,
   legacyFeature, paladinLevel, rerollWeaponDice, smiteDice, spellSlots, styleItem
@@ -150,7 +151,7 @@ function smiteAttack(message) {
   if (!actor?.isOwner || paladinLevel(actor) < 2 || !legacyFeature(actor, "divine-smite")
     || !isMeleeWeapon(activity?.item) || activity.getActionType(message.system.mode) !== "mwak"
     || message.getFlag(MODULE, "smiteUsed")) return null;
-  const targets = message.system.evaluatedTargets?.filter(target => !target.isMiss) ?? [];
+  const targets = attackHits(message);
   if (!targets.length || !spellSlots(actor).length) return null;
   return { actor, activity, targets };
 }
@@ -182,7 +183,8 @@ export async function divineSmite(message) {
     system: { origin: message.id, targets: [target] },
     flags: { [MODULE]: { smiteReceipt: { actor: actor.uuid, time: game.time.worldTime,
       combat: game.combats.active?.id ?? null, round: game.combats.active?.round, turn: game.combats.active?.turn } } }
-  }, rollMode: message.blind ? "blindroll" : message.whisper?.length ? "gmroll" : "publicroll" };
+  }, rollMode: inheritedRollMode(message) };
+  if (autoWeaponDamage()) damage.data.flags[MODULE].automaticDamage = { attack: message.id, kind: "smite" };
   const rolls = await CONFIG.Dice.DamageRoll.build({ rolls: [{ parts: [`${smiteDice(slot.level, kind)}d8`],
     data: {}, options }] }, { configure: false }, damage);
   if (!rolls.length) return;
@@ -196,7 +198,14 @@ export async function divineSmite(message) {
     await actor.update({ [`system.spells.${slot.key}.value`]: fresh.value });
     throw error;
   }
-  await ChatMessage.create(damage.data);
+  try {
+    await ChatMessage.create(damage.data);
+  } catch (error) {
+    await message.unsetFlag(MODULE, "smiteUsed");
+    const current = actor.system.spells[slot.key].value;
+    await actor.update({ [`system.spells.${slot.key}.value`]: current + 1 });
+    throw error;
+  }
 }
 
 export function smiteReceipt(actor) {

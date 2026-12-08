@@ -1,4 +1,4 @@
-# D&D 2014 Automation 0.0.5
+# D&D 2014 Automation 0.0.6
 
 This first prototype targets Foundry VTT 14.369 and D&D 5e 6.1.2 with the 2014 (Legacy) rules. It ships its own 2014 Paladin class and shows Aura of Protection in the standard saving throw workflow and character sheet. English and Russian UI translations are provided.
 
@@ -12,7 +12,9 @@ Inspect runtime diagnostics in the browser console with `game.modules.get("dnd-2
 
 ## Paladin levels 1–6
 
-Target creatures before making an attack. A hit can offer Divine Smite in its chat card. Open Lay on Hands to choose the target and treatment, or the feature for Divine Sense, fighting style, spell preparation, oath, Channel Divinity or Extra Attack. Protection is declared before the matching attack. Extra Attack runs two native attack rolls as one Attack action. Optional Tasha features are a world setting.
+Open your paladin sheet to choose starting gear. **Weapons & Equipment (2014)** also contains all 37 standard weapons, ammunition, and an unarmed strike. Place **Vampire Spawn** from **Enemies (2014)** on the scene. Hover over the enemy and press **T**, then use the equipped weapon’s Attack activity. Foundry checks the attack against AC and its damage rules. The module rolls weapon damage on a hit and the active GM applies it. When no GM is online, the attacker can apply automatic damage to targets they own.
+
+After a melee weapon hit, a level 2 or higher paladin can choose **Divine Smite** on the attack card. You can turn automatic damage off in the module settings. Level 3 opens the native Sacred Oath choice. Divine Sense is blocked by closed walls and total cover. Open Lay on Hands to choose the target and treatment. Protection is declared before the matching attack. Optional Tasha features are a world setting.
 
 The paladin, oath options, level 1–2 spells and Find Steed profiles come from packs built with the module. Native spell activities still use the GM's judgment for orders, forced movement and individual ongoing conditions. The new workflows are covered by automated checks and still need a live Foundry playtest.
 

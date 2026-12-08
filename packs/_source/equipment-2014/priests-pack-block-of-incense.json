@@ -1,0 +1,45 @@
+{
+  "name": "Block of Incense",
+  "type": "loot",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": {
+      "value": "<p lang=\"en\">A piece of starting gear.</p><p lang=\"ru\">Предмет стартового снаряжения.</p>"
+    },
+    "source": {
+      "book": "SRD 5.1",
+      "rules": "2014",
+      "license": "CC-BY-4.0"
+    },
+    "quantity": 2,
+    "weight": {
+      "value": 0.5,
+      "units": "lb"
+    },
+    "price": {
+      "value": 1,
+      "denomination": "gp"
+    },
+    "rarity": "",
+    "identified": true,
+    "container": "DlaGearBnd000001",
+    "type": {
+      "value": "",
+      "subtype": ""
+    },
+    "unidentified": {
+      "description": ""
+    },
+    "properties": [],
+    "identifier": "block-of-incense"
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "gearChild": "priests-pack"
+    }
+  },
+  "_id": "DlaBag0100000003",
+  "sort": 275000,
+  "_key": "!items!DlaBag0100000003"
+}

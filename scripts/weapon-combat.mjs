@@ -1,0 +1,185 @@
+import { measureWithin } from "./geometry.mjs";
+import { local, noTotalCover, readDocument, runOnce, warn } from "./paladin/foundry.mjs";
+import { MODULE } from "./paladin/rules.mjs";
+
+const DAMAGE_RECEIPT = Symbol("automaticDamageReceipt");
+const damageQueues = new Map();
+
+export function autoWeaponDamage() {
+  return game.settings?.get(MODULE, "autoWeaponDamage") ?? false;
+}
+
+export function inheritedRollMode(message) {
+  if (message.blind) return "blindroll";
+  if (message.whisper?.length === 1 && message.whisper[0] === message.author?.id) return "selfroll";
+  return message.whisper?.length ? "gmroll" : "publicroll";
+}
+
+function sourceToken(speaker) {
+  return game.scenes?.get(speaker?.scene)?.tokens.get(speaker?.token);
+}
+
+export function attackHits(message) {
+  const source = sourceToken(message.speaker);
+  return (message.system.evaluatedTargets ?? []).filter(target => {
+    if (target.isMiss) return false;
+    const token = source && readDocument(target.token);
+    return !token || noTotalCover(source, token);
+  });
+}
+
+function netAttack(activity) {
+  return activity?.item?.getFlag(MODULE, "legacyWeapon") === "net";
+}
+
+function weaponAttack(activity) {
+  return activity?.type === "attack" && activity.item?.type === "weapon";
+}
+
+function targetsForWeapon(attack, activity) {
+  const hits = attackHits(attack);
+  return activity.item.getFlag(MODULE, "legacyWeapon") ? hits.slice(0, 1) : hits;
+}
+
+export function configureLegacyWeapon(process, _dialog, message) {
+  const item = process.subject?.item;
+  const weapon = item?.getFlag(MODULE, "legacyWeapon");
+  if (!weapon) return;
+  if (item.system.quantity < 1) return warn("NoWeaponQuantity");
+  const targets = message.data?.system?.targets ?? [];
+  if (targets.length > 1) return warn("OneWeaponTarget");
+  if (item.system.ammunition?.type && !item.system.ammunitionOptions?.some(ammo => !ammo.disabled)) return warn("NeedAmmunition");
+
+  const source = sourceToken(message.data?.speaker);
+  const target = targets.length && readDocument(targets[0].token);
+  if (!source || !target || source.parent !== target.parent) return;
+  if (!noTotalCover(source, target)) return warn("TargetHasCover");
+  if (weapon === "lance" && measureWithin(source, target, 5)) {
+    for (const roll of process.rolls) roll.options.disadvantage = true;
+  }
+}
+
+export async function rollWeaponDamage(attack, activity) {
+  if (!weaponAttack(activity) || netAttack(activity) || attack.author?.id !== game.user.id) return;
+  const targets = targetsForWeapon(attack, activity);
+  if (!targets.length || game.messages.some(message => {
+    const receipt = message.getFlag(MODULE, "automaticDamage");
+    return receipt?.attack === attack.id && receipt.kind === "weapon";
+  })) return;
+  const { ability, ammunitionItem: ammunition, mode: attackMode } = attack.system;
+  return activity.rollDamage({ ability, ammunition, attackMode, isCritical: Boolean(attack.rolls[0]?.isCritical) },
+    { configure: false }, { rollMode: inheritedRollMode(attack), data: {
+      system: { origin: attack.id, targets },
+      flags: { [MODULE]: { automaticDamage: { attack: attack.id, kind: "weapon" } } }
+    } });
+}
+
+function serializedFor(actor, action) {
+  const last = damageQueues.get(actor.uuid);
+  const pending = (last ?? Promise.resolve()).catch(() => {}).then(action);
+  damageQueues.set(actor.uuid, pending);
+  return pending.finally(() => {
+    if (damageQueues.get(actor.uuid) === pending) damageQueues.delete(actor.uuid);
+  });
+}
+
+function canApplyTo(actor, message) {
+  const gm = game.users.activeGM;
+  return actor?.isOwner && (gm ? gm.id === game.user.id : message.author?.id === game.user.id);
+}
+
+function targetActor(target) {
+  const token = readDocument(target.token);
+  return token?.actor?.uuid === target.actor ? token.actor : undefined;
+}
+
+function applyNet(attack) {
+  const target = attackHits(attack)[0];
+  const actor = target && targetActor(target);
+  if (!canApplyTo(actor, attack) || !["tiny", "sm", "med", "lg"].includes(actor.system.traits?.size)) return;
+  return serializedFor(actor, async () => {
+    if (actor.effects.some(effect => effect.getFlag(MODULE, "netAttack") === attack.id)) return;
+    await actor.createEmbeddedDocuments("ActiveEffect", [{
+      name: local("NetRestrained"),
+      img: CONFIG.statusEffects?.find(effect => effect.id === "restrained")?.img ?? "icons/svg/aura.svg",
+      statuses: ["restrained"],
+      flags: { [MODULE]: { netAttack: attack.id } }
+    }]);
+  });
+}
+
+export async function applyAutomaticDamage(message) {
+  if (message.type !== "damage") return;
+  const receipt = message.getFlag(MODULE, "automaticDamage");
+  if (!receipt || !["weapon", "smite"].includes(receipt.kind)) return;
+  const attack = game.messages.get(receipt.attack);
+  if (attack?.type !== "attack") return;
+  const activity = attack.getAssociatedActivity();
+  const author = message.author;
+  const source = attack.getAssociatedActor();
+  if (!weaponAttack(activity) || !author || (!author.isGM && (author.id !== attack.author?.id
+    || !source?.testUserPermission(author, "OWNER")))) return;
+  if (receipt.kind === "weapon" && (author.id !== attack.author?.id
+    || activity.uuid !== message.getAssociatedActivity()?.uuid)) return;
+  if (receipt.kind === "smite" && (!attack.getFlag(MODULE, "smiteUsed")
+    || message.getFlag(MODULE, "smiteReceipt")?.actor !== source?.uuid
+    || !message.rolls.every(roll => roll.options.type === "radiant"))) return;
+
+  const hits = receipt.kind === "weapon" ? targetsForWeapon(attack, activity) : attackHits(attack);
+  const tokens = new Set(message.system.targets.map(target => target.token));
+  const targets = hits.filter(target => tokens.has(target.token));
+  const damages = dnd5e.dice.aggregateDamageRolls(message.rolls, { respectProperties: true }).map(roll => ({
+    value: Math.max(0, roll.total), type: roll.options.type, properties: new Set(roll.options.properties ?? [])
+  }));
+  if (!damages.length || damages.some(damage => damage.type in CONFIG.DND5E.healingTypes)) return;
+
+  const key = `appliedDamage.${attack.id}.${receipt.kind}`;
+  const actors = new Map();
+  for (const target of targets) {
+    const actor = targetActor(target);
+    if (actor) actors.set(actor.uuid, actor);
+  }
+  await Promise.all([...actors.values()].filter(actor => canApplyTo(actor, message)).map(actor =>
+    serializedFor(actor, async () => {
+      if (actor.getFlag(MODULE, key)) return;
+      const options = message.system.getDamageApplicationOptions?.({ multiplier: 1 }) ?? { multiplier: 1 };
+      await actor.applyDamage(damages, { ...options, isDelta: true, originatingMessage: message,
+        [DAMAGE_RECEIPT]: key });
+    })));
+  if (message.isOwner && actors.size && [...actors.values()].every(actor => actor.getFlag(MODULE, key))
+    && !message.getFlag(MODULE, "damageApplied")) await message.setFlag(MODULE, "damageApplied", true);
+}
+
+function annotateDamage(message, html) {
+  if (!message.isContentVisible || !message.getFlag(MODULE, "damageApplied")) return;
+  const tray = html.querySelector("damage-application");
+  if (!tray) return;
+  const badge = document.createElement("p");
+  badge.textContent = local("DamageApplied");
+  tray.replaceWith(badge);
+}
+
+export function registerWeaponCombat(supported) {
+  Hooks.on("dnd5e.preRollAttackV2", (...args) => {
+    if (supported()) return configureLegacyWeapon(...args);
+  });
+  Hooks.on("dnd5e.postRollAttack", (rolls, { subject }) => {
+    const attack = rolls[0]?.parent;
+    if (supported() && autoWeaponDamage() && attack?.type === "attack") {
+      void runOnce(`${attack.id}.weapon-damage`, () => rollWeaponDamage(attack, subject));
+    }
+  });
+  Hooks.on("createChatMessage", message => {
+    if (!supported() || !autoWeaponDamage()) return;
+    if (message.type === "attack" && netAttack(message.getAssociatedActivity())) {
+      void runOnce(`${message.id}.net`, () => applyNet(message));
+    } else if (message.getFlag(MODULE, "automaticDamage")) {
+      void runOnce(`${message.id}.apply-damage`, () => applyAutomaticDamage(message));
+    }
+  });
+  Hooks.on("dnd5e.preApplyDamage", (_actor, _amount, changes, options) => {
+    const receipt = options[DAMAGE_RECEIPT];
+    if (receipt) changes[`flags.${MODULE}.${receipt}`] = true;
+  });
+  Hooks.on("renderChatMessageHTML", annotateDamage);
+}

@@ -18,6 +18,10 @@
         "low": "Low — static outline",
         "medium": "Medium — pulsing area",
         "high": "High — pulsing area and particles"
+      },
+      "WeaponDamage": {
+        "Name": "Automatic weapon damage",
+        "Hint": "Rolls and applies damage on a weapon hit and when using Divine Smite. The active GM can apply it to any target."
       }
     },
     "Paladin": {
@@ -140,7 +144,21 @@
         "branding-smite": "Branding Smite",
         "ensnaring-strike": "Ensnaring Strike",
         "compelled-duel": "Compelled Duel"
-      }
+      },
+      "StartingEquipment": "Starting equipment",
+      "StartingEquipmentHint": "Choose your weapons and supply pack. You also get chain mail and a holy symbol. The first weapon and any selected shield are equipped.",
+      "FirstWeapon": "First martial weapon",
+      "SecondWeapon": "Shield or second martial weapon",
+      "SimpleWeapon": "Javelins or simple melee weapon",
+      "FiveJavelins": "Five javelins",
+      "EquipmentPack": "Supply pack",
+      "GearUnavailable": "The starting equipment compendium is unavailable.",
+      "NoWeaponQuantity": "You have none of this weapon remaining.",
+      "OneWeaponTarget": "Select one target for this attack.",
+      "NeedAmmunition": "Add compatible ammunition to your inventory first.",
+      "TargetHasCover": "The target has total cover.",
+      "DamageApplied": "Damage applied to the target.",
+      "NetRestrained": "Restrained by a net"
     }
   }
 }

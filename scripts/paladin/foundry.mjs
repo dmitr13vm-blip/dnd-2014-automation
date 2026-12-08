@@ -62,17 +62,39 @@ export function targetTokens(source, maxFeet, filter=() => true) {
     && (target === source || measureWithin(source, target, maxFeet)));
 }
 
+function crossesWall(origin, target, [x1, y1, x2, y2]) {
+  const dx = target.x - origin.x;
+  const dy = target.y - origin.y;
+  const wx = x2 - x1;
+  const wy = y2 - y1;
+  const divisor = dx * wy - dy * wx;
+  if (!divisor) return false;
+  const x = x1 - origin.x;
+  const y = y1 - origin.y;
+  const ray = (x * wy - y * wx) / divisor;
+  const wall = (x * dy - y * dx) / divisor;
+  return ray > 0 && ray < 1 && wall >= 0 && wall <= 1;
+}
+
+function coverPoints(token) {
+  const grid = token.parent.grid;
+  const occupied = !grid?.isGridless && token.getOccupiedGridSpaceOffsets
+    ? Array.from(token.getOccupiedGridSpaceOffsets()) : [];
+  return occupied.length > 1 ? occupied.map(cell => grid.getCenterPoint(cell)) : [token.getCenterPoint()];
+}
+
 export function noTotalCover(source, target) {
   if (source === target) return true;
-  if (target.actor?.statuses?.has("coverTotal")) return false;
-  if (canvas?.scene !== source.parent) return false;
+  if (!source?.parent || source.parent !== target?.parent || target.actor?.statuses?.has("coverTotal")) return false;
 
-  const checkCollision = CONFIG.Canvas.polygonBackends?.sight?.testCollision;
-  if (!checkCollision) return true;
-  const origin = source.getCenterPoint();
-  const destination = target.getCenterPoint();
-  const backend = CONFIG.Canvas.polygonBackends.sight;
-  return !backend.testCollision(origin, destination, { type: "sight", mode: "any", source: source.object?.vision });
+  const walls = [...(source.parent.walls ?? [])].filter(wall => wall.c?.length === 4 && !wall.isOpen
+    && !(wall.door && wall.ds === (CONST.WALL_DOOR_STATES?.OPEN ?? 1))
+    && (wall.move || wall.sight === (CONST.WALL_SENSE_TYPES?.NORMAL ?? 20)));
+  if (!walls.length) return true;
+  const origins = coverPoints(source);
+  const destinations = coverPoints(target);
+  return origins.some(origin => destinations.some(destination =>
+    !walls.some(wall => crossesWall(origin, destination, wall.c))));
 }
 
 export function targetDescriptor(token) {

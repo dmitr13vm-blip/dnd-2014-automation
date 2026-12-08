@@ -1,3 +1,4 @@
+import { addEquipmentButton, offerStartingOptions, openNativeOath } from "./starting-options.mjs";
 import { MODULE, PALADIN_PACK, paladinLevel } from "./rules.mjs";
 import { local, runOnce, warn } from "./foundry.mjs";
 import { approveHealing, chooseOath, chooseStyle, divineSense, extraAttack, layOnHands, updateSenses } from "./actions.mjs";
@@ -131,16 +132,32 @@ export function registerPaladinHooks(supported) {
     }
   });
 
-  Hooks.on("renderCharacterActorSheet", app => {
+  Hooks.on("renderCharacterActorSheet", (app, html) => {
     const actor = app.actor;
-    if (!supported() || !actor?.isOwner || !paladinLevel(actor) || syncedActors.has(actor.uuid)) return;
-    void runOnce(`${actor.uuid}.paladin-hydrate`, () => hydrateFeatures(actor));
+    if (!supported() || !actor?.isOwner || !paladinLevel(actor)) return;
+    addEquipmentButton(app, html);
+    if (!syncedActors.has(actor.uuid)) {
+      void runOnce(`${actor.uuid}.paladin-hydrate`, () => hydrateFeatures(actor));
+    }
+    void runOnce(`${actor.uuid}.paladin-options`, () => offerStartingOptions(actor));
+  });
+
+  Hooks.on("renderSubclassFlow", flow => { if (supported()) void openNativeOath(flow); });
+
+  Hooks.on("closeAdvancementManager", manager => {
+    const actor = manager.actor;
+    if (supported() && paladinLevel(actor)) {
+      void runOnce(`${actor.uuid}.paladin-options`, () => offerStartingOptions(actor, manager));
+    }
   });
 
   for (const hook of ["createItem", "updateItem", "deleteItem"]) {
-    Hooks.on(hook, item => {
+    Hooks.on(hook, (item, ...args) => {
       const actor = item.actor;
       if (!supported() || !actor?.isOwner || !paladinLevel(actor)) return;
+      if (item.type === "class" && hook !== "deleteItem" && args.at(-1) === game.user.id) {
+        void runOnce(`${actor.uuid}.paladin-options`, () => offerStartingOptions(actor));
+      }
       if (["class", "subclass"].includes(item.type)) {
         void runOnce(`${actor.uuid}.oath-spells`, () => syncOathSpells(actor));
       }
@@ -150,7 +167,7 @@ export function registerPaladinHooks(supported) {
     });
   }
 
-  for (const hook of ["updateToken", "createToken", "deleteToken", "updateWorldTime"]) {
+  for (const hook of ["updateToken", "createToken", "deleteToken", "updateWall", "createWall", "deleteWall", "updateWorldTime"]) {
     Hooks.on(hook, () => { if (supported()) updateSenses(); });
   }
   Hooks.on("updateCombat", (combat, changes) => {

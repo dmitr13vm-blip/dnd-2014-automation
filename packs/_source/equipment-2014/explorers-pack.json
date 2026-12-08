@@ -1,0 +1,64 @@
+{
+  "name": "Explorer's Pack · Набор путешественника",
+  "type": "container",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": {
+      "value": "<p lang=\"en\">A backpack of starting supplies.</p><p lang=\"ru\">Рюкзак со стартовыми припасами.</p>"
+    },
+    "source": {
+      "book": "SRD 5.1",
+      "rules": "2014",
+      "license": "CC-BY-4.0"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 5,
+      "units": "lb"
+    },
+    "price": {
+      "value": 10,
+      "denomination": "gp"
+    },
+    "attunement": "",
+    "equipped": false,
+    "rarity": "",
+    "identified": true,
+    "capacity": {
+      "type": "weight",
+      "value": 30
+    },
+    "currency": {
+      "cp": 0,
+      "sp": 0,
+      "ep": 0,
+      "gp": 0,
+      "pp": 0
+    },
+    "container": null,
+    "unidentified": {
+      "description": ""
+    },
+    "properties": [],
+    "attuned": false,
+    "identifier": "explorers-pack"
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "gearKey": "explorers-pack",
+      "gearChildren": [
+        "DlaBag0200000002",
+        "DlaBag0200000003",
+        "DlaBag0200000004",
+        "DlaBag0200000005",
+        "DlaBag0200000006",
+        "DlaBag0200000007",
+        "DlaBag0200000008"
+      ]
+    }
+  },
+  "_id": "DlaGearBnd000002",
+  "sort": 0,
+  "_key": "!items!DlaGearBnd000002"
+}
