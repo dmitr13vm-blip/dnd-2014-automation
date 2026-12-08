@@ -1,0 +1,139 @@
+{
+  "_id": "DlaPalSpell00040",
+  "name": "Warding Bond",
+  "type": "spell",
+  "system": {
+    "description": {
+      "value": "<p lang=\"en\">Protect a willing creature with AC, save bonuses, and resistance while sharing its damage.</p><p lang=\"ru\">Защити согласное существо бонусами КД и спасбросков и сопротивлением, разделяя получаемый им урон.</p>"
+    },
+    "source": {
+      "rules": "2014",
+      "book": "SRD 5.1",
+      "license": "CC-BY-4.0"
+    },
+    "activation": {
+      "type": "action",
+      "condition": "",
+      "value": 1
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "",
+        "contiguous": false,
+        "type": ""
+      }
+    },
+    "range": {
+      "units": "touch",
+      "special": ""
+    },
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "level": 2,
+    "school": "abj",
+    "materials": {
+      "value": "A pair of platinum rings worth at least 50 gp each, which you and the target must wear for the duration",
+      "consumed": false,
+      "cost": 100,
+      "supply": 0
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material"
+    ],
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [
+          {
+            "_id": "32YeLueknbdTmm6Y",
+            "level": {}
+          }
+        ],
+        "range": {
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "sort": 0,
+        "name": "Cast",
+        "img": "",
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        }
+      }
+    },
+    "identifier": "warding-bond",
+    "method": "spell",
+    "prepared": 0,
+    "ability": "cha"
+  },
+  "sort": 0,
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinSpell": false
+    }
+  },
+  "img": "icons/svg/book.svg",
+  "effects": [],
+  "_key": "!items!DlaPalSpell00040"
+}

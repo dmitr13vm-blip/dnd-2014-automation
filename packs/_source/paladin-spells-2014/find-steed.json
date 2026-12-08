@@ -1,0 +1,212 @@
+{
+  "_id": "DlaPalSpell00014",
+  "name": "Find Steed",
+  "type": "spell",
+  "system": {
+    "description": {
+      "value": "<p lang=\"en\">Summon a loyal spirit steed. Choose its form with the GM.</p><p lang=\"ru\">Призови верного духа-скакуна. Выбери его форму вместе с ведущим.</p>"
+    },
+    "source": {
+      "rules": "2014",
+      "book": "SRD 5.1",
+      "license": "CC-BY-4.0"
+    },
+    "activation": {
+      "type": "minute",
+      "value": 10
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "affects": {
+        "type": "space",
+        "choice": false,
+        "count": "",
+        "special": ""
+      },
+      "template": {
+        "units": "any",
+        "contiguous": false,
+        "type": ""
+      }
+    },
+    "range": {
+      "value": "30",
+      "units": "ft",
+      "special": ""
+    },
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "level": 2,
+    "school": "con",
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "properties": [
+      "vocal",
+      "somatic"
+    ],
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "summon",
+        "activation": {
+          "type": "minute",
+          "value": 10,
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "bonuses": {
+          "ac": "",
+          "hp": "",
+          "attackDamage": "",
+          "saveDamage": "",
+          "healing": "",
+          "hd": ""
+        },
+        "creatureSizes": [],
+        "creatureTypes": [
+          "celestial",
+          "fey",
+          "fiend"
+        ],
+        "match": {
+          "attacks": false,
+          "disposition": true,
+          "proficiency": false,
+          "saves": false,
+          "ability": ""
+        },
+        "profiles": [
+          {
+            "count": "",
+            "name": "",
+            "_id": "AjbDWduosqyViS2D",
+            "uuid": "Compendium.dnd-2014-automation.paladin-steeds-2014.Actor.DlaPalSteed00003",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "count": "",
+            "name": "",
+            "_id": "5bNPkSBX9Nc043lQ",
+            "uuid": "Compendium.dnd-2014-automation.paladin-steeds-2014.Actor.DlaPalSteed00004",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "count": "",
+            "name": "",
+            "_id": "3hWu8Ub25OiFqWhu",
+            "uuid": "Compendium.dnd-2014-automation.paladin-steeds-2014.Actor.DlaPalSteed00005",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "count": "",
+            "name": "",
+            "_id": "qwzKyNaevY3tXRfu",
+            "uuid": "Compendium.dnd-2014-automation.paladin-steeds-2014.Actor.DlaPalSteed00002",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "count": "",
+            "name": "",
+            "_id": "DprNdxi3hb7lbrjw",
+            "uuid": "Compendium.dnd-2014-automation.paladin-steeds-2014.Actor.DlaPalSteed00001",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          }
+        ],
+        "summon": {
+          "identifier": "",
+          "mode": "",
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "sort": 0,
+        "name": "Summon Steed",
+        "img": "",
+        "appliedEffects": [],
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        },
+        "tempHP": "",
+        "effects": [
+          {
+            "_id": "QAbEeDGXCby1oGvV",
+            "level": {}
+          }
+        ]
+      }
+    },
+    "identifier": "find-steed",
+    "method": "spell",
+    "prepared": 0,
+    "ability": "cha"
+  },
+  "sort": 0,
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinSpell": true
+    }
+  },
+  "img": "icons/svg/book.svg",
+  "effects": [],
+  "_key": "!items!DlaPalSpell00014"
+}

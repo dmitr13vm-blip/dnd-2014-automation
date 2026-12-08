@@ -21,6 +21,13 @@
     "requirements": "Paladin 3",
     "prerequisites": {
       "level": 3
+    },
+    "activities": {
+      "DlaChooseOath001": {
+        "_id": "DlaChooseOath001",
+        "type": "utility",
+        "name": "Choose a sacred oath"
+      }
     }
   },
   "effects": []

@@ -1,0 +1,42 @@
+{
+  "_id": "DlaPalOathAb0016",
+  "_key": "!items!DlaPalOathAb0016",
+  "name": "Inspiring Smite",
+  "type": "feat",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "identifier": "inspiring-smite",
+    "source": {
+      "book": "Tasha’s Cauldron of Everything",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">After Divine Smite, distribute a temporary hit point pool of 2d8 plus your level.</p><p lang=\"ru\">После Божественной кары распредели запас временных хитов, равный 2d8 + уровень паладина.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": "channelDivinity"
+    },
+    "requirements": "Paladin 3",
+    "prerequisites": {
+      "level": 3
+    },
+    "activities": {
+      "DlaChannelAb0016": {
+        "_id": "DlaChannelAb0016",
+        "type": "utility",
+        "name": "Inspiring Smite",
+        "activation": {
+          "type": "bonus",
+          "value": 1
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinChannel": "inspiring-smite"
+    }
+  }
+}

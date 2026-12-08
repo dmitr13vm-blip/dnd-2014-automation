@@ -1,0 +1,36 @@
+{
+  "_key": "!items!DlaPalStyle00006",
+  "_id": "DlaPalStyle00006",
+  "name": "Blessed Warrior",
+  "type": "feat",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "identifier": "blessed-warrior",
+    "source": {
+      "book": "Tasha’s Cauldron of Everything",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">Learn two cleric cantrips and use Charisma for them.</p><p lang=\"ru\">Выучи два заговора жреца. Используй для них Харизму.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": "fightingStyle"
+    },
+    "requirements": "Paladin 2",
+    "activities": {
+      "DlaWarriorCantrp": {
+        "_id": "DlaWarriorCantrp",
+        "name": "Blessed Warrior",
+        "type": "utility"
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "optionalPaladinFeature": true,
+      "paladinStyle": "blessed-warrior"
+    }
+  },
+  "effects": []
+}

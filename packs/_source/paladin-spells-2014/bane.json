@@ -1,0 +1,213 @@
+{
+  "_id": "DlaPalSpell00024",
+  "name": "Bane",
+  "type": "spell",
+  "system": {
+    "description": {
+      "value": "<p lang=\"en\">Creatures that fail a Charisma save subtract a d4 from attack rolls and saving throws during concentration.</p><p lang=\"ru\">Провалившие спасбросок Харизмы вычитают d4 из атак и спасбросков, пока длится концентрация.</p>"
+    },
+    "source": {
+      "rules": "2014",
+      "book": "SRD 5.1",
+      "license": "CC-BY-4.0"
+    },
+    "activation": {
+      "type": "action",
+      "condition": "",
+      "value": 1
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "@item.level + 2",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "",
+        "contiguous": false,
+        "type": ""
+      }
+    },
+    "range": {
+      "value": "30",
+      "units": "ft",
+      "special": ""
+    },
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "level": 1,
+    "school": "enc",
+    "materials": {
+      "value": "A drop of blood",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "save",
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [
+          {
+            "_id": "potjmpJPeUA1U4oe",
+            "onSave": false,
+            "level": {
+              "min": null,
+              "max": null
+            }
+          }
+        ],
+        "range": {
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "save": {
+          "ability": "cha",
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "sort": 0,
+        "name": "Cast",
+        "img": "",
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        }
+      }
+    },
+    "identifier": "bane",
+    "method": "spell",
+    "prepared": 0,
+    "ability": "cha"
+  },
+  "sort": 0,
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinSpell": false
+    }
+  },
+  "img": "icons/svg/book.svg",
+  "effects": [
+    {
+      "_id": "potjmpJPeUA1U4oe",
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "disabled": true,
+      "duration": {
+        "value": 60,
+        "units": "seconds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "tint": "#ffffff",
+      "transfer": false,
+      "name": "Bane",
+      "description": "",
+      "statuses": [],
+      "img": "icons/svg/book.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.bonuses.abilities.save",
+            "value": "-1d4",
+            "priority": null,
+            "type": "add"
+          },
+          {
+            "key": "system.bonuses.mwak.attack",
+            "value": "-1d4",
+            "priority": null,
+            "type": "add"
+          },
+          {
+            "key": "system.bonuses.msak.attack",
+            "value": "-1d4",
+            "priority": null,
+            "type": "add"
+          },
+          {
+            "key": "system.bonuses.rsak.attack",
+            "value": "-1d4",
+            "priority": null,
+            "type": "add"
+          },
+          {
+            "key": "system.bonuses.rwak.attack",
+            "value": "-1d4",
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "_key": "!items.effects!DlaPalSpell00024.potjmpJPeUA1U4oe"
+    }
+  ],
+  "_key": "!items!DlaPalSpell00024"
+}

@@ -1,0 +1,47 @@
+{
+  "_key": "!items!DlaPalStyle00005",
+  "_id": "DlaPalStyle00005",
+  "name": "Blind Fighting",
+  "type": "feat",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "identifier": "blind-fighting",
+    "source": {
+      "book": "Tasha’s Cauldron of Everything",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">Gain blindsight out to 10 feet.</p><p lang=\"ru\">Получи слепое зрение в пределах 10 футов.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": "fightingStyle"
+    },
+    "requirements": "Paladin 2"
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "optionalPaladinFeature": true,
+      "paladinStyle": "blind-fighting"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaBlindFight010",
+      "_key": "!items.effects!DlaPalStyle00005.DlaBlindFight010",
+      "name": "Blind Fighting",
+      "type": "base",
+      "transfer": true,
+      "disabled": false,
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.senses.blindsight",
+            "value": "10",
+            "type": "upgrade"
+          }
+        ]
+      }
+    }
+  ]
+}

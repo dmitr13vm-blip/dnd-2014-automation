@@ -1,0 +1,42 @@
+{
+  "_id": "DlaPalOathAb0004",
+  "_key": "!items!DlaPalOathAb0004",
+  "name": "Turn the Faithless",
+  "type": "feat",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "identifier": "turn-the-faithless",
+    "source": {
+      "book": "Player's Handbook (2014)",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">Nearby fey and fiends make a Wisdom saving throw against being turned.</p><p lang=\"ru\">Феи и исчадия поблизости совершают спасбросок Мудрости против изгнания.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": "channelDivinity"
+    },
+    "requirements": "Paladin 3",
+    "prerequisites": {
+      "level": 3
+    },
+    "activities": {
+      "DlaChannelAb0004": {
+        "_id": "DlaChannelAb0004",
+        "type": "utility",
+        "name": "Turn the Faithless",
+        "activation": {
+          "type": "action",
+          "value": 1
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinChannel": "turn-the-faithless"
+    }
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "_id": "DlaPalSpell00012",
+  "name": "Aid",
+  "type": "spell",
+  "system": {
+    "description": {
+      "value": "<p lang=\"en\">Choose up to three creatures. For eight hours, each has 5 additional current and maximum HP. Higher slots add 5 per level.</p><p lang=\"ru\">Выбери до трёх существ. На восемь часов текущие и максимальные хиты каждого увеличиваются на 5. Ячейки выше добавляют ещё 5 за круг.</p>"
+    },
+    "source": {
+      "rules": "2014",
+      "book": "SRD 5.1",
+      "license": "CC-BY-4.0"
+    },
+    "activation": {
+      "type": "action",
+      "condition": "",
+      "value": 1
+    },
+    "duration": {
+      "value": "8",
+      "units": "hour"
+    },
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "3",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "",
+        "contiguous": false,
+        "type": ""
+      }
+    },
+    "range": {
+      "value": "30",
+      "units": "ft",
+      "special": ""
+    },
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "level": 2,
+    "school": "abj",
+    "materials": {
+      "value": "A tiny strip of white cloth.",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material"
+    ],
+    "activities": {
+      "kLgD1zb4CQZyDkf7": {
+        "type": "heal",
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [
+          {
+            "_id": "YigtHr8dQ0ngnghZ",
+            "level": {
+              "min": 2,
+              "max": 2
+            }
+          },
+          {
+            "_id": "ydbXvjPv1fY3KtbQ",
+            "level": {
+              "min": 3,
+              "max": 3
+            }
+          },
+          {
+            "_id": "W9eUgPnCkGtKvQOk",
+            "level": {
+              "min": 4,
+              "max": 4
+            }
+          },
+          {
+            "_id": "7Zcvgumtxcyz4aj5",
+            "level": {
+              "min": 5,
+              "max": 5
+            }
+          },
+          {
+            "_id": "mRobqRBcu8jtkYc3",
+            "level": {
+              "min": 6,
+              "max": 6
+            }
+          },
+          {
+            "_id": "w1AUEmzJmQI5vaEs",
+            "level": {
+              "min": 7,
+              "max": 7
+            }
+          },
+          {
+            "_id": "lHlCX0dxqfKc54ls",
+            "level": {
+              "min": 8,
+              "max": 8
+            }
+          },
+          {
+            "_id": "Q7ho5m2GWwSVkEs1",
+            "level": {
+              "min": 9,
+              "max": 9
+            }
+          }
+        ],
+        "range": {
+          "override": false,
+          "units": "self"
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "healing": {
+          "number": null,
+          "denomination": null,
+          "bonus": "",
+          "types": [
+            "healing"
+          ],
+          "custom": {
+            "enabled": true,
+            "formula": "5"
+          },
+          "scaling": {
+            "mode": "whole",
+            "number": null,
+            "formula": "(@item.level - 2) * 5"
+          }
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "sort": 100000,
+        "name": "Cast",
+        "img": "",
+        "flags": {},
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          },
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "_id": "kLgD1zb4CQZyDkf7"
+      }
+    },
+    "identifier": "aid",
+    "method": "spell",
+    "prepared": 0,
+    "ability": "cha"
+  },
+  "sort": 0,
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinSpell": true
+    }
+  },
+  "img": "icons/svg/book.svg",
+  "effects": [],
+  "_key": "!items!DlaPalSpell00012"
+}

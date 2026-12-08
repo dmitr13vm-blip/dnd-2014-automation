@@ -1,0 +1,42 @@
+{
+  "_id": "DlaPalOathAb0014",
+  "_key": "!items!DlaPalOathAb0014",
+  "name": "Rebuke the Violent",
+  "type": "feat",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "identifier": "rebuke-the-violent",
+    "source": {
+      "book": "Xanathar’s Guide to Everything",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">When an attacker wounds someone else, use your reaction to reflect damage as radiant damage with a Wisdom save for half.</p><p lang=\"ru\">Если нападающий ранил кого-то другого, реакцией отрази нанесённый урон излучением. Спасбросок Мудрости уменьшает урон вдвое.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": "channelDivinity"
+    },
+    "requirements": "Paladin 3",
+    "prerequisites": {
+      "level": 3
+    },
+    "activities": {
+      "DlaChannelAb0014": {
+        "_id": "DlaChannelAb0014",
+        "type": "utility",
+        "name": "Rebuke the Violent",
+        "activation": {
+          "type": "reaction",
+          "value": 1
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinChannel": "rebuke-the-violent"
+    }
+  }
+}

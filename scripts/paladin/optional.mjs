@@ -1,0 +1,133 @@
+import { MODULE, equipped, legacyFeature, paladinLevel } from "./rules.mjs";
+import { reserveReaction } from "./combat.mjs";
+import {
+  activeToken, availableUses, escape, form, local, noTotalCover,
+  paladinDocuments, readDocument, select, targetTokens, warn
+} from "./foundry.mjs";
+
+export function paladinOptions() {
+  return game.settings.get(MODULE, "paladinOptions");
+}
+
+const spellPack = () => game.packs.get(`${MODULE}.paladin-spells-2014`);
+
+export async function blessedWarrior(actor) {
+  const documents = (await spellPack()?.getDocuments() ?? []).filter(spell => spell.getFlag(MODULE, "blessedWarriorSpell"));
+  const old = actor.itemTypes.spell.filter(spell => spell.getFlag(MODULE, "blessedWarriorPrepared"));
+  const existing = new Set(old.map(spell => spell.system.identifier));
+  const switches = documents.map(spell => `<label class="form-group">
+    <input type="checkbox" name="spell" value="${escape(spell.id)}" ${existing.has(spell.system.identifier) ? "checked" : ""}>
+    ${escape(spell.name)}</label>`).join("");
+  const choice = await form(local("Style.blessed-warrior"), switches);
+  if (!choice) return;
+  const ids = new Set(choice.getAll("spell"));
+  const selected = documents.filter(spell => ids.has(spell.id));
+  if (selected.length !== 2) return warn("TwoCantrips");
+  const keep = new Set(selected.map(spell => spell.system.identifier));
+  const added = selected.filter(spell => !existing.has(spell.system.identifier)).map(spell => {
+    const data = spell.toObject();
+    delete data._id;
+    data._stats = { compendiumSource: spell.uuid };
+    Object.assign(data.system, { prepared: 2, ability: "cha", sourceItem: "class:paladin", method: "spell" });
+    data.flags[MODULE].blessedWarriorPrepared = true;
+    return data;
+  });
+  const removed = old.filter(spell => !keep.has(spell.system.identifier));
+  if (added.length) await actor.createEmbeddedDocuments("Item", added);
+  if (removed.length) await actor.deleteEmbeddedDocuments("Item", removed.map(spell => spell.id));
+}
+
+export async function ensureHarness(actor) {
+  if (!paladinOptions() || !actor.isOwner || paladinLevel(actor) < 3 || legacyFeature(actor, "harness-divine-power")) return;
+  const documents = await paladinDocuments({ type: "feat" });
+  const feature = documents.find(item => item.system.identifier === "harness-divine-power");
+  if (!feature) return;
+  const data = feature.toObject();
+  delete data._id;
+  data._stats = { compendiumSource: feature.uuid };
+  await actor.createEmbeddedDocuments("Item", [data]);
+}
+
+function spentSlots(actor) {
+  const cap = Math.ceil(actor.system.attributes.prof / 2);
+  return Object.entries(actor.system.spells ?? {}).flatMap(([key, slot]) => {
+    const level = key === "pact" ? slot.level : Number(/^spell([1-9])$/.exec(key)?.[1]);
+    return Number.isInteger(level) && level > 0 && level <= cap && slot.value < slot.max
+      ? [{ key, level, value: slot.value }] : [];
+  });
+}
+
+export async function harnessDivinePower(item) {
+  const actor = item.actor;
+  const pool = legacyFeature(actor, "channel-divinity");
+  if (!pool || !availableUses(pool) || !availableUses(item)) return warn("NoUses");
+  const choices = spentSlots(actor);
+  if (!choices.length) return warn("NoRecoverableSlots");
+  const result = await form(local("HarnessDivinePower"), select("slot", local("Slot"),
+    choices.map(slot => [slot.key, `${slot.key === "pact" ? local("PactSlot") : local("Slot")} ${slot.level}`])));
+  const selected = spentSlots(actor).find(value => value.key === result?.get("slot"));
+  if (!selected || !availableUses(pool) || !availableUses(item)) return;
+
+  // Commit both linked item counters together on the same actor.
+  await actor.updateEmbeddedDocuments("Item", [item, pool].map(entry => ({
+    _id: entry.id, "system.uses.spent": (entry.system.uses.spent ?? 0) + 1
+  })));
+  await actor.update({ [`system.spells.${selected.key}.value`]: selected.value + 1 });
+  ui.notifications.info(local("SlotRestored", { level: selected.level }));
+}
+
+function interceptionEquipped(actor) {
+  return equipped(actor, ["shield"]) || actor.itemTypes.weapon?.some(item =>
+    item.system.equipped && !["natural", "unarmed"].includes(item.system.type?.value));
+}
+
+function selectableDamage(message, source) {
+  if (message.type !== "damage" || !message.isContentVisible) return [];
+  const activity = message.getAssociatedActivity();
+  if (activity?.type !== "attack") return [];
+  const attacker = activeToken(message.getAssociatedActor());
+  if (!attacker || attacker === source || attacker.parent !== source.parent || attacker.actor.statuses.has("invisible")
+    || !noTotalCover(source, attacker) || source.actor.statuses.has("blinded")) return [];
+  const uuidSet = new Set(message.system.targets.map(target => target.token));
+  return targetTokens(source, 5, token => token !== source && uuidSet.has(token.uuid));
+}
+
+export async function interception(actor) {
+  const source = activeToken(actor);
+  if (!source || !interceptionEquipped(actor)) return warn("InterceptionGear");
+  const choices = game.messages.contents.slice(-25).flatMap(message =>
+    selectableDamage(message, source).map(token => ({ message, token })));
+  if (!choices.length) return warn("InterceptionDamage");
+  const result = await form(local("Style.interception"), select("hit", local("InterceptionDamage"),
+    choices.map(({ message, token }, index) => [index, `${token.name} · ${message.flavor}`])));
+  if (!result) return;
+  const choice = choices[Number(result.get("hit"))];
+  if (!choice || !(await reserveReaction(source))) return;
+  const roll = await new Roll(`1d10 + ${actor.system.attributes.prof}`).evaluate();
+  await actor.setFlag(MODULE, "interception", {
+    id: foundry.utils.randomID(), damage: choice.message.id, target: choice.token.actor.uuid, amount: roll.total
+  });
+  await roll.toMessage({ flavor: local("Style.interception"), speaker: ChatMessage.getSpeaker({ actor }) });
+}
+
+export function reduceInterceptedDamage(actor, damages, options) {
+  const message = options.originatingMessage;
+  if (!message || options.only === "healing" || !paladinOptions()) return;
+  const token = readDocument(message.system.targets?.find(target => target.actor === actor.uuid)?.token);
+  if (!token) return;
+
+  for (const protector of targetTokens(token, 5, source => source !== token)) {
+    const marker = protector.actor.getFlag(MODULE, "interception");
+    if (marker?.damage !== message.id || marker.target !== actor.uuid || !Number.isSafeInteger(marker.amount)
+      || actor.getFlag(MODULE, "interceptionsUsed")?.[marker.id]) continue;
+    let remaining = marker.amount;
+    for (const damage of damages) {
+      if (!(damage.type in CONFIG.DND5E.damageTypes)) continue;
+      const used = Math.min(remaining, Math.max(0, damage.value));
+      damage.value -= used;
+      remaining -= used;
+    }
+    if (remaining < marker.amount) options.dlaInterception = marker.id;
+    break;
+  }
+}

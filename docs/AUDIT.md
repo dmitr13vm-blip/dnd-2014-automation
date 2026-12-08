@@ -27,3 +27,12 @@
 ## Источник правил
 
 This work includes material from the System Reference Document 5.1 by Wizards of the Coast LLC. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License. The module uses summarized and translated descriptions and adds its own Foundry configuration and automation. [System Reference Document 5.1](https://dnd.wizards.com/resources/systems-reference-document) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode)
+
+
+## Паладин до 6-го уровня в 0.0.5
+
+Новые пакеты `paladin-spells-2014` и `paladin-steeds-2014` исключают зависимость от UUID системных заклинаний и скакунов. Характеристики и формулы из SRD настроены в формате D&D 5e, текстовые пояснения кратко изложены на двух языках. Клятвы из дополнительных официальных книг представлены собственными краткими описаниями и механикой.
+
+Логика нового набора использует публичные хуки применения активности, подготовки атаки, подготовки урона, расчёта урона и рендера чата в D&D 5e 6.1.2. Кубики, уровень ячейки, трата ячеек при обычном сотворении и параметры подсказок остаются интегрированы в системный лист. Бонусы оружия не меняют исходную формулу документа. Для существующих персонажей модуль добавляет отсутствующие активности только в собственные импортированные особенности и сохраняет уже настроенные значения. [ActivityMixin](https://github.com/foundryvtt/dnd5e/blob/release-6.1.2/module/documents/activity/mixin.mjs) · [BasicRoll](https://github.com/foundryvtt/dnd5e/blob/release-6.1.2/module/dice/basic-roll.mjs)
+
+Команды, проверка слышимости, часть действий при страхе, принудительное перемещение и отдельные длительные заклинания требуют участия ведущего. Реакции Защиты и Перехвата относятся к явно выбранной атаке или карточке урона. Полный интеграционный тест сети в экземпляре Foundry пользователя не запускался.

@@ -1,0 +1,42 @@
+{
+  "_id": "DlaPalOathAb0008",
+  "_key": "!items!DlaPalOathAb0008",
+  "name": "Dreadful Aspect",
+  "type": "feat",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "identifier": "dreadful-aspect",
+    "source": {
+      "book": "Dungeon Master's Guide (2014)",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">Visible creatures that can see you may become frightened in a 30-foot radius.</p><p lang=\"ru\">Видящие тебя существа в радиусе 30 футов могут быть испуганы.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": "channelDivinity"
+    },
+    "requirements": "Paladin 3",
+    "prerequisites": {
+      "level": 3
+    },
+    "activities": {
+      "DlaChannelAb0008": {
+        "_id": "DlaChannelAb0008",
+        "type": "utility",
+        "name": "Dreadful Aspect",
+        "activation": {
+          "type": "action",
+          "value": 1
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinChannel": "dreadful-aspect"
+    }
+  }
+}

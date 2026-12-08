@@ -1,0 +1,43 @@
+{
+  "_id": "DlaPalOath000001",
+  "_key": "!items!DlaPalOath000001",
+  "name": "Oath of Devotion",
+  "type": "subclass",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "identifier": "oath-of-devotion",
+    "classIdentifier": "paladin",
+    "source": {
+      "book": "SRD 5.1",
+      "rules": "2014",
+      "license": "CC-BY-4.0"
+    },
+    "advancement": [
+      {
+        "_id": "DlaOathAdv000001",
+        "type": "ItemGrant",
+        "title": "Channel Divinity",
+        "level": 3,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPalOathAb0001",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPalOathAb0002",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {}
+      }
+    ]
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinOath": "oath-of-devotion"
+    }
+  }
+}

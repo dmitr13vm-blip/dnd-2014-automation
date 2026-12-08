@@ -1,0 +1,42 @@
+{
+  "_id": "DlaPalOath000003",
+  "_key": "!items!DlaPalOath000003",
+  "name": "Oath of Vengeance",
+  "type": "subclass",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "identifier": "oath-of-vengeance",
+    "classIdentifier": "paladin",
+    "source": {
+      "book": "Player's Handbook (2014)",
+      "rules": "2014"
+    },
+    "advancement": [
+      {
+        "_id": "DlaOathAdv000003",
+        "type": "ItemGrant",
+        "title": "Channel Divinity",
+        "level": 3,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPalOathAb0005",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPalOathAb0006",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {}
+      }
+    ]
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinOath": "oath-of-vengeance"
+    }
+  }
+}

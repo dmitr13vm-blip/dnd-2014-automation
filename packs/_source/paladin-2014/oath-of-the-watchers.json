@@ -1,0 +1,42 @@
+{
+  "_id": "DlaPalOath000009",
+  "_key": "!items!DlaPalOath000009",
+  "name": "Oath of the Watchers",
+  "type": "subclass",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "identifier": "oath-of-the-watchers",
+    "classIdentifier": "paladin",
+    "source": {
+      "book": "Tasha’s Cauldron of Everything",
+      "rules": "2014"
+    },
+    "advancement": [
+      {
+        "_id": "DlaOathAdv000009",
+        "type": "ItemGrant",
+        "title": "Channel Divinity",
+        "level": 3,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPalOathAb0017",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPalOathAb0018",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {}
+      }
+    ]
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinOath": "oath-of-the-watchers"
+    }
+  }
+}

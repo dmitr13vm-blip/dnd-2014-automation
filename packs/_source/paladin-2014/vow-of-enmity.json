@@ -1,0 +1,42 @@
+{
+  "_id": "DlaPalOathAb0006",
+  "_key": "!items!DlaPalOathAb0006",
+  "name": "Vow of Enmity",
+  "type": "feat",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "identifier": "vow-of-enmity",
+    "source": {
+      "book": "Player's Handbook (2014)",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">Choose a visible creature within 10 feet. You have advantage on attacks against it for up to one minute.</p><p lang=\"ru\">Выбери видимое существо в пределах 10 футов. До одной минуты атаки по нему совершаются с преимуществом.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": "channelDivinity"
+    },
+    "requirements": "Paladin 3",
+    "prerequisites": {
+      "level": 3
+    },
+    "activities": {
+      "DlaChannelAb0006": {
+        "_id": "DlaChannelAb0006",
+        "type": "utility",
+        "name": "Vow of Enmity",
+        "activation": {
+          "type": "bonus",
+          "value": 1
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinChannel": "vow-of-enmity"
+    }
+  }
+}

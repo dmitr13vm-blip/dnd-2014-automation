@@ -1,0 +1,60 @@
+{
+  "_id": "DlaPalSpell00052",
+  "_key": "!items!DlaPalSpell00052",
+  "type": "spell",
+  "name": "Thunderous Smite",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "identifier": "thunderous-smite",
+    "source": {
+      "rules": "2014",
+      "book": "Player's Handbook (2014)"
+    },
+    "description": {
+      "value": "<p lang=\"en\">Your next melee weapon hit while concentrating adds thunder damage. The target must resist being pushed and knocked prone.</p><p lang=\"ru\">Следующее попадание рукопашным оружием при концентрации наносит урон звуком. Цель должна устоять против толчка и падения.</p>"
+    },
+    "level": 1,
+    "method": "spell",
+    "prepared": 0,
+    "ability": "cha",
+    "school": "evo",
+    "activation": {
+      "type": "bonus",
+      "value": 1
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1"
+    },
+    "range": {
+      "units": "self",
+      "value": ""
+    },
+    "target": {
+      "affects": {
+        "type": "self",
+        "count": "1"
+      }
+    },
+    "properties": [
+      "vocal",
+      "concentration"
+    ],
+    "activities": {
+      "DlaSpellCast0001": {
+        "_id": "DlaSpellCast0001",
+        "type": "utility",
+        "consumption": {
+          "spellSlot": true,
+          "targets": []
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinSpell": true
+    }
+  },
+  "effects": []
+}

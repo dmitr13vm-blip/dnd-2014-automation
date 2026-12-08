@@ -1,0 +1,42 @@
+{
+  "_id": "DlaPalOathAb0015",
+  "_key": "!items!DlaPalOathAb0015",
+  "name": "Peerless Athlete",
+  "type": "feat",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "identifier": "peerless-athlete",
+    "source": {
+      "book": "Tasha’s Cauldron of Everything",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">For ten minutes gain advantage on Athletics and Acrobatics, increased jumping distance and doubled carrying limits.</p><p lang=\"ru\">На десять минут получи преимущество к Атлетике и Акробатике, увеличенную дальность прыжка и двойную грузоподъёмность.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": "channelDivinity"
+    },
+    "requirements": "Paladin 3",
+    "prerequisites": {
+      "level": 3
+    },
+    "activities": {
+      "DlaChannelAb0015": {
+        "_id": "DlaChannelAb0015",
+        "type": "utility",
+        "name": "Peerless Athlete",
+        "activation": {
+          "type": "bonus",
+          "value": 1
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinChannel": "peerless-athlete"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "_id": "DlaPalOathAb0007",
+  "_key": "!items!DlaPalOathAb0007",
+  "name": "Control Undead",
+  "type": "feat",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "identifier": "control-undead",
+    "source": {
+      "book": "Dungeon Master's Guide (2014)",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">Control a sufficiently weak undead for up to 24 hours after it fails a Wisdom save.</p><p lang=\"ru\">Подчини достаточно слабую нежить на срок до 24 часов после провала её спасброска Мудрости.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": "channelDivinity"
+    },
+    "requirements": "Paladin 3",
+    "prerequisites": {
+      "level": 3
+    },
+    "activities": {
+      "DlaChannelAb0007": {
+        "_id": "DlaChannelAb0007",
+        "type": "utility",
+        "name": "Control Undead",
+        "activation": {
+          "type": "action",
+          "value": 1
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinChannel": "control-undead"
+    }
+  }
+}

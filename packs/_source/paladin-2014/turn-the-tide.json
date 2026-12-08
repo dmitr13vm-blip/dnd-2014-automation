@@ -1,0 +1,42 @@
+{
+  "_id": "DlaPalOathAb0010",
+  "_key": "!items!DlaPalOathAb0010",
+  "name": "Turn the Tide",
+  "type": "feat",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "identifier": "turn-the-tide",
+    "source": {
+      "book": "Sword Coast Adventurer's Guide",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">Heal creatures within 30 feet that can hear you and have at most half their hit points.</p><p lang=\"ru\">Исцели существ в пределах 30 футов, которые слышат тебя и имеют не более половины хитов.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": "channelDivinity"
+    },
+    "requirements": "Paladin 3",
+    "prerequisites": {
+      "level": 3
+    },
+    "activities": {
+      "DlaChannelAb0010": {
+        "_id": "DlaChannelAb0010",
+        "type": "utility",
+        "name": "Turn the Tide",
+        "activation": {
+          "type": "bonus",
+          "value": 1
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinChannel": "turn-the-tide"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "_id": "DlaPalSpell00054",
+  "_key": "!items!DlaPalSpell00054",
+  "type": "spell",
+  "name": "Compelled Duel",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "identifier": "compelled-duel",
+    "source": {
+      "rules": "2014",
+      "book": "Player's Handbook (2014)"
+    },
+    "description": {
+      "value": "<p lang=\"en\">A creature that fails a Wisdom save is compelled toward a duel while you concentrate.</p><p lang=\"ru\">Провалившее спасбросок Мудрости существо вынуждено вести дуэль, пока ты концентрируешься.</p>"
+    },
+    "level": 1,
+    "method": "spell",
+    "prepared": 0,
+    "ability": "cha",
+    "school": "enc",
+    "activation": {
+      "type": "bonus",
+      "value": 1
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1"
+    },
+    "range": {
+      "units": "ft",
+      "value": "30"
+    },
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      }
+    },
+    "properties": [
+      "vocal",
+      "concentration"
+    ],
+    "activities": {
+      "DlaSpellCast0001": {
+        "_id": "DlaSpellCast0001",
+        "type": "save",
+        "consumption": {
+          "spellSlot": true,
+          "targets": []
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting"
+          }
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinSpell": true
+    }
+  },
+  "effects": []
+}

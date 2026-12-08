@@ -1,0 +1,42 @@
+{
+  "_id": "DlaPalOathAb0013",
+  "_key": "!items!DlaPalOathAb0013",
+  "name": "Emissary of Peace",
+  "type": "feat",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "identifier": "emissary-of-peace",
+    "source": {
+      "book": "Xanathar’s Guide to Everything",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">Gain +5 to Persuasion checks for ten minutes.</p><p lang=\"ru\">В течение десяти минут получай +5 к проверкам Убеждения.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": "channelDivinity"
+    },
+    "requirements": "Paladin 3",
+    "prerequisites": {
+      "level": 3
+    },
+    "activities": {
+      "DlaChannelAb0013": {
+        "_id": "DlaChannelAb0013",
+        "type": "utility",
+        "name": "Emissary of Peace",
+        "activation": {
+          "type": "bonus",
+          "value": 1
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinChannel": "emissary-of-peace"
+    }
+  }
+}

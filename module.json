@@ -2,7 +2,7 @@
   "id": "dnd-2014-automation",
   "title": "D&D 2014 Automation",
   "description": "D&D 5e 2014 automation with an independent Paladin compendium.",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "compatibility": {
     "minimum": "14.369"
   },
@@ -32,7 +32,7 @@
     },
     {
       "lang": "ru",
-      "name": "Русский",
+      "name": "\u0420\u0443\u0441\u0441\u043a\u0438\u0439",
       "path": "lang/ru.json"
     }
   ],
@@ -49,10 +49,33 @@
           "sourceBook": "SRD 5.1",
           "types": [
             "class",
-            "feat"
+            "feat",
+            "subclass"
           ]
         }
       }
+    },
+    {
+      "name": "paladin-spells-2014",
+      "label": "Paladin Spells (2014)",
+      "path": "packs/paladin-spells-2014",
+      "type": "Item",
+      "system": "dnd5e",
+      "flags": {
+        "dnd5e": {
+          "rulesVersion": "legacy",
+          "types": [
+            "spell"
+          ]
+        }
+      }
+    },
+    {
+      "name": "paladin-steeds-2014",
+      "label": "Paladin Steeds (2014)",
+      "path": "packs/paladin-steeds-2014",
+      "type": "Actor",
+      "system": "dnd5e"
     }
   ]
 }

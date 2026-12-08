@@ -1,0 +1,42 @@
+{
+  "_id": "DlaPalOathAb0003",
+  "_key": "!items!DlaPalOathAb0003",
+  "name": "Nature’s Wrath",
+  "type": "feat",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "identifier": "natures-wrath",
+    "source": {
+      "book": "Player's Handbook (2014)",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">A creature within 10 feet chooses a Strength or Dexterity saving throw against restraining vines.</p><p lang=\"ru\">Существо в пределах 10 футов выбирает спасбросок Силы или Ловкости против опутывающих лоз.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": "channelDivinity"
+    },
+    "requirements": "Paladin 3",
+    "prerequisites": {
+      "level": 3
+    },
+    "activities": {
+      "DlaChannelAb0003": {
+        "_id": "DlaChannelAb0003",
+        "type": "utility",
+        "name": "Nature’s Wrath",
+        "activation": {
+          "type": "action",
+          "value": 1
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinChannel": "natures-wrath"
+    }
+  }
+}

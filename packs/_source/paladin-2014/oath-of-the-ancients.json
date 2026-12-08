@@ -1,0 +1,42 @@
+{
+  "_id": "DlaPalOath000002",
+  "_key": "!items!DlaPalOath000002",
+  "name": "Oath of the Ancients",
+  "type": "subclass",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "identifier": "oath-of-the-ancients",
+    "classIdentifier": "paladin",
+    "source": {
+      "book": "Player's Handbook (2014)",
+      "rules": "2014"
+    },
+    "advancement": [
+      {
+        "_id": "DlaOathAdv000002",
+        "type": "ItemGrant",
+        "title": "Channel Divinity",
+        "level": 3,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPalOathAb0003",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPalOathAb0004",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {}
+      }
+    ]
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinOath": "oath-of-the-ancients"
+    }
+  }
+}

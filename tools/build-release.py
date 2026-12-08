@@ -58,7 +58,7 @@ def build_release(repository, tag, output, update_base_url=None):
     }
 
     # Include the imported ES modules and other runtime files next to each entry point.
-    paths.update(str(file.relative_to(ROOT)) for file in (ROOT / "scripts").glob("*.mjs"))
+    paths.update(str(file.relative_to(ROOT)) for file in (ROOT / "scripts").rglob("*.mjs"))
     for pack in manifest.get("packs", []):
         directory = ROOT / pack["path"]
         if not (directory / "CURRENT").is_file():

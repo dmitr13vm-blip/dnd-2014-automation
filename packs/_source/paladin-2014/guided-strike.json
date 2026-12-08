@@ -1,0 +1,38 @@
+{
+  "_id": "DlaPalOathAb0012",
+  "_key": "!items!DlaPalOathAb0012",
+  "name": "Guided Strike",
+  "type": "feat",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "identifier": "guided-strike",
+    "source": {
+      "book": "Xanathar’s Guide to Everything",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">Add +10 to one attack roll after seeing it, before the outcome is resolved.</p><p lang=\"ru\">Добавь +10 к одной атаке после броска, пока ведущий не объявил результат.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": "channelDivinity"
+    },
+    "requirements": "Paladin 3",
+    "prerequisites": {
+      "level": 3
+    },
+    "activities": {
+      "DlaChannelAb0012": {
+        "_id": "DlaChannelAb0012",
+        "type": "utility",
+        "name": "Guided Strike"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinChannel": "guided-strike"
+    }
+  }
+}

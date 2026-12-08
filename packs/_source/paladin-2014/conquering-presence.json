@@ -1,0 +1,42 @@
+{
+  "_id": "DlaPalOathAb0011",
+  "_key": "!items!DlaPalOathAb0011",
+  "name": "Conquering Presence",
+  "type": "feat",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "identifier": "conquering-presence",
+    "source": {
+      "book": "Xanathar’s Guide to Everything",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">Creatures you choose within 30 feet may be frightened and repeat the Wisdom save each turn.</p><p lang=\"ru\">Выбранные существа в пределах 30 футов могут быть испуганы и повторяют спасбросок Мудрости каждый ход.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": "channelDivinity"
+    },
+    "requirements": "Paladin 3",
+    "prerequisites": {
+      "level": 3
+    },
+    "activities": {
+      "DlaChannelAb0011": {
+        "_id": "DlaChannelAb0011",
+        "type": "utility",
+        "name": "Conquering Presence",
+        "activation": {
+          "type": "action",
+          "value": 1
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinChannel": "conquering-presence"
+    }
+  }
+}

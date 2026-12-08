@@ -20,13 +20,19 @@ test("manifest entry points exist and EN/RU cover the same UI keys", async () =>
 
 test("module registers the native save hook and applies it with graphics off only in enabled Legacy worlds", async () => {
   const callbacks = new Map();
+  function add(name, callback) {
+    callbacks.set(name, [...(callbacks.get(name) ?? []), callback]);
+  }
+  function call(name, ...args) {
+    for (const callback of callbacks.get(name) ?? []) callback(...args);
+  }
   const settings = new Map([["dnd5e.rulesVersion", "legacy"]]);
   const moduleId = "dnd-2014-automation";
   const installed = { id: moduleId, active: true, version: "0.0.3" };
   const globals = {
     Hooks: {
-      on: (hook, call) => callbacks.set(hook, call),
-      once: (hook, call) => callbacks.set(hook, call)
+      on: add,
+      once: add
     },
     game: {
       system: { id: "dnd5e", version: "6.1.2" },
@@ -48,9 +54,9 @@ test("module registers the native save hook and applies it with graphics off onl
   Object.assign(globalThis, globals);
   try {
     await import("../scripts/main.mjs");
-    callbacks.get("init")();
+    call("init");
     settings.set(`${moduleId}.auraGraphics`, "off");
-    callbacks.get("ready")();
+    call("ready");
     assert.equal(installed.api.diagnostics().auraGraphics, "off");
 
     const subject = {
@@ -62,7 +68,7 @@ test("module registers the native save hook and applies it with graphics off onl
     };
     const cast = () => {
       const config = { subject, rolls: [{ parts: [], data: {} }] };
-      callbacks.get("dnd5e.preRollSavingThrowV2")(config, {}, {});
+      call("dnd5e.preRollSavingThrowV2", config, {}, {});
       return config.rolls[0].parts;
     };
 

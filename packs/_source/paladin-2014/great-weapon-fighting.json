@@ -1,0 +1,32 @@
+{
+  "_id": "DlaPalStyle00003",
+  "_key": "!items!DlaPalStyle00003",
+  "name": "Great Weapon Fighting",
+  "type": "feat",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "identifier": "great-weapon-fighting",
+    "source": {
+      "book": "SRD 5.1",
+      "rules": "2014",
+      "license": "CC-BY-4.0"
+    },
+    "description": {
+      "value": "<p lang=\"en\">Reroll 1 or 2 once on weapon damage dice when attacking with a two-handed or versatile melee weapon held in two hands.</p><p lang=\"ru\">Один раз перебрасывай 1 и 2 на костях урона рукопашного оружия со свойством «двуручное» или «универсальное», когда держишь его двумя руками.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": "fightingStyle"
+    },
+    "requirements": "Paladin 2",
+    "prerequisites": {
+      "level": 2
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinStyle": "great-weapon-fighting"
+    }
+  }
+}

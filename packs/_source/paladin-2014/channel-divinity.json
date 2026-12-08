@@ -21,6 +21,23 @@
     "requirements": "Paladin 3",
     "prerequisites": {
       "level": 3
+    },
+    "activities": {
+      "DlaChannelDiv001": {
+        "_id": "DlaChannelDiv001",
+        "type": "utility",
+        "name": "Channel Divinity"
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll"
+        }
+      ]
     }
   },
   "effects": []

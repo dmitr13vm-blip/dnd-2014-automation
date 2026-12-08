@@ -1,0 +1,42 @@
+{
+  "_id": "DlaPalOath000007",
+  "_key": "!items!DlaPalOath000007",
+  "name": "Oath of Redemption",
+  "type": "subclass",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "identifier": "oath-of-redemption",
+    "classIdentifier": "paladin",
+    "source": {
+      "book": "Xanathar’s Guide to Everything",
+      "rules": "2014"
+    },
+    "advancement": [
+      {
+        "_id": "DlaOathAdv000007",
+        "type": "ItemGrant",
+        "title": "Channel Divinity",
+        "level": 3,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPalOathAb0013",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPalOathAb0014",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {}
+      }
+    ]
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinOath": "oath-of-redemption"
+    }
+  }
+}

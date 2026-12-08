@@ -1,0 +1,43 @@
+{
+  "_id": "DlaPalOathAb0002",
+  "_key": "!items!DlaPalOathAb0002",
+  "name": "Turn the Unholy",
+  "type": "feat",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "identifier": "turn-the-unholy",
+    "source": {
+      "book": "SRD 5.1",
+      "rules": "2014",
+      "license": "CC-BY-4.0"
+    },
+    "description": {
+      "value": "<p lang=\"en\">Fiends and undead nearby make a Wisdom saving throw or flee for up to a minute.</p><p lang=\"ru\">Исчадия и нежить поблизости совершают спасбросок Мудрости, иначе обращаются в бегство на срок до минуты.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": "channelDivinity"
+    },
+    "requirements": "Paladin 3",
+    "prerequisites": {
+      "level": 3
+    },
+    "activities": {
+      "DlaChannelAb0002": {
+        "_id": "DlaChannelAb0002",
+        "type": "utility",
+        "name": "Turn the Unholy",
+        "activation": {
+          "type": "action",
+          "value": 1
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinChannel": "turn-the-unholy"
+    }
+  }
+}

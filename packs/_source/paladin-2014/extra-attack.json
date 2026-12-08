@@ -21,6 +21,17 @@
     "requirements": "Paladin 5",
     "prerequisites": {
       "level": 5
+    },
+    "activities": {
+      "DlaExtraAttack01": {
+        "_id": "DlaExtraAttack01",
+        "type": "utility",
+        "name": "Attack action",
+        "activation": {
+          "type": "action",
+          "value": 1
+        }
+      }
     }
   },
   "effects": []

@@ -1,4 +1,4 @@
-# D&D 2014 Automation 0.0.4
+# D&D 2014 Automation 0.0.5
 
 This first prototype targets Foundry VTT 14.369 and D&D 5e 6.1.2 with the 2014 (Legacy) rules. It ships its own 2014 Paladin class and shows Aura of Protection in the standard saving throw workflow and character sheet. English and Russian UI translations are provided.
 
@@ -9,6 +9,12 @@ Published releases can be installed from the stable manifest and updated in Foun
 Back up the installed module folder outside `Data/modules/` and shut down the test world. Replace `Data/modules/dnd-2014-automation/` with the folder from the ZIP. Restart Foundry, verify that D&D 2014 Automation is active, and reload each connected client.
 
 Inspect runtime diagnostics in the browser console with `game.modules.get("dnd-2014-automation").api.diagnostics()`.
+
+## Paladin levels 1–6
+
+Target creatures before making an attack. A hit can offer Divine Smite in its chat card. Open Lay on Hands to choose the target and treatment, or the feature for Divine Sense, fighting style, spell preparation, oath, Channel Divinity or Extra Attack. Protection is declared before the matching attack. Extra Attack runs two native attack rolls as one Attack action. Optional Tasha features are a world setting.
+
+The paladin, oath options, level 1–2 spells and Find Steed profiles come from packs built with the module. Native spell activities still use the GM's judgment for orders, forced movement and individual ongoing conditions. The new workflows are covered by automated checks and still need a live Foundry playtest.
 
 ## Verify the aura
 

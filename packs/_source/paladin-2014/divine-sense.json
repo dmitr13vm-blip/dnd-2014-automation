@@ -21,6 +21,27 @@
     "requirements": "Paladin 1",
     "prerequisites": {
       "level": 1
+    },
+    "activities": {
+      "DlaDivineSense01": {
+        "_id": "DlaDivineSense01",
+        "type": "utility",
+        "name": "Sense presences",
+        "activation": {
+          "type": "action",
+          "value": 1
+        }
+      }
+    },
+    "uses": {
+      "max": "max(0, 1 + @abilities.cha.mod)",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
     }
   },
   "effects": []

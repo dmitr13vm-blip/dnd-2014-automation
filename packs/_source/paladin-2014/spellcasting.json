@@ -21,6 +21,13 @@
     "requirements": "Paladin 2",
     "prerequisites": {
       "level": 2
+    },
+    "activities": {
+      "DlaPalSpellPrep1": {
+        "_id": "DlaPalSpellPrep1",
+        "type": "utility",
+        "name": "Prepare paladin spells"
+      }
     }
   },
   "effects": []

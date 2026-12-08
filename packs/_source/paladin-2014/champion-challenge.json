@@ -1,0 +1,42 @@
+{
+  "_id": "DlaPalOathAb0009",
+  "_key": "!items!DlaPalOathAb0009",
+  "name": "Champion Challenge",
+  "type": "feat",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "identifier": "champion-challenge",
+    "source": {
+      "book": "Sword Coast Adventurer's Guide",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">Challenge creatures within 30 feet to remain near you after a failed Wisdom save.</p><p lang=\"ru\">Вызови существ в пределах 30 футов. Провалив спасбросок Мудрости, они остаются рядом.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": "channelDivinity"
+    },
+    "requirements": "Paladin 3",
+    "prerequisites": {
+      "level": 3
+    },
+    "activities": {
+      "DlaChannelAb0009": {
+        "_id": "DlaChannelAb0009",
+        "type": "utility",
+        "name": "Champion Challenge",
+        "activation": {
+          "type": "bonus",
+          "value": 1
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinChannel": "champion-challenge"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "_id": "DlaPalOathAb0005",
+  "_key": "!items!DlaPalOathAb0005",
+  "name": "Abjure Enemy",
+  "type": "feat",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "identifier": "abjure-enemy",
+    "source": {
+      "book": "Player's Handbook (2014)",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">A visible creature within 60 feet makes a Wisdom saving throw. Fiends and undead have disadvantage.</p><p lang=\"ru\">Видимое существо в пределах 60 футов совершает спасбросок Мудрости. Исчадия и нежить бросают с помехой.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": "channelDivinity"
+    },
+    "requirements": "Paladin 3",
+    "prerequisites": {
+      "level": 3
+    },
+    "activities": {
+      "DlaChannelAb0005": {
+        "_id": "DlaChannelAb0005",
+        "type": "utility",
+        "name": "Abjure Enemy",
+        "activation": {
+          "type": "action",
+          "value": 1
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinChannel": "abjure-enemy"
+    }
+  }
+}

@@ -21,6 +21,27 @@
     "requirements": "Paladin 1",
     "prerequisites": {
       "level": 1
+    },
+    "activities": {
+      "DlaLayOnHands001": {
+        "_id": "DlaLayOnHands001",
+        "type": "utility",
+        "name": "Heal or neutralize",
+        "activation": {
+          "type": "action",
+          "value": 1
+        }
+      }
+    },
+    "uses": {
+      "max": "5 * @classes.paladin.levels",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
     }
   },
   "effects": []

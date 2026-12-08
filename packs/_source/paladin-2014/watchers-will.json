@@ -1,0 +1,42 @@
+{
+  "_id": "DlaPalOathAb0017",
+  "_key": "!items!DlaPalOathAb0017",
+  "name": "Watcher’s Will",
+  "type": "feat",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "identifier": "watchers-will",
+    "source": {
+      "book": "Tasha’s Cauldron of Everything",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">Grant chosen creatures advantage on Intelligence, Wisdom, and Charisma saves for one minute.</p><p lang=\"ru\">Дай выбранным существам преимущество на спасброски Интеллекта, Мудрости и Харизмы на одну минуту.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": "channelDivinity"
+    },
+    "requirements": "Paladin 3",
+    "prerequisites": {
+      "level": 3
+    },
+    "activities": {
+      "DlaChannelAb0017": {
+        "_id": "DlaChannelAb0017",
+        "type": "utility",
+        "name": "Watcher’s Will",
+        "activation": {
+          "type": "action",
+          "value": 1
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinChannel": "watchers-will"
+    }
+  }
+}

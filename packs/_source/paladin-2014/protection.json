@@ -1,0 +1,43 @@
+{
+  "_id": "DlaPalStyle00004",
+  "_key": "!items!DlaPalStyle00004",
+  "name": "Protection",
+  "type": "feat",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "identifier": "protection",
+    "source": {
+      "book": "SRD 5.1",
+      "rules": "2014",
+      "license": "CC-BY-4.0"
+    },
+    "description": {
+      "value": "<p lang=\"en\">While wielding a shield, use your reaction when a creature you can see attacks someone else within 5 feet of you. That attack has disadvantage.</p><p lang=\"ru\">С щитом реакцией поймай момент, когда видимое существо атакует кого-то рядом с тобой (до 5 футов). Эта атака получает помеху.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": "fightingStyle"
+    },
+    "requirements": "Paladin 2",
+    "prerequisites": {
+      "level": 2
+    },
+    "activities": {
+      "DlaShieldReact01": {
+        "_id": "DlaShieldReact01",
+        "type": "utility",
+        "name": "React with shield",
+        "activation": {
+          "type": "reaction",
+          "value": 1
+        }
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinStyle": "protection"
+    }
+  }
+}

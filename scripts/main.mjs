@@ -2,6 +2,7 @@ import { auraOfProtection } from "./aura-of-protection.mjs";
 import { applySavingThrowAuras, savingThrowAuraBonus } from "./saving-throws.mjs";
 import { SaveSheetDisplay } from "./save-sheet-display.mjs";
 import { AuraVisuals } from "./aura-visuals.mjs";
+import { registerPaladinHooks } from "./paladin/register.mjs";
 
 const MODULE = "dnd-2014-automation";
 const AURAS = [auraOfProtection];
@@ -126,6 +127,15 @@ Hooks.once("init", () => {
     onChange: refreshGraphics
   });
 
+  game.settings.register(MODULE, "paladinOptions", {
+    name: "DLA.Paladin.OptionSetting",
+    hint: "DLA.Paladin.OptionHint",
+    scope: "world",
+    config: true,
+    type: Boolean,
+    default: false
+  });
+
   if (game.system.id !== "dnd5e") return;
   Hooks.on("dnd5e.preRollSavingThrowV2", (config, _dialog, message) => {
     if (!enabled()) return;
@@ -134,6 +144,7 @@ Hooks.once("init", () => {
   });
   registerVisualHooks();
   saveSheets.register(Hooks);
+  registerPaladinHooks(supported);
 });
 
 Hooks.once("ready", () => {

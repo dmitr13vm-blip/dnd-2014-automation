@@ -1,0 +1,40 @@
+{
+  "_key": "!items!DlaPalStyle00007",
+  "_id": "DlaPalStyle00007",
+  "name": "Interception",
+  "type": "feat",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "identifier": "interception",
+    "source": {
+      "book": "Tasha’s Cauldron of Everything",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">Use your reaction and qualifying gear to reduce an incoming hit on a creature nearby.</p><p lang=\"ru\">С подходящим оружием или щитом потрать реакцию, чтобы уменьшить урон по существу рядом.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": "fightingStyle"
+    },
+    "requirements": "Paladin 2",
+    "activities": {
+      "DlaInterception1": {
+        "_id": "DlaInterception1",
+        "name": "Interception",
+        "type": "utility",
+        "activation": {
+          "type": "reaction",
+          "value": 1
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "optionalPaladinFeature": true,
+      "paladinStyle": "interception"
+    }
+  },
+  "effects": []
+}

@@ -21,6 +21,13 @@
     "requirements": "Paladin 2",
     "prerequisites": {
       "level": 2
+    },
+    "activities": {
+      "DlaChooseStyle01": {
+        "_id": "DlaChooseStyle01",
+        "type": "utility",
+        "name": "Choose a fighting style"
+      }
     }
   },
   "effects": []

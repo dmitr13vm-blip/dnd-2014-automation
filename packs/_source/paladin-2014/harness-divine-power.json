@@ -1,0 +1,49 @@
+{
+  "_key": "!items!DlaHarnessPower1",
+  "_id": "DlaHarnessPower1",
+  "name": "Harness Divine Power",
+  "type": "feat",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "identifier": "harness-divine-power",
+    "source": {
+      "book": "Tasha’s Cauldron of Everything",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p lang=\"en\">Expend Channel Divinity to recover a spell slot of a permitted level.</p><p lang=\"ru\">Потрать Божественный канал, чтобы восстановить ячейку допустимого круга.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Paladin 3",
+    "activities": {
+      "DlaHarnessPower2": {
+        "_id": "DlaHarnessPower2",
+        "name": "Harness Divine Power",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1
+        }
+      }
+    },
+    "uses": {
+      "max": "1 + floor((@classes.paladin.levels + 1) / 8)",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "optionalPaladinFeature": true
+    }
+  },
+  "effects": []
+}

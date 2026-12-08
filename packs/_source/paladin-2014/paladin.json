@@ -355,6 +355,40 @@
         },
         "value": {},
         "title": "Aura Radius"
+      },
+      {
+        "_id": "DlaPalStyleAdv02",
+        "type": "ItemChoice",
+        "title": "Fighting Style",
+        "configuration": {
+          "allowDrops": false,
+          "choices": {
+            "2": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "pool": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPalStyle00001"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPalStyle00002"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPalStyle00003"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPalStyle00004"
+            }
+          ],
+          "type": "feat",
+          "restriction": {
+            "type": "class",
+            "subtype": "fightingStyle"
+          }
+        },
+        "value": {}
       }
     ]
   },
