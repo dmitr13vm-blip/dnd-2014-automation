@@ -1,0 +1,54 @@
+{
+  "_id": "DlaM8b1f1b854ad7",
+  "_key": "!items!DlaM8b1f1b854ad7",
+  "name": "Martial Arts",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/monk.webp",
+  "system": {
+    "identifier": "martial-arts",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>While unarmored, without a shield, and unarmed or wielding monk weapons, you may use Dexterity for those attacks and damage, and substitute your Martial Arts die. After an Attack action with a qualifying strike, you can make one unarmed strike as a bonus action.</p>"
+    },
+    "requirements": "Monk 1",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaM7d16a4c67831": {
+        "_id": "DlaM7d16a4c67831",
+        "name": "Unarmed Strike",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "martial-arts",
+      "contentLocale": {
+        "name": "Боевые искусства",
+        "description": "<p>Без доспеха и щита, с оружием монаха или без оружия, можешь использовать Ловкость для этих атак и урона и заменять базовый урон костью боевых искусств. После подходящего удара действием «Атака» можешь бонусным действием ударить без оружия.</p>",
+        "activities": {
+          "DlaM7d16a4c67831": "Удар без оружия"
+        }
+      },
+      "monkActions": {
+        "DlaM7d16a4c67831": {
+          "key": "martial-bonus",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

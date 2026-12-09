@@ -1,0 +1,33 @@
+{
+  "_id": "DlaM02280e265486",
+  "_key": "!items!DlaM02280e265486",
+  "name": "Diamond Soul",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/ki.webp",
+  "system": {
+    "identifier": "diamond-soul",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Gain proficiency in all saves. When failing a save, you can spend 1 ki to reroll it and use the new result.</p>"
+    },
+    "requirements": "Monk 14",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "diamond-soul",
+      "contentLocale": {
+        "name": "Алмазная душа",
+        "description": "<p>Получаешь владение всеми спасбросками. После провала можешь потратить 1 ци на переброс и использовать новый результат.</p>"
+      }
+    }
+  },
+  "effects": []
+}

@@ -1,0 +1,73 @@
+{
+  "_id": "DlaM6b3164817aa5",
+  "_key": "!items!DlaM6b3164817aa5",
+  "name": "Wholeness of Body",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/open-hand.webp",
+  "system": {
+    "identifier": "wholeness-of-body",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Once per long rest, use an action to heal three times your monk level.</p>"
+    },
+    "requirements": "Monk 6",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "activities": {
+      "DlaMb12448407ac5": {
+        "_id": "DlaMb12448407ac5",
+        "name": "Wholeness of Body",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "wholeness-of-body",
+      "contentLocale": {
+        "name": "Цельность тела",
+        "description": "<p>Раз за продолжительный отдых действием восстанови хиты в размере трёх уровней монаха.</p>",
+        "activities": {
+          "DlaMb12448407ac5": "Цельность тела"
+        }
+      },
+      "monkActions": {
+        "DlaMb12448407ac5": {
+          "key": "wholeness-of-body",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

@@ -1,0 +1,46 @@
+{
+  "_id": "DlaMonkPiton0001",
+  "_key": "!items!DlaMonkPiton0001",
+  "type": "loot",
+  "name": "Piton",
+  "img": "icons/tools/hand/hammer-cobbler-steel.webp",
+  "effects": [],
+  "system": {
+    "identifier": "piton",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>A metal spike that can support a climbing rope.</p>"
+    },
+    "quantity": 10,
+    "weight": {
+      "value": 0.25,
+      "units": "lb"
+    },
+    "price": {
+      "value": 5,
+      "denomination": "cp"
+    },
+    "rarity": "",
+    "identified": true,
+    "type": {
+      "value": "",
+      "subtype": ""
+    },
+    "unidentified": {
+      "description": ""
+    },
+    "properties": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "gearKey": "piton",
+      "contentLocale": {
+        "name": "Скалолазный крюк",
+        "description": "<p>Металлический крюк для закрепления верёвки.</p>"
+      }
+    }
+  }
+}

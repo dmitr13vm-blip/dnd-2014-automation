@@ -1,0 +1,55 @@
+{
+  "_id": "DlaM2fb2b17991a5",
+  "_key": "!items!DlaM2fb2b17991a5",
+  "name": "Ki-Fueled Attack",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/ki.webp",
+  "system": {
+    "identifier": "ki-fueled-attack",
+    "source": {
+      "rules": "2014",
+      "book": "TCE"
+    },
+    "description": {
+      "value": "<p>If you spend ki as part of your action on your turn, make one unarmed or monk-weapon attack as a bonus action.</p>"
+    },
+    "requirements": "Monk 3",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaM8a2b8be1330f": {
+        "_id": "DlaM8a2b8be1330f",
+        "name": "Ki-Fueled Attack",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "ki-fueled-attack",
+      "contentLocale": {
+        "name": "Атака, усиленная ци",
+        "description": "<p>Если в свой ход потратил ци в рамках действия, бонусным действием можешь ударить без оружия или оружием монаха.</p>",
+        "activities": {
+          "DlaM8a2b8be1330f": "Атака, усиленная ци"
+        }
+      },
+      "monkOptional": true,
+      "monkActions": {
+        "DlaM8a2b8be1330f": {
+          "key": "ki-bonus",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

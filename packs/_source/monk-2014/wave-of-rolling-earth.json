@@ -1,0 +1,59 @@
+{
+  "_id": "DlaMe7f6239b5aa6",
+  "_key": "!items!DlaMe7f6239b5aa6",
+  "name": "Wave of Rolling Earth",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "system": {
+    "identifier": "wave-of-rolling-earth",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Spend 6 ki to cast wall of stone without material components. When eligible, spend more ki to raise its level.</p>"
+    },
+    "requirements": "Monk 17",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaMa9fd05efe54f": {
+        "_id": "DlaMa9fd05efe54f",
+        "name": "Wave of Rolling Earth",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "wave-of-rolling-earth",
+      "contentLocale": {
+        "name": "Волна катящейся земли",
+        "description": "<p>Потрать 6 ци на связанное заклинание без материальных компонентов. При подходящем уровне можешь повысить круг за дополнительную ци.</p>",
+        "activities": {
+          "DlaMa9fd05efe54f": "Волна катящейся земли"
+        }
+      },
+      "monkDiscipline": {
+        "level": 17,
+        "spell": "wall-of-stone",
+        "cost": 6
+      },
+      "monkActions": {
+        "DlaMa9fd05efe54f": {
+          "key": "wave-of-rolling-earth",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

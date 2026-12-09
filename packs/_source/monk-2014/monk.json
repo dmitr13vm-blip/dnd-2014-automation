@@ -1,0 +1,530 @@
+{
+  "_id": "DlaM9b550d15e298",
+  "_key": "!items!DlaM9b550d15e298",
+  "name": "Monk (2014)",
+  "type": "class",
+  "img": "modules/dnd-2014-automation/assets/monk/monk.webp",
+  "system": {
+    "identifier": "monk",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>A d8 martial class using unarmed strikes, monk weapons and ki. Choose a monastic tradition at level 3 and advance to level 20. Multiclassing requires Dexterity 13 and Wisdom 13.</p>"
+    },
+    "hd": {
+      "denomination": "d8",
+      "spent": 0
+    },
+    "levels": 1,
+    "primaryAbility": {
+      "value": [
+        "dex",
+        "wis"
+      ],
+      "all": true
+    },
+    "startingEquipment": [
+      {
+        "type": "OR",
+        "_id": "DlaM94a52696abe5",
+        "group": "",
+        "sort": 100000,
+        "requiresProficiency": false
+      },
+      {
+        "type": "linked",
+        "_id": "DlaM99397463047a",
+        "group": "DlaM94a52696abe5",
+        "sort": 200000,
+        "requiresProficiency": false,
+        "key": "Compendium.dnd-2014-automation.equipment-2014.Item.DlaGearWpn000028",
+        "count": 1
+      },
+      {
+        "type": "weapon",
+        "_id": "DlaMbf70a512caa0",
+        "group": "DlaM94a52696abe5",
+        "sort": 300000,
+        "requiresProficiency": false,
+        "key": "sim",
+        "count": 1
+      },
+      {
+        "type": "OR",
+        "_id": "DlaMfb134ec40fd0",
+        "group": "",
+        "sort": 400000,
+        "requiresProficiency": false
+      },
+      {
+        "type": "linked",
+        "_id": "DlaM14b4157f1fb7",
+        "group": "DlaMfb134ec40fd0",
+        "sort": 500000,
+        "requiresProficiency": false,
+        "key": "Compendium.dnd-2014-automation.equipment-2014.Item.DlaMonkGear00001",
+        "count": 1
+      },
+      {
+        "type": "linked",
+        "_id": "DlaMc740f7995759",
+        "group": "DlaMfb134ec40fd0",
+        "sort": 600000,
+        "requiresProficiency": false,
+        "key": "Compendium.dnd-2014-automation.equipment-2014.Item.DlaGearBnd000002",
+        "count": 1
+      },
+      {
+        "type": "linked",
+        "_id": "DlaMf8e170b7a389",
+        "group": "",
+        "sort": 700000,
+        "requiresProficiency": false,
+        "key": "Compendium.dnd-2014-automation.equipment-2014.Item.DlaGearWpn000012",
+        "count": 10
+      }
+    ],
+    "wealth": "5d4",
+    "advancement": [
+      {
+        "_id": "DlaM882899cedbf7",
+        "type": "HitPoints",
+        "configuration": {},
+        "value": {}
+      },
+      {
+        "_id": "DlaM87c8dc7b9011",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "weapon:sim",
+            "weapon:mar:shortsword"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "classRestriction": "primary",
+        "level": 1
+      },
+      {
+        "_id": "DlaM93dd4b0c10ad",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "saves:str",
+            "saves:dex"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "classRestriction": "primary",
+        "level": 1
+      },
+      {
+        "_id": "DlaM13bc59c2087c",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "skills:acr",
+                "skills:ath",
+                "skills:his",
+                "skills:ins",
+                "skills:rel",
+                "skills:ste"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "classRestriction": "primary",
+        "level": 1
+      },
+      {
+        "_id": "DlaMe1cc802a2b33",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:art:*",
+                "tool:music:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "classRestriction": "primary",
+        "level": 1
+      },
+      {
+        "_id": "DlaMonasticPath1",
+        "type": "Subclass",
+        "level": 3,
+        "configuration": {},
+        "value": {},
+        "title": "Monastic Tradition"
+      },
+      {
+        "_id": "DlaM3526cc8dae4f",
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "martial-arts",
+          "type": "number",
+          "scale": {
+            "1": {
+              "value": 4
+            },
+            "5": {
+              "value": 6
+            },
+            "11": {
+              "value": 8
+            },
+            "17": {
+              "value": 10
+            }
+          }
+        },
+        "value": {},
+        "title": "Martial Arts Die"
+      },
+      {
+        "_id": "DlaM068d8d9ac88c",
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "unarmored-movement",
+          "type": "number",
+          "scale": {
+            "2": {
+              "value": 10
+            },
+            "6": {
+              "value": 15
+            },
+            "10": {
+              "value": 20
+            },
+            "14": {
+              "value": 25
+            },
+            "18": {
+              "value": 30
+            }
+          }
+        },
+        "value": {},
+        "title": "Unarmored Movement"
+      },
+      {
+        "_id": "DlaMe15b0130c3b3",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "saves:str",
+            "saves:dex",
+            "saves:con",
+            "saves:int",
+            "saves:wis",
+            "saves:cha"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 14
+      },
+      {
+        "_id": "DlaM85e8e460de08",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "cap": 2
+        },
+        "value": {},
+        "level": 4
+      },
+      {
+        "_id": "DlaMcd07c92940c2",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "cap": 2
+        },
+        "value": {},
+        "level": 8
+      },
+      {
+        "_id": "DlaM514ec1fff667",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "cap": 2
+        },
+        "value": {},
+        "level": 12
+      },
+      {
+        "_id": "DlaMe8e8346ebc99",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "cap": 2
+        },
+        "value": {},
+        "level": 16
+      },
+      {
+        "_id": "DlaM24d034b667a5",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "cap": 2
+        },
+        "value": {},
+        "level": 19
+      },
+      {
+        "_id": "DlaM732d4378ec93",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM8b1f1b854ad7",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMee35e924bf01",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM652bdb9059ad",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 1
+      },
+      {
+        "_id": "DlaMf524a294eba4",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM2b84b2a9020f",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMdac89e445442",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 2
+      },
+      {
+        "_id": "DlaMf39e0c54d78c",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMb4bf325ff5d1",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 3
+      },
+      {
+        "_id": "DlaMdebc76a42499",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM9a964eb1c6fb",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 4
+      },
+      {
+        "_id": "DlaM5c71ea16eaa5",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM083a053e52f4",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM3e69a1913972",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 5
+      },
+      {
+        "_id": "DlaM99be72e6a3fc",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM19ea71f9d505",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 6
+      },
+      {
+        "_id": "DlaMfc5a216b36f4",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM8ab963dc2a43",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM99f476496e7a",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 7
+      },
+      {
+        "_id": "DlaM3f886a5a8829",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM723ccfd30d2d",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 10
+      },
+      {
+        "_id": "DlaMe049e7fd9782",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMeefc374a9588",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 13
+      },
+      {
+        "_id": "DlaM56629568a863",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM02280e265486",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 14
+      },
+      {
+        "_id": "DlaMf10083751f87",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMa9ed11c7240e",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 15
+      },
+      {
+        "_id": "DlaM50e7f0621b5a",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMbf5fd80c10fb",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 18
+      },
+      {
+        "_id": "DlaMa93bbb829a70",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM2aaa44b47964",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 20
+      }
+    ]
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "monk",
+      "contentLocale": {
+        "name": "Монах (2014)",
+        "description": "<p>Боевой класс с костью хитов к8, ударами без оружия, оружием монаха и очками ци. На 3-м уровне выбираешь монастырскую традицию. Для мультиклассирования нужны Ловкость 13 и Мудрость 13.</p>"
+      }
+    }
+  },
+  "effects": []
+}

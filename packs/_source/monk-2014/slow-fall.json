@@ -1,0 +1,33 @@
+{
+  "_id": "DlaM9a964eb1c6fb",
+  "_key": "!items!DlaM9a964eb1c6fb",
+  "name": "Slow Fall",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/monk.webp",
+  "system": {
+    "identifier": "slow-fall",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Use a reaction to reduce falling damage by five times your monk level.</p>"
+    },
+    "requirements": "Monk 4",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "slow-fall",
+      "contentLocale": {
+        "name": "Медленное падение",
+        "description": "<p>Реакцией уменьши урон от падения на пятикратный уровень монаха.</p>"
+      }
+    }
+  },
+  "effects": []
+}

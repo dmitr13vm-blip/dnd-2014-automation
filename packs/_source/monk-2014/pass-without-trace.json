@@ -1,0 +1,204 @@
+{
+  "_id": "DlaM084078f4aa03",
+  "name": "Pass without Trace",
+  "ownership": {
+    "default": 0
+  },
+  "type": "spell",
+  "system": {
+    "description": {
+      "value": "<p>Chosen creatures near you gain +10 to Stealth checks and leave no tracks except by magic while the spell lasts.</p>"
+    },
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "activation": {
+      "type": "action",
+      "condition": "",
+      "value": 1
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "affects": {
+        "choice": false,
+        "type": ""
+      },
+      "template": {
+        "units": "ft",
+        "type": "radius",
+        "size": "30",
+        "contiguous": false,
+        "count": ""
+      }
+    },
+    "range": {
+      "units": "self",
+      "special": ""
+    },
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "level": 2,
+    "school": "abj",
+    "materials": {
+      "value": "Ashes from a burned leaf of mistletoe and a sprig of spruce",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "preparation": {
+      "mode": "prepared",
+      "prepared": false
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [
+          {
+            "_id": "yXrjsSvXaxXXzsU2",
+            "level": {}
+          }
+        ],
+        "range": {
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "sort": 0,
+        "name": "Cast",
+        "img": "",
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        }
+      }
+    },
+    "identifier": "pass-without-trace",
+    "method": "innate",
+    "ability": "wis",
+    "prepared": 2
+  },
+  "sort": 0,
+  "flags": {
+    "dnd-2014-automation": {
+      "monkSpell": true,
+      "ignoreCastingComponents": true,
+      "contentLocale": {
+        "name": "Бесследное передвижение",
+        "description": "<p>Выбранные существа рядом с тобой получают +10 к Скрытности и оставляют следы только для магического поиска, пока действует заклинание.</p>"
+      }
+    }
+  },
+  "img": "icons/magic/perception/silhouette-stealth-shadow.webp",
+  "effects": [
+    {
+      "name": "Pass without Trace",
+      "img": "icons/magic/perception/silhouette-stealth-shadow.webp",
+      "origin": "Compendium.dnd5e.spells.Item.pRMvmknwLf2tdMTj",
+      "transfer": false,
+      "_id": "yXrjsSvXaxXXzsU2",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.skills.ste.bonuses.check",
+            "type": "add",
+            "value": 10,
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": 1,
+        "units": "hours",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "description": "<p>A veil of shadows and silence masks you from detection. You have a +10 to Dexterity (Stealth) checks and can't be tracked except by magical means. You leave behind no tracks or other traces of your passage.</p>",
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.361",
+        "systemId": "dnd5e",
+        "systemVersion": "6.0.0",
+        "createdTime": 1781229483125,
+        "modifiedTime": 1783644199247,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!DlaM084078f4aa03.yXrjsSvXaxXXzsU2"
+    }
+  ],
+  "_key": "!items!DlaM084078f4aa03"
+}

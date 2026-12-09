@@ -7,6 +7,7 @@ import { attackHits } from "../weapon-combat.mjs";
 import { activeToken, confirmRule, enqueue, escape, form, local, noTotalCover, paladinSaveDC, readDocument, registerMovementRule, runOnce,
   select, sendNotice, targetDescriptor, targetTokens, warn } from "./foundry.mjs";
 import { applyDamageWithChoices } from "./reactions.mjs";
+import { evades } from "../monk/reactions.mjs";
 import { creatureKind, MODULE } from "./rules.mjs";
 import { areaSpell, chooseAreaOptions, markSpellArea, registerAreaSpells } from "./spell-areas.mjs";
 import { assignSpellChoice, offerCounterspell, registerRites, resolveCeremony, resolveCounterspell } from "./spell-choices.mjs";
@@ -41,7 +42,7 @@ export function moduleSpell(item) {
   if (!automationEnabled("spells", item)) return false;
   if (item?.type === "feat" && item.getFlag?.(MODULE, "summonHealing")) return true;
   return item?.type === "spell" && (item.pack === PACK || item._stats?.compendiumSource?.startsWith(`Compendium.${PACK}.`)
-    || item.getFlag?.(MODULE, "originSpell") || typeof item.getFlag?.(MODULE, "paladinSpell") === "boolean");
+    || item.getFlag?.(MODULE, "monkSpell") || item.getFlag?.(MODULE, "originSpell") || typeof item.getFlag?.(MODULE, "paladinSpell") === "boolean");
 }
 
 const mode = message => message ? inheritedRollMode(message) : CONFIG.Dice.BasicRoll.getMessageMode();
@@ -358,7 +359,12 @@ async function resolveUsage(message) {
             await dealDamage(actor, parts, roll, message);
             await applyEffect(actor, null, activity, message, { retaliation: temp });
           }
-        } else if (roll) await dealDamage(actor, parts, roll, message, saveMultiplier(saved, activity.damage?.onSave));
+        } else if (roll) {
+          const onSave = activity.damage?.onSave;
+          const ability = [...(activity.save?.ability ?? [])][0];
+          const multiplier = evades(actor, ability, onSave) ? (saved ? 0 : 0.5) : saveMultiplier(saved, onSave);
+          await dealDamage(actor, parts, roll, message, multiplier);
+        }
         const applicable = templates.filter(({ effect, ref }) =>
           (!saved || ref.onSave === true) && (!effectChoices.has(key) || effect.id === choice));
         if (key === "warding-bond") {

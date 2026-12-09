@@ -1,0 +1,75 @@
+{
+  "name": "Dungeoneer’s Pack",
+  "type": "container",
+  "img": "systems/dnd5e/icons/svg/items/container.svg",
+  "system": {
+    "description": {
+      "value": "<p>Backpack, crowbar, hammer, ten pitons, ten torches, tinderbox, ten days of rations, a waterskin, and 50 feet of hempen rope.</p>"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014",
+      "license": "CC-BY-4.0"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 5,
+      "units": "lb"
+    },
+    "price": {
+      "value": 12,
+      "denomination": "gp"
+    },
+    "attunement": "",
+    "equipped": false,
+    "rarity": "",
+    "identified": true,
+    "capacity": {
+      "weight": {
+        "value": 30,
+        "units": "lb"
+      },
+      "volume": {
+        "value": 1,
+        "units": "cubicFoot"
+      }
+    },
+    "currency": {
+      "cp": 0,
+      "sp": 0,
+      "ep": 0,
+      "gp": 0,
+      "pp": 0
+    },
+    "container": null,
+    "unidentified": {
+      "description": ""
+    },
+    "properties": [],
+    "attuned": false,
+    "identifier": "dungeoneers-pack"
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "gearKey": "dungeoneers-pack",
+      "gearChildren": [
+        "DlaBgGbe0c96b17d",
+        "DlaBgG3ef81cb18b",
+        "DlaMonkPiton0001",
+        "DlaBag0200000007",
+        "DlaBag0200000006",
+        "DlaBag0200000005",
+        "DlaBag0200000008",
+        "DlaBag0200000003"
+      ],
+      "contentLocale": {
+        "name": "Набор исследователя подземелий",
+        "description": "<p>Рюкзак, ломик, молоток, десять скалолазных крюков, десять факелов, трутница, десять дневных рационов, бурдюк и 50 футов пеньковой верёвки.</p>"
+      }
+    }
+  },
+  "_id": "DlaMonkGear00001",
+  "sort": 0,
+  "_key": "!items!DlaMonkGear00001"
+}

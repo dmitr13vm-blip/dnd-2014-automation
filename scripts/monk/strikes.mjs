@@ -1,0 +1,281 @@
+import { chooseValue } from "../barbarian/effects.mjs";
+import { inheritedRollMode } from "../chat-mode.mjs";
+import { escape, readDocument, runOnce } from "../paladin/foundry.mjs";
+import { rollSpellSave } from "../paladin/spell-saves.mjs";
+import { deal, shove, visibleAdjacent } from "./effects.mjs";
+import { activeToken, dcFor, effectOn, feature, flag, hasEffect, isOwnTurn, kensei, kiAvailable, maDie, MODULE,
+  monkEffects, monkLevel, monkText, optional, spendKi, statusChange, turnKey, unarmed, useMartialArts } from "./rules.mjs";
+
+const DRAGON_TYPES = ["acid","cold","fire","lightning","poison"];
+const flags = context => ({ [MODULE]: { monkAttack: context } });
+
+export function recordMonkAttack(attack, activity) {
+  const actor = activity?.actor;
+  if (!feature(actor, "martial-arts") || !isOwnTurn(actor)) return;
+  const context = attack.getFlag(MODULE, "monkAttack");
+  const action = context?.activation ?? (attack.getFlag(MODULE, "paladinCounter") || attack.getFlag(MODULE, "paladinOpportunity") ? "reaction" : "action");
+  if (action !== "action") return;
+  const turn = turnKey(actor, attack.getAssociatedToken?.() ?? activeToken(actor));
+  const old = actor.getFlag(MODULE, "monkAttackAction");
+  const qualifies = useMartialArts(actor, activity.item);
+  const solar = activity.item.system.identifier === "radiant-bolt";
+  const record = { turn, martial: qualifies || (old?.turn === turn && old.martial), solar: solar || (old?.turn === turn && old.solar) };
+  void runOnce(`${actor.uuid}.monk-attack-action`, async () => {
+    await actor.setFlag(MODULE, "monkAttackAction", record);
+    const parry = feature(actor, "path-of-the-kensei");
+    if (!parry || !unarmed(activity.item) || !actor.itemTypes.weapon.some(item => item.system.equipped
+      && item.system.type.value.endsWith("M") && kensei(actor, item))) return;
+    await effectOn(actor, parry, "agile-parry", { phase: "start", seconds: 6,
+      changes: [statusChange("system.attributes.ac.bonus", 2)] });
+  });
+}
+
+function monkAbilityOptions(activity, options) {
+  const { actor, item } = activity;
+  const key = item.system.identifier;
+  const dex = (key === "radiant-bolt" && feature(actor, "radiant-sun-bolt"))
+    || (key === "astral-arms-strike" && hasEffect(actor, "astral-arms")) || useMartialArts(actor, item);
+  const choices = Array.from(options);
+  if (dex && !choices.some(choice => choice.value === "dex")) choices.push({ value: "dex", label: CONFIG.DND5E.abilities.dex.label });
+  if (key === "astral-arms-strike" && !choices.some(choice => choice.value === "str")) choices.push({ value: "str", label: CONFIG.DND5E.abilities.str.label });
+  return choices.sort((a, b) => (actor?.system.abilities[b.value]?.mod ?? 0) - (actor?.system.abilities[a.value]?.mod ?? 0));
+}
+
+export function installMartialArts(Attack, supported) {
+  const options = Attack.prototype._getAbilityOptions;
+  Attack.prototype._getAbilityOptions = function (...args) {
+    const items = options.apply(this, args);
+    return supported() && this.actor && feature(this.actor, "martial-arts") ? monkAbilityOptions(this, items) : items;
+  };
+}
+
+export function martialDamage(process, roll) {
+  const activity = process.subject;
+  const { actor, item } = activity ?? {};
+  if (!actor || !item || !roll.base || !feature(actor, "martial-arts")) return;
+  const key = item.system.identifier;
+  const special = ["astral-arms-strike","radiant-bolt","deflected-missile"].includes(key);
+  if (special || useMartialArts(actor, item)) {
+    const die = maDie(actor);
+    const base = roll.parts[0];
+    const existing = /^1d(\d+)\b/i.exec(base);
+    if (existing && Number(existing[1]) < die) roll.parts[0] = base.replace(/^1d\d+/i, `1d${die}`);
+    else if (unarmed(item) && /^1\s*\+\s*@mod$/.test(base)) roll.parts[0] = `1d${die} + @mod`;
+    if (special && !roll.parts.some(part => part.includes("@mod"))) roll.parts.push("@mod");
+  }
+  const empowered = (unarmed(item) && feature(actor, "ki-empowered-strikes"))
+    || (kensei(actor, item) && feature(actor, "one-with-the-blade"));
+  if (empowered) roll.options.properties = [...new Set([...(roll.options.properties ?? []), "mgc"])];
+  if (unarmed(item) && hasEffect(actor, "fire-fangs") && key !== "astral-arms-strike") {
+    roll.options.type = "fire";
+    roll.options.types = ["fire"];
+  }
+  if (process.dlaMonkDamageType && unarmed(item)) {
+    roll.options.type = process.dlaMonkDamageType;
+    roll.options.types = [process.dlaMonkDamageType];
+  }
+}
+
+export function attackModifiers(config, _dialog, message) {
+  const activity = config.subject;
+  const actor = activity.actor;
+  if (!actor) return;
+  if (activity.item.system.identifier === "astral-arms-strike" && !hasEffect(actor, "astral-arms")) return false;
+  const victims = (message.data?.system?.targets ?? []).map(row => readDocument(row.token));
+  const source = activeToken(actor);
+  const last = hasEffect(actor, "shadow-step");
+  const monkMelee = activity.getActionType(config.attackMode)?.startsWith("m");
+  const dodging = victims.length === 1 && hasEffect(victims[0]?.actor, "patient-defense") && source
+    && !source.hidden && !source.actor.statuses.has("invisible") && visibleAdjacent(source, victims[0], Infinity)
+    && !victims[0].actor.statuses.has("incapacitated") && !victims[0].actor.statuses.has("restrained");
+  for (const roll of config.rolls ?? []) {
+    if (last && monkMelee && flag(last).turn === turnKey(actor, source) && !flag(last).used) roll.options.advantage = true;
+    if (dodging) roll.options.disadvantage = true;
+  }
+}
+
+export function consumeShadowAdvantage(attack, activity) {
+  const effect = hasEffect(activity?.actor, "shadow-step");
+  if (effect?.isOwner && !flag(effect).used && activity.getActionType(attack.system.mode)?.startsWith("m")) {
+    void effect.setFlag(MODULE, "monkEffect", { ...flag(effect), used: true });
+  }
+}
+
+export async function resolveMonkMiss(attack, activity, records, total) {
+  const actor = activity.actor;
+  if (!feature(actor, "martial-arts") || attack.getFlag(MODULE, "monkReplacedAttack")) return [];
+  const natural = attack.rolls[0]?.d20?.total ?? attack.rolls[0]?.dice?.[0]?.total;
+  const misses = records.filter(record => record.isMiss && Number.isFinite(record.ac));
+  if (!misses.length) return [];
+  const context = attack.getFlag(MODULE, "monkAttack") ?? {};
+  const turn = turnKey(actor);
+  const accuracy = feature(actor, "unerring-accuracy");
+  if (accuracy && !context.rerolled && !unarmed(activity.item) && useMartialArts(actor, activity.item)
+    && isOwnTurn(actor) && actor.getFlag(MODULE, "monkAccuracyTurn") !== turn && await optional(accuracy, "RerollMiss")) {
+    await attack.setFlag(MODULE, "monkReplacedAttack", true);
+    const result = await activity.rollAttack({ ability: attack.system.ability, attackMode: attack.system.mode },
+      {}, { rollMode: inheritedRollMode(attack), data: { system: { targets: attack.system.targets },
+        flags: flags({ ...context, rerolled: true }) } });
+    if (result?.length) await actor.setFlag(MODULE, "monkAccuracyTurn", turn);
+    else await attack.unsetFlag(MODULE, "monkReplacedAttack");
+    if (result?.length) return [];
+  }
+  const focus = feature(actor, "focused-aim");
+  const pool = Math.min(3, kiAvailable(actor));
+  if (!focus || !pool || natural === 1) return [];
+  const amount = Number(await chooseValue(focus.name, Array.from({ length: pool }, (_, i) =>
+    [String(i+1), monkText("FocusChoice", { cost:i+1, bonus:2*(i+1), total:total+2*(i+1) })])));
+  if (!amount || !await spendKi(actor, amount, context.activation ?? "action")) return [];
+  const hits = misses.filter(row => total + 2*amount >= row.ac).map(row => row.token);
+  await attack.setFlag(MODULE, "monkFocus", { amount, total: total + 2*amount });
+  return hits;
+}
+
+function rider(formula, type, properties=[]) {
+  return { parts: [formula], data: {}, options: { type, types: [type], properties } };
+}
+
+export async function monkRiders(attack, activity, targets, untargeted) {
+  const { actor, item } = activity;
+  if (!feature(actor, "martial-arts") || (!targets.length && !untargeted)) return { rolls: [] };
+  const context = attack.getFlag(MODULE, "monkAttack") ?? {};
+  const turn = turnKey(actor);
+  const die = maDie(actor);
+  const isUnarmed = unarmed(item);
+  const astral = item.system.identifier === "astral-arms-strike" && hasEffect(actor, "astral-arms");
+  const magic = feature(actor, "ki-empowered-strikes") ? ["mgc"] : [];
+  const rolls = [];
+  let baseType = hasEffect(actor, "fire-fangs") && isUnarmed ? "fire" : item.system.damage?.base?.types?.first?.()
+    ?? [...(item.system.damage?.base?.types ?? [])][0] ?? "bludgeoning";
+  let replace;
+  const dragon = feature(actor, "draconic-disciple");
+  if (dragon && isUnarmed) {
+    replace = await chooseValue(dragon.name, [[baseType, monkText("KeepDamage")],
+      ...DRAGON_TYPES.filter(type => type !== baseType).map(type => [type, CONFIG.DND5E.damageTypes[type].label])]);
+    if (replace) baseType = replace;
+  }
+  const keys = [];
+  let charge = 0;
+  let events = [];
+  const eligible = key => actor.getFlag(MODULE, `monkOnce.${key}`) !== turn;
+  const available = () => kiAvailable(actor) > charge;
+  const fangs = isUnarmed && feature(actor, "fangs-of-the-fire-snake");
+  if (fangs && hasEffect(actor, "fire-fangs") && available() && await optional(fangs, "ExtraFire")) {
+    rolls.push(rider("1d10", "fire", magic));
+    charge++;
+  }
+  if (kensei(actor, item) && activity.getActionType(attack.system.mode) === "rwak" && hasEffect(actor, "kensei-shot")) {
+    rolls.push(rider("1d4", baseType));
+  }
+  const blade = feature(actor, "one-with-the-blade");
+  if (blade && kensei(actor, item) && eligible("deft") && available() && await optional(blade, "Deft")) {
+    rolls.push(rider(`1d${die}`, baseType, ["mgc"]));
+    keys.push("deft");
+    charge++;
+  }
+  if (astral && isOwnTurn(actor) && hasEffect(actor, "astral-visage") && feature(actor, "body-of-astral-self") && eligible("astralBody")) {
+    rolls.push(rider(`1d${die}`, "force", magic));
+    keys.push("astralBody");
+  }
+  const harm = feature(actor, "hand-of-harm");
+  const free = context.flurry && feature(actor, "flurry-of-healing-and-harm");
+  if (harm && isUnarmed && eligible("harm") && (free || available()) && await optional(harm, "Harm")) {
+    rolls.push(rider(`1d${die} + ${actor.system.abilities.wis.mod}`, "necrotic", magic));
+    keys.push("harm");
+    if (!free) charge++;
+    if (feature(actor, "physicians-touch") && targets[0]) events.push({ key: "mercy-poison", token: targets[0].token });
+  }
+  return { rolls, replace, async commit() {
+    if (charge) await spendKi(actor, charge, context.activation ?? "action");
+    if (keys.length) await actor.update(Object.fromEntries(keys.map(key => [`flags.${MODULE}.monkOnce.${key}`, turn])));
+    if (events.length) await requestEffects(attack, events);
+  } };
+}
+
+async function requestEffects(attack, events) {
+  const old = attack.getFlag(MODULE, "monkHitEffects") ?? [];
+  await attack.setFlag(MODULE, "monkHitEffects", [...old, ...events]);
+}
+
+export async function handleMonkHit(attack, activity, targets) {
+  const actor = activity.actor;
+  if (!targets.length || !feature(actor, "martial-arts")) return;
+  const target = targets[0];
+  const context = attack.getFlag(MODULE, "monkAttack") ?? {};
+  const key = { token: target.token };
+  const events = [];
+  const stun = feature(actor, "stunning-strike");
+  if (stun && activity.getActionType(attack.system.mode) === "mwak" && kiAvailable(actor)
+    && await optional(stun, "StunTarget", { target: target.name }) && await spendKi(actor, 1, context.activation ?? "action")) {
+    events.push({ ...key, key: "stun" });
+  }
+  const palm = feature(actor, "quivering-palm");
+  if (palm && unarmed(activity.item) && kiAvailable(actor)>=3 && await optional(palm, "MarkPalm", { target: target.name })
+    && await spendKi(actor, 3, context.activation ?? "action")) events.push({ ...key, key: "palm" });
+  const technique = feature(actor, "open-hand-technique");
+  if (technique && context.flurry) {
+    const selected = await chooseValue(technique.name, ["prone","push","no-reactions"].map(key => [key, monkText(`OpenHand.${key}`)]));
+    if (selected) events.push({ ...key, key: selected });
+  }
+  if (events.length) await requestEffects(attack, events);
+  if (game.users.activeGM?.id === game.user.id || !game.users.activeGM) await processHitEffects(attack);
+}
+
+const recognized = new Map([["stun","stunning-strike"],["palm","quivering-palm"],["mercy-poison","physicians-touch"],
+  ["prone","open-hand-technique"],["push","open-hand-technique"],["no-reactions","open-hand-technique"]]);
+
+async function processHitEffects(attack) {
+  const activity = attack.getAssociatedActivity();
+  const actor = activity?.actor;
+  const source = attack.getAssociatedToken() ?? activeToken(actor);
+  if (!actor || !source || !actor.testUserPermission(attack.author,"OWNER")) return;
+  const valid = new Set((attack.system.evaluatedTargets ?? []).filter(row =>
+    !attack.getFlag(MODULE,"paladinAttackResolution")?.misses.includes(row.token)
+    && (!row.isMiss || attack.getFlag(MODULE,"paladinAttackResolution")?.hits.includes(row.token))).map(row => row.token));
+  const todo = attack.getFlag(MODULE, "monkHitEffects");
+  for (const { key, token } of todo ?? []) {
+    if (!valid.has(token) || attack.getFlag(MODULE, `monkResolved.${key}`)) continue;
+    const target = readDocument(token);
+    const item = feature(actor, recognized.get(key));
+    if (!item || !target?.actor?.isOwner || target.parent !== source.parent) continue;
+    await attack.setFlag(MODULE, `monkResolved.${key}`, true);
+    if (key === "palm") {
+      const old = readDocument(actor.getFlag(MODULE, "monkPalm"));
+      const prior = monkEffects(old?.actor, "quivering-palm").find(effect => flag(effect).source === actor.uuid);
+      if (prior) await prior.delete();
+      const mark = await effectOn(target.actor,item,"quivering-palm",{seconds:86400*monkLevel(actor),fields:{token}});
+      if (mark) await actor.setFlag(MODULE, "monkPalm", target.uuid);
+    } else if (key === "stun" || key === "prone" || key === "push") {
+      const dc = dcFor(actor);
+      const save = await rollSpellSave(target, { ability: key==="stun" ? "con" : key==="prone" ? "dex" : "str", dc, origin:attack, ruleDocument:item });
+      if (!save || save.total >= dc) continue;
+      if (key === "push") await shove(source, target, 15, false, item.name);
+      else {
+        const status = key==="stun" ? "stunned" : "prone";
+        if (!target.actor.system.traits.ci.value.has(status)) {
+          if (key === "stun") await effectOn(target.actor,item,"stunning-strike",{statuses:[status],phase:"nextEnd",seconds:12});
+          else await target.actor.toggleStatusEffect(status,{active:true});
+        }
+      }
+    } else if (key === "mercy-poison") {
+      if (!target.actor.system.traits.ci.value.has("poisoned")) await effectOn(target.actor,item,key,{statuses:["poisoned"],phase:"nextEnd",seconds:12});
+    } else await effectOn(target.actor,item,"open-hand-reactions",{statuses:["noReactions"],phase:"nextEnd",seconds:12});
+  }
+}
+
+export function registerStrikes(supported) {
+  Hooks.on("dnd5e.preRollAttackV2", (...args) => { if (supported()) return attackModifiers(...args); });
+  Hooks.on("dnd5e.postBuildDamageRollConfig", (...args) => { if (supported()) martialDamage(...args); });
+  Hooks.on("dnd5e.postRollAttack", (rolls,{subject}) => {
+    const attack = rolls[0]?.parent;
+    if (!supported() || !attack || attack.author?.id !== game.user.id) return;
+    recordMonkAttack(attack, subject);
+    consumeShadowAdvantage(attack, subject);
+  });
+  Hooks.on("updateChatMessage", (attack, changes) => {
+    const update = changes.flags?.[MODULE]?.monkHitEffects ?? changes[`flags.${MODULE}.monkHitEffects`];
+    if (supported() && attack.type === "attack" && update && game.user.isActiveGM) {
+      void runOnce(`${attack.id}.monk-hit-effects`, () => processHitEffects(attack));
+    }
+  });
+}

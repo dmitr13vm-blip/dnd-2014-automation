@@ -1,5 +1,7 @@
 import { automationEnabled, passesRule, requirementMode } from "./rule-config.mjs";
 import { barbarianDamageRiders, handleBarbarianHit } from "./barbarian/path-combat.mjs";
+import { handleMonkHit, monkRiders } from "./monk/strikes.mjs";
+import { monkAfterAttack } from "./monk/reactions.mjs";
 import { backgroundAttackRiders, finishBackgroundRiders } from "./background-combat.mjs";
 import { isPaladinSpell } from "./paladin/progression.mjs";
 import { prepareSpellRider } from "./paladin/spell-effects.mjs";
@@ -115,17 +117,21 @@ export async function rollWeaponDamage(attack, activity) {
   if ((!weaponAttack(activity) && !(untargeted && attackType)) || netAttack(activity) || attack.author?.id !== game.user.id) return;
   if (rolledDamage(attack)) return;
   await adjustAttack(attack, activity);
+  if (attack.getFlag(MODULE, "monkReplacedAttack")) return;
   let targets = targetsForWeapon(attack, activity);
   if (!targets.length && !untargeted) return;
 
   if (targets.length && await offerClaws(attack, activity, targets[0])) return;
   await handleBarbarianHit(attack, activity, targets, untargeted);
+  await handleMonkHit(attack, activity, targets);
+  if (targets.length) void runOnce(`${attack.id}.monk-after-hit`, () => monkAfterAttack(attack, activity, targets));
   const barbarian = await barbarianDamageRiders(attack, activity, targets, untargeted);
+  const monk = await monkRiders(attack, activity, targets, untargeted);
   const smite = await offerDivineSmite(attack, activity, targets, { untargeted });
   if (smite?.target) targets = [smite.target];
   const spell = prepareSpellRider(attack, targets, { untargeted });
   const originRiders = await backgroundAttackRiders(attack, activity, targets);
-  if (!untargeted && !smite && !spell && !originRiders.length && !barbarian.rolls.length && !autoWeaponDamage()) return;
+  if (!untargeted && !smite && !spell && !originRiders.length && !barbarian.rolls.length && !monk.rolls.length && !monk.replace && !autoWeaponDamage()) return;
   const { ability, ammunitionItem: ammunition, mode: attackMode } = attack.system;
   const flags = { automaticDamage: { attack: attack.id, kind: "weapon" } };
   const damage = { ability, ammunition, attackMode, isCritical: Boolean(attack.rolls[0]?.isCritical) };
@@ -141,6 +147,8 @@ export async function rollWeaponDamage(attack, activity) {
   }
   if (originRiders.length) (damage.rolls ??= []).push(...originRiders.map(rider => rider.roll));
   if (barbarian.rolls.length) (damage.rolls ??= []).push(...barbarian.rolls);
+  if (monk.rolls.length) (damage.rolls ??= []).push(...monk.rolls);
+  if (monk.replace) damage.dlaMonkDamageType = monk.replace;
   try {
     const rolls = await activity.rollDamage(damage, {
       configure: true, options: { defaultButton: damage.isCritical ? "critical" : "normal" }
@@ -150,6 +158,7 @@ export async function rollWeaponDamage(attack, activity) {
     } });
     if (rolls?.length && originRiders.length) await finishBackgroundRiders(originRiders, rolls[0].parent);
     if (rolls?.length) await barbarian.commit?.();
+    if (rolls?.length) await monk.commit?.();
   } finally {
     if (spell && rolledDamage(attack) && spell.actor.getFlag(MODULE, "pendingSmite")?.effect === spell.pending.effect) {
       await spell.actor.unsetFlag(MODULE, "pendingSmite");

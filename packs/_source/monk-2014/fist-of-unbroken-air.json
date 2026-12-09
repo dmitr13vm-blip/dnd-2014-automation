@@ -1,0 +1,59 @@
+{
+  "_id": "DlaM401074be62cd",
+  "_key": "!items!DlaM401074be62cd",
+  "name": "Fist of Unbroken Air",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "system": {
+    "identifier": "fist-of-unbroken-air",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Pick a creature within 30 feet. A failed Strength save deals 3d10 bludgeoning, pushes it up to 20 feet away and knocks it prone. Success halves damage. Add 1d10 per extra ki point.</p>"
+    },
+    "requirements": "Monk 3",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaM030cf98cda73": {
+        "_id": "DlaM030cf98cda73",
+        "name": "Fist of Unbroken Air",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "fist-of-unbroken-air",
+      "contentLocale": {
+        "name": "Кулак несломленного воздуха",
+        "description": "<p>Выбери существо в 30 футах. При провале спасброска Силы оно получает 3к10 дробящего урона, отталкивается до 20 футов и падает ничком. Успех даёт половину урона. Добавь 1к10 за каждое дополнительное ци.</p>",
+        "activities": {
+          "DlaM030cf98cda73": "Кулак несломленного воздуха"
+        }
+      },
+      "monkDiscipline": {
+        "level": 3,
+        "spell": null,
+        "cost": 2
+      },
+      "monkActions": {
+        "DlaM030cf98cda73": {
+          "key": "fist-of-unbroken-air",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

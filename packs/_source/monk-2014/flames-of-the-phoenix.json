@@ -1,0 +1,59 @@
+{
+  "_id": "DlaMacca47500478",
+  "_key": "!items!DlaMacca47500478",
+  "name": "Flames of the Phoenix",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "system": {
+    "identifier": "flames-of-the-phoenix",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Spend 4 ki to cast fireball without material components. When eligible, spend more ki to raise its level.</p>"
+    },
+    "requirements": "Monk 11",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaM4bfa2cc82d99": {
+        "_id": "DlaM4bfa2cc82d99",
+        "name": "Flames of the Phoenix",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "flames-of-the-phoenix",
+      "contentLocale": {
+        "name": "Пламя феникса",
+        "description": "<p>Потрать 4 ци на связанное заклинание без материальных компонентов. При подходящем уровне можешь повысить круг за дополнительную ци.</p>",
+        "activities": {
+          "DlaM4bfa2cc82d99": "Пламя феникса"
+        }
+      },
+      "monkDiscipline": {
+        "level": 11,
+        "spell": "fireball",
+        "cost": 4
+      },
+      "monkActions": {
+        "DlaM4bfa2cc82d99": {
+          "key": "flames-of-the-phoenix",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

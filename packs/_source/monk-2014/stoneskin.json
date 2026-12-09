@@ -1,0 +1,204 @@
+{
+  "_id": "DlaM2862133506fb",
+  "name": "Stoneskin",
+  "type": "spell",
+  "system": {
+    "description": {
+      "value": "<p>A touched creature gains resistance to nonmagical bludgeoning, piercing and slashing damage while you concentrate.</p>"
+    },
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "activation": {
+      "type": "action",
+      "condition": "",
+      "value": 1
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "",
+        "contiguous": false,
+        "type": ""
+      }
+    },
+    "range": {
+      "units": "touch",
+      "special": ""
+    },
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "level": 4,
+    "school": "abj",
+    "materials": {
+      "value": "Diamond dust worth 100 gp, which the spell consumes",
+      "consumed": true,
+      "cost": 100,
+      "supply": 0
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [
+          {
+            "_id": "cSVCA9h5OEo5lfBE",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          }
+        ],
+        "range": {
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "sort": 0,
+        "name": "Cast",
+        "img": "",
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        }
+      }
+    },
+    "identifier": "stoneskin",
+    "method": "innate",
+    "prepared": 2,
+    "ability": "wis"
+  },
+  "sort": 0,
+  "flags": {
+    "dnd-2014-automation": {
+      "monkSpell": true,
+      "ignoreCastingComponents": true,
+      "contentLocale": {
+        "name": "Каменная кожа",
+        "description": "<p>Существо, которого ты касаешься, сопротивляется немагическому дробящему, колющему и рубящему урону, пока сохраняется концентрация.</p>"
+      }
+    }
+  },
+  "img": "icons/magic/earth/strike-fist-stone-gray.webp",
+  "effects": [
+    {
+      "duration": {
+        "value": 1,
+        "units": "hours",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "disabled": true,
+      "_id": "cSVCA9h5OEo5lfBE",
+      "tint": "#ffffff",
+      "transfer": false,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "name": "Stoneskin",
+      "description": "",
+      "statuses": [],
+      "img": "icons/magic/earth/strike-fist-stone-gray.webp",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "value": "bludgeoning",
+            "priority": null,
+            "type": "add"
+          },
+          {
+            "key": "system.traits.dr.value",
+            "value": "piercing",
+            "priority": null,
+            "type": "add"
+          },
+          {
+            "key": "system.traits.dr.value",
+            "value": "slashing",
+            "priority": null,
+            "type": "add"
+          },
+          {
+            "key": "system.traits.dr.bypasses",
+            "value": "mgc",
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "_key": "!items.effects!DlaM2862133506fb.cSVCA9h5OEo5lfBE"
+    }
+  ],
+  "_key": "!items!DlaM2862133506fb"
+}

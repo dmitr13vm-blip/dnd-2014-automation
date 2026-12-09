@@ -1,0 +1,91 @@
+{
+  "_id": "DlaMe0f385f5faf5",
+  "_key": "!items!DlaMe0f385f5faf5",
+  "name": "Way of the Sun Soul",
+  "type": "subclass",
+  "img": "modules/dnd-2014-automation/assets/monk/sun-soul.webp",
+  "system": {
+    "identifier": "sun-soul",
+    "source": {
+      "rules": "2014",
+      "book": "XGE"
+    },
+    "description": {
+      "value": "<p>Channel inner light into radiant bolts and bursts.</p>"
+    },
+    "classIdentifier": "monk",
+    "advancement": [
+      {
+        "_id": "DlaMa964751dcf71",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMec6363845de6",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 3
+      },
+      {
+        "_id": "DlaM64015eef3438",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM10a6e432d1f2",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 6
+      },
+      {
+        "_id": "DlaMbabca3b84492",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMc085681e2e2a",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 11
+      },
+      {
+        "_id": "DlaM051d8bc2977a",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMa2a60cb03be5",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 17
+      }
+    ]
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "sun-soul",
+      "contentLocale": {
+        "name": "Путь солнечной души",
+        "description": "<p>Превращай внутренний свет в лучи и вспышки излучения.</p>"
+      },
+      "monkTradition": "sun-soul"
+    }
+  },
+  "effects": []
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "DlaMa9ed11c7240e",
+  "_key": "!items!DlaMa9ed11c7240e",
+  "name": "Timeless Body",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/monk.webp",
+  "system": {
+    "identifier": "timeless-body",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>You need no food or water, cannot be aged magically and suffer none of the frailty of old age. You still die of old age.</p>"
+    },
+    "requirements": "Monk 15",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "timeless-body",
+      "contentLocale": {
+        "name": "Вневременное тело",
+        "description": "<p>Тебе не нужны еда и вода. Магия не старит тебя, и ты не испытываешь немощи от возраста, хотя по-прежнему смертен.</p>"
+      }
+    }
+  },
+  "effects": []
+}

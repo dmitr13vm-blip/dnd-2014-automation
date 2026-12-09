@@ -1,0 +1,54 @@
+{
+  "_id": "DlaM9736be437eba",
+  "_key": "!items!DlaM9736be437eba",
+  "name": "Visage of the Astral Self",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/astral-self.webp",
+  "system": {
+    "identifier": "visage-of-astral-self",
+    "source": {
+      "rules": "2014",
+      "book": "TCE"
+    },
+    "description": {
+      "value": "<p>Manifest a visage for 10 minutes. See normally in magical and nonmagical darkness to 120 feet. Gain advantage on Insight and Intimidation and direct your voice privately or out to 600 feet.</p>"
+    },
+    "requirements": "Monk 6",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaM07ef21acbb5e": {
+        "_id": "DlaM07ef21acbb5e",
+        "name": "Visage of the Astral Self",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "visage-of-astral-self",
+      "contentLocale": {
+        "name": "Облик астрального тела",
+        "description": "<p>Воплоти облик на 10 минут. Видишь в магической и обычной темноте до 120 футов, получаешь преимущество на Проницательность и Запугивание и можешь направить голос одному существу или на 600 футов.</p>",
+        "activities": {
+          "DlaM07ef21acbb5e": "Облик астрального тела"
+        }
+      },
+      "monkActions": {
+        "DlaM07ef21acbb5e": {
+          "key": "visage-of-astral-self",
+          "ki": 1
+        }
+      }
+    }
+  },
+  "effects": []
+}

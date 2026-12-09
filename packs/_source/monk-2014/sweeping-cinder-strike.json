@@ -1,0 +1,59 @@
+{
+  "_id": "DlaMf2c36824556d",
+  "_key": "!items!DlaMf2c36824556d",
+  "name": "Sweeping Cinder Strike",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "system": {
+    "identifier": "sweeping-cinder-strike",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Spend 2 ki to cast burning hands without material components. When eligible, spend more ki to raise its level.</p>"
+    },
+    "requirements": "Monk 3",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaM281c52a3dc12": {
+        "_id": "DlaM281c52a3dc12",
+        "name": "Sweeping Cinder Strike",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "sweeping-cinder-strike",
+      "contentLocale": {
+        "name": "Сметающий удар пепла",
+        "description": "<p>Потрать 2 ци на связанное заклинание без материальных компонентов. При подходящем уровне можешь повысить круг за дополнительную ци.</p>",
+        "activities": {
+          "DlaM281c52a3dc12": "Сметающий удар пепла"
+        }
+      },
+      "monkDiscipline": {
+        "level": 3,
+        "spell": "burning-hands",
+        "cost": 2
+      },
+      "monkActions": {
+        "DlaM281c52a3dc12": {
+          "key": "sweeping-cinder-strike",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

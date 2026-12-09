@@ -1,0 +1,91 @@
+{
+  "_id": "DlaM0bb09d80600e",
+  "_key": "!items!DlaM0bb09d80600e",
+  "name": "Way of Shadow",
+  "type": "subclass",
+  "img": "modules/dnd-2014-automation/assets/monk/shadow.webp",
+  "system": {
+    "identifier": "shadow",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Conceal your actions with magic and move between shadows.</p>"
+    },
+    "classIdentifier": "monk",
+    "advancement": [
+      {
+        "_id": "DlaM98680279f8a2",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMaa006ddf8c08",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 3
+      },
+      {
+        "_id": "DlaM6be0c8fbb058",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM1e9ee4ec55d2",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 6
+      },
+      {
+        "_id": "DlaM0fe0942d95ed",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM11b9ade86bf9",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 11
+      },
+      {
+        "_id": "DlaM7aefb60d2a74",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM18d013af3357",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 17
+      }
+    ]
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "shadow",
+      "contentLocale": {
+        "name": "Путь тени",
+        "description": "<p>Скрывай свои действия магией и перемещайся между тенями.</p>"
+      },
+      "monkTradition": "shadow"
+    }
+  },
+  "effects": []
+}

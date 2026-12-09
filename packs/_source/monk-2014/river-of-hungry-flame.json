@@ -1,0 +1,59 @@
+{
+  "_id": "DlaMd87ea1e20aeb",
+  "_key": "!items!DlaMd87ea1e20aeb",
+  "name": "River of Hungry Flame",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "system": {
+    "identifier": "river-of-hungry-flame",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Spend 5 ki to cast wall of fire without material components. When eligible, spend more ki to raise its level.</p>"
+    },
+    "requirements": "Monk 17",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaMbf76cb07df6e": {
+        "_id": "DlaMbf76cb07df6e",
+        "name": "River of Hungry Flame",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "river-of-hungry-flame",
+      "contentLocale": {
+        "name": "Река голодного пламени",
+        "description": "<p>Потрать 5 ци на связанное заклинание без материальных компонентов. При подходящем уровне можешь повысить круг за дополнительную ци.</p>",
+        "activities": {
+          "DlaMbf76cb07df6e": "Река голодного пламени"
+        }
+      },
+      "monkDiscipline": {
+        "level": 17,
+        "spell": "wall-of-fire",
+        "cost": 5
+      },
+      "monkActions": {
+        "DlaMbf76cb07df6e": {
+          "key": "river-of-hungry-flame",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

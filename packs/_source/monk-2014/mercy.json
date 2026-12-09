@@ -1,0 +1,115 @@
+{
+  "_id": "DlaM4d51fd998fd3",
+  "_key": "!items!DlaM4d51fd998fd3",
+  "name": "Way of Mercy",
+  "type": "subclass",
+  "img": "modules/dnd-2014-automation/assets/monk/mercy.webp",
+  "system": {
+    "identifier": "mercy",
+    "source": {
+      "rules": "2014",
+      "book": "TCE"
+    },
+    "description": {
+      "value": "<p>Channel ki to heal, harm, and restore life.</p>"
+    },
+    "classIdentifier": "monk",
+    "advancement": [
+      {
+        "_id": "DlaMccb0a3ad1419",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM651b34f1f171",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM0388ffee7ad9",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMc912b7f3c1e4",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 3
+      },
+      {
+        "_id": "DlaM027c7bd3fb8d",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM6be413c6bad7",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 6
+      },
+      {
+        "_id": "DlaMfdfebb672be9",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM6ff8eb538189",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 11
+      },
+      {
+        "_id": "DlaMabe7a4aa61b9",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM781bbbc9e7a5",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 17
+      },
+      {
+        "_id": "DlaMc7c920e496cc",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:ins",
+            "skills:med",
+            "tool:herb"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 3
+      }
+    ]
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "mercy",
+      "contentLocale": {
+        "name": "Путь милосердия",
+        "description": "<p>Направляй ци, чтобы исцелять, причинять вред и возвращать к жизни.</p>"
+      },
+      "monkTradition": "mercy"
+    }
+  },
+  "effects": []
+}

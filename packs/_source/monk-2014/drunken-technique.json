@@ -1,0 +1,33 @@
+{
+  "_id": "DlaM877872f279c0",
+  "_key": "!items!DlaM877872f279c0",
+  "name": "Drunken Technique",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/drunken-master.webp",
+  "system": {
+    "identifier": "drunken-technique",
+    "source": {
+      "rules": "2014",
+      "book": "XGE"
+    },
+    "description": {
+      "value": "<p>When you use Flurry of Blows, gain Disengage and 10 feet of walking speed for the rest of the turn.</p>"
+    },
+    "requirements": "Monk 3",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "drunken-technique",
+      "contentLocale": {
+        "name": "Пьяная техника",
+        "description": "<p>Шквал ударов даёт Отход и +10 футов скорости ходьбы до конца хода.</p>"
+      }
+    }
+  },
+  "effects": []
+}

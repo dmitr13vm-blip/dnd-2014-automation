@@ -1,0 +1,33 @@
+{
+  "_id": "DlaMb4bf325ff5d1",
+  "_key": "!items!DlaMb4bf325ff5d1",
+  "name": "Deflect Missiles",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/monk.webp",
+  "system": {
+    "identifier": "deflect-missiles",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>When hit by a ranged weapon attack, use your reaction to reduce its damage by 1d10 + Dexterity modifier + monk level. If nothing remains and you can catch the missile in a free hand, you can spend 1 ki to throw it back as part of that reaction, range 20/60 feet.</p>"
+    },
+    "requirements": "Monk 3",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "deflect-missiles",
+      "contentLocale": {
+        "name": "Отражение снарядов",
+        "description": "<p>Когда по тебе попадают дальнобойной атакой оружием, реакцией уменьши урон на 1к10 + модификатор Ловкости + уровень монаха. Если урон стал нулевым и можешь поймать снаряд свободной рукой, можешь потратить 1 ци и бросить его той же реакцией на 20/60 фт.</p>"
+      }
+    }
+  },
+  "effects": []
+}

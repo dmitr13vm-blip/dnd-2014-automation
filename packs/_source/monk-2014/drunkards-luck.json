@@ -1,0 +1,33 @@
+{
+  "_id": "DlaMb9a1955331ee",
+  "_key": "!items!DlaMb9a1955331ee",
+  "name": "Drunkard’s Luck",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/drunken-master.webp",
+  "system": {
+    "identifier": "drunkards-luck",
+    "source": {
+      "rules": "2014",
+      "book": "XGE"
+    },
+    "description": {
+      "value": "<p>Spend 2 ki to cancel disadvantage on an attack roll, ability check, or saving throw.</p>"
+    },
+    "requirements": "Monk 11",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "drunkards-luck",
+      "contentLocale": {
+        "name": "Удача пьяницы",
+        "description": "<p>Потрать 2 ци, чтобы отменить помеху к броску атаки, проверке характеристики или спасброску.</p>"
+      }
+    }
+  },
+  "effects": []
+}

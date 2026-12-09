@@ -1,0 +1,54 @@
+{
+  "_id": "DlaMa2a60cb03be5",
+  "_key": "!items!DlaMa2a60cb03be5",
+  "name": "Sun Shield",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/sun-soul.webp",
+  "system": {
+    "identifier": "sun-shield",
+    "source": {
+      "rules": "2014",
+      "book": "XGE"
+    },
+    "description": {
+      "value": "<p>Emit bright light for 30 feet and dim light for 30 more, toggled as a bonus action. While shining, use a reaction when hit in melee to deal 5 + Wisdom modifier radiant damage to the attacker.</p>"
+    },
+    "requirements": "Monk 17",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaM15b46c46e5e8": {
+        "_id": "DlaM15b46c46e5e8",
+        "name": "Sun Shield",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "sun-shield",
+      "contentLocale": {
+        "name": "Солнечный щит",
+        "description": "<p>Бонусным действием включай и выключай яркий свет на 30 футов и тусклый ещё на 30. Пока светишь, при рукопашном попадании по тебе можешь реакцией нанести атакующему 5 + модификатор Мудрости урона излучением.</p>",
+        "activities": {
+          "DlaM15b46c46e5e8": "Солнечный щит"
+        }
+      },
+      "monkActions": {
+        "DlaM15b46c46e5e8": {
+          "key": "sun-shield",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

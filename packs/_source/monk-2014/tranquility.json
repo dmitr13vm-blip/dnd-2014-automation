@@ -1,0 +1,33 @@
+{
+  "_id": "DlaM06b384b3b979",
+  "_key": "!items!DlaM06b384b3b979",
+  "name": "Tranquility",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/open-hand.webp",
+  "system": {
+    "identifier": "tranquility",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>After a long rest, gain Sanctuary until the start of your next long rest unless it ends earlier. Use the DC of your ki features.</p>"
+    },
+    "requirements": "Monk 11",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "tranquility",
+      "contentLocale": {
+        "name": "Умиротворение",
+        "description": "<p>После продолжительного отдыха получи «Убежище» со Сл ци до начала следующего продолжительного отдыха, если оно не закончится раньше.</p>"
+      }
+    }
+  },
+  "effects": []
+}

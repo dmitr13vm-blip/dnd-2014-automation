@@ -1,0 +1,54 @@
+{
+  "_id": "DlaM0388ffee7ad9",
+  "_key": "!items!DlaM0388ffee7ad9",
+  "name": "Hand of Healing",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/mercy.webp",
+  "system": {
+    "identifier": "hand-of-healing",
+    "source": {
+      "rules": "2014",
+      "book": "TCE"
+    },
+    "description": {
+      "value": "<p>Touch a creature and spend 1 ki to restore a Martial Arts die plus your Wisdom modifier in HP. One Flurry strike can be replaced with this heal without paying its ki cost.</p>"
+    },
+    "requirements": "Monk 3",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaM6660a954c4b3": {
+        "_id": "DlaM6660a954c4b3",
+        "name": "Hand of Healing",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "hand-of-healing",
+      "contentLocale": {
+        "name": "Исцеляющая рука",
+        "description": "<p>Коснись существа, потрать 1 ци и восстанови кость боевых искусств + модификатор Мудрости хитов. Один удар шквала можно бесплатно заменить этим лечением.</p>",
+        "activities": {
+          "DlaM6660a954c4b3": "Исцеляющая рука"
+        }
+      },
+      "monkActions": {
+        "DlaM6660a954c4b3": {
+          "key": "hand-of-healing",
+          "ki": 1
+        }
+      }
+    }
+  },
+  "effects": []
+}

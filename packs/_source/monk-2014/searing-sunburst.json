@@ -1,0 +1,54 @@
+{
+  "_id": "DlaMc085681e2e2a",
+  "_key": "!items!DlaMc085681e2e2a",
+  "name": "Searing Sunburst",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/sun-soul.webp",
+  "system": {
+    "identifier": "searing-sunburst",
+    "source": {
+      "rules": "2014",
+      "book": "XGE"
+    },
+    "description": {
+      "value": "<p>An orb explodes in a 20-foot radius at a point within 150 feet. On a failed Constitution save, creatures without total cover take 2d6 radiant damage. Spend up to 3 ki to add 2d6 per point.</p>"
+    },
+    "requirements": "Monk 11",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaM5603b8395e48": {
+        "_id": "DlaM5603b8395e48",
+        "name": "Searing Sunburst",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "searing-sunburst",
+      "contentLocale": {
+        "name": "Опаляющая солнечная вспышка",
+        "description": "<p>Сфера взрывается в радиусе 20 футов в точке в пределах 150 футов. При провале спасброска Телосложения существа без полного укрытия получают 2к6 урона излучением. Можешь потратить до 3 ци, добавив по 2к6 за очко.</p>",
+        "activities": {
+          "DlaM5603b8395e48": "Опаляющая солнечная вспышка"
+        }
+      },
+      "monkActions": {
+        "DlaM5603b8395e48": {
+          "key": "searing-sunburst",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

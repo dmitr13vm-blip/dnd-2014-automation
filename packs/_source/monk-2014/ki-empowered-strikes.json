@@ -1,0 +1,33 @@
+{
+  "_id": "DlaM19ea71f9d505",
+  "_key": "!items!DlaM19ea71f9d505",
+  "name": "Ki-Empowered Strikes",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/ki.webp",
+  "system": {
+    "identifier": "ki-empowered-strikes",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Your unarmed strikes count as magical for overcoming resistance and immunity to nonmagical attacks and damage.</p>"
+    },
+    "requirements": "Monk 6",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "ki-empowered-strikes",
+      "contentLocale": {
+        "name": "Удары, усиленные ци",
+        "description": "<p>Твои удары без оружия считаются магическими для преодоления сопротивления и иммунитета к немагическим атакам и урону.</p>"
+      }
+    }
+  },
+  "effects": []
+}

@@ -1,0 +1,59 @@
+{
+  "_id": "DlaM47fa27f9b65d",
+  "_key": "!items!DlaM47fa27f9b65d",
+  "name": "Shape the Flowing River",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "system": {
+    "identifier": "shape-the-flowing-river",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Within range, shape an area of ice or water, changing its form or freezing and melting it. You cannot shape ice to harm or trap a creature.</p>"
+    },
+    "requirements": "Monk 3",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaM45ca10a48b2f": {
+        "_id": "DlaM45ca10a48b2f",
+        "name": "Shape the Flowing River",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "shape-the-flowing-river",
+      "contentLocale": {
+        "name": "Форма текущей реки",
+        "description": "<p>В пределах дистанции измени форму льда или воды либо заморозь или растопи область. Нельзя формировать лёд так, чтобы ранить или запереть существо.</p>",
+        "activities": {
+          "DlaM45ca10a48b2f": "Форма текущей реки"
+        }
+      },
+      "monkDiscipline": {
+        "level": 3,
+        "spell": null,
+        "cost": 1
+      },
+      "monkActions": {
+        "DlaM45ca10a48b2f": {
+          "key": "shape-the-flowing-river",
+          "ki": 1
+        }
+      }
+    }
+  },
+  "effects": []
+}

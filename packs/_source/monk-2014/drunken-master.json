@@ -1,0 +1,106 @@
+{
+  "_id": "DlaM011102d48280",
+  "_key": "!items!DlaM011102d48280",
+  "name": "Way of the Drunken Master",
+  "type": "subclass",
+  "img": "modules/dnd-2014-automation/assets/monk/drunken-master.webp",
+  "system": {
+    "identifier": "drunken-master",
+    "source": {
+      "rules": "2014",
+      "book": "XGE"
+    },
+    "description": {
+      "value": "<p>Use erratic movement to escape, redirect blows, and strike several foes.</p>"
+    },
+    "classIdentifier": "monk",
+    "advancement": [
+      {
+        "_id": "DlaM3d1ea49f6870",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM877872f279c0",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 3
+      },
+      {
+        "_id": "DlaMc3ab4ab189b6",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMcc08e4fb60d2",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 6
+      },
+      {
+        "_id": "DlaM1e9036e2a9a6",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMb9a1955331ee",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 11
+      },
+      {
+        "_id": "DlaM85871d501cd5",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM122ceae7e125",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 17
+      },
+      {
+        "_id": "DlaM49ea008431fa",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:prf",
+            "tool:art:brewer"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 3
+      }
+    ]
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "drunken-master",
+      "contentLocale": {
+        "name": "Путь пьяного мастера",
+        "description": "<p>Сбивай противников с толку движением, перенаправляй удары и атакуй несколько целей.</p>"
+      },
+      "monkTradition": "drunken-master"
+    }
+  },
+  "effects": []
+}

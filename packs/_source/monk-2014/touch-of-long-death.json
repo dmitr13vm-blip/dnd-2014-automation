@@ -1,0 +1,54 @@
+{
+  "_id": "DlaMd6b582b987db",
+  "_key": "!items!DlaMd6b582b987db",
+  "name": "Touch of the Long Death",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/long-death.webp",
+  "system": {
+    "identifier": "touch-of-long-death",
+    "source": {
+      "rules": "2014",
+      "book": "SCAG"
+    },
+    "description": {
+      "value": "<p>Touch a creature and spend 1–10 ki. Deal 2d10 necrotic damage per ki point, half on a successful Constitution save.</p>"
+    },
+    "requirements": "Monk 17",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaMcb7e45cf5268": {
+        "_id": "DlaMcb7e45cf5268",
+        "name": "Touch of the Long Death",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "touch-of-long-death",
+      "contentLocale": {
+        "name": "Касание долгой смерти",
+        "description": "<p>Коснись существа и потрать от 1 до 10 ци. Оно получает 2к10 некротического урона за очко или половину при успешном спасброске Телосложения.</p>",
+        "activities": {
+          "DlaMcb7e45cf5268": "Касание долгой смерти"
+        }
+      },
+      "monkActions": {
+        "DlaMcb7e45cf5268": {
+          "key": "touch-of-long-death",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

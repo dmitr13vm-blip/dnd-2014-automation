@@ -1,0 +1,33 @@
+{
+  "_id": "DlaMaa006ddf8c08",
+  "_key": "!items!DlaMaa006ddf8c08",
+  "name": "Shadow Arts",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/shadow.webp",
+  "system": {
+    "identifier": "shadow-arts",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>You learn Minor Illusion. Spend 2 ki to cast Darkness, Darkvision, Pass without Trace, or Silence as an action without material components.</p>"
+    },
+    "requirements": "Monk 3",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "shadow-arts",
+      "contentLocale": {
+        "name": "Искусства тени",
+        "description": "<p>Изучи «Малую иллюзию». За 2 ци действием можешь накладывать «Тьму», «Тёмное зрение», «Бесследное передвижение» или «Тишину» без материальных компонентов.</p>"
+      }
+    }
+  },
+  "effects": []
+}

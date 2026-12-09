@@ -1,0 +1,54 @@
+{
+  "_id": "DlaM370bc193c567",
+  "_key": "!items!DlaM370bc193c567",
+  "name": "Sharpen the Blade",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/kensei.webp",
+  "system": {
+    "identifier": "sharpen-the-blade",
+    "source": {
+      "rules": "2014",
+      "book": "XGE"
+    },
+    "description": {
+      "value": "<p>Spend up to 3 ki as a bonus action to grant a kensei weapon +1 to attack and damage per point for 1 minute. A magic weapon with an existing attack or damage bonus is ineligible.</p>"
+    },
+    "requirements": "Monk 11",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaMee19ea9e7196": {
+        "_id": "DlaMee19ea9e7196",
+        "name": "Sharpen the Blade",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "sharpen-the-blade",
+      "contentLocale": {
+        "name": "Заострение клинка",
+        "description": "<p>Бонусным действием потрать до 3 ци. Оружие кэнсэя получает +1 к атаке и урону за очко на минуту. Магическое оружие с собственным бонусом к атаке или урону не подходит.</p>",
+        "activities": {
+          "DlaMee19ea9e7196": "Заострение клинка"
+        }
+      },
+      "monkActions": {
+        "DlaMee19ea9e7196": {
+          "key": "sharpen-the-blade",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

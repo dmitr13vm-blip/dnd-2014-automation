@@ -1,0 +1,33 @@
+{
+  "_id": "DlaMc5ec3e8c69a2",
+  "_key": "!items!DlaMc5ec3e8c69a2",
+  "name": "Mastery of Death",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/long-death.webp",
+  "system": {
+    "identifier": "mastery-of-death",
+    "source": {
+      "rules": "2014",
+      "book": "SCAG"
+    },
+    "description": {
+      "value": "<p>When reduced to 0 HP, you can spend 1 ki without an action to have 1 HP instead.</p>"
+    },
+    "requirements": "Monk 11",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "mastery-of-death",
+      "contentLocale": {
+        "name": "Власть над смертью",
+        "description": "<p>Когда твои хиты падают до 0, можешь потратить 1 ци без действия, чтобы остаться с 1 хитом.</p>"
+      }
+    }
+  },
+  "effects": []
+}

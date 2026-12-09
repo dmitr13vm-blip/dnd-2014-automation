@@ -1,0 +1,91 @@
+{
+  "_id": "DlaMabc4c2696d92",
+  "_key": "!items!DlaMabc4c2696d92",
+  "name": "Way of the Open Hand",
+  "type": "subclass",
+  "img": "modules/dnd-2014-automation/assets/monk/open-hand.webp",
+  "system": {
+    "identifier": "open-hand",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Shape a fight through precise unarmed techniques.</p>"
+    },
+    "classIdentifier": "monk",
+    "advancement": [
+      {
+        "_id": "DlaM0a83db5cfc80",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMe252967c53d1",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 3
+      },
+      {
+        "_id": "DlaM49f2224fdaf8",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM6b3164817aa5",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 6
+      },
+      {
+        "_id": "DlaMef544e9a033f",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM06b384b3b979",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 11
+      },
+      {
+        "_id": "DlaMb6777216c14b",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMb66ce5e74999",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 17
+      }
+    ]
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "open-hand",
+      "contentLocale": {
+        "name": "Путь открытой ладони",
+        "description": "<p>Управляй ходом боя точными приёмами без оружия.</p>"
+      },
+      "monkTradition": "open-hand"
+    }
+  },
+  "effects": []
+}

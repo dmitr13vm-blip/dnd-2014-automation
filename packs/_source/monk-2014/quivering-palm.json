@@ -1,0 +1,54 @@
+{
+  "_id": "DlaMb66ce5e74999",
+  "_key": "!items!DlaMb66ce5e74999",
+  "name": "Quivering Palm",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/open-hand.webp",
+  "system": {
+    "identifier": "quivering-palm",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Spend 3 ki after an unarmed hit to mark one creature for a number of days equal to monk level. On the same plane, use an action to end the vibrations. A failed Constitution save reduces the creature to 0 HP, while success deals 10d10 necrotic damage.</p>"
+    },
+    "requirements": "Monk 17",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaMd9c7e45e86eb": {
+        "_id": "DlaMd9c7e45e86eb",
+        "name": "Quivering Palm",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "quivering-palm",
+      "contentLocale": {
+        "name": "Дрожащая ладонь",
+        "description": "<p>После попадания без оружия потрать 3 ци, чтобы пометить одно существо на число дней, равное уровню монаха. На том же плане действием прекрати вибрации. При провале спасброска Телосложения хиты цели падают до 0, при успехе она получает 10к10 некротического урона.</p>",
+        "activities": {
+          "DlaMd9c7e45e86eb": "Дрожащая ладонь"
+        }
+      },
+      "monkActions": {
+        "DlaMd9c7e45e86eb": {
+          "key": "quivering-palm",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

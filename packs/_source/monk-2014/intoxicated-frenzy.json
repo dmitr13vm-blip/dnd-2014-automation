@@ -1,0 +1,33 @@
+{
+  "_id": "DlaM122ceae7e125",
+  "_key": "!items!DlaM122ceae7e125",
+  "name": "Intoxicated Frenzy",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/drunken-master.webp",
+  "system": {
+    "identifier": "intoxicated-frenzy",
+    "source": {
+      "rules": "2014",
+      "book": "XGE"
+    },
+    "description": {
+      "value": "<p>Flurry of Blows can include up to five attacks if every Flurry attack this turn targets a different creature.</p>"
+    },
+    "requirements": "Monk 17",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "intoxicated-frenzy",
+      "contentLocale": {
+        "name": "Пьяное исступление",
+        "description": "<p>Шквал ударов может включать до пяти атак, если каждая атака шквала в этот ход направлена на отдельное существо.</p>"
+      }
+    }
+  },
+  "effects": []
+}

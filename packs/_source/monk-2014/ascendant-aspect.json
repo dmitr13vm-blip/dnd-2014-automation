@@ -1,0 +1,51 @@
+{
+  "_id": "DlaM09ea3a9441a5",
+  "_key": "!items!DlaM09ea3a9441a5",
+  "name": "Ascendant Aspect",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/ascendant-dragon.webp",
+  "system": {
+    "identifier": "ascendant-aspect",
+    "source": {
+      "rules": "2014",
+      "book": "FTD"
+    },
+    "description": {
+      "value": "<p>Spend 1 extra ki to enhance your breath to a 60-foot cone or 90-foot line and four Martial Arts dice. You gain blindsight out to 10 feet. When creating the aura, chosen creatures can take 3d10 damage of a chosen element on failed Dexterity saves.</p>"
+    },
+    "requirements": "Monk 17",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "ascendant-aspect",
+      "contentLocale": {
+        "name": "Аспект восхождения",
+        "description": "<p>Потрать 1 дополнительное ци, чтобы увеличить дыхание до 60-футового конуса или 90-футовой линии и четырёх костей боевых искусств. Получаешь слепое зрение на 10 футов. Создавая ауру, можешь нанести выбранным существам 3к10 урона выбранной стихии при провале спасброска Ловкости.</p>"
+      }
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaM925cb7417d58",
+      "_key": "!items.effects!DlaM09ea3a9441a5.DlaM925cb7417d58",
+      "name": "Ascendant Aspect",
+      "img": "modules/dnd-2014-automation/assets/monk/ki.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.senses.blindsight",
+            "value": 10,
+            "type": "upgrade"
+          }
+        ]
+      }
+    }
+  ]
+}

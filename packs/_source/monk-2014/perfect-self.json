@@ -1,0 +1,33 @@
+{
+  "_id": "DlaM2aaa44b47964",
+  "_key": "!items!DlaM2aaa44b47964",
+  "name": "Perfect Self",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/ki.webp",
+  "system": {
+    "identifier": "perfect-self",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>When you roll initiative with no ki left, regain 4 points.</p>"
+    },
+    "requirements": "Monk 20",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "perfect-self",
+      "contentLocale": {
+        "name": "Совершенное «я»",
+        "description": "<p>Если при броске инициативы у тебя нет очков ци, восстанови 4 очка.</p>"
+      }
+    }
+  },
+  "effects": []
+}

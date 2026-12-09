@@ -1,0 +1,69 @@
+{
+  "_id": "DlaMbf5fd80c10fb",
+  "_key": "!items!DlaMbf5fd80c10fb",
+  "name": "Empty Body",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/ki.webp",
+  "system": {
+    "identifier": "empty-body",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Spend 4 ki as an action to become invisible for 1 minute and resist all damage except force. Spend 8 ki to cast Astral Projection on yourself without components.</p>"
+    },
+    "requirements": "Monk 18",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaM6541d4922c71": {
+        "_id": "DlaM6541d4922c71",
+        "name": "Empty Body",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      },
+      "DlaM8227c4e27017": {
+        "_id": "DlaM8227c4e27017",
+        "name": "Astral Projection",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "empty-body",
+      "contentLocale": {
+        "name": "Пустое тело",
+        "description": "<p>Действием потрать 4 ци, чтобы на минуту стать невидимым и сопротивляться всему урону, кроме силового поля. За 8 ци можешь применить «Проекцию в астрал» к себе без компонентов.</p>",
+        "activities": {
+          "DlaM6541d4922c71": "Пустое тело",
+          "DlaM8227c4e27017": "Проекция в астрал"
+        }
+      },
+      "monkActions": {
+        "DlaM6541d4922c71": {
+          "key": "empty-body",
+          "ki": 4
+        },
+        "DlaM8227c4e27017": {
+          "key": "empty-projection",
+          "ki": 8
+        }
+      }
+    }
+  },
+  "effects": []
+}

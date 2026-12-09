@@ -1,0 +1,54 @@
+{
+  "_id": "DlaM083a053e52f4",
+  "_key": "!items!DlaM083a053e52f4",
+  "name": "Extra Attack",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/monk.webp",
+  "system": {
+    "identifier": "monk-extra-attack",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>You may attack twice whenever you take the Attack action on your turn.</p>"
+    },
+    "requirements": "Monk 5",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaM82b12d463e6b": {
+        "_id": "DlaM82b12d463e6b",
+        "name": "Attack",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "monk-extra-attack",
+      "contentLocale": {
+        "name": "Дополнительная атака",
+        "description": "<p>Действием «Атака» в свой ход можешь атаковать дважды.</p>",
+        "activities": {
+          "DlaM82b12d463e6b": "Атака"
+        }
+      },
+      "monkActions": {
+        "DlaM82b12d463e6b": {
+          "key": "monk-attack",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

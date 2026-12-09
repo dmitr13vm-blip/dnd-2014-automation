@@ -1,0 +1,54 @@
+{
+  "_id": "DlaMcb90eb5516b1",
+  "_key": "!items!DlaMcb90eb5516b1",
+  "name": "Arms of the Astral Self",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/astral-self.webp",
+  "system": {
+    "identifier": "arms-of-astral-self",
+    "source": {
+      "rules": "2014",
+      "book": "TCE"
+    },
+    "description": {
+      "value": "<p>Manifest arms for 10 minutes. Choose creatures within 10 feet to save against force damage equal to two Martial Arts dice. Use Wisdom in place of Strength for checks and saves. Astral unarmed strikes can use Wisdom, deal force damage and reach 5 feet farther on your turn.</p>"
+    },
+    "requirements": "Monk 3",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaM1d040d03a5b6": {
+        "_id": "DlaM1d040d03a5b6",
+        "name": "Arms of the Astral Self",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "arms-of-astral-self",
+      "contentLocale": {
+        "name": "Руки астрального тела",
+        "description": "<p>Воплоти руки на 10 минут. Выбранные существа в 10 футах совершают спасбросок против двух костей боевых искусств силового урона. Можешь использовать Мудрость вместо Силы для проверок и спасбросков. Удары руками могут использовать Мудрость, наносят силовой урон и в твой ход достают на 5 футов дальше.</p>",
+        "activities": {
+          "DlaM1d040d03a5b6": "Руки астрального тела"
+        }
+      },
+      "monkActions": {
+        "DlaM1d040d03a5b6": {
+          "key": "arms-of-astral-self",
+          "ki": 1
+        }
+      }
+    }
+  },
+  "effects": []
+}

@@ -1,5 +1,7 @@
 import { inheritedRollMode } from "../chat-mode.mjs";
 import { tryBeastTail } from "../barbarian/path-combat.mjs";
+import { resolveMonkMiss } from "../monk/strikes.mjs";
+import { redirectMonkMiss } from "../monk/reactions.mjs";
 import { measureWithin, toSceneDistance } from "../geometry.mjs";
 import { reactionAvailable, reserveReaction } from "./combat.mjs";
 import { chooseFor } from "./decisions.mjs";
@@ -115,6 +117,9 @@ export async function adjustAttack(attack, activity) {
   const total = attack.rolls[0]?.total;
   const critical = attack.rolls[0]?.isCritical;
   const hits = [], misses = [];
+  hits.push(...await resolveMonkMiss(attack, activity, records, total));
+  if (attack.getFlag(MODULE, "monkReplacedAttack")) return;
+  await redirectMonkMiss(attack, activity, records.filter(record => !hits.includes(record.token)));
   const legend = activePower(actor, "living-legend");
   if (legend && activity.item.type === "weapon" && game.combats.active?.combatant?.actor?.uuid === actor.uuid
     && actor.getFlag(MODULE, "livingLegendHit") !== watchKey()) {

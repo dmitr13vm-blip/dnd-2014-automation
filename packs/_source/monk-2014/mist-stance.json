@@ -1,0 +1,59 @@
+{
+  "_id": "DlaM4fa79c5f992c",
+  "_key": "!items!DlaM4fa79c5f992c",
+  "name": "Mist Stance",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "system": {
+    "identifier": "mist-stance",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Spend 4 ki to cast gaseous form without material components. When eligible, spend more ki to raise its level.</p>"
+    },
+    "requirements": "Monk 11",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaM4e33d948453a": {
+        "_id": "DlaM4e33d948453a",
+        "name": "Mist Stance",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "mist-stance",
+      "contentLocale": {
+        "name": "Стойка тумана",
+        "description": "<p>Потрать 4 ци на связанное заклинание без материальных компонентов. При подходящем уровне можешь повысить круг за дополнительную ци.</p>",
+        "activities": {
+          "DlaM4e33d948453a": "Стойка тумана"
+        }
+      },
+      "monkDiscipline": {
+        "level": 11,
+        "spell": "gaseous-form",
+        "cost": 4
+      },
+      "monkActions": {
+        "DlaM4e33d948453a": {
+          "key": "mist-stance",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

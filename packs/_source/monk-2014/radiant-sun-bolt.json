@@ -1,0 +1,54 @@
+{
+  "_id": "DlaMec6363845de6",
+  "_key": "!items!DlaMec6363845de6",
+  "name": "Radiant Sun Bolt",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/sun-soul.webp",
+  "system": {
+    "identifier": "radiant-sun-bolt",
+    "source": {
+      "rules": "2014",
+      "book": "XGE"
+    },
+    "description": {
+      "value": "<p>Use the Attack action to make a ranged spell attack within 30 feet using Dexterity, dealing radiant damage with your Martial Arts die. After firing one bolt as part of Attack, spend 1 ki for two bolts as a bonus action.</p>"
+    },
+    "requirements": "Monk 3",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaM48947954b0dd": {
+        "_id": "DlaM48947954b0dd",
+        "name": "Solar Flurry",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "radiant-sun-bolt",
+      "contentLocale": {
+        "name": "Сияющий солнечный луч",
+        "description": "<p>Действием «Атака» соверши дальнобойную атаку заклинанием от Ловкости в пределах 30 футов. Урон излучением определяется костью боевых искусств. После луча в рамках «Атаки» можешь потратить 1 ци на два луча бонусным действием.</p>",
+        "activities": {
+          "DlaM48947954b0dd": "Шквал лучей"
+        }
+      },
+      "monkActions": {
+        "DlaM48947954b0dd": {
+          "key": "solar-flurry",
+          "ki": 1
+        }
+      }
+    }
+  },
+  "effects": []
+}

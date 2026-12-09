@@ -1,0 +1,33 @@
+{
+  "_id": "DlaMe252967c53d1",
+  "_key": "!items!DlaMe252967c53d1",
+  "name": "Open Hand Technique",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/open-hand.webp",
+  "system": {
+    "identifier": "open-hand-technique",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>After each Flurry hit, choose a Dexterity save against prone, a Strength save against a push of up to 15 feet, or no reactions until the end of your next turn.</p>"
+    },
+    "requirements": "Monk 3",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "open-hand-technique",
+      "contentLocale": {
+        "name": "Техника открытой ладони",
+        "description": "<p>После каждого попадания шквалом выбери: спасбросок Ловкости против падения ничком, спасбросок Силы против толчка до 15 футов или запрет реакций до конца твоего следующего хода.</p>"
+      }
+    }
+  },
+  "effects": []
+}

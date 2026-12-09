@@ -1,0 +1,59 @@
+{
+  "_id": "DlaM298323b36c0e",
+  "_key": "!items!DlaM298323b36c0e",
+  "name": "Breath of Winter",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "system": {
+    "identifier": "breath-of-winter",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Spend 6 ki to cast cone of cold without material components. When eligible, spend more ki to raise its level.</p>"
+    },
+    "requirements": "Monk 17",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaM08d8b5b69cdb": {
+        "_id": "DlaM08d8b5b69cdb",
+        "name": "Breath of Winter",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "breath-of-winter",
+      "contentLocale": {
+        "name": "Дыхание зимы",
+        "description": "<p>Потрать 6 ци на связанное заклинание без материальных компонентов. При подходящем уровне можешь повысить круг за дополнительную ци.</p>",
+        "activities": {
+          "DlaM08d8b5b69cdb": "Дыхание зимы"
+        }
+      },
+      "monkDiscipline": {
+        "level": 17,
+        "spell": "cone-of-cold",
+        "cost": 6
+      },
+      "monkActions": {
+        "DlaM08d8b5b69cdb": {
+          "key": "breath-of-winter",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

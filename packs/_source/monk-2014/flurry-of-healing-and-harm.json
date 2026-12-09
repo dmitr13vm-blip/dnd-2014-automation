@@ -1,0 +1,33 @@
+{
+  "_id": "DlaM6ff8eb538189",
+  "_key": "!items!DlaM6ff8eb538189",
+  "name": "Flurry of Healing and Harm",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/mercy.webp",
+  "system": {
+    "identifier": "flurry-of-healing-and-harm",
+    "source": {
+      "rules": "2014",
+      "book": "TCE"
+    },
+    "description": {
+      "value": "<p>You may replace each Flurry strike with a heal. Using Hand of Harm on a Flurry strike does not cost additional ki.</p>"
+    },
+    "requirements": "Monk 11",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "flurry-of-healing-and-harm",
+      "contentLocale": {
+        "name": "Шквал исцеления и вреда",
+        "description": "<p>Можешь заменять лечением оба удара шквала. Применение Руки вреда через удар шквала не требует дополнительной ци.</p>"
+      }
+    }
+  },
+  "effects": []
+}

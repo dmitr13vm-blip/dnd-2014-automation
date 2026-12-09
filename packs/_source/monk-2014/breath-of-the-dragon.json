@@ -1,0 +1,64 @@
+{
+  "_id": "DlaM5a9326b7b642",
+  "_key": "!items!DlaM5a9326b7b642",
+  "name": "Breath of the Dragon",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/ascendant-dragon.webp",
+  "system": {
+    "identifier": "breath-of-the-dragon",
+    "source": {
+      "rules": "2014",
+      "book": "FTD"
+    },
+    "description": {
+      "value": "<p>Replace one attack with a 20-foot cone or 30-foot line, Dexterity save for half. Damage is two Martial Arts dice, three from level 11. Use proficiency bonus times per long rest, then spend 2 ki per use.</p>"
+    },
+    "requirements": "Monk 3",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "activities": {
+      "DlaM1a3b10a14e7f": {
+        "_id": "DlaM1a3b10a14e7f",
+        "name": "Breath of the Dragon",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "breath-of-the-dragon",
+      "contentLocale": {
+        "name": "Дыхание дракона",
+        "description": "<p>Замени одну атаку 20-футовым конусом или 30-футовой линией. Спасбросок Ловкости даёт половину урона. Урон равен двум костям боевых искусств, с 11-го уровня трём. Число бесплатных применений равно бонусу мастерства за продолжительный отдых, дальше по 2 ци.</p>",
+        "activities": {
+          "DlaM1a3b10a14e7f": "Дыхание дракона"
+        }
+      },
+      "monkActions": {
+        "DlaM1a3b10a14e7f": {
+          "key": "breath-of-the-dragon",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

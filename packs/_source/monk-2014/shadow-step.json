@@ -1,0 +1,54 @@
+{
+  "_id": "DlaM1e9ee4ec55d2",
+  "_key": "!items!DlaM1e9ee4ec55d2",
+  "name": "Shadow Step",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/shadow.webp",
+  "system": {
+    "identifier": "shadow-step",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>In dim light or darkness, teleport as a bonus action up to 60 feet to visible empty space also in dim light or darkness. Your first melee attack before the end of this turn has advantage.</p>"
+    },
+    "requirements": "Monk 6",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaM4e6514ff5ffb": {
+        "_id": "DlaM4e6514ff5ffb",
+        "name": "Shadow Step",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "shadow-step",
+      "contentLocale": {
+        "name": "Шаг тени",
+        "description": "<p>В тусклом свете или темноте бонусным действием телепортируйся до 60 футов в видимое свободное место в тусклом свете или темноте. Первая рукопашная атака до конца хода совершается с преимуществом.</p>",
+        "activities": {
+          "DlaM4e6514ff5ffb": "Шаг тени"
+        }
+      },
+      "monkActions": {
+        "DlaM4e6514ff5ffb": {
+          "key": "shadow-step",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

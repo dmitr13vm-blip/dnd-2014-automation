@@ -1,0 +1,54 @@
+{
+  "_id": "DlaM99f476496e7a",
+  "_key": "!items!DlaM99f476496e7a",
+  "name": "Stillness of Mind",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/monk.webp",
+  "system": {
+    "identifier": "stillness-of-mind",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Use your action to end one effect on yourself that charms or frightens you.</p>"
+    },
+    "requirements": "Monk 7",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaM3ea731436453": {
+        "_id": "DlaM3ea731436453",
+        "name": "End a Condition",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "stillness-of-mind",
+      "contentLocale": {
+        "name": "Спокойствие разума",
+        "description": "<p>Действием прекрати один эффект на себе, вызывающий очарование или испуг.</p>",
+        "activities": {
+          "DlaM3ea731436453": "Снять состояние"
+        }
+      },
+      "monkActions": {
+        "DlaM3ea731436453": {
+          "key": "stillness",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

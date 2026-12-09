@@ -1,0 +1,59 @@
+{
+  "_id": "DlaMf30c19ffeaf4",
+  "_key": "!items!DlaMf30c19ffeaf4",
+  "name": "Clench of the North Wind",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "system": {
+    "identifier": "clench-of-the-north-wind",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Spend 3 ki to cast hold person without material components. When eligible, spend more ki to raise its level.</p>"
+    },
+    "requirements": "Monk 6",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaMce494a61f26f": {
+        "_id": "DlaMce494a61f26f",
+        "name": "Clench of the North Wind",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "clench-of-the-north-wind",
+      "contentLocale": {
+        "name": "Хватка северного ветра",
+        "description": "<p>Потрать 3 ци на связанное заклинание без материальных компонентов. При подходящем уровне можешь повысить круг за дополнительную ци.</p>",
+        "activities": {
+          "DlaMce494a61f26f": "Хватка северного ветра"
+        }
+      },
+      "monkDiscipline": {
+        "level": 6,
+        "spell": "hold-person",
+        "cost": 3
+      },
+      "monkActions": {
+        "DlaMce494a61f26f": {
+          "key": "clench-of-the-north-wind",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "DlaM18d013af3357",
+  "_key": "!items!DlaM18d013af3357",
+  "name": "Opportunist",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/shadow.webp",
+  "system": {
+    "identifier": "opportunist",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Use your reaction to make a melee attack against a creature within 5 feet when someone else hits it.</p>"
+    },
+    "requirements": "Monk 17",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "opportunist",
+      "contentLocale": {
+        "name": "Оппортунист",
+        "description": "<p>Реакцией совершай рукопашную атаку по существу в 5 футах, когда по нему попадает кто-то другой.</p>"
+      }
+    }
+  },
+  "effects": []
+}

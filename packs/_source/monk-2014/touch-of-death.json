@@ -1,0 +1,33 @@
+{
+  "_id": "DlaM643a6b800b76",
+  "_key": "!items!DlaM643a6b800b76",
+  "name": "Touch of Death",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/long-death.webp",
+  "system": {
+    "identifier": "touch-of-death",
+    "source": {
+      "rules": "2014",
+      "book": "SCAG"
+    },
+    "description": {
+      "value": "<p>When you reduce a creature within 5 feet to 0 HP, gain temporary HP equal to your Wisdom modifier plus monk level, minimum 1.</p>"
+    },
+    "requirements": "Monk 3",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "touch-of-death",
+      "contentLocale": {
+        "name": "Касание смерти",
+        "description": "<p>Когда снижаешь хиты существа в 5 футах до 0, получи временные хиты в размере уровня монаха плюс модификатор Мудрости, минимум 1.</p>"
+      }
+    }
+  },
+  "effects": []
+}

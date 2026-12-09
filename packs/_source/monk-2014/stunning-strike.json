@@ -1,0 +1,33 @@
+{
+  "_id": "DlaM3e69a1913972",
+  "_key": "!items!DlaM3e69a1913972",
+  "name": "Stunning Strike",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/ki.webp",
+  "system": {
+    "identifier": "stunning-strike",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>After hitting a creature with a melee weapon attack, you can spend 1 ki. It must make a Constitution save or be stunned until the end of your next turn.</p>"
+    },
+    "requirements": "Monk 5",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "stunning-strike",
+      "contentLocale": {
+        "name": "Ошеломляющий удар",
+        "description": "<p>Попав по существу рукопашной атакой оружием, можешь потратить 1 ци. При провале спасброска Телосложения цель ошеломлена до конца твоего следующего хода.</p>"
+      }
+    }
+  },
+  "effects": []
+}

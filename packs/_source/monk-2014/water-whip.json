@@ -1,0 +1,59 @@
+{
+  "_id": "DlaM25395593ffd9",
+  "_key": "!items!DlaM25395593ffd9",
+  "name": "Water Whip",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "system": {
+    "identifier": "water-whip",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Pick a creature within 30 feet. On a failed Dexterity save it takes 3d10 bludgeoning and is pulled up to 25 feet or knocked prone. On success it takes half. Add 1d10 per extra ki point.</p>"
+    },
+    "requirements": "Monk 3",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaM3c39d86cbc97": {
+        "_id": "DlaM3c39d86cbc97",
+        "name": "Water Whip",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "water-whip",
+      "contentLocale": {
+        "name": "Водяной кнут",
+        "description": "<p>Выбери существо в 30 футах. При провале спасброска Ловкости оно получает 3к10 дробящего урона и подтягивается на расстояние до 25 футов или падает ничком. При успехе урон уменьшается вдвое. Добавь 1к10 за каждое дополнительное ци.</p>",
+        "activities": {
+          "DlaM3c39d86cbc97": "Водяной кнут"
+        }
+      },
+      "monkDiscipline": {
+        "level": 3,
+        "spell": null,
+        "cost": 2
+      },
+      "monkActions": {
+        "DlaM3c39d86cbc97": {
+          "key": "water-whip",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

@@ -1,0 +1,204 @@
+{
+  "_id": "DlaM27bc3aa2cbae",
+  "name": "Fly",
+  "ownership": {
+    "default": 0
+  },
+  "type": "spell",
+  "system": {
+    "description": {
+      "value": "<p>A willing touched target gains a flying speed of 60 feet while you concentrate. Higher slots allow more targets.</p>"
+    },
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "activation": {
+      "type": "action",
+      "condition": "",
+      "value": 1
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "",
+        "contiguous": false,
+        "type": ""
+      }
+    },
+    "range": {
+      "units": "touch",
+      "special": ""
+    },
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "level": 3,
+    "school": "trs",
+    "materials": {
+      "value": "A wing feather from any bird",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "preparation": {
+      "mode": "prepared",
+      "prepared": false
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [
+          {
+            "_id": "QscuTnvFFOf6QfJp",
+            "level": {}
+          }
+        ],
+        "range": {
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "sort": 0,
+        "name": "Cast",
+        "img": "",
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        }
+      }
+    },
+    "identifier": "fly",
+    "method": "innate",
+    "ability": "wis",
+    "prepared": 2
+  },
+  "sort": 0,
+  "flags": {
+    "dnd-2014-automation": {
+      "monkSpell": true,
+      "ignoreCastingComponents": true,
+      "contentLocale": {
+        "name": "Полёт",
+        "description": "<p>Согласная цель, которой ты касаешься, получает скорость полёта 60 футов, пока ты поддерживаешь концентрацию. Повышение круга добавляет цели.</p>"
+      }
+    }
+  },
+  "img": "icons/creatures/abilities/wings-birdlike-blue.webp",
+  "effects": [
+    {
+      "name": "Fly",
+      "img": "icons/creatures/abilities/wings-birdlike-blue.webp",
+      "origin": "Compendium.dnd5e.spells.Item.yfbK8gZqESlaoY5t",
+      "transfer": false,
+      "_id": "QscuTnvFFOf6QfJp",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.fly",
+            "type": "upgrade",
+            "value": 60,
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": 10,
+        "units": "minutes",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "description": "<p>You gain a flying speed of 60 feet for the Duration of this spell. When the spell ends, you fall if you are still aloft, unless you can stop the fall.</p>",
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.361",
+        "systemId": "dnd5e",
+        "systemVersion": "6.0.0",
+        "createdTime": 1781289110224,
+        "modifiedTime": 1781289190212,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!DlaM27bc3aa2cbae.QscuTnvFFOf6QfJp"
+    }
+  ],
+  "_key": "!items!DlaM27bc3aa2cbae"
+}

@@ -779,7 +779,8 @@
         "vampire": "Vampire Spawn",
         "origins": "Ancestry and background automation",
         "auras": "Aura of Protection",
-        "barbarian": "Barbarian"
+        "barbarian": "Barbarian",
+        "monk": "Monk"
       }
     },
     "Barbarian": {
@@ -923,6 +924,85 @@
       "BattleragerAncestry": "Battlerager ancestry requirement",
       "BattleragerAncestryHint": "Restrict Battleragers to dwarves unless the table overrides the rule.",
       "BattleragerDwarf": "In the 2014 rules, the Path of the Battlerager is restricted to dwarves."
+    },
+    "Monk": {
+      "Options": "Tasha’s optional monk features",
+      "OptionsHint": "Offer optional features during 2014 monk advancement.",
+      "Tradition": "Monastic Tradition",
+      "ChooseGear": "Choose monk equipment",
+      "GearWeapon": "Choose a monk weapon",
+      "GearPack": "Choose an adventuring pack",
+      "Attack": "Attack",
+      "Dodge": "Patient Defense",
+      "Movement": "Movement",
+      "NotEnoughKi": "You need {amount} ki for this technique.",
+      "UseDiscipline": "Use the corresponding ki feature to cast this spell.",
+      "CastAt": "Spell level {level}, {cost} ki",
+      "FlurryStrike": "Unarmed strike {count}",
+      "FocusChoice": "Spend {cost} ki for +{bonus} (total {total}).",
+      "KiDice": "Spend {cost} ki for {dice} dice.",
+      "RerollMiss": "Reroll this missed attack?",
+      "KeepDamage": "Keep the normal damage type",
+      "ExtraFire": "Spend 1 ki to add 1d10 fire damage?",
+      "Deft": "Spend 1 ki to add your Martial Arts die to the hit?",
+      "Harm": "Use Hand of Harm on this hit?",
+      "StunTarget": "Spend 1 ki to attempt to stun {target}?",
+      "MarkPalm": "Spend 3 ki to mark {target} with Quivering Palm?",
+      "RequiresAttack": "Take the appropriate Attack action on your turn first.",
+      "RequiresKiAction": "Spend ki as part of your action on this turn first.",
+      "RequiresSolar": "Fire a Radiant Sun Bolt as part of the Attack action first.",
+      "ManyFlurry": "Attack up to five different creatures with this Flurry?",
+      "Wings": "Spend one use to summon wings until the end of the turn?",
+      "ReleasePalm": "End the vibrations in {target}?",
+      "DimLight": "This technique requires dim light or darkness.",
+      "StandFive": "Standing from prone costs you 5 feet of movement.",
+      "ReviveConfirm": "Confirm that {target} died less than 24 hours ago.",
+      "VisageTogether": "Spend 1 extra ki to manifest the visage with the arms?",
+      "EnhanceBreath": "Spend 1 extra ki for the larger breath and four dice?",
+      "WyrmContinue": "Frighten another target with your current aura?",
+      "Frighten": "Frightful Presence",
+      "ExplosiveFury": "Choose targets for Explosive Fury?",
+      "EnvironmentAdjudication": "Choose what you change in the scene and resolve it with the GM.",
+      "Incapacitated": "An incapacitated creature cannot take this action.",
+      "DiamondReroll": "Spend 1 ki to reroll the failed saving throw?",
+      "DrunkardLuck": "Spend 2 ki to cancel disadvantage on this roll?",
+      "DraconicPresence": "Reroll this failed Intimidation or Persuasion check?",
+      "OpenHand": {
+        "prone": "Knock prone",
+        "push": "Push away",
+        "pull": "Pull closer",
+        "no-reactions": "Prevent reactions"
+      },
+      "Breath": {
+        "cone": "Cone",
+        "line": "Line"
+      },
+      "Decisions": {
+        "monk-defend": {
+          "title": "Monk reaction",
+          "prompt": "Use {name} against {amount} incoming damage?"
+        },
+        "monk-mastery": {
+          "title": "Mastery of Death",
+          "prompt": "Spend 1 ki and stay at 1 HP?"
+        },
+        "monk-return-missile": {
+          "title": "Deflect Missiles",
+          "prompt": "Spend 1 ki to throw the caught missile at {target}?"
+        },
+        "monk-redirect": {
+          "title": "Redirect Attack",
+          "prompt": "Spend your reaction and 1 ki to redirect {target}’s missed attack?"
+        },
+        "monk-sun-shield": {
+          "title": "Sun Shield",
+          "prompt": "Use your reaction to burn {target}?"
+        },
+        "monk-opportunist": {
+          "title": "Opportunist",
+          "prompt": "Use your reaction to attack {target}?"
+        }
+      }
     }
   }
 }

@@ -1,0 +1,33 @@
+{
+  "_id": "DlaMee35e924bf01",
+  "_key": "!items!DlaMee35e924bf01",
+  "name": "Unarmored Defense",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/monk.webp",
+  "system": {
+    "identifier": "monk-unarmored-defense",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Without armor or a shield, AC equals 10 + Dexterity modifier + Wisdom modifier.</p>"
+    },
+    "requirements": "Monk 1",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "monk-unarmored-defense",
+      "contentLocale": {
+        "name": "Защита без доспехов",
+        "description": "<p>Без доспеха и щита КД равен 10 + модификатор Ловкости + модификатор Мудрости.</p>"
+      }
+    }
+  },
+  "effects": []
+}

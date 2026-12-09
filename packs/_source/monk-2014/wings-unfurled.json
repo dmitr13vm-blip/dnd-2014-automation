@@ -1,0 +1,43 @@
+{
+  "_id": "DlaMdfaecad33f91",
+  "_key": "!items!DlaMdfaecad33f91",
+  "name": "Wings Unfurled",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/ascendant-dragon.webp",
+  "system": {
+    "identifier": "wings-unfurled",
+    "source": {
+      "rules": "2014",
+      "book": "FTD"
+    },
+    "description": {
+      "value": "<p>When you use Step of the Wind, you can gain a flying speed equal to walking speed until the end of the turn. Proficiency bonus uses per long rest.</p>"
+    },
+    "requirements": "Monk 6",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "wings-unfurled",
+      "contentLocale": {
+        "name": "Расправленные крылья",
+        "description": "<p>Когда используешь Поступь ветра, можешь получить скорость полёта, равную ходьбе, до конца хода. Применения равны бонусу мастерства за продолжительный отдых.</p>"
+      }
+    }
+  },
+  "effects": []
+}

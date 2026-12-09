@@ -1,0 +1,55 @@
+{
+  "_id": "DlaMf32aa5b1f3e0",
+  "_key": "!items!DlaMf32aa5b1f3e0",
+  "name": "Dedicated Weapon",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/monk.webp",
+  "system": {
+    "identifier": "dedicated-weapon",
+    "source": {
+      "rules": "2014",
+      "book": "TCE"
+    },
+    "description": {
+      "value": "<p>After a short or long rest, designate a proficient simple or martial weapon without heavy or special as a monk weapon.</p>"
+    },
+    "requirements": "Monk 2",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaM28977902a33a": {
+        "_id": "DlaM28977902a33a",
+        "name": "Designate Weapon",
+        "type": "utility",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "dedicated-weapon",
+      "contentLocale": {
+        "name": "Выделенное оружие",
+        "description": "<p>После короткого или продолжительного отдыха выбери простое или воинское оружие, которым владеешь, без свойств «тяжёлое» и «особое». Оно станет оружием монаха.</p>",
+        "activities": {
+          "DlaM28977902a33a": "Выбрать оружие"
+        }
+      },
+      "monkOptional": true,
+      "monkActions": {
+        "DlaM28977902a33a": {
+          "key": "dedicate",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

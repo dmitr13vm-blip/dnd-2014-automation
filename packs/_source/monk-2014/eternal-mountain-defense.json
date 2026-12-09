@@ -1,0 +1,59 @@
+{
+  "_id": "DlaMf40ced94fb81",
+  "_key": "!items!DlaMf40ced94fb81",
+  "name": "Eternal Mountain Defense",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "system": {
+    "identifier": "eternal-mountain-defense",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Spend 5 ki to cast stoneskin without material components. When eligible, spend more ki to raise its level.</p>"
+    },
+    "requirements": "Monk 17",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaM0cfc351f52cb": {
+        "_id": "DlaM0cfc351f52cb",
+        "name": "Eternal Mountain Defense",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "eternal-mountain-defense",
+      "contentLocale": {
+        "name": "Защита вечной горы",
+        "description": "<p>Потрать 5 ци на связанное заклинание без материальных компонентов. При подходящем уровне можешь повысить круг за дополнительную ци.</p>",
+        "activities": {
+          "DlaM0cfc351f52cb": "Защита вечной горы"
+        }
+      },
+      "monkDiscipline": {
+        "level": 17,
+        "spell": "stoneskin",
+        "cost": 5
+      },
+      "monkActions": {
+        "DlaM0cfc351f52cb": {
+          "key": "eternal-mountain-defense",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

@@ -1,0 +1,54 @@
+{
+  "_id": "DlaM93cf55a49ea5",
+  "_key": "!items!DlaM93cf55a49ea5",
+  "name": "Path of the Kensei",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/kensei.webp",
+  "system": {
+    "identifier": "path-of-the-kensei",
+    "source": {
+      "rules": "2014",
+      "book": "XGE"
+    },
+    "description": {
+      "value": "<p>Choose one melee and one ranged kensei weapon. Add one type at levels 6, 11 and 17. A melee kensei weapon you hold grants +2 AC after an unarmed Attack-action strike. Your Kensei’s Shot bonus action adds 1d4 damage to ranged kensei hits this turn. Choose painter’s supplies or calligrapher’s supplies.</p>"
+    },
+    "requirements": "Monk 3",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaM3fa65f09fc6d": {
+        "_id": "DlaM3fa65f09fc6d",
+        "name": "Path of the Kensei",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "path-of-the-kensei",
+      "contentLocale": {
+        "name": "Стезя кэнсэя",
+        "description": "<p>Выбери рукопашное и дальнобойное оружие кэнсэя и ещё по виду на уровнях 6, 11 и 17. Если держишь рукопашное оружие кэнсэя, удар без оружия действием «Атака» даёт +2 КД. Бонусное действие «Выстрел кэнсэя» добавляет 1к4 урона к дальнобойным попаданиям из оружия кэнсэя в этот ход. Выбери инструменты художника или каллиграфа.</p>",
+        "activities": {
+          "DlaM3fa65f09fc6d": "Стезя кэнсэя"
+        }
+      },
+      "monkActions": {
+        "DlaM3fa65f09fc6d": {
+          "key": "path-of-the-kensei",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

@@ -1,0 +1,64 @@
+{
+  "_id": "DlaM3db9ec190cad",
+  "_key": "!items!DlaM3db9ec190cad",
+  "name": "Aspect of the Wyrm",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/ascendant-dragon.webp",
+  "system": {
+    "identifier": "aspect-of-the-wyrm",
+    "source": {
+      "rules": "2014",
+      "book": "FTD"
+    },
+    "description": {
+      "value": "<p>Create a 10-foot aura for 1 minute, either frightening chosen targets or granting an elemental resistance to you and allies. One use per long rest, then spend 3 ki to use it again.</p>"
+    },
+    "requirements": "Monk 11",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "activities": {
+      "DlaM14d1c7e96deb": {
+        "_id": "DlaM14d1c7e96deb",
+        "name": "Aspect of the Wyrm",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "aspect-of-the-wyrm",
+      "contentLocale": {
+        "name": "Аспект вирма",
+        "description": "<p>Создай на минуту ауру на 10 футов, позволяющую пугать выбранные цели или дающую тебе и союзникам сопротивление выбранной стихии. Одно применение за продолжительный отдых, последующие стоят 3 ци.</p>",
+        "activities": {
+          "DlaM14d1c7e96deb": "Аспект вирма"
+        }
+      },
+      "monkActions": {
+        "DlaM14d1c7e96deb": {
+          "key": "aspect-of-the-wyrm",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

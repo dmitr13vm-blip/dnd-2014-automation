@@ -1,0 +1,34 @@
+{
+  "_id": "DlaMf2a7e9948799",
+  "_key": "!items!DlaMf2a7e9948799",
+  "name": "Focused Aim",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/ki.webp",
+  "system": {
+    "identifier": "focused-aim",
+    "source": {
+      "rules": "2014",
+      "book": "TCE"
+    },
+    "description": {
+      "value": "<p>When you miss, you can spend 1–3 ki to add 2 to the attack roll per point spent.</p>"
+    },
+    "requirements": "Monk 5",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "focused-aim",
+      "contentLocale": {
+        "name": "Сосредоточенное прицеливание",
+        "description": "<p>Промахнувшись, можешь потратить от 1 до 3 ци и прибавить к броску атаки 2 за каждое очко.</p>"
+      },
+      "monkOptional": true
+    }
+  },
+  "effects": []
+}

@@ -1,0 +1,91 @@
+{
+  "_id": "DlaM09d75fb471f7",
+  "_key": "!items!DlaM09d75fb471f7",
+  "name": "Way of the Long Death",
+  "type": "subclass",
+  "img": "modules/dnd-2014-automation/assets/monk/long-death.webp",
+  "system": {
+    "identifier": "long-death",
+    "source": {
+      "rules": "2014",
+      "book": "SCAG"
+    },
+    "description": {
+      "value": "<p>Study mortality and draw power as life leaves a creature.</p>"
+    },
+    "classIdentifier": "monk",
+    "advancement": [
+      {
+        "_id": "DlaMdcfaf8d45ba1",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM643a6b800b76",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 3
+      },
+      {
+        "_id": "DlaMa01b253cdd93",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM55bdcd3f2521",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 6
+      },
+      {
+        "_id": "DlaM8581110a1ba2",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMc5ec3e8c69a2",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 11
+      },
+      {
+        "_id": "DlaM9884bc83edd3",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMd6b582b987db",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 17
+      }
+    ]
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "long-death",
+      "contentLocale": {
+        "name": "Путь долгой смерти",
+        "description": "<p>Постигай смертность и черпай силу в угасании жизни.</p>"
+      },
+      "monkTradition": "long-death"
+    }
+  },
+  "effects": []
+}

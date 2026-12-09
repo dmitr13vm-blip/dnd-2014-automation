@@ -1,0 +1,33 @@
+{
+  "_id": "DlaM79ddf437e3cf",
+  "_key": "!items!DlaM79ddf437e3cf",
+  "name": "One with the Blade",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/kensei.webp",
+  "system": {
+    "identifier": "one-with-the-blade",
+    "source": {
+      "rules": "2014",
+      "book": "XGE"
+    },
+    "description": {
+      "value": "<p>Your kensei weapon attacks count as magical. Once per turn, spend 1 ki on a kensei hit to add one Martial Arts die as damage.</p>"
+    },
+    "requirements": "Monk 6",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "one-with-the-blade",
+      "contentLocale": {
+        "name": "Единство с клинком",
+        "description": "<p>Атаки оружием кэнсэя считаются магическими. Раз в ход при попадании можешь потратить 1 ци и добавить одну кость боевых искусств к урону.</p>"
+      }
+    }
+  },
+  "effects": []
+}

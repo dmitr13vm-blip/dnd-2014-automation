@@ -1,0 +1,33 @@
+{
+  "_id": "DlaM651b34f1f171",
+  "_key": "!items!DlaM651b34f1f171",
+  "name": "Implements of Mercy",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/mercy.webp",
+  "system": {
+    "identifier": "implements-of-mercy",
+    "source": {
+      "rules": "2014",
+      "book": "TCE"
+    },
+    "description": {
+      "value": "<p>Gain Insight, Medicine and proficiency with the herbalism kit, and choose a mask.</p>"
+    },
+    "requirements": "Monk 3",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "implements-of-mercy",
+      "contentLocale": {
+        "name": "Инструменты милосердия",
+        "description": "<p>Получаешь владение Проницательностью, Медициной и набором травника. Выбери маску своего монаха.</p>"
+      }
+    }
+  },
+  "effects": []
+}

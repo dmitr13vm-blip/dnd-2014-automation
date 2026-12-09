@@ -1,0 +1,59 @@
+{
+  "_id": "DlaMbb7869ccb17e",
+  "_key": "!items!DlaMbb7869ccb17e",
+  "name": "Fangs of the Fire Snake",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "system": {
+    "identifier": "fangs-of-the-fire-snake",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Spend 1 ki as part of Attack to increase the reach of your unarmed strikes by 10 feet for the turn and make them deal fire damage. Spend 1 more ki on a hit for 1d10 extra fire damage.</p>"
+    },
+    "requirements": "Monk 3",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaMb53e6b8f0047": {
+        "_id": "DlaMb53e6b8f0047",
+        "name": "Fangs of the Fire Snake",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "fangs-of-the-fire-snake",
+      "contentLocale": {
+        "name": "Клыки огненной змеи",
+        "description": "<p>Потрать 1 ци в рамках действия «Атака», чтобы в этот ход удары без оружия доставали на 10 футов дальше и наносили огненный урон. При попадании можешь потратить ещё 1 ци на 1к10 огненного урона.</p>",
+        "activities": {
+          "DlaMb53e6b8f0047": "Клыки огненной змеи"
+        }
+      },
+      "monkDiscipline": {
+        "level": 3,
+        "spell": null,
+        "cost": 1
+      },
+      "monkActions": {
+        "DlaMb53e6b8f0047": {
+          "key": "fangs-of-the-fire-snake",
+          "ki": 1
+        }
+      }
+    }
+  },
+  "effects": []
+}

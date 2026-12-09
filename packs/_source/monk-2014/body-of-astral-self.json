@@ -1,0 +1,33 @@
+{
+  "_id": "DlaMbd20f3089cb7",
+  "_key": "!items!DlaMbd20f3089cb7",
+  "name": "Body of the Astral Self",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/astral-self.webp",
+  "system": {
+    "identifier": "body-of-astral-self",
+    "source": {
+      "rules": "2014",
+      "book": "TCE"
+    },
+    "description": {
+      "value": "<p>With arms and visage manifested, use a reaction to reduce a qualifying energy attack by 1d10 + Wisdom modifier. Once on each turn, add one Martial Arts die to an astral arm hit.</p>"
+    },
+    "requirements": "Monk 11",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "body-of-astral-self",
+      "contentLocale": {
+        "name": "Тело астрального «я»",
+        "description": "<p>При воплощённых руках и облике можешь реакцией уменьшать подходящий стихийный урон на 1к10 + модификатор Мудрости. Раз в свой ход добавляй кость боевых искусств к урону попадания астральной рукой.</p>"
+      }
+    }
+  },
+  "effects": []
+}

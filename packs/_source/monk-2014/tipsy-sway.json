@@ -1,0 +1,54 @@
+{
+  "_id": "DlaMcc08e4fb60d2",
+  "_key": "!items!DlaMcc08e4fb60d2",
+  "name": "Tipsy Sway",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/drunken-master.webp",
+  "system": {
+    "identifier": "tipsy-sway",
+    "source": {
+      "rules": "2014",
+      "book": "XGE"
+    },
+    "description": {
+      "value": "<p>Stand from prone using 5 feet of movement. When a melee attack misses you, you can use your reaction and 1 ki to redirect it into another creature within 5 feet of you except the attacker.</p>"
+    },
+    "requirements": "Monk 6",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaMda6062dbc44f": {
+        "_id": "DlaMda6062dbc44f",
+        "name": "Tipsy Sway",
+        "type": "utility",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "tipsy-sway",
+      "contentLocale": {
+        "name": "Нетрезвое покачивание",
+        "description": "<p>Чтобы подняться с земли, потрать 5 футов движения. Если рукопашная атака промахнулась по тебе, можешь потратить реакцию и 1 ци, чтобы перенаправить её на другое существо в 5 футах, кроме атакующего.</p>",
+        "activities": {
+          "DlaMda6062dbc44f": "Нетрезвое покачивание"
+        }
+      },
+      "monkActions": {
+        "DlaMda6062dbc44f": {
+          "key": "tipsy-sway",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

@@ -94,7 +94,7 @@ export function registerTurnActions() {
     if (message?.author?.id !== game.user.id) return;
     const override = message.getFlag(MODULE, "barbarianAttackActivation");
     const reaction = message.getFlag(MODULE, "paladinCounter") || message.getFlag(MODULE, "paladinOpportunity");
-    const type = override ?? (reaction ? "reaction" : subject.activation?.type);
+    const type = message.getFlag(MODULE, "monkAttack")?.activation ?? override ?? (reaction ? "reaction" : subject.activation?.type);
     void runOnce(`${message.id}.record-attack`, () => noteSpent(subject.actor, type, message.getAssociatedToken?.()));
   });
   Hooks.on("createChatMessage", message => {

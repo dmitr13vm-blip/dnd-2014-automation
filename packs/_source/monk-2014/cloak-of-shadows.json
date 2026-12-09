@@ -1,0 +1,54 @@
+{
+  "_id": "DlaM11b9ade86bf9",
+  "_key": "!items!DlaM11b9ade86bf9",
+  "name": "Cloak of Shadows",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/shadow.webp",
+  "system": {
+    "identifier": "cloak-of-shadows",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Use an action to become invisible in dim light or darkness. Invisibility ends if you attack, cast a spell, or enter bright light.</p>"
+    },
+    "requirements": "Monk 11",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaM3c437ee35ade": {
+        "_id": "DlaM3c437ee35ade",
+        "name": "Cloak of Shadows",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "cloak-of-shadows",
+      "contentLocale": {
+        "name": "Плащ теней",
+        "description": "<p>Действием стань невидимым в тусклом свете или темноте. Невидимость заканчивается, когда ты атакуешь, накладываешь заклинание или попадаешь на яркий свет.</p>",
+        "activities": {
+          "DlaM3c437ee35ade": "Плащ теней"
+        }
+      },
+      "monkActions": {
+        "DlaM3c437ee35ade": {
+          "key": "cloak-of-shadows",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

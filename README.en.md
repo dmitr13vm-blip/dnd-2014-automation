@@ -2,6 +2,10 @@
 
 This first prototype targets Foundry VTT 14.369 and D&D 5e 6.1.2 with the 2014 (Legacy) rules. It ships its own 2014 Paladin class and shows Aura of Protection in the standard saving throw workflow and character sheet. English and Russian UI translations are provided.
 
+## Monk (2014)
+
+Add the class from the **Monk (2014)** compendium. The native advancement window offers traditions, disciplines, and optional features. Ki, Martial Arts attacks, and techniques are available on the sheet. Light, terrain, flight, and falls depend on scene data and may require GM adjudication.
+
 ## Installation
 
 Published releases can be installed from the stable manifest and updated in Foundry. See the [release guide](docs/UPDATES.md).

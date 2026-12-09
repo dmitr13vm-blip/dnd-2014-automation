@@ -1,0 +1,54 @@
+{
+  "_id": "DlaM55bdcd3f2521",
+  "_key": "!items!DlaM55bdcd3f2521",
+  "name": "Hour of Reaping",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/long-death.webp",
+  "system": {
+    "identifier": "hour-of-reaping",
+    "source": {
+      "rules": "2014",
+      "book": "SCAG"
+    },
+    "description": {
+      "value": "<p>Creatures within 30 feet that can see you must succeed on a Wisdom save or become frightened until the end of your next turn.</p>"
+    },
+    "requirements": "Monk 6",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaMf60959ca6686": {
+        "_id": "DlaMf60959ca6686",
+        "name": "Hour of Reaping",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "hour-of-reaping",
+      "contentLocale": {
+        "name": "Час жатвы",
+        "description": "<p>Существа в 30 футах, которые видят тебя, должны преуспеть в спасброске Мудрости или испугаться до конца твоего следующего хода.</p>",
+        "activities": {
+          "DlaMf60959ca6686": "Час жатвы"
+        }
+      },
+      "monkActions": {
+        "DlaMf60959ca6686": {
+          "key": "hour-of-reaping",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

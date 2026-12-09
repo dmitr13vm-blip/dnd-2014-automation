@@ -1,0 +1,51 @@
+{
+  "_id": "DlaMdac89e445442",
+  "_key": "!items!DlaMdac89e445442",
+  "name": "Unarmored Movement",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/monk.webp",
+  "system": {
+    "identifier": "unarmored-movement",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Without armor or shield, speed increases by the monk advancement bonus. From level 9 you can move across liquids and along vertical surfaces during your turn, without falling only while moving.</p>"
+    },
+    "requirements": "Monk 2",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "unarmored-movement",
+      "contentLocale": {
+        "name": "Движение без доспехов",
+        "description": "<p>Без доспеха и щита скорость растёт по таблице класса. С 9-го уровня в свой ход можешь двигаться по жидкостям и вертикальным поверхностям, не падая во время движения.</p>"
+      }
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaMb5f89bc9e0c9",
+      "_key": "!items.effects!DlaMdac89e445442.DlaMb5f89bc9e0c9",
+      "name": "Unarmored Movement",
+      "img": "modules/dnd-2014-automation/assets/monk/ki.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "value": "@scale.monk.unarmored-movement",
+            "type": "add"
+          }
+        ]
+      }
+    }
+  ]
+}

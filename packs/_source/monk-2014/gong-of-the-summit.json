@@ -1,0 +1,59 @@
+{
+  "_id": "DlaM5c3b4d50e0d5",
+  "_key": "!items!DlaM5c3b4d50e0d5",
+  "name": "Gong of the Summit",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "system": {
+    "identifier": "gong-of-the-summit",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Spend 3 ki to cast shatter without material components. When eligible, spend more ki to raise its level.</p>"
+    },
+    "requirements": "Monk 6",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaM0b36b54a6ccc": {
+        "_id": "DlaM0b36b54a6ccc",
+        "name": "Gong of the Summit",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "gong-of-the-summit",
+      "contentLocale": {
+        "name": "Гонг вершины",
+        "description": "<p>Потрать 3 ци на связанное заклинание без материальных компонентов. При подходящем уровне можешь повысить круг за дополнительную ци.</p>",
+        "activities": {
+          "DlaM0b36b54a6ccc": "Гонг вершины"
+        }
+      },
+      "monkDiscipline": {
+        "level": 6,
+        "spell": "shatter",
+        "cost": 3
+      },
+      "monkActions": {
+        "DlaM0b36b54a6ccc": {
+          "key": "gong-of-the-summit",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

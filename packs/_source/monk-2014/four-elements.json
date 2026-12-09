@@ -1,0 +1,262 @@
+{
+  "_id": "DlaM8eaa2bd18df5",
+  "_key": "!items!DlaM8eaa2bd18df5",
+  "name": "Way of the Four Elements",
+  "type": "subclass",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "system": {
+    "identifier": "four-elements",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Learn disciplines that channel ki into elemental effects.</p>"
+    },
+    "classIdentifier": "monk",
+    "advancement": [
+      {
+        "_id": "DlaMbac0422040d8",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMd9fcd53d2ac9",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 3
+      },
+      {
+        "_id": "DlaM5716d5c8fa04",
+        "type": "ItemChoice",
+        "configuration": {
+          "pool": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMbb7869ccb17e"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM93305d97e768"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM401074be62cd"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMdf3e00da029f"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM47fa27f9b65d"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMf2c36824556d"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM25395593ffd9"
+            }
+          ],
+          "allowDrops": false,
+          "type": "feat",
+          "restriction": {
+            "type": "class"
+          },
+          "choices": {
+            "3": {
+              "count": 1,
+              "replacement": false
+            }
+          }
+        },
+        "value": {},
+        "title": "Elemental Discipline"
+      },
+      {
+        "_id": "DlaM7414c0c9a174",
+        "type": "ItemChoice",
+        "configuration": {
+          "pool": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMbb7869ccb17e"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM93305d97e768"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM401074be62cd"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMdf3e00da029f"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM47fa27f9b65d"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMf2c36824556d"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM25395593ffd9"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMf30c19ffeaf4"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM5c3b4d50e0d5"
+            }
+          ],
+          "allowDrops": false,
+          "type": "feat",
+          "restriction": {
+            "type": "class"
+          },
+          "choices": {
+            "6": {
+              "count": 1,
+              "replacement": false
+            }
+          }
+        },
+        "value": {},
+        "title": "Elemental Discipline (6)"
+      },
+      {
+        "_id": "DlaM675da05c3165",
+        "type": "ItemChoice",
+        "configuration": {
+          "pool": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMbb7869ccb17e"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM93305d97e768"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM401074be62cd"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMdf3e00da029f"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM47fa27f9b65d"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMf2c36824556d"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM25395593ffd9"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMf30c19ffeaf4"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM5c3b4d50e0d5"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMacca47500478"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM4fa79c5f992c"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM60eb0bd47d3b"
+            }
+          ],
+          "allowDrops": false,
+          "type": "feat",
+          "restriction": {
+            "type": "class"
+          },
+          "choices": {
+            "11": {
+              "count": 1,
+              "replacement": false
+            }
+          }
+        },
+        "value": {},
+        "title": "Elemental Discipline (11)"
+      },
+      {
+        "_id": "DlaM649924d44318",
+        "type": "ItemChoice",
+        "configuration": {
+          "pool": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMbb7869ccb17e"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM93305d97e768"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM401074be62cd"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMdf3e00da029f"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM47fa27f9b65d"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMf2c36824556d"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM25395593ffd9"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMf30c19ffeaf4"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM5c3b4d50e0d5"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMacca47500478"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM4fa79c5f992c"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM60eb0bd47d3b"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM298323b36c0e"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMf40ced94fb81"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMd87ea1e20aeb"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMe7f6239b5aa6"
+            }
+          ],
+          "allowDrops": false,
+          "type": "feat",
+          "restriction": {
+            "type": "class"
+          },
+          "choices": {
+            "17": {
+              "count": 1,
+              "replacement": false
+            }
+          }
+        },
+        "value": {},
+        "title": "Elemental Discipline (17)"
+      }
+    ]
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "four-elements",
+      "contentLocale": {
+        "name": "Путь четырёх стихий",
+        "description": "<p>Изучай дисциплины, направляющие ци в эффекты стихий.</p>"
+      },
+      "monkTradition": "four-elements"
+    }
+  },
+  "effects": []
+}

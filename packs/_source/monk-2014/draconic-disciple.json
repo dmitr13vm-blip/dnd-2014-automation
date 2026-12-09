@@ -1,0 +1,33 @@
+{
+  "_id": "DlaM3e8257571997",
+  "_key": "!items!DlaM3e8257571997",
+  "name": "Draconic Disciple",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/ascendant-dragon.webp",
+  "system": {
+    "identifier": "draconic-disciple",
+    "source": {
+      "rules": "2014",
+      "book": "FTD"
+    },
+    "description": {
+      "value": "<p>Learn Draconic or another language. On an unarmed hit you may choose acid, cold, fire, lightning or poison. You can reroll a failed Intimidation or Persuasion check until the feature produces a success, once per long rest.</p>"
+    },
+    "requirements": "Monk 3",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "draconic-disciple",
+      "contentLocale": {
+        "name": "Ученик дракона",
+        "description": "<p>Выучи драконий или другой язык. При попадании без оружия можешь выбрать кислоту, холод, огонь, электричество или яд. Можешь перебросить проваленное Запугивание или Убеждение. После успеха это восстановится при продолжительном отдых.</p>"
+      }
+    }
+  },
+  "effects": []
+}

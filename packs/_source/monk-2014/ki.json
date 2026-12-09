@@ -1,0 +1,109 @@
+{
+  "_id": "DlaM2b84b2a9020f",
+  "_key": "!items!DlaM2b84b2a9020f",
+  "name": "Ki",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/ki.webp",
+  "system": {
+    "identifier": "ki",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Your ki pool equals your monk level. Restore spent ki after a short or long rest with at least 30 minutes of meditation. Ki save DC is 8 + proficiency + Wisdom modifier.</p>"
+    },
+    "requirements": "Monk 2",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "uses": {
+      "max": "@classes.monk.levels",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "activities": {
+      "DlaM18d9deb561d2": {
+        "_id": "DlaM18d9deb561d2",
+        "name": "Flurry of Blows",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      },
+      "DlaM3ab51162ebb1": {
+        "_id": "DlaM3ab51162ebb1",
+        "name": "Patient Defense",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      },
+      "DlaM6f4f4f21f7dd": {
+        "_id": "DlaM6f4f4f21f7dd",
+        "name": "Step of the Wind: Dash",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      },
+      "DlaM02514bc163f0": {
+        "_id": "DlaM02514bc163f0",
+        "name": "Step of the Wind: Disengage",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "ki",
+      "contentLocale": {
+        "name": "Ци",
+        "description": "<p>Твой запас ци равен уровню монаха. Очки восстанавливаются после короткого или продолжительного отдыха с хотя бы 30 минутами медитации. Сл ци равна 8 + бонус мастерства + модификатор Мудрости.</p>",
+        "activities": {
+          "DlaM18d9deb561d2": "Шквал ударов",
+          "DlaM3ab51162ebb1": "Терпеливая оборона",
+          "DlaM6f4f4f21f7dd": "Поступь ветра — Рывок",
+          "DlaM02514bc163f0": "Поступь ветра — Отход"
+        }
+      },
+      "monkActions": {
+        "DlaM18d9deb561d2": {
+          "key": "flurry",
+          "ki": 1
+        },
+        "DlaM3ab51162ebb1": {
+          "key": "patient-defense",
+          "ki": 1
+        },
+        "DlaM6f4f4f21f7dd": {
+          "key": "step-dash",
+          "ki": 1
+        },
+        "DlaM02514bc163f0": {
+          "key": "step-disengage",
+          "ki": 1
+        }
+      }
+    }
+  },
+  "effects": []
+}

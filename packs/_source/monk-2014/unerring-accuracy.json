@@ -1,0 +1,33 @@
+{
+  "_id": "DlaM045cea79cfa4",
+  "_key": "!items!DlaM045cea79cfa4",
+  "name": "Unerring Accuracy",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/kensei.webp",
+  "system": {
+    "identifier": "unerring-accuracy",
+    "source": {
+      "rules": "2014",
+      "book": "XGE"
+    },
+    "description": {
+      "value": "<p>Once per turn, you can reroll an attack with a monk weapon that misses on your turn.</p>"
+    },
+    "requirements": "Monk 17",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "unerring-accuracy",
+      "contentLocale": {
+        "name": "Безошибочная точность",
+        "description": "<p>Раз в свой ход можешь перебросить промах оружием монаха.</p>"
+      }
+    }
+  },
+  "effects": []
+}

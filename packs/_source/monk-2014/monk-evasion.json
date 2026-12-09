@@ -1,0 +1,33 @@
+{
+  "_id": "DlaM8ab963dc2a43",
+  "_key": "!items!DlaM8ab963dc2a43",
+  "name": "Evasion",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/monk.webp",
+  "system": {
+    "identifier": "monk-evasion",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>When an effect lets you make a Dexterity save for half damage, take no damage on success and half on failure.</p>"
+    },
+    "requirements": "Monk 7",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "monk-evasion",
+      "contentLocale": {
+        "name": "Увёртливость",
+        "description": "<p>Если спасбросок Ловкости позволяет получить половину урона, при успехе не получаешь урона, а при провале получаешь половину.</p>"
+      }
+    }
+  },
+  "effects": []
+}

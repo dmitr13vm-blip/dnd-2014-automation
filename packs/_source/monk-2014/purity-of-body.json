@@ -1,0 +1,61 @@
+{
+  "_id": "DlaM723ccfd30d2d",
+  "_key": "!items!DlaM723ccfd30d2d",
+  "name": "Purity of Body",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/monk.webp",
+  "system": {
+    "identifier": "purity-of-body",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>You are immune to disease and poison.</p>"
+    },
+    "requirements": "Monk 10",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "purity-of-body",
+      "contentLocale": {
+        "name": "Чистота тела",
+        "description": "<p>Ты получаешь иммунитет к болезням, состоянию «Отравлен» и урону ядом.</p>"
+      }
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaM8e1a6a027b7c",
+      "_key": "!items.effects!DlaM723ccfd30d2d.DlaM8e1a6a027b7c",
+      "name": "Purity of Body",
+      "img": "modules/dnd-2014-automation/assets/monk/ki.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.ci.value",
+            "value": "diseased",
+            "type": "add"
+          },
+          {
+            "key": "system.traits.ci.value",
+            "value": "poisoned",
+            "type": "add"
+          },
+          {
+            "key": "system.traits.di.value",
+            "value": "poison",
+            "type": "add"
+          }
+        ]
+      }
+    }
+  ]
+}

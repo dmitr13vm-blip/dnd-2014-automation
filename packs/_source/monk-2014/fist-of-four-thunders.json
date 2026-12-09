@@ -1,0 +1,59 @@
+{
+  "_id": "DlaM93305d97e768",
+  "_key": "!items!DlaM93305d97e768",
+  "name": "Fist of Four Thunders",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "system": {
+    "identifier": "fist-of-four-thunders",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Spend 2 ki to cast thunderwave without material components. When eligible, spend more ki to raise its level.</p>"
+    },
+    "requirements": "Monk 3",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaM5a454cbeb96f": {
+        "_id": "DlaM5a454cbeb96f",
+        "name": "Fist of Four Thunders",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "fist-of-four-thunders",
+      "contentLocale": {
+        "name": "Кулак четырёх громов",
+        "description": "<p>Потрать 2 ци на связанное заклинание без материальных компонентов. При подходящем уровне можешь повысить круг за дополнительную ци.</p>",
+        "activities": {
+          "DlaM5a454cbeb96f": "Кулак четырёх громов"
+        }
+      },
+      "monkDiscipline": {
+        "level": 3,
+        "spell": "thunderwave",
+        "cost": 2
+      },
+      "monkActions": {
+        "DlaM5a454cbeb96f": {
+          "key": "fist-of-four-thunders",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

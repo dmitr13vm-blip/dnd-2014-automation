@@ -1,0 +1,55 @@
+{
+  "_id": "DlaM2fa3cf6e5c43",
+  "_key": "!items!DlaM2fa3cf6e5c43",
+  "name": "Quickened Healing",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/ki.webp",
+  "system": {
+    "identifier": "quickened-healing",
+    "source": {
+      "rules": "2014",
+      "book": "TCE"
+    },
+    "description": {
+      "value": "<p>As an action, spend 2 ki to regain HP equal to one Martial Arts die plus proficiency bonus.</p>"
+    },
+    "requirements": "Monk 4",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaM195394a94b46": {
+        "_id": "DlaM195394a94b46",
+        "name": "Heal",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "quickened-healing",
+      "contentLocale": {
+        "name": "Ускоренное лечение",
+        "description": "<p>Действием потрать 2 ци и восстанови хиты в размере кости боевых искусств плюс бонус мастерства.</p>",
+        "activities": {
+          "DlaM195394a94b46": "Восстановить хиты"
+        }
+      },
+      "monkOptional": true,
+      "monkActions": {
+        "DlaM195394a94b46": {
+          "key": "quickened",
+          "ki": 2
+        }
+      }
+    }
+  },
+  "effects": []
+}

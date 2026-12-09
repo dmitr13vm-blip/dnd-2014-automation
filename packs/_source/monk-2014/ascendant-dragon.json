@@ -1,0 +1,95 @@
+{
+  "_id": "DlaM239376f2c426",
+  "_key": "!items!DlaM239376f2c426",
+  "name": "Way of the Ascendant Dragon",
+  "type": "subclass",
+  "img": "modules/dnd-2014-automation/assets/monk/ascendant-dragon.webp",
+  "system": {
+    "identifier": "ascendant-dragon",
+    "source": {
+      "rules": "2014",
+      "book": "FTD"
+    },
+    "description": {
+      "value": "<p>Imitate a dragon’s breath, flight and supernatural presence.</p>"
+    },
+    "classIdentifier": "monk",
+    "advancement": [
+      {
+        "_id": "DlaM450961de85bb",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM3e8257571997",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM5a9326b7b642",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 3
+      },
+      {
+        "_id": "DlaM081edd27161c",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaMdfaecad33f91",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 6
+      },
+      {
+        "_id": "DlaM302750e948c4",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM3db9ec190cad",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 11
+      },
+      {
+        "_id": "DlaM627a605bd752",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM09ea3a9441a5",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 17
+      }
+    ]
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "ascendant-dragon",
+      "contentLocale": {
+        "name": "Путь восходящего дракона",
+        "description": "<p>Подражай дыханию, полёту и сверхъестественному присутствию дракона.</p>"
+      },
+      "monkTradition": "ascendant-dragon"
+    }
+  },
+  "effects": []
+}

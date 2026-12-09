@@ -1,0 +1,33 @@
+{
+  "_id": "DlaMeefc374a9588",
+  "_key": "!items!DlaMeefc374a9588",
+  "name": "Tongue of the Sun and Moon",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/monk.webp",
+  "system": {
+    "identifier": "tongue-of-sun-and-moon",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Understand all spoken languages. Any creature that understands a language can understand what you say.</p>"
+    },
+    "requirements": "Monk 13",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "tongue-of-sun-and-moon",
+      "contentLocale": {
+        "name": "Язык Солнца и Луны",
+        "description": "<p>Понимаешь все разговорные языки. Любое существо, понимающее хотя бы язык, понимает твою речь.</p>"
+      }
+    }
+  },
+  "effects": []
+}

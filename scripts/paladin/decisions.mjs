@@ -12,7 +12,8 @@ const promptActions = new Set([
   "barbarian-hunt-consent", "barbarian-hunt-damage", "barbarian-impel-consent", "barbarian-crushing-throw",
   "barbarian-infectious-fury", "barbarian-forced-attack", "barbarian-tail-defense", "barbarian-spirit-shield",
   "barbarian-retaliation", "barbarian-unstable-backlash", "barbarian-desert-retort", "barbarian-sea-retort",
-  "barbarian-grapple-defense"
+  "barbarian-grapple-defense", "monk-defend", "monk-mastery", "monk-return-missile", "monk-redirect", "monk-sun-shield",
+  "monk-opportunist"
 ]);
 let clientDecisions = Promise.resolve();
 
@@ -23,6 +24,12 @@ function owner(actor) {
 }
 
 function takingAttack(actor, request, choice) {
+  if (["monk-opportunist", "monk-return-missile"].includes(request.action)) {
+    void import("../monk/reactions.mjs").then(({ rollMonkCounter }) =>
+      rollMonkCounter(actor, choice, request.details.token, request.action === "monk-return-missile"))
+      .catch(error => Hooks.onError(MODULE, error, { log: "error", notify: "error" }));
+    return;
+  }
   if (!["soul-of-vengeance", "glorious-counter", "barbarian-retaliation", "barbarian-forced-attack"].includes(request.action)) return;
   void import("./reactions.mjs").then(({ rollCounter }) => rollCounter(actor, choice, request.details.token))
     .catch(error => Hooks.onError(MODULE, error, { log: "error", notify: "error" }));
@@ -30,6 +37,7 @@ function takingAttack(actor, request, choice) {
 
 function promptLabel(action) {
   if (action.startsWith("barbarian-")) return moduleText(`Barbarian.Decisions.${action}.title`);
+  if (action.startsWith("monk-")) return moduleText(`Monk.Decisions.${action}.title`);
   return local(action === "ceremony-consent" ? "CeremonyConsent" : `Late.${action}`);
 }
 
@@ -57,6 +65,7 @@ function show(actor, request) {
     const label = promptLabel(action);
     const content = `<p>${escape(consent ? local("CeremonyConsentPrompt", { ...details, rite: local(`Rite.${details.rite}`) })
       : action.startsWith("barbarian-") ? moduleText(`Barbarian.Decisions.${action}.prompt`, details)
+        : action.startsWith("monk-") ? moduleText(`Monk.Decisions.${action}.prompt`, details)
         : local(`Prompt.${action}`, details))}</p>`
       + (choices.length > 1 ? select("option", label, choices.map(({ id, name }) => [id, name])) : "");
     const response = await form(label, content, { modal: true, cancelLabel: local("SkipChoice") });

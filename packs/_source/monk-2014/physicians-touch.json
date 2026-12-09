@@ -1,0 +1,33 @@
+{
+  "_id": "DlaM6be413c6bad7",
+  "_key": "!items!DlaM6be413c6bad7",
+  "name": "Physician’s Touch",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/mercy.webp",
+  "system": {
+    "identifier": "physicians-touch",
+    "source": {
+      "rules": "2014",
+      "book": "TCE"
+    },
+    "description": {
+      "value": "<p>Healing can end one disease or the blinded, deafened, paralyzed, poisoned or stunned condition. Harm can also poison its target until the end of your next turn.</p>"
+    },
+    "requirements": "Monk 6",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "physicians-touch",
+      "contentLocale": {
+        "name": "Касание лекаря",
+        "description": "<p>Исцеление может снять болезнь, ослепление, оглушение, паралич, отравление или ошеломление. Рука вреда может дополнительно отравить цель до конца твоего следующего хода.</p>"
+      }
+    }
+  },
+  "effects": []
+}

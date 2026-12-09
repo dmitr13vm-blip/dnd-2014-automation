@@ -1,0 +1,33 @@
+{
+  "_id": "DlaMc912b7f3c1e4",
+  "_key": "!items!DlaMc912b7f3c1e4",
+  "name": "Hand of Harm",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/mercy.webp",
+  "system": {
+    "identifier": "hand-of-harm",
+    "source": {
+      "rules": "2014",
+      "book": "TCE"
+    },
+    "description": {
+      "value": "<p>Once per turn, after an unarmed hit, you can spend 1 ki to add a Martial Arts die plus Wisdom modifier in necrotic damage.</p>"
+    },
+    "requirements": "Monk 3",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "hand-of-harm",
+      "contentLocale": {
+        "name": "Рука вреда",
+        "description": "<p>Раз в ход после попадания без оружия можешь потратить 1 ци, чтобы добавить кость боевых искусств + модификатор Мудрости некротического урона.</p>"
+      }
+    }
+  },
+  "effects": []
+}

@@ -5,6 +5,7 @@ const SETTING = "contentLanguage";
 const packNames = {
   "paladin-2014": { en: "Paladin (2014)", ru: "Паладин (2014)" },
   "barbarian-2014": { en: "Barbarian (2014)", ru: "Варвар (2014)" },
+  "monk-2014": { en: "Monk (2014)", ru: "Монах (2014)" },
   "paladin-spells-2014": { en: "Paladin Spells (2014)", ru: "Заклинания паладина (2014)" },
   "paladin-steeds-2014": { en: "Paladin Summons (2014)", ru: "Призываемые существа паладина (2014)" },
   "equipment-2014": { en: "Weapons & Equipment (2014)", ru: "Оружие и снаряжение (2014)" },
@@ -87,7 +88,7 @@ function entryFor(doc) {
   const identifier = `${doc.type}:${doc.system?.identifier}`;
   if (flags?.originSpell) return originByIdentifier.get(identifier);
   if (flags && ["contentLocale", "paladinFeature", "paladinOath", "paladinSpell", "paladinStyle",
-    "paladinChannel", "paladinLate", "legacyWeapon", "gearKey", "barbarianFeature"].some(key => key in flags)) {
+    "paladinChannel", "paladinLate", "legacyWeapon", "gearKey", "barbarianFeature", "monkFeature", "monkSpell"].some(key => key in flags)) {
     return byIdentifier.get(identifier);
   }
 }

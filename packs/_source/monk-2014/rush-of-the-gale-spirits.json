@@ -1,0 +1,59 @@
+{
+  "_id": "DlaMdf3e00da029f",
+  "_key": "!items!DlaMdf3e00da029f",
+  "name": "Rush of the Gale Spirits",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "system": {
+    "identifier": "rush-of-the-gale-spirits",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Spend 2 ki to cast gust of wind without material components. When eligible, spend more ki to raise its level.</p>"
+    },
+    "requirements": "Monk 3",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaMe84ac6d219f5": {
+        "_id": "DlaMe84ac6d219f5",
+        "name": "Rush of the Gale Spirits",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "rush-of-the-gale-spirits",
+      "contentLocale": {
+        "name": "Бег духов ветра",
+        "description": "<p>Потрать 2 ци на связанное заклинание без материальных компонентов. При подходящем уровне можешь повысить круг за дополнительную ци.</p>",
+        "activities": {
+          "DlaMe84ac6d219f5": "Бег духов ветра"
+        }
+      },
+      "monkDiscipline": {
+        "level": 3,
+        "spell": "gust-of-wind",
+        "cost": 2
+      },
+      "monkActions": {
+        "DlaMe84ac6d219f5": {
+          "key": "rush-of-the-gale-spirits",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

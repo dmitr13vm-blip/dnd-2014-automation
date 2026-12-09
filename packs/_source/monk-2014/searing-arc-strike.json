@@ -1,0 +1,54 @@
+{
+  "_id": "DlaM10a6e432d1f2",
+  "_key": "!items!DlaM10a6e432d1f2",
+  "name": "Searing Arc Strike",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/sun-soul.webp",
+  "system": {
+    "identifier": "searing-arc-strike",
+    "source": {
+      "rules": "2014",
+      "book": "XGE"
+    },
+    "description": {
+      "value": "<p>After taking the Attack action, spend 2 ki to cast Burning Hands as a bonus action. Increase its level by 1 per extra ki point, with total ki limited to half your monk level.</p>"
+    },
+    "requirements": "Monk 6",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaMcceadebbab9f": {
+        "_id": "DlaMcceadebbab9f",
+        "name": "Searing Arc Strike",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "searing-arc-strike",
+      "contentLocale": {
+        "name": "Опаляющая дуга",
+        "description": "<p>После действия «Атака» потрать 2 ци, чтобы бонусным действием сотворить «Огненные ладони». Круг растёт на 1 за каждое дополнительное очко, а общая стоимость ограничена половиной уровня монаха.</p>",
+        "activities": {
+          "DlaMcceadebbab9f": "Опаляющая дуга"
+        }
+      },
+      "monkActions": {
+        "DlaMcceadebbab9f": {
+          "key": "searing-arc-strike",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

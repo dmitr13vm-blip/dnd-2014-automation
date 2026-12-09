@@ -1,0 +1,59 @@
+{
+  "_id": "DlaM60eb0bd47d3b",
+  "_key": "!items!DlaM60eb0bd47d3b",
+  "name": "Ride the Wind",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "system": {
+    "identifier": "ride-the-wind",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Spend 4 ki to cast fly without material components. When eligible, spend more ki to raise its level.</p>"
+    },
+    "requirements": "Monk 11",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaM1cd46f851fb8": {
+        "_id": "DlaM1cd46f851fb8",
+        "name": "Ride the Wind",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "ride-the-wind",
+      "contentLocale": {
+        "name": "Оседлать ветер",
+        "description": "<p>Потрать 4 ци на связанное заклинание без материальных компонентов. При подходящем уровне можешь повысить круг за дополнительную ци.</p>",
+        "activities": {
+          "DlaM1cd46f851fb8": "Оседлать ветер"
+        }
+      },
+      "monkDiscipline": {
+        "level": 11,
+        "spell": "fly",
+        "cost": 4
+      },
+      "monkActions": {
+        "DlaM1cd46f851fb8": {
+          "key": "ride-the-wind",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

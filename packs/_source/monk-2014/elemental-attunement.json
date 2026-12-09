@@ -1,0 +1,59 @@
+{
+  "_id": "DlaMd9fcd53d2ac9",
+  "_key": "!items!DlaMd9fcd53d2ac9",
+  "name": "Elemental Attunement",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "system": {
+    "identifier": "elemental-attunement",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Shape a small harmless sensory effect, light or extinguish a small flame, chill or warm a little material, or briefly shape a small amount of an element.</p>"
+    },
+    "requirements": "Monk 3",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaMb1d9b3f0bf5b": {
+        "_id": "DlaMb1d9b3f0bf5b",
+        "name": "Elemental Attunement",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "elemental-attunement",
+      "contentLocale": {
+        "name": "Единение со стихиями",
+        "description": "<p>Создай небольшой безвредный стихийный эффект, зажги или потуши малое пламя, нагрей или охлади немного материала либо ненадолго придай стихии форму.</p>",
+        "activities": {
+          "DlaMb1d9b3f0bf5b": "Единение со стихиями"
+        }
+      },
+      "monkDiscipline": {
+        "level": 3,
+        "spell": null,
+        "cost": 0
+      },
+      "monkActions": {
+        "DlaMb1d9b3f0bf5b": {
+          "key": "elemental-attunement",
+          "ki": 0
+        }
+      }
+    }
+  },
+  "effects": []
+}

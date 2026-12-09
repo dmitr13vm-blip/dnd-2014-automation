@@ -1,0 +1,54 @@
+{
+  "_id": "DlaM8028c5bde963",
+  "_key": "!items!DlaM8028c5bde963",
+  "name": "Awakened Astral Self",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/astral-self.webp",
+  "system": {
+    "identifier": "awakened-astral-self",
+    "source": {
+      "rules": "2014",
+      "book": "TCE"
+    },
+    "description": {
+      "value": "<p>Spend 5 ki to manifest all forms for 10 minutes, gain +2 AC and make three attacks with astral arms when you use Extra Attack.</p>"
+    },
+    "requirements": "Monk 17",
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "advancement": [],
+    "activities": {
+      "DlaMba905919236d": {
+        "_id": "DlaMba905919236d",
+        "name": "Awakened Astral Self",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "monkFeature": "awakened-astral-self",
+      "contentLocale": {
+        "name": "Пробуждённое астральное тело",
+        "description": "<p>За 5 ци воплоти все формы на 10 минут, получи +2 КД и соверши три атаки астральными руками при использовании Дополнительной атаки.</p>",
+        "activities": {
+          "DlaMba905919236d": "Пробуждённое астральное тело"
+        }
+      },
+      "monkActions": {
+        "DlaMba905919236d": {
+          "key": "awakened-astral-self",
+          "ki": 5
+        }
+      }
+    }
+  },
+  "effects": []
+}
