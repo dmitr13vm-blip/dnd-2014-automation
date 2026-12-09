@@ -405,7 +405,7 @@ function targetPrompt(activity, usage, dialog, message) {
     && (key !== "lesser-restoration" || validSpellTarget(key, target.actor)) && (!target.hidden || game.user.isGM);
   const inRange = target => targetInRange(source, target, range, false) && validSpellTarget(key, target.actor);
   const mode = requirementMode(activity.item);
-  const cap = key === "ceremony" && usage.dlaSpellChoice === "wedding" ? 2
+  const cap = key === "bless" ? Infinity : key === "ceremony" && usage.dlaSpellChoice === "wedding" ? 2
     : Number(affects.count) || (["beacon-of-hope", "word-of-radiance"].includes(key) || String(affects.count).includes("@") ? Infinity : 1);
   const records = message.data?.system?.targets ?? [];
   const issue = key === "warding-bond" ? "WardingBondTarget"
@@ -904,6 +904,20 @@ export function registerSpellAutomation(supported) {
       }
       foundry.utils.setProperty(message.data, choicePath, usage.dlaSpellChoice);
     }
+  });
+  Hooks.on("dnd5e.preActivityConsumption", (activity, usage, message) => {
+    if (!supported() || !moduleSpell(activity.item) || activity.item.system.identifier !== "bless") return;
+    const records = message.data?.system?.targets ?? [];
+    const cap = Number(activity.target.affects?.count) || 3 + Math.max(0, Number(usage.scaling) || 0);
+    if (new Set(records.map(target => target.token)).size <= cap || usage.dlaBlessLimitApproved) return;
+    if (requirementMode(activity.item) === "effects") return;
+    if (requirementMode(activity.item) === "strict") return warn("BlessTargetLimit", { count: cap });
+    void runOnce(`${activity.uuid}.bless-target-limit`, async () => {
+      if (!await confirmRule(false, "BlessTargetLimit", { count: cap }, activity.item)) return;
+      const original = activity.actor.items.get(activity.item.id)?.system.activities.get(activity.id) ?? activity;
+      await original.use({ ...usage, dlaBlessLimitApproved: true }, { configure: false }, message);
+    });
+    return false;
   });
   Hooks.on("dnd5e.postUseActivity", (activity, usage, results) => {
     if (!supported() || !moduleSpell(activity.item) || !activity.actor?.isOwner) return;

@@ -53,7 +53,9 @@ def build_release(repository, tag, output, update_base_url=None):
         *(lang["path"] for lang in manifest.get("languages", [])),
         "README.md",
         "README.en.md",
+        "CHANGELOG.md",
         "docs/AUDIT.md",
+        "docs/DESIGN.md",
         "docs/UPDATES.md",
     }
 

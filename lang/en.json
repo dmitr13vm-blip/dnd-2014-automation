@@ -395,6 +395,7 @@
       "PreciseStrike": "Use Precise Strike for advantage on this attack?",
       "WardingBondTarget": "Choose one other creature within touching distance for Warding Bond.",
       "SpellTooManyTargets": "Choose no more than the maximum number of targets for this spell.",
+      "BlessTargetLimit": "Bless can affect up to {count} creatures with this spell slot.",
       "GearContainerFull": "This item exceeds the capacity of {container}.",
       "TruthSaved": "{actor} succeeded on the Zone of Truth saving throw.",
       "TruthFailed": "{actor} failed the save and cannot speak a deliberate lie while within the Zone of Truth.",

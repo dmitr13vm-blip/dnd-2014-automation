@@ -1,5 +1,6 @@
 import { noteSpent } from "./turn-actions.mjs";
 import { automationEnabled, passesRule, ruleValue } from "../rule-config.mjs";
+import { toSceneDistance } from "../geometry.mjs";
 import { MODULE, isMeleeWeapon } from "./rules.mjs";
 import { activeToken, form, local, readDocument, select, sendNotice, targetTokens, warn } from "./foundry.mjs";
 import { rollSpellSave } from "./spell-saves.mjs";
@@ -88,6 +89,32 @@ async function targetEffect(target, actor, pending, status) {
   await target.actor.createEmbeddedDocuments("ActiveEffect", [data]);
 }
 
+async function brandTarget(target, actor, pending) {
+  const data = resolvedEffect(pending, actor, local("SpellEffect.branding-smite"));
+  data.system.changes.push({ key: "system.traits.ci.value", type: "add", value: "invisible" });
+  const before = target.light?.dim;
+  const applied = Math.max(before ?? 0, toSceneDistance(target.parent.grid, 5));
+  if (target.isOwner && before !== undefined && before < applied) {
+    data.flags[MODULE].spellMark.light = { before, applied };
+  }
+  await target.actor.createEmbeddedDocuments("ActiveEffect", [data]);
+  if (data.flags[MODULE].spellMark.light) await target.update({ "light.dim": applied });
+}
+
+export async function restoreBrandLight(effect, userId) {
+  const mark = effect.getFlag(MODULE, "spellMark");
+  if (mark?.spell !== "branding-smite" || !mark.light || game.user.id !== (game.users.activeGM?.id ?? userId)) return;
+  const token = readDocument(mark.target);
+  if (token?.isOwner && token.light.dim === mark.light.applied) await token.update({ "light.dim": mark.light.before });
+}
+
+export function stopBrandInvisibility(actor) {
+  if (actor.statuses?.has("invisible") && spellMarks(actor).some(effect => {
+    const mark = effect.getFlag(MODULE, "spellMark");
+    return mark.spell === "branding-smite" && !effect.duration?.expired && readDocument(mark.actor)?.effects.has(mark.effect);
+  })) actor.statuses.delete("invisible");
+}
+
 function resolvedEffect(pending, actor, name, status) {
   return {
     name, img: "icons/svg/aura.svg", origin: pending.item, type: "base",
@@ -122,9 +149,8 @@ export async function resolveSpellHit(message, victim) {
   const rule = SMITES[pending.spell];
   if (!rule || !actor?.effects.has(pending.effect) || target?.actor?.uuid !== victim.uuid) return;
   await victim.setFlag(MODULE, `spellSmiteEffects.${message.id}`, true);
-  if (["searing-smite", "branding-smite"].includes(pending.spell)) {
-    await targetEffect(target, actor, pending);
-  }
+  if (pending.spell === "searing-smite") await targetEffect(target, actor, pending);
+  if (pending.spell === "branding-smite") await brandTarget(target, actor, { ...pending, target: target.uuid });
   const item = readDocument(pending.item);
   if (pending.spell === "banishing-smite" && target.isOwner
     && victim.system.attributes.hp.value <= ruleValue(pending.spell, "threshold", item ?? actor)) {

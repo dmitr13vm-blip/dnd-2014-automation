@@ -9,7 +9,7 @@ import { activePower, isPaladinSpell, lateActivation, lateFeature, lateRule, res
 import { opportunityAttack, registerLateReactions } from "./reactions.mjs";
 import { addEquipmentButton, offerStartingOptions, openNativeOath } from "./starting-options.mjs";
 import { MODULE, PALADIN_PACK, paladinLevel } from "./rules.mjs";
-import { activeToken, confirmRule, form, local, noTotalCover, runOnce, select, targetTokens, warn } from "./foundry.mjs";
+import { activeToken, confirmRule, form, local, noTotalCover, readDocument, runOnce, select, targetTokens, warn } from "./foundry.mjs";
 import { approveHealing, chooseOath, chooseStyle, divineSense, extraAttack, layOnHands, updateSenses } from "./actions.mjs";
 import {
   activateProtection, addSacredWeaponAttack, configureAttack, updateWeaponDamage
@@ -21,7 +21,7 @@ import {
 import { preparePaladinSpells, syncOathSpells } from "./spellbook.mjs";
 import {
   burningSmite, configureDuelAttack, endDuelOnAttack, endSpellTurn, extinguishSmite, processSpellTurn, registerSpellUse,
-  restoreBanished, resolveSpellConcentration, resolveSpellHit, staggered
+  restoreBanished, restoreBrandLight, resolveSpellConcentration, resolveSpellHit, staggered, stopBrandInvisibility
 } from "./spell-effects.mjs";
 
 import { blessedWarrior, offerTashaOptions, harnessDivinePower, interception, paladinOptions, reduceInterceptedDamage } from "./optional.mjs";
@@ -91,6 +91,16 @@ function button(html, label, key, callback) {
 export function registerPaladinHooks(legacy) {
   const supported = () => legacy() && automationEnabled("paladin");
   const spells = () => game.system.id === "dnd5e" && automationEnabled("spells");
+  Hooks.once("setup", () => {
+    if (game.system.id !== "dnd5e") return;
+    const Actor = CONFIG.Actor.documentClass;
+    const prepare = Actor.prototype.prepareDerivedData;
+    Actor.prototype.prepareDerivedData = function (...args) {
+      const result = prepare.apply(this, args);
+      if (spells()) stopBrandInvisibility(this);
+      return result;
+    };
+  });
   const lateSpells = () => legacy() && spells();
   registerDecisions(() => supported() || spells());
   registerDefense(supported);
@@ -160,6 +170,17 @@ export function registerPaladinHooks(legacy) {
     if (lateSpells()) configureDuelAttack(...args);
   });
   Hooks.on("createChatMessage", (message, _options, userId) => {
+    const receipt = message.getFlag(MODULE, "spellSmiteReceipt");
+    const authority = game.users.activeGM?.id ?? userId;
+    if (spells() && receipt?.pending?.spell === "branding-smite" && receipt.token
+      && message.type === "damage" && game.user.id === authority) {
+      const attack = message.getOriginatingMessage();
+      const target = readDocument(receipt.token);
+      if (target?.actor?.isOwner && attack?.author?.id === message.author?.id
+        && message.system.targets.some(row => row.token === target.uuid && row.actor === target.actor.uuid)) {
+        void runOnce(`${target.actor.uuid}.spell-smite-effects`, () => resolveSpellHit(message, target.actor));
+      }
+    }
     if (lateSpells() && message.type === "attack") {
       void runOnce(`${message.id}.duel`, () => endDuelOnAttack(message, userId));
     }
@@ -176,6 +197,7 @@ export function registerPaladinHooks(legacy) {
     if (effect.getFlag?.(MODULE, "spellMark") || effect.parent?.documentName === "Actor") {
       resolveSpellConcentration(effect);
       void runOnce(`${effect.uuid}.banished-return`, () => restoreBanished(effect, userId));
+      void runOnce(`${effect.uuid}.branding-light`, () => restoreBrandLight(effect, userId));
     }
     if (!supported()) return;
     void runOnce(`${effect.uuid}.light-restore`, () => restoreSacredLight(effect, userId));
