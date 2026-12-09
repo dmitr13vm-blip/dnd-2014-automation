@@ -22,15 +22,16 @@ export function escape(text) {
 }
 
 export async function form(title, content, { cancelLabel=local("Cancel"), modal=false }={}) {
-  return foundry.applications.api.DialogV2.wait({
+  const choice = await foundry.applications.api.DialogV2.wait({
     window: { title },
     content, modal, rejectClose: false,
     buttons: [
       { action: "apply", label: local("Confirm"), default: true,
         callback: (_event, button) => new FormData(button.form) },
-      { action: "cancel", label: cancelLabel, callback: () => null }
+      { action: "cancel", label: cancelLabel, callback: () => false }
     ]
   });
+  return typeof choice?.get === "function" ? choice : null;
 }
 
 export async function confirmRule(condition, key, data, document) {

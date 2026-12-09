@@ -392,7 +392,13 @@
       "SmiteWeaponRequirement": "Divine Smite requires an eligible weapon hit.",
       "WardingBondRange": "Warding Bond is beyond {distance} feet.",
       "WardingBondZero": "{caster} has reached 0 HP.",
-      "NoHeritages": "This world has no enabled Half-Elf heritages."
+      "NoHeritages": "This world has no enabled Half-Elf heritages.",
+      "VampireGripMovement": "The vampire’s claws hold this creature. It cannot move normally while grappled.",
+      "MistyStepStart": "Drag the token to an unoccupied space you can see within range. Press Esc to cancel the placement.",
+      "MistyStepNoToken": "Select the spellcaster’s token before teleporting.",
+      "MistyStepOccupied": "Choose an unoccupied destination you can see.",
+      "RestorationNoTarget": "Choose a creature with a disease or a condition Lesser Restoration can end.",
+      "RestorationDisease": "Disease: {name}"
     },
     "RuleFields": {
       "vampire": {
@@ -411,7 +417,8 @@
         "sunlightDisadvantage": "Sunlight disadvantages attacks and checks",
         "requireInvitation": "Entering a home requires an invitation",
         "regenerationInSunlight": "Allow regeneration in sunlight",
-        "regenerationInWater": "Allow regeneration in running water"
+        "regenerationInWater": "Allow regeneration in running water",
+        "grappleBreakDistance": "Increase in separation that breaks the grapple, feet"
       },
       "warding-bond": {
         "Title": "Warding Bond",

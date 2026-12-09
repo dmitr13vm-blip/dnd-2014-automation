@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOath000009",
   "name": "Oath of the Watchers",
   "type": "subclass",
-  "img": "systems/dnd5e/icons/svg/subclass.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/radiant-shield.webp",
   "system": {
     "identifier": "oath-of-the-watchers",
     "classIdentifier": "paladin",
@@ -92,7 +92,8 @@
         "name": "Клятва дозорных",
         "description": "<p>Паладины Клятвы дозорных защищают мир смертных от угроз с других планов. Они ценят бдительность, верность товарищам и стойкость перед искушением. Варианты Божественного канала — «Воля дозорного» и «Изгнание инопланарных». На 7-м, 15-м и 20-м уровнях они получают «Ауру часового», «Бдительное возмездие» и «Оплот смертных».</p>",
         "oldDescription": "811c9dc5",
-        "oldBook": "Tasha’s Cauldron of Everything"
+        "oldBook": "Tasha’s Cauldron of Everything",
+        "previousImage": "systems/dnd5e/icons/svg/subclass.svg"
       }
     }
   }

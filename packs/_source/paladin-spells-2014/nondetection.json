@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>For the Duration, you hide a target that you touch from Divination magic. The target can be a willing creature or a place or an object no larger than 10 feet in any dimension. The target can't be targeted by any divination magic or perceived through magical scrying sensors.</p>"
+      "value": "<p>For the duration, you hide a target that you touch from divination magic. The target can be a willing creature or a place or an object no larger than 10 feet in any dimension. The target can't be targeted by any divination magic or perceived through magical scrying sensors.</p>"
     },
     "source": {
       "book": "PHB",
@@ -141,12 +141,16 @@
       "paladinOptionalSpell": false,
       "contentLocale": {
         "name": "Необнаружимость",
-        "description": "<p>На восемь часов защити цель от прорицания и магического наблюдения.</p>",
+        "description": "<p>Коснись согласного существа, места или предмета не крупнее 10 футов в любом измерении. На время действия цель не может быть целью магии прорицания и не обнаруживается магическими сенсорами наблюдения. Алмазная пыль стоимостью 25 зм расходуется.</p>",
         "oldDescription": "5c22a5fb",
         "oldBook": "SRD 5.1",
         "activities": {
           "2NuVawqLGZyCNlFT": "Сотворить"
-        }
+        },
+        "previousDescriptions": [
+          "0b7f761a",
+          "1a02b8d1"
+        ]
       }
     }
   },

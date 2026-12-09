@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>You create one of the following magical effects within range:</p><ul><li>Your voice booms up to three times as loud as normal for 1 minute.</li><li>You cause flames to flicker, brighten, dim, or change color for 1 minute.</li><li>You cause harmless tremors in the ground for 1 minute.</li><li>You create a sound that originates from a point of your choice within range.</li><li>You cause an unlocked door or window to fly open or slam shut.</li><li>You alter the appearance of your eyes for 1 minute.</li></ul><p>If you cast this spell multiple times, you can have up to three of its 1-minute effects active at a time, and you can dismiss such an effect as an action.</p>"
+      "value": "<p>You manifest a minor wonder, a sign of supernatural power, within range. You create one of the following magical effects within range.</p><ul><li>Your voice booms up to three times as loud as normal for 1 minute.</li><li>You cause flames to flicker, brighten, dim, or change color for 1 minute.</li><li>You cause harmless tremors in the ground for 1 minute.</li><li>You create an instantaneous sound that originates from a point of your choice within range, such as a rumble of thunder, the cry of a raven, or ominous whispers.</li><li>You instantaneously cause an unlocked door or window to fly open or slam shut.</li><li>You alter the appearance of your eyes for 1 minute.</li></ul><p>If you cast this spell multiple times, you can have up to three of its 1-minute effects active at a time, and you can dismiss such an effect as an action.</p>"
     },
     "source": {
       "rules": "2014",
@@ -125,12 +125,16 @@
       "blessedWarriorSpell": true,
       "contentLocale": {
         "name": "Чудотворство",
-        "description": "<p>Создай кратковременное сверхъестественное проявление.</p>",
+        "description": "<p>Создай одно небольшое проявление в пределах дальности: сделай свой голос в три раза громче на 1 минуту; заставь пламя мерцать, разгораться, гаснуть или менять цвет на 1 минуту; вызови безвредную дрожь земли на 1 минуту; создай мгновенный звук в выбранной точке; на миг открой или захлопни незапертую дверь или окно; измени вид своих глаз на 1 минуту.</p><p>Можно поддерживать одновременно до трёх длительных проявлений и заканчивать любое действием.</p>",
         "oldDescription": "a332ccfb",
         "oldBook": "SRD 5.1",
         "activities": {
           "dnd5eactivity000": "Сотворить"
-        }
+        },
+        "previousDescriptions": [
+          "5c58a96a",
+          "7c47c9ed"
+        ]
       }
     }
   },

@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Understand the literal meaning of spoken language and read writing you touch. This does not decipher cryptography or magical symbols.</p>",
+      "value": "<p>For the duration, you understand the literal meaning of any spoken language that you hear. You also understand any written language that you see, but you must be touching the surface on which the words are written. It takes about 1 minute to read one page of text.</p><p>This spell doesn't decode secret messages in a text or a glyph, such as an arcane sigil, that isn't part of a written language.</p>",
       "chat": ""
     },
     "source": {
@@ -134,7 +134,11 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Понимание языков",
-        "description": "<p>Понимай буквальный смысл устной речи и письменности, которой касаешься. Шифры и магические знаки не раскрываются.</p>"
+        "description": "<p>На время действия ты понимаешь буквальный смысл любого услышанного языка. Для понимания письменного текста надо касаться его поверхности. Прочтение одной страницы занимает около минуты. Заклинание не раскрывает тайные сообщения, шифры и магические символы, не относящиеся к письменному языку.</p>",
+        "previousDescriptions": [
+          "96586eef",
+          "e8a5007a"
+        ]
       },
       "originSpell": true
     }

@@ -2,7 +2,7 @@
   "_id": "DlaPLate00000024",
   "_key": "!items!DlaPLate00000024",
   "name": "Mortal Bulwark",
-  "img": "systems/dnd5e/icons/svg/statuses/invisible.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/radiant-shield.webp",
   "type": "feat",
   "system": {
     "identifier": "mortal-bulwark",
@@ -60,7 +60,8 @@
         "name": "Оплот смертных",
         "description": "<p><strong>Оплот смертных.</strong> На минуту получи истинное зрение 120 футов и преимущество на атаки против аберраций, небожителей, элементалей, фей и исчадий. После попадания с уроном можешь потребовать спасбросок Харизмы против изгнания. Успех защищает цель на 24 часа. Повтор стоит ячейку 5-го круга.</p>",
         "oldDescription": "e0ace7ef",
-        "oldBook": "Tasha's Cauldron of Everything"
+        "oldBook": "Tasha's Cauldron of Everything",
+        "previousImage": "systems/dnd5e/icons/svg/statuses/invisible.svg"
       }
     }
   }

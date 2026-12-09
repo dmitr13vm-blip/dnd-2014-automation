@@ -1,6 +1,6 @@
 import { automationEnabled, passesRule, requirementMode, ruleValue } from "../rule-config.mjs";
 import { inheritedRollMode } from "../chat-mode.mjs";
-import { measureWithin } from "../geometry.mjs";
+import { measureWithin, toSceneDistance } from "../geometry.mjs";
 import { attackHits } from "../weapon-combat.mjs";
 import { activeToken, confirmRule, enqueue, escape, form, local, noTotalCover, paladinSaveDC, readDocument, registerMovementRule, runOnce,
   select, sendNotice, targetDescriptor, targetTokens, warn } from "./foundry.mjs";
@@ -211,7 +211,33 @@ async function saveAgainst(token, activity, message, ability=activity.save?.abil
   return roll ? roll.total >= dc : null;
 }
 
+const RESTORABLE_CONDITIONS = ["blinded", "deafened", "paralyzed", "poisoned"];
+
+function restorationOptions(actor) {
+  const effects = actor.effects.filter(active);
+  const conditions = RESTORABLE_CONDITIONS.filter(status => actor.statuses.has(status)
+    && effects.some(effect => effect.statuses.has(status)));
+  const diseases = effects.filter(effect => effect.statuses.has("diseased"));
+  return [
+    ...conditions.map(id => [id, local(`Restoration.${id}`)]),
+    ...diseases.map(effect => [`disease:${effect.id}`, local("RestorationDisease", { name: effect.name })])
+  ];
+}
+
+async function restoreCondition(actor, choice) {
+  if (!restorationOptions(actor).some(([value]) => value === choice)) return;
+  const disease = choice.startsWith("disease:") ? choice.slice(8) : null;
+  const status = disease ? "diseased" : choice;
+  for (const effect of actor.effects.filter(active)) {
+    if (!effect.statuses.has(status) || (disease && disease !== effect.id)) continue;
+    const retained = [...effect.statuses].filter(id => id !== status);
+    if (retained.length) await effect.update({ statuses: retained });
+    else await effect.delete();
+  }
+}
+
 function validSpellTarget(key, actor) {
+  if (key === "lesser-restoration") return restorationOptions(actor).length > 0;
   const kind = creatureKind(actor);
   if (key === "hold-person" || key === "dominate-person" || key === "crown-of-madness") return kind === "humanoid";
   if (key === "dominate-beast" || key === "speak-with-animals") return kind === "beast";
@@ -284,8 +310,13 @@ async function resolveUsage(message) {
     return;
   }
   if (key === "sleep") rows = await sleepTargets(activity, message, rows);
-  if (["dispel-magic", "remove-curse", "lesser-restoration", "protection-from-poison"].includes(key)) {
-    await removeEffects(activity, message, rows.map(row => row.actor), choice);
+  if (key === "lesser-restoration") {
+    for (const { actor } of rows) await restoreCondition(actor, choice);
+    await message.setFlag(MODULE, "spellResolved", true);
+    return;
+  }
+  if (["dispel-magic", "remove-curse", "protection-from-poison"].includes(key)) {
+    await removeEffects(activity, message, rows.map(row => row.actor));
   }
   if (key === "spirit-shroud") {
     const chosen = (ready.chosen ?? []).filter(uuid => message.system.targets.some(target => target.token === uuid));
@@ -359,12 +390,13 @@ function targetPrompt(activity, usage, dialog, message) {
   const source = activeToken(activity.actor);
   const range = spellRange(activity.item, activity.range);
   const visible = target => (key !== "warding-bond" || target.actor.uuid !== activity.actor.uuid)
-    && (!target.hidden || game.user.isGM);
+    && (key !== "lesser-restoration" || validSpellTarget(key, target.actor)) && (!target.hidden || game.user.isGM);
   const inRange = target => targetInRange(source, target, range, false) && validSpellTarget(key, target.actor);
   const mode = requirementMode(activity.item);
   const cap = Number(affects.count) || (key === "beacon-of-hope" || String(affects.count).includes("@") ? Infinity : 1);
   const records = message.data?.system?.targets ?? [];
-  const issue = key === "warding-bond" ? "WardingBondTarget" : "InvalidTarget";
+  const issue = key === "warding-bond" ? "WardingBondTarget"
+    : key === "lesser-restoration" ? "RestorationNoTarget" : "InvalidTarget";
   const validate = targets => targets.length <= cap && targets.every(inRange);
   const tryUse = async (targets, approved=false) => {
     const next = { ...usage, dlaSelectedSpellTargets: true };
@@ -457,7 +489,10 @@ async function pickOption(activity, usage, dialog, message) {
   let options;
   if (key === "spirit-shroud") options = ["cold", "necrotic", "radiant"].map(id => [id, CONFIG.DND5E.damageTypes[id].label]);
   else if (key === "lesser-restoration") {
-    options = ["diseased", "blinded", "deafened", "paralyzed", "poisoned"].map(id => [id, local(`Restoration.${id}`)]);
+    const records = message.data?.system?.targets ?? [];
+    const target = records.length === 1 && getToken(records[0]);
+    if (!target || !validSpellTarget(key, target.actor)) return warn("RestorationNoTarget");
+    options = restorationOptions(target.actor);
   } else {
     options = (await nativeEffects(activity, { system: {} })).map(({ effect }) => [effect.id, effect.name]);
   }
@@ -538,12 +573,11 @@ async function sleepTargets(activity, message, rows) {
     });
 }
 
-async function removeEffects(activity, message, actors, status) {
+async function removeEffects(activity, message, actors) {
   const key = activity.item.system.identifier;
   for (const actor of actors) {
     const effects = actor.effects.filter(effect => active(effect) && (
-      key === "lesser-restoration" ? effect.statuses.has(status)
-        : key === "protection-from-poison" ? effect.statuses.has("poisoned")
+      key === "protection-from-poison" ? effect.statuses.has("poisoned")
           : key === "remove-curse" ? ["bestow-curse", "geas"].includes(effect.getFlag(MODULE, "spellEffect")?.key)
             : effect.flags.dnd5e?.spellLevel > 0 || effect.getFlag(MODULE, "spellEffect")?.level > 0
     ));
@@ -762,6 +796,49 @@ function stoppingCommand(actor, field) {
   });
 }
 
+function mistyStep(activity) {
+  return moduleSpell(activity.item) && activity.type === "teleport" && activity.item.system.identifier === "misty-step";
+}
+
+function validMistyDestination(token, position) {
+  const size = token.getSize(position);
+  const collides = [...token.parent.tokens].some(other => {
+    if (other === token || other.level !== position.level || other.elevation !== position.elevation) return false;
+    const footprint = other.getSize();
+    return other.x < position.x + size.width && other.x + footprint.width > position.x
+      && other.y < position.y + size.height && other.y + footprint.height > position.y;
+  });
+  const point = {
+    parent: token.parent,
+    getCenterPoint: () => token.getCenterPoint(position),
+    getOccupiedGridSpaceOffsets: () => token.getOccupiedGridSpaceOffsets(position)
+  };
+  return !collides && noTotalCover(token, point);
+}
+
+function mistyCaster(activity) {
+  const actor = activity.actor;
+  const source = activeToken(actor);
+  const controlled = canvas.tokens?.controlled.filter(token => token.actor?.uuid === actor.uuid) ?? [];
+  return controlled.find(token => token.document.uuid === source?.uuid) ?? (controlled.length === 1 ? controlled[0] : null);
+}
+
+async function planMistyStep(activity) {
+  if ((canvas.grid?.units in CONFIG.DND5E.movementUnits)) return activity.planTeleport();
+  const token = mistyCaster(activity);
+  if (!token?.document.isOwner) return warn("MistyStepNoToken");
+  const distance = activity.teleport.value;
+  const mode = requirementMode(activity.item);
+  const feet = Number.isFinite(distance)
+    ? dnd5e.utils.convertLength(distance, activity.teleport.units, { to: "ft", legacy: false }).value : Infinity;
+  const maxDistance = mode === "effects" ? Infinity : toSceneDistance(token.document.parent.grid, feet);
+  const plan = await token.planMovement({ allowedActions: ["blink"], direct: true, maxDistance, preventDrop: true });
+  if (!plan) return;
+  if (!await confirmRule(validMistyDestination(token.document, plan.destination),
+    "MistyStepOccupied", undefined, activity.item)) return;
+  await token.document.startMovement(plan.id);
+}
+
 export function registerSpellAutomation(supported) {
   const resume = message => {
     if (message?.id) void runOnce(`${message.id}.spell-resolve`, () => resolveUsage(message));
@@ -789,6 +866,9 @@ export function registerSpellAutomation(supported) {
     }
     if (!supported() || !moduleSpell(activity.item) || !activity.actor) return;
     const key = activity.item.system.identifier;
+    if (mistyStep(activity) && !mistyCaster(activity)) {
+      return warn("MistyStepNoToken");
+    }
     if (targetPrompt(activity, usage, dialog, message) === false) return false;
     if (assignSpellChoice(activity, usage, dialog, message) === false) return false;
     if (key === "spirit-guardians" && activity.type === "utility" && !usage.dlaAreaChoice) {
@@ -809,6 +889,11 @@ export function registerSpellAutomation(supported) {
   });
   Hooks.on("dnd5e.postUseActivity", (activity, usage, results) => {
     if (!supported() || !moduleSpell(activity.item) || !activity.actor?.isOwner) return;
+    if (mistyStep(activity)) {
+      ui.notifications.info(local("MistyStepStart"));
+      void runOnce(`${activity.uuid}.misty-step`, () => planMistyStep(activity));
+      return;
+    }
     if (areaSpell(activity.item) && activity.type === "utility" && results.message?.id) {
       void runOnce(`${results.message.id}.spell-area`, async () => {
         if (!results.templates?.length && activity.item.system.identifier !== "spirit-guardians") {
@@ -820,6 +905,30 @@ export function registerSpellAutomation(supported) {
     if (!timedRule(activity.item.system.identifier, activity)) return;
     if (["damage", "heal", "save"].includes(activity.type)) usage.subsequentActions = false;
     void runOnce(`${results.message?.id}.spell-ready`, () => markReady(activity, results));
+  });
+  Hooks.on("dnd5e.preTeleport", (activity, config) => {
+    if (!supported() || !mistyStep(activity)) return;
+    const caster = mistyCaster(activity);
+    config.tokens = config.tokens.filter(token => token.document.uuid === caster?.document.uuid);
+    if (!config.tokens.length) return warn("MistyStepNoToken");
+    if (requirementMode(activity.item) === "effects") config.maxDistance = Infinity;
+  });
+  Hooks.on("dnd5e.teleport", (activity, plans) => {
+    if (!supported() || !mistyStep(activity) || requirementMode(activity.item) === "effects") return;
+    if (plans.some(({ token, plan }) => !validMistyDestination(token.document, plan.destination))) {
+      return warn("MistyStepOccupied");
+    }
+  });
+  Hooks.on("renderChatMessageHTML", (message, html) => {
+    if (!supported() || message.type !== "usage" || (canvas.grid?.units in CONFIG.DND5E.movementUnits)) return;
+    const activity = message.getAssociatedActivity({ scaled: true });
+    if (!activity?.actor.isOwner || !mistyStep(activity)) return;
+    const button = html.querySelector('[data-action="planTeleport"]');
+    button?.addEventListener("click", event => {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      void runOnce(`${activity.uuid}.misty-step`, () => planMistyStep(activity));
+    }, { capture: true });
   });
   Hooks.on("createRegion", (region, _options, userId) => {
     if (!supported() || userId !== game.user.id) return;

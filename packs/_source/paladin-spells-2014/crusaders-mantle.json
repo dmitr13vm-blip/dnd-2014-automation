@@ -1,7 +1,7 @@
 {
   "name": "Crusader’s Mantle",
   "type": "spell",
-  "img": "systems/dnd5e/icons/svg/items/spell.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "system": {
     "source": {
       "rules": "2014",
@@ -46,7 +46,7 @@
     "prepared": 0,
     "ability": "cha",
     "description": {
-      "value": "<p>For the duration, nonhostile creatures in your 30-foot aura, including you, deal 1d4 extra radiant damage when they hit with a weapon attack.</p>"
+      "value": "<p>For the duration, a radiance extending 30 feet moves with you. Whenever a friendly creature in it, including you, hits with a weapon attack, that attack deals an extra 1d4 radiant damage.</p>"
     }
   },
   "effects": [],
@@ -58,10 +58,15 @@
       "paladinOptionalSpell": false,
       "contentLocale": {
         "name": "Мантия крестоносца",
-        "description": "<p>До конца заклинания ты и другие невраждебные существа в ауре радиусом 30 футов наносите дополнительно 1к4 урона излучением при каждом попадании атакой оружием.</p>",
+        "description": "<p>От тебя исходит аура радиусом 30 футов, которая перемещается вместе с тобой до окончания заклинания. Дружественное существо, включая тебя, причиняет дополнительно 1к4 урона излучением, когда попадает атакой оружием, находясь в этой ауре.</p>",
         "oldDescription": "be8e0600",
         "oldName": "Crusader’S Mantle",
-        "oldBook": "Player's Handbook (2014)"
+        "oldBook": "Player's Handbook (2014)",
+        "previousImage": "systems/dnd5e/icons/svg/items/spell.svg",
+        "previousDescriptions": [
+          "d4a33a99",
+          "86e160d3"
+        ]
       }
     }
   }

@@ -138,12 +138,16 @@
       "paladinSpell": true,
       "contentLocale": {
         "name": "Щит веры",
-        "description": "<p>Выбранное существо получает +2 к КД, пока ты концентрируешься.</p>",
+        "description": "<p>Мерцающая защита окружает выбранное существо в пределах дальности. Оно получает +2 к КД до окончания заклинания.</p>",
         "oldDescription": "c891328d",
         "oldBook": "SRD 5.1",
         "activities": {
           "dnd5eactivity000": "Сотворить"
-        }
+        },
+        "previousDescriptions": [
+          "0d07b890",
+          "b055f535"
+        ]
       }
     }
   },

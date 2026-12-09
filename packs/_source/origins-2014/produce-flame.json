@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>A flame lights your hand and can be thrown as a ranged spell attack that deals fire damage.</p>",
+      "value": "<p>A flickering flame appears in your hand. The flame remains there for the duration and harms neither you nor your equipment. The flame sheds bright light in a 10-foot radius and dim light for an additional 10 feet. The spell ends if you dismiss it as an action or if you cast it again.</p><p>You can also attack with the flame, although doing so ends the spell. When you cast this spell, or as an action on a later turn, you can hurl the flame at a creature within 30 feet of you. Make a ranged spell attack. On a hit, the target takes 1d8 fire damage.</p><p>This spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).</p>",
       "chat": ""
     },
     "source": {
@@ -160,7 +160,11 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Сотворение пламени",
-        "description": "<p>Пламя освещает твою ладонь. Его можно метнуть дальнобойной атакой заклинанием, наносящей урон огнём.</p>"
+        "description": "<p>Безвредное пламя в ладони даёт яркий свет на 10 футов и тусклый ещё на 10 футов. Оно исчезает по окончании заклинания, при повторном сотворении или если погасить его действием.</p><p>При сотворении или действием в один из последующих ходов можешь метнуть пламя в существо в пределах 30 футов. Соверши дальнобойную атаку заклинанием. При попадании цель получает 1к8 урона огнём. После броска заклинание заканчивается.</p><p>Урон увеличивается на 1к8 на 5-м, 11-м и 17-м уровнях.</p>",
+        "previousDescriptions": [
+          "a65cd80e",
+          "0e0eb5c5"
+        ]
       },
       "originSpell": true
     }

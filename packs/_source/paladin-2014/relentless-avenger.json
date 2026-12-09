@@ -2,7 +2,7 @@
   "_id": "DlaPLate00000007",
   "_key": "!items!DlaPLate00000007",
   "name": "Relentless Avenger",
-  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "type": "feat",
   "system": {
     "identifier": "relentless-avenger",
@@ -49,7 +49,8 @@
         "name": "Неумолимый мститель",
         "description": "<p><strong>Неумолимый мститель.</strong> После попадания провоцированной атакой можешь сразу переместиться на половину скорости частью той же реакции. Это перемещение не провоцирует атак.</p>",
         "oldDescription": "a1ef49df",
-        "oldBook": "Player's Handbook (2014)"
+        "oldBook": "Player's Handbook (2014)",
+        "previousImage": "systems/dnd5e/icons/svg/items/feature.svg"
       }
     }
   }

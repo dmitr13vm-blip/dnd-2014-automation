@@ -2,7 +2,7 @@
   "_id": "DlaCelSpirit0002",
   "name": "Griffon",
   "type": "npc",
-  "img": "icons/creatures/magical/angel-winged-humanoid.webp",
+  "img": "modules/dnd-2014-automation/assets/portraits/celestial-spirit-defender.webp",
   "system": {
     "identifier": "celestial-spirit-defender",
     "abilities": {
@@ -565,7 +565,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "icons/creatures/magical/angel-winged-humanoid.webp",
+      "src": "modules/dnd-2014-automation/assets/tokens/celestial-spirit-defender.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,
@@ -854,7 +854,9 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Дух небожителя (Защитник)",
-        "description": "<p>Призванный дух небожителя. Совершает число атак, равное половине круга ячейки с округлением вниз, и один раз восстанавливает существу 2к8 + круг ячейки хитов.</p>"
+        "description": "<p>Призванный дух небожителя. Совершает число атак, равное половине круга ячейки с округлением вниз, и один раз восстанавливает существу 2к8 + круг ячейки хитов.</p>",
+        "previousTokenImage": "icons/creatures/magical/angel-winged-humanoid.webp",
+        "previousImage": "icons/creatures/magical/angel-winged-humanoid.webp"
       },
       "celestialSpirit": "defender"
     }

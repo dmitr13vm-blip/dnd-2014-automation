@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Choose a willing creature that you can see within range. Until the spell ends, the target's speed is doubled, it gains a +2 bonus to AC, it has advantage on Dexterity Saving Throws, and it gains an additional action on each of its turns. That action can be used only to take the Attack (one weapon attack only), Dash, Disengage, Hide, or Use action.</p><p>When the spell ends, the target can't move or take Actions until after its next turn, as a wave of lethargy sweeps over it.</p>"
+      "value": "<p>Choose a willing creature that you can see within range. Until the spell ends, the target's speed is doubled, it gains a +2 bonus to AC, it has advantage on dexterity saving throws, and it gains an additional action on each of its turns. That action can be used only to take the Attack (one weapon attack only), Dash, Disengage, Hide, or Use an Object action.</p><p>When the spell ends, the target can't move or take actions until after its next turn, as a wave of lethargy sweeps over it.</p>"
     },
     "source": {
       "book": "PHB",
@@ -139,12 +139,16 @@
       "paladinOptionalSpell": false,
       "contentLocale": {
         "name": "Ускорение",
-        "description": "<p>Согласная цель получает скорость, КД, преимущество к спасброскам Ловкости и особое действие. По окончании заклинания приходит вялость.</p>",
+        "description": "<p>Выбери видимое согласное существо в пределах дистанции. Пока действует заклинание, его скорость удваивается, КД повышается на 2, а спасброски Ловкости совершаются с преимуществом. Каждый ход оно получает дополнительное действие, которое может использовать только для Атаки с одним ударом оружием, Рывка, Отхода, Засады или Использования предмета.</p><p>Когда заклинание заканчивается, цель не может двигаться и совершать действия до конца своего следующего хода.</p>",
         "oldDescription": "80a48b84",
         "oldBook": "SRD 5.1",
         "activities": {
           "dnd5eactivity000": "Сотворить"
-        }
+        },
+        "previousDescriptions": [
+          "2ecb092b",
+          "357c19ef"
+        ]
       }
     }
   },

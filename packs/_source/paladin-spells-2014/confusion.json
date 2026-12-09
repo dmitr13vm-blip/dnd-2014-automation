@@ -5,7 +5,7 @@
   "img": "icons/magic/air/wind-vortex-swirl-purple.webp",
   "system": {
     "description": {
-      "value": "<p>This spell assaults and twists creatures' minds, spawning delusions and provoking uncontrolled action. Each creature in a 10-foot-radius sphere centered on a point you choose within range must succeed on a Wisdom saving throw when you cast this spell or be affected by it.</p><p>An affected target can't take reactions and must roll from the Confusion table at the start of each of its turns to determine its behavior for that turn.</p><table><thead><tr><th>d10</th><th>Behavior</th></tr></thead><tbody><tr><td>1</td><td>The creature uses all its movement to move in a random direction. To determine the direction, roll a [[/r d8]] and assign a direction to each die face. The creature doesn't take an action this turn.</td></tr><tr><td>2–6</td><td>The creature doesn't move or take actions this turn.</td></tr><tr><td>7–8</td><td>The creature uses its action to make a melee attack against a randomly determined creature within its reach. If there is no creature within its reach, the creature does nothing this turn.</td></tr><tr><td>9–10</td><td>The creature can act and move normally.</td></tr></tbody></table><p>At the end of each of its turns, an affected target can make a Wisdom saving throw. If it succeeds, this effect ends for that target.</p><p><em><strong>At Higher Levels.</strong></em> When you cast this spell using a spell slot of 5th level or higher, the radius of the sphere increases by 5 feet for each slot level above 4th.</p>"
+      "value": "<p>This spell assaults and twists creatures' minds, spawning delusions and provoking uncontrolled action. Each creature in a 10-foot-radius sphere centered on a point you choose within range must succeed on a Wisdom saving throw when you cast this spell or be affected by it.</p><p>An affected target can't take reactions and must roll a d10 at the start of each of its turns to determine its behavior for that turn.</p><table><thead><tr><th>d10</th><th>Behavior</th></tr></thead><tbody><tr><td>1</td><td>The creature uses all its movement to move in a random direction. To determine the direction, roll a d8 and assign a direction to each die face. The creature doesn't take an action this turn.</td></tr><tr><td>2-6</td><td>The creature doesn't move or take actions this turn.</td></tr><tr><td>7-8</td><td>The creature uses its action to make a melee attack against a randomly determined creature within its reach. If there is no creature within its reach, the creature does nothing this turn.</td></tr><tr><td>9-10</td><td>The creature can act and move normally.</td></tr></tbody></table><p>At the end of each of its turns, an affected target can make a Wisdom saving throw. If it succeeds, this effect ends for that target.</p><p><strong><em>At Higher Levels.</em></strong> When you cast this spell using a spell slot of 5th level or higher, the radius of the sphere increases by 5 feet for each slot level above 4th.</p>"
     },
     "source": {
       "book": "PHB",
@@ -248,13 +248,17 @@
       "paladinOptionalSpell": false,
       "contentLocale": {
         "name": "Смятение",
-        "description": "<p>Каждое существо в сфере радиусом 10 футов вокруг выбранной точки совершает спасбросок Мудрости. При провале оно лишается реакций и в начале каждого своего хода бросает 1к10:</p><table><thead><tr><th>к10</th><th>Поведение</th></tr></thead><tbody><tr><td>1</td><td>Тратит всё перемещение на движение в случайном направлении (1к8), не совершая действий.</td></tr><tr><td>2–6</td><td>Не двигается и не совершает действий.</td></tr><tr><td>7–8</td><td>Действием атакует случайное существо в рукопашной досягаемости. Если целей нет, ничего не делает.</td></tr><tr><td>9–10</td><td>Двигается и действует как обычно.</td></tr></tbody></table><p>В конце каждого хода цель повторяет спасбросок Мудрости, заканчивая эффект на себе при успехе. За каждый круг ячейки выше 4-го радиус увеличивается на 5 футов.</p>",
+        "description": "<p>Каждое существо в сфере радиусом 10 футов в пределах дистанции совершает спасбросок Мудрости. При провале цель лишается реакций и в начале каждого своего хода бросает к10.</p><p>1: выбери случайное направление к8 и потрать всё перемещение в этом направлении, действие не совершается. 2–6: цель не двигается и не действует. 7–8: цель совершает рукопашную атаку против случайного существа в пределах досягаемости, а если такого нет, пропускает действие. 9–10: цель действует как обычно.</p><p>В конце каждого хода цель повторяет спасбросок Мудрости. При успехе эффект заканчивается для неё.</p><p><strong><em>На больших уровнях.</em></strong> Радиус увеличивается на 5 футов за каждый круг ячейки выше 4-го.</p>",
         "oldDescription": "f0539057",
         "oldBook": "SRD 5.1",
         "activities": {
           "dnd5eactivity000": "Сотворить",
           "dnd5eactivity300": "Бросить по таблице смятения"
-        }
+        },
+        "previousDescriptions": [
+          "af9716cb",
+          "e7737ef8"
+        ]
       }
     }
   },

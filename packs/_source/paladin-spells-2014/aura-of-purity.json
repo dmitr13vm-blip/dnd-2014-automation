@@ -1,7 +1,7 @@
 {
   "name": "Aura of Purity",
   "type": "spell",
-  "img": "systems/dnd5e/icons/svg/items/spell.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
   "system": {
     "source": {
       "rules": "2014",
@@ -46,7 +46,7 @@
     "prepared": 0,
     "ability": "cha",
     "description": {
-      "value": "<p>For the duration, you and other nonhostile creatures within 30 feet of you cannot become diseased and have resistance to poison damage. You have advantage on saves against effects that blind, charm, deafen, frighten, paralyze, poison, or stun.</p>"
+      "value": "<p>A 30-foot aura moves with you for the duration. Friendly creatures in it, including you, have resistance to poison damage and cannot become diseased. They have advantage on saves against effects that would blind, charm, deafen, frighten, paralyze, poison, or stun them.</p>"
     }
   },
   "effects": [],
@@ -58,10 +58,15 @@
       "paladinOptionalSpell": false,
       "contentLocale": {
         "name": "Аура очищения",
-        "description": "<p>До конца заклинания ты и другие невраждебные существа в пределах 30 футов не можете заболеть и получаете сопротивление урону ядом. Вы совершаете с преимуществом спасброски против эффектов, вызывающих ослепление, очарование, глухоту, испуг, паралич, отравление или ошеломление.</p>",
+        "description": "<p>Пока длится заклинание, от тебя исходит аура радиусом 30 футов, которая перемещается вместе с тобой. Дружественные существа в ней, включая тебя, получают сопротивление урону ядом и не могут заболеть.</p><p>Эти существа совершают с преимуществом спасброски против эффектов, вызывающих ослепление, очарование, оглушение, испуг, паралич, отравление или глухоту.</p>",
         "oldDescription": "99e29576",
         "oldName": "Aura Of Purity",
-        "oldBook": "Player's Handbook (2014)"
+        "oldBook": "Player's Handbook (2014)",
+        "previousImage": "systems/dnd5e/icons/svg/items/spell.svg",
+        "previousDescriptions": [
+          "56297eeb",
+          "6f5aa2f2"
+        ]
       }
     }
   }

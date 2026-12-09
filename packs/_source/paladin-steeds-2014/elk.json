@@ -2,7 +2,7 @@
   "_id": "DlaPalSteed00004",
   "name": "Elk",
   "type": "npc",
-  "img": "icons/svg/pawprint.svg",
+  "img": "modules/dnd-2014-automation/assets/portraits/elk.webp",
   "system": {
     "identifier": "elk",
     "abilities": {
@@ -561,7 +561,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "icons/svg/pawprint.svg",
+      "src": "modules/dnd-2014-automation/assets/tokens/elk.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,
@@ -613,7 +613,7 @@
       "_id": "slVyUWagsSZ5CXSh",
       "name": "Charge",
       "type": "feat",
-      "img": "icons/svg/pawprint.svg",
+      "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
       "system": {
         "description": {
           "value": "<p>If the monster moves at least 20 feet straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra [[/damage average]] damage.</p><p>If the target is a creature, it must succeed on a [[/save]] saving throw or be knocked &amp;Reference[prone].</p>"
@@ -754,7 +754,8 @@
             "oldDescription": "85f6eefe",
             "activities": {
               "fPD1c1XD3r0nkApC": "Спасбросок против рывка"
-            }
+            },
+            "previousImage": "icons/svg/pawprint.svg"
           }
         }
       },
@@ -1191,7 +1192,9 @@
         "name": "Лось",
         "description": "<p>Дух, призванный паладином. Используй параметры формы с типом существа, выбранным при призыве.</p>",
         "oldDescription": "0aa472b2",
-        "oldBook": "SRD 5.1"
+        "oldBook": "SRD 5.1",
+        "previousTokenImage": "icons/svg/pawprint.svg",
+        "previousImage": "icons/svg/pawprint.svg"
       }
     }
   },

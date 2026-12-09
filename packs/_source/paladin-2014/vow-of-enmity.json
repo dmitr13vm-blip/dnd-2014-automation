@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOathAb0006",
   "name": "Vow of Enmity",
   "type": "feat",
-  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "system": {
     "identifier": "vow-of-enmity",
     "source": {
@@ -44,7 +44,8 @@
         "oldBook": "Player's Handbook (2014)",
         "activities": {
           "DlaChannelAb0006": "Обет вражды"
-        }
+        },
+        "previousImage": "systems/dnd5e/icons/svg/items/feature.svg"
       }
     }
   }

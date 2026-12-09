@@ -3,7 +3,7 @@
   "name": "Mage Hand",
   "type": "npc",
   "_id": "DlaSpellAlly0005",
-  "img": null,
+  "img": "modules/dnd-2014-automation/assets/portraits/mage-hand.webp",
   "system": {
     "identifier": "mage-hand",
     "currency": {
@@ -515,7 +515,7 @@
     "appendNumber": false,
     "prependAdjective": false,
     "texture": {
-      "src": null,
+      "src": "modules/dnd-2014-automation/assets/tokens/mage-hand.webp",
       "scaleX": 1,
       "scaleY": 1,
       "anchorX": 0.5,
@@ -610,7 +610,9 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Волшебная рука",
-        "description": "<p>Призрачная рука, которая может поднимать лёгкие предметы.</p>"
+        "description": "<p>Призрачная рука, которая может поднимать лёгкие предметы.</p>",
+        "previousTokenImage": "",
+        "previousImage": ""
       },
       "spellSummon": "mage-hand"
     }

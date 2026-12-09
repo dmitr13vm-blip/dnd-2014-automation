@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>You create a 20-foot-radius sphere of poisonous, yellow-green fog centered on a point you choose within range. The fog spreads around corners. It lasts for the duration or until strong wind disperses the fog, ending the spell. Its area is heavily.</p><p>When a creature enters the spell's area for the first time on a turn or starts its turn there, that creature must make a Constitution saving throw. The creature takes 5d8 poison damage on a failed save, or half as much damage on a successful one. Creatures are affected even if they hold their breath or don't need to breathe.</p><p>The fog moves 10 feet away from you at the start of each of your turns, rolling along the surface of the ground. The vapors, being heavier than air, sink to the lowest level of the land, even pouring down openings.</p><p><strong>Higher Levels. </strong>When you cast this spell using a spell slot of 6th level or higher, the damage increases by 1d8 for each slot level above 5th.</p>"
+      "value": "<p>You create a 20-foot-radius sphere of poisonous, yellow-green fog centered on a point you choose within range. The fog spreads around corners. It lasts for the duration or until strong wind disperses the fog, ending the spell. Its area is heavily obscured.</p><p>When a creature enters the spell's area for the first time on a turn or starts its turn there, that creature must make a constitution saving throw. The creature takes 5d8 poison damage on a failed save, or half as much damage on a successful one. Creatures are affected even if they hold their breath or don't need to breathe.</p><p>The fog moves 10 feet away from you at the start of each of your turns, rolling along the surface of the ground. The vapors, being heavier than air, sink to the lowest level of the land, even pouring down openings.</p><p><strong><em>At Higher Levels.</em></strong> When you cast this spell using a spell slot of 6th level or higher, the damage increases by 1d8 for each slot level above 5th.</p>"
     },
     "source": {
       "book": "PHB",
@@ -220,13 +220,17 @@
       "paladinOptionalSpell": false,
       "contentLocale": {
         "name": "Облако смерти",
-        "description": "<p>Создай движущееся ядовитое облако. Цели в нём совершают спасбросок Телосложения против урона ядом.</p>",
+        "description": "<p>Создай сферу ядовитого жёлто-зелёного тумана радиусом 20 футов в выбранной точке. Сфера огибает углы, сильно заслоняет обзор и исчезает при окончании заклинания или от сильного ветра.</p><p>Существо совершает спасбросок Телосложения при первом входе в область за ход или начале хода в ней. Оно получает 5к8 урона ядом при провале и половину при успехе, даже если задерживает дыхание или вовсе не дышит.</p><p>В начале каждого твоего хода туман смещается на 10 футов от тебя. Он стекает вниз и проникает в отверстия.</p><p><strong><em>На больших уровнях.</em></strong> Урон вырастает на 1к8 за каждый круг ячейки выше 5-го.</p>",
         "oldDescription": "72a90898",
         "oldBook": "SRD 5.1",
         "activities": {
           "dnd5eactivity000": "Спасбросок при входе или в начале хода",
           "TZbalnzHWqMyAmA6": "Сотворить"
-        }
+        },
+        "previousDescriptions": [
+          "269fde7f",
+          "261c8b6b"
+        ]
       }
     }
   },

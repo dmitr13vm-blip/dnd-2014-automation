@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>A ranged spell attack deals poison damage. On a hit, the target makes a Constitution save against being poisoned until the end of your next turn.</p>"
+      "value": "<p>Make a ranged spell attack against a creature in range. A hit deals 2d8 poison damage, and the target makes a Constitution saving throw. On a failure it is poisoned until the end of your next turn.</p><p><strong><em>At Higher Levels.</em></strong> Increase the damage by 1d8 per slot level above 1st.</p>"
     },
     "source": {
       "book": "PHB",
@@ -128,7 +128,11 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Луч болезни",
-        "description": "<p>Дальнобойная атака наносит урон ядом. При попадании цель совершает спасбросок Телосложения, чтобы не стать отравленной до конца твоего следующего хода.</p>"
+        "description": "<p>Соверши дальнобойную атаку заклинанием по существу в пределах дальности. При попадании оно получает 2к8 урона ядом и совершает спасбросок Телосложения. При провале оно отравлено до конца твоего следующего хода.</p><p><strong><em>На больших уровнях.</em></strong> Урон увеличивается на 1к8 за каждый круг ячейки выше 1-го.</p>",
+        "previousDescriptions": [
+          "7a4662e4",
+          "f541de8f"
+        ]
       },
       "originSpell": true
     }

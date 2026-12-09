@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOathAb0009",
   "name": "Champion Challenge",
   "type": "feat",
-  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "system": {
     "identifier": "champion-challenge",
     "source": {
@@ -44,7 +44,8 @@
         "oldBook": "Sword Coast Adventurer's Guide",
         "activities": {
           "DlaChannelAb0009": "Вызов защитника"
-        }
+        },
+        "previousImage": "systems/dnd5e/icons/svg/items/feature.svg"
       }
     }
   }

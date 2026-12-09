@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>You extend your hand toward a creature you can see within range and project a puff of noxious gas from your palm. The creature must succeed on a Constitution saving throw or take 1d12 poison damage.</p><p>This spell's damage increases by 1d12 when you reach 5th level (2d12), 11th level (3d12), and 17th level (4d12).</p>",
+      "value": "<p>You extend your hand toward a creature you can see within range and project a puff of noxious gas from your palm. The creature must succeed on a constitution saving throw or take 1d12 poison damage.</p><p>This spell's damage increases by 1d12 when you reach 5th level (2d12), 11th level (3d12), and 17th level (4d12).</p>",
       "chat": ""
     },
     "source": {
@@ -156,7 +156,11 @@
       "originSpell": true,
       "contentLocale": {
         "name": "Ядовитые брызги",
-        "description": "<p>Цель в пределах 10 футов совершает спасбросок Телосложения. При провале получает 1к12 урона ядом.</p>"
+        "description": "<p>Видимое существо в пределах дальности совершает спасбросок Телосложения. При провале облачко яда причиняет ему 1к12 урона ядом.</p><p>Урон увеличивается на 1к12 на 5-м, 11-м и 17-м уровнях.</p>",
+        "previousDescriptions": [
+          "14b6b6d6",
+          "0f90e500"
+        ]
       }
     }
   },

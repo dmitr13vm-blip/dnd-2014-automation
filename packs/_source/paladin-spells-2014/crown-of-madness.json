@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalSpell00057",
   "type": "spell",
   "name": "Crown of Madness",
-  "img": "systems/dnd5e/icons/svg/items/spell.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "system": {
     "identifier": "crown-of-madness",
     "source": {
@@ -11,7 +11,7 @@
       "book": "PHB"
     },
     "description": {
-      "value": "<p>A humanoid you can see within range makes a Wisdom save. On a failure it is charmed by you for the duration. Before moving on each turn, it must use its action to make a melee attack against a creature you mentally select, other than itself. It acts normally if you choose no creature or the chosen creature is out of reach. On later turns, you must spend your action to keep control or the spell ends. The target repeats the save at the end of each of its turns and ends the spell on a success.</p>"
+      "value": "<p>A humanoid you can see must make a Wisdom saving throw. On a failure it is charmed by you for the duration and a magical crown appears on its head. Before it moves on its turn, it must use its action to make a melee attack against a creature you choose other than itself. It acts normally if you choose no creature or the creature is out of reach.</p><p>Use your action on later turns to maintain control or the spell ends. The target repeats the save at the end of each of its turns, ending the effect on a success.</p>"
     },
     "level": 2,
     "method": "spell",
@@ -71,9 +71,14 @@
       "paladinSpell": false,
       "contentLocale": {
         "name": "Корона безумия",
-        "description": "<p>Видимый гуманоид в пределах дальности совершает спасбросок Мудрости. При провале он очарован тобой до конца заклинания. Перед перемещением в свой ход он тратит действие на рукопашную атаку по мысленно выбранному тобой существу, кроме себя. Если ты никого не выбрал или цель вне досягаемости, он действует как обычно. В следующие ходы ты тратишь своё действие, чтобы удержать контроль, иначе заклинание заканчивается. В конце каждого хода гуманоид повторяет спасбросок и заканчивает заклинание при успехе.</p>",
+        "description": "<p>Выбери видимого гуманоида. При провале спасброска Мудрости он очарован тобой. На его голове проступает призрачная корона. В начале своего хода, перед перемещением, он должен своим действием совершить рукопашную атаку против выбранного тобой существа, кроме себя. Если ты никого не выбрал или цель вне досягаемости, он действует нормально.</p><p>В каждый твой следующий ход потрать действие на поддержание власти, иначе заклинание заканчивается. В конце каждого своего хода цель повторяет спасбросок Мудрости и при успехе освобождается.</p>",
         "oldDescription": "da3b48b5",
-        "oldBook": "Player's Handbook (2014)"
+        "oldBook": "Player's Handbook (2014)",
+        "previousImage": "systems/dnd5e/icons/svg/items/spell.svg",
+        "previousDescriptions": [
+          "597acc24",
+          "8b112f42"
+        ]
       }
     }
   },

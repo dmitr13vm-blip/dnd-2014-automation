@@ -1,7 +1,7 @@
 {
   "name": "Aura of Vitality",
   "type": "spell",
-  "img": "systems/dnd5e/icons/svg/items/spell.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
   "system": {
     "source": {
       "rules": "2014",
@@ -79,7 +79,7 @@
     "prepared": 0,
     "ability": "cha",
     "description": {
-      "value": "<p>A 30-foot aura moves with you for the spell's duration. As a bonus action, you can have one creature in the aura regain 2d6 hit points. You can choose yourself.</p>"
+      "value": "<p>A 30-foot aura moves with you for the duration. While it lasts, use a bonus action to select a creature within it, including yourself. That creature regains 2d6 hit points.</p>"
     }
   },
   "effects": [],
@@ -91,13 +91,18 @@
       "paladinOptionalSpell": false,
       "contentLocale": {
         "name": "Аура живучести",
-        "description": "<p>Аура радиусом 30 футов перемещается вместе с тобой до конца заклинания. Бонусным действием ты можешь восстановить 2к6 хитов одному существу в ауре. Можно выбрать себя.</p>",
+        "description": "<p>От тебя исходит аура радиусом 30 футов, которая перемещается вместе с тобой до окончания заклинания. Пока она действует, бонусным действием выбери одно существо внутри ауры, включая себя. Оно восстанавливает 2к6 хитов.</p>",
         "oldDescription": "960972ff",
         "oldName": "Aura Of Vitality",
         "oldBook": "Player's Handbook (2014)",
         "activities": {
           "DlaTierAuraHeal1": "Восстановить живучесть"
-        }
+        },
+        "previousImage": "systems/dnd5e/icons/svg/items/spell.svg",
+        "previousDescriptions": [
+          "45cb3803",
+          "62dc9606"
+        ]
       }
     }
   }

@@ -2,7 +2,7 @@
   "_id": "DlaPLate00000015",
   "_key": "!items!DlaPLate00000015",
   "name": "Invincible Conqueror",
-  "img": "systems/dnd5e/icons/svg/activity/attack.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "type": "feat",
   "system": {
     "identifier": "invincible-conqueror",
@@ -60,7 +60,8 @@
         "name": "Непобедимый завоеватель",
         "description": "<p><strong>Непобедимый завоеватель.</strong> На минуту получи сопротивление всему урону, дополнительную атаку в действии «Атака» и критический удар рукопашным оружием на 19 или 20.</p>",
         "oldDescription": "b0784014",
-        "oldBook": "Xanathar's Guide to Everything"
+        "oldBook": "Xanathar's Guide to Everything",
+        "previousImage": "systems/dnd5e/icons/svg/activity/attack.svg"
       }
     }
   }

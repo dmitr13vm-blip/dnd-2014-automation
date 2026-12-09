@@ -8,21 +8,21 @@ export function toSceneDistance(grid, feet) {
   return feet;
 }
 
-function uniqueBaseCells(token) {
+function uniqueBaseCells(token, position) {
   const cells = new Map();
-  for (const { i, j } of token.getOccupiedGridSpaceOffsets()) {
+  for (const { i, j } of token.getOccupiedGridSpaceOffsets(position)) {
     cells.set(`${i},${j}`, { i, j });
   }
-  return cells.size ? [...cells.values()] : [token.parent.grid.getOffset(token.getCenterPoint())];
+  return cells.size ? [...cells.values()] : [token.parent.grid.getOffset(token.getCenterPoint(position))];
 }
 
-function basePoints(token) {
+function basePoints(token, position) {
   const grid = token.parent.grid;
-  return uniqueBaseCells(token).map(cell => ({ ...grid.getCenterPoint(cell), elevation: token.elevation }));
+  return uniqueBaseCells(token, position).map(cell => ({ ...grid.getCenterPoint(cell), elevation: position?.elevation ?? token.elevation }));
 }
 
-function tokenRect(token) {
-  return { x: token.x, y: token.y, ...token.getSize() };
+function tokenRect(token, position) {
+  return { x: position?.x ?? token.x, y: position?.y ?? token.y, ...token.getSize(position) };
 }
 
 function nearestAxis(aStart, aLength, bStart, bLength) {
@@ -34,15 +34,23 @@ function nearestAxis(aStart, aLength, bStart, bLength) {
   return [shared, shared];
 }
 
-function gridlessDistance(grid, source, target) {
-  const a = tokenRect(source);
-  const b = tokenRect(target);
+function gridlessDistance(grid, source, target, from, to) {
+  const a = tokenRect(source, from);
+  const b = tokenRect(target, to);
   const [ax, bx] = nearestAxis(a.x, a.width, b.x, b.width);
   const [ay, by] = nearestAxis(a.y, a.height, b.y, b.height);
   return grid.measurePath([
-    { x: ax, y: ay, elevation: source.elevation },
-    { x: bx, y: by, elevation: target.elevation }
+    { x: ax, y: ay, elevation: from?.elevation ?? source.elevation },
+    { x: bx, y: by, elevation: to?.elevation ?? target.elevation }
   ]).distance;
+}
+
+export function measureDistance(source, target, { from, to }={}) {
+  const grid = source.parent.grid;
+  if (grid.isGridless) return gridlessDistance(grid, source, target, from, to);
+  const a = basePoints(source, from);
+  const b = basePoints(target, to);
+  return Math.min(...a.flatMap(start => b.map(end => grid.measurePath([start, end]).distance)));
 }
 
 export function measureWithin(source, target, radiusFeet) {

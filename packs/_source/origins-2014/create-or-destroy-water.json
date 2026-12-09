@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Create or destroy up to 10 gallons of water in a container, or create rain or clear fog in an area.</p>",
+      "value": "<p>You either create or destroy water.</p><p><strong><em>Create Water.</em></strong> You create up to 10 gallons of clean water within range in an open container. Alternatively, the water falls as rain in a 30-foot cube within range.</p><p><strong><em>Destroy Water.</em></strong> You destroy up to 10 gallons of water in an open container within range. Alternatively, you destroy fog in a 30-foot cube within range.</p><p><strong><em>At Higher Levels.</em></strong> When you cast this spell using a spell slot of 2nd level or higher, you create or destroy 10 additional gallons of water, or the size of the cube increases by 5 feet, for each slot level above 1st.</p>",
       "chat": ""
     },
     "source": {
@@ -255,7 +255,11 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Сотворение или уничтожение воды",
-        "description": "<p>Создай или уничтожь до 10 галлонов воды в ёмкости либо вызови дождь или рассей туман в области.</p>"
+        "description": "<p>Выбери создание или уничтожение воды. Создай до 10 галлонов чистой воды в открытой ёмкости в пределах дальности либо дождь в кубе с ребром 30 футов, тушащий открытое пламя. Или уничтожь до 10 галлонов воды в открытой ёмкости либо рассей туман в 30-футовом кубе.</p><p><strong><em>На больших уровнях.</em></strong> За каждый круг ячейки выше 1-го можно обработать ещё 10 галлонов воды или увеличить ребро куба на 5 футов.</p>",
+        "previousDescriptions": [
+          "833c163d",
+          "be427f7d"
+        ]
       },
       "originSpell": true
     }

@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>You touch a willing creature. For the Duration, the target's Movement is unaffected by difficult, and Spells and other magical Effects can neither reduce the target's speed nor cause the target to be Paralyzed or Restrained.</p><p>The target can also spend 5 feet of Movement to automatically escape from nonmagical restraints, such as Manacles or a creature that has it Grappled. Finally, being Underwater imposes no penalties on the target's movement or attacks.</p>"
+      "value": "<p>You touch a willing creature. For the duration, the target's movement is unaffected by difficult terrain, and spells and other magical effects can neither reduce the target's speed nor cause the target to be paralyzed or restrained.</p><p>The target can also spend 5 feet of movement to automatically escape from nonmagical restraints, such as manacles or a creature that has it grappled. Finally, being underwater imposes no penalties on the target's movement or attacks.</p>"
     },
     "source": {
       "book": "PHB",
@@ -124,9 +124,13 @@
       "paladinOptionalSpell": false,
       "contentLocale": {
         "name": "Свобода перемещения",
-        "description": "<p>На час защити согласную цель от пут и магических штрафов перемещения.</p>",
+        "description": "<p>Коснись согласного существа. На время действия труднопроходимая местность не замедляет его, а заклинания и другие магические эффекты не могут снизить его скорость или парализовать либо опутать его.</p><p>Цель может потратить 5 футов перемещения, чтобы автоматически освободиться от немагических оков или захвата. Под водой она не получает штрафов к перемещению или атакам.</p>",
         "oldDescription": "ca9e6147",
-        "oldBook": "SRD 5.1"
+        "oldBook": "SRD 5.1",
+        "previousDescriptions": [
+          "d26cda5e",
+          "66e5679e"
+        ]
       }
     }
   },

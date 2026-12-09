@@ -2,7 +2,7 @@
   "_id": "DlaPLate00000025",
   "_key": "!items!DlaPLate00000025",
   "name": "Aura of Hate",
-  "img": "systems/dnd5e/icons/svg/damage/necrotic.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
   "type": "feat",
   "system": {
     "identifier": "aura-of-hate",
@@ -33,7 +33,8 @@
         "name": "Аура ненависти",
         "description": "<p><strong>Аура ненависти.</strong> Ты, исчадия и нежить в 10 футах прибавляете твой модификатор Харизмы, минимум 1, к урону рукопашного оружия. Одинаковые ауры не складываются. На 18-м уровне радиус 30 футов.</p>",
         "oldDescription": "a56c32e9",
-        "oldBook": "Dungeon Master's Guide (2014)"
+        "oldBook": "Dungeon Master's Guide (2014)",
+        "previousImage": "systems/dnd5e/icons/svg/damage/necrotic.svg"
       }
     }
   }

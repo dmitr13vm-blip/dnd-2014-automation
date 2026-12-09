@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>At your touch, all curses affecting one creature or object end. If the object is a cursed magic item, its curse remains, but the spell breaks its owner's Attunement to the object so it can be removed or discarded.</p>"
+      "value": "<p>At your touch, all curses affecting one creature or object end. If the object is a cursed magic item, its curse remains, but the spell breaks its owner's attunement to the object so it can be removed or discarded.</p>"
     },
     "source": {
       "book": "PHB",
@@ -128,12 +128,16 @@
       "paladinOptionalSpell": false,
       "contentLocale": {
         "name": "Снятие проклятия",
-        "description": "<p>Сними проклятия с существа или предмета. Проклятый предмет можно снять после разрыва настройки.</p>",
+        "description": "<p>Коснись существа или предмета. Все проклятия, действующие на него, заканчиваются. Если касается проклятого магического предмета, его проклятие остаётся, но настройка владельца на этот предмет прекращается, и предмет можно снять или выбросить.</p>",
         "oldDescription": "306e8762",
         "oldBook": "SRD 5.1",
         "activities": {
           "dnd5eactivity000": "Сотворить"
-        }
+        },
+        "previousDescriptions": [
+          "7c1d8056",
+          "7e881c35"
+        ]
       }
     }
   },

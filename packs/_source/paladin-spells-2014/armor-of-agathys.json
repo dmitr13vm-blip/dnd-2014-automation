@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalSpell00056",
   "type": "spell",
   "name": "Armor of Agathys",
-  "img": "systems/dnd5e/icons/svg/items/spell.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "system": {
     "identifier": "armor-of-agathys",
     "source": {
@@ -11,7 +11,7 @@
       "book": "PHB"
     },
     "description": {
-      "value": "<p>You gain 5 temporary hit points for the duration. Whenever a creature hits you with a melee attack while you still have any of these temporary hit points, it takes 5 cold damage. Both amounts increase by 5 for each slot level above 1st.</p>"
+      "value": "<p>A layer of spectral frost covers you and your equipment. You gain 5 temporary hit points for the duration. While you still have any of these temporary hit points, a creature that hits you with a melee attack takes 5 cold damage.</p><p><strong><em>At Higher Levels.</em></strong> Increase the temporary hit points and the cold damage by 5 for each slot level above 1st.</p>"
     },
     "level": 1,
     "method": "spell",
@@ -66,9 +66,14 @@
       "paladinSpell": false,
       "contentLocale": {
         "name": "Доспех Агатиса",
-        "description": "<p>До конца заклинания получаешь 5 временных хитов. Когда по тебе попадают рукопашной атакой, пока у тебя остались временные хиты от заклинания, нападающий получает 5 урона холодом. Оба значения увеличиваются на 5 за каждый круг ячейки выше 1-го.</p>",
+        "description": "<p>Тебя и твоё снаряжение покрывает призрачный иней. На время действия ты получаешь 5 временных хитов. Пока у тебя остаются временные хиты от этого заклинания, существо, попавшее по тебе рукопашной атакой, получает 5 урона холодом.</p><p><strong><em>На больших уровнях.</em></strong> Временные хиты и ответный урон увеличиваются на 5 за каждый круг ячейки выше 1-го.</p>",
         "oldDescription": "ecd13876",
-        "oldBook": "Player's Handbook (2014)"
+        "oldBook": "Player's Handbook (2014)",
+        "previousImage": "systems/dnd5e/icons/svg/items/spell.svg",
+        "previousDescriptions": [
+          "e5b7dc35",
+          "5db9b6ff"
+        ]
       }
     }
   },

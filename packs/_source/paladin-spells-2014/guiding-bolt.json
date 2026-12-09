@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>A flash of light streaks toward a creature of your choice within range. Make a ranged spell attack against the target. On a hit, the target takes 4d6 radiant damage, and the next attack roll made against this target before the end of your next turn has advantage, thanks to the mystical dim light glittering on the target until then.</p><p><strong>Higher Levels.</strong> When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d6 for each slot level above 1st.</p>"
+      "value": "<p>A flash of light streaks toward a creature of your choice within range. Make a ranged spell attack against the target. On a hit, the target takes 4d6 radiant damage, and the next attack roll made against this target before the end of your next turn has advantage, thanks to the mystical dim light glittering on the target until then.</p><p><strong><em>At Higher Levels.</em></strong> When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d6 for each slot level above 1st.</p>"
     },
     "source": {
       "rules": "2014",
@@ -163,12 +163,16 @@
       "paladinSpell": false,
       "contentLocale": {
         "name": "Направляющий снаряд",
-        "description": "<p>Соверши дальнобойную атаку излучением и облегчи следующую атаку по цели.</p>",
+        "description": "<p>Совершите дальнобойную атаку заклинанием по существу в пределах дистанции. При попадании оно получает 4к6 урона излучением. Следующая атака по цели до конца твоего следующего хода совершается с преимуществом, поскольку цель окружает слабое сияние.</p><p><strong><em>На больших уровнях.</em></strong> Урон увеличивается на 1к6 за каждый круг ячейки выше 1-го.</p>",
         "oldDescription": "ddc16897",
         "oldBook": "SRD 5.1",
         "activities": {
           "dnd5eactivity000": "Сотворить"
-        }
+        },
+        "previousDescriptions": [
+          "6abd496e",
+          "36aa5517"
+        ]
       }
     }
   },

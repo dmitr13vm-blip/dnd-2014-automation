@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>A club or quarterstaff becomes magical and can use your spellcasting ability and a d8 for its melee strikes.</p>",
+      "value": "<p>The wood of a club or a quarterstaff you are holding is imbued with nature's power. For the duration, you can use your spellcasting ability instead of Strength for the attack and damage rolls of melee attacks using that weapon, and the weapon's damage die becomes a d8. The weapon also becomes magical, if it isn't already. The spell ends if you cast it again or if you let go of the weapon.</p>",
       "chat": ""
     },
     "source": {
@@ -231,7 +231,11 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Дубинка",
-        "description": "<p>Дубинка или боевой посох становится магическим. Для ударов этим оружием можно использовать базовую характеристику и к8 урона.</p>"
+        "description": "<p>Надели магией деревянную дубинку или боевой посох, который держишь. Пока действует заклинание, можешь использовать свою заклинательную характеристику вместо Силы для рукопашных бросков атаки и урона этим оружием. Кость урона становится к8, а оружие считается магическим. Заклинание заканчивается, если выпустить оружие или сотворить его снова.</p>",
+        "previousDescriptions": [
+          "604c38c8",
+          "b46480e4"
+        ]
       },
       "originSpell": true
     }

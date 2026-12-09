@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>All nonmagical food and drink within a 5-foot-radius sphere centered on a point of your choice within range is purified and rendered free of poison and disease.</p>"
+      "value": "<p>All nonmagical food and drink within a 5-foot radius sphere centered on a point of your choice within range is purified and rendered free of poison and disease.</p>"
     },
     "source": {
       "rules": "2014",
@@ -129,12 +129,16 @@
       "paladinSpell": true,
       "contentLocale": {
         "name": "Очищение пищи и питья",
-        "description": "<p>Удали яд и болезни из немагической еды и питья в области.</p>",
+        "description": "<p>Вся немагическая пища и питьё в сфере радиусом 5 футов, центр которой находится в выбранной точке в пределах дальности, очищаются от ядов и болезней.</p>",
         "oldDescription": "3500e962",
         "oldBook": "SRD 5.1",
         "activities": {
           "dnd5eactivity000": "Сотворить"
-        }
+        },
+        "previousDescriptions": [
+          "649250e4",
+          "11303bb5"
+        ]
       }
     }
   },

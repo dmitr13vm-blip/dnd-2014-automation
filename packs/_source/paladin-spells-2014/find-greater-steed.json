@@ -1,7 +1,7 @@
 {
   "name": "Find Greater Steed",
   "type": "spell",
-  "img": "systems/dnd5e/icons/svg/items/spell.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "system": {
     "source": {
       "rules": "2014",
@@ -187,7 +187,7 @@
     "prepared": 0,
     "ability": "cha",
     "description": {
-      "value": "<p>Summon a loyal spirit as a griffon, pegasus, peryton, dire wolf, rhinoceros, or saber-toothed tiger in an open space you can see. It uses that form’s statistics, has your choice of celestial, fey, or fiend as its type, and has Intelligence of at least 6. It understands one language you speak. You control it in combat and can communicate telepathically within one mile. While mounted, you may also affect the steed with a spell you cast that targets only yourself. The steed disappears when it reaches 0 hit points or when you dismiss it as an action. Casting again can return the same steed at full hit points. You may have only one steed bonded by this spell or Find Steed.</p>"
+      "value": "<p>Summon a spirit in an unoccupied space within range. The spirit takes the form of a griffon, pegasus, peryton, dire wolf, rhinoceros, or saber-toothed tiger and uses its stat block. Choose celestial, fey, or fiend as its type. If the form has Intelligence 5 or less, it becomes 6 and the steed understands one language you know.</p><p>You control the steed in combat and can communicate with it telepathically within 1 mile. While you ride it, a spell you cast solely on yourself can also affect the steed.</p><p>It disappears at 0 hit points or when dismissed with an action, leaving carried equipment behind. Casting the spell again brings it back with full hit points. You can have only one steed bonded by Find Steed or Find Greater Steed. You can release the bond permanently with an action.</p>"
     }
   },
   "effects": [
@@ -211,12 +211,17 @@
       "paladinOptionalSpell": true,
       "contentLocale": {
         "name": "Поиск высшего скакуна",
-        "description": "<p>Призови верного духа в видимую свободную клетку в облике грифона, пегаса, перитона, лютого волка, носорога или саблезубого тигра. Дух использует характеристики выбранной формы, становится небожителем, феей или исчадием по твоему выбору и имеет Интеллект не ниже 6. Он понимает один из твоих языков. Ты управляешь им в бою и можешь общаться с ним телепатически в пределах мили. Верхом можешь распространить на скакуна своё заклинание, целью которого являешься только ты. Скакун исчезает при 0 хитов или если отпустить его действием. Повторный призыв может вернуть его с полными хитами. Связь со скакуном от этого заклинания или «Поиска скакуна» может быть только одна.</p>",
+        "description": "<p>Призови духа небожителя, феи или исчадия в свободное место в пределах дальности. Выбери облик грифона, пегаса, перитона, лютого волка, носорога или саблезубого тигра. Используй характеристики формы. Если её Интеллект не выше 5, он становится 6, и скакун понимает один известный тебе язык.</p><p>Ты управляешь скакуном в бою и можешь мысленно общаться с ним в пределах 1 мили. Пока едешь на нём, заклинание, направленное исключительно на тебя, может также действовать на скакуна.</p><p>Скакун исчезает при 0 хитов или когда ты отпускаешь его действием. Тем же заклинанием можно вернуть его с полными хитами и без оставленного снаряжения. Одновременно можно иметь лишь одного скакуна от этого заклинания и Поиска скакуна. Действием можно окончательно разорвать связь.</p>",
         "oldDescription": "7a5f038b",
         "oldBook": "Xanathar's Guide to Everything",
         "activities": {
           "DlaGreaterSteed1": "Призвать скакуна"
-        }
+        },
+        "previousImage": "systems/dnd5e/icons/svg/items/spell.svg",
+        "previousDescriptions": [
+          "60a7f926",
+          "56cbffdb"
+        ]
       }
     }
   }

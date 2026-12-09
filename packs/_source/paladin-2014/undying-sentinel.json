@@ -2,7 +2,7 @@
   "_id": "DlaPLate00000005",
   "_key": "!items!DlaPLate00000005",
   "name": "Undying Sentinel",
-  "img": "systems/dnd5e/icons/svg/hit-points.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/radiant-shield.webp",
   "type": "feat",
   "system": {
     "identifier": "undying-sentinel",
@@ -44,7 +44,8 @@
         "name": "Бессмертный страж",
         "description": "<p><strong>Бессмертный страж.</strong> Раз за продолжительный отдых можешь остаться с 1 хитом, если иначе упал бы до 0 без мгновенной смерти. Старение не ослабляет тебя, и магия не может состарить тебя.</p>",
         "oldDescription": "5fb7cd1a",
-        "oldBook": "Player's Handbook (2014)"
+        "oldBook": "Player's Handbook (2014)",
+        "previousImage": "systems/dnd5e/icons/svg/hit-points.svg"
       }
     }
   }

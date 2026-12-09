@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>You touch a creature and bestow upon it a magical enhancement. Choose one of the following effects; the target gains that effect until the spell ends.</p><ul><li><p><strong>Bear's Endurance</strong>. The target has advantage on Constitution Checks. It also gains 2d6 Temporary Hit Points, which are lost when the spell ends.</p></li><li><p><strong>Bull's Strength</strong>. The target has advantage on Strength Checks, and his or her carrying capacity doubles.</p></li><li><p><strong>Cat's Grace</strong>. The target has advantage on Dexterity Checks. It also doesn't take damage from Falling 20 feet or less if it isn't Incapacitated.</p></li><li><p><strong>Eagle's Splendor</strong>. The target has advantage on Charisma Checks.</p></li><li><p><strong>Fox's Cunning</strong>. The target has advantage on Intelligence Checks.</p></li><li><p><strong>Owl's Wisdom</strong>. The target has advantage on Wisdom Checks.</p></li></ul><p><strong>At Higher Levels.</strong> When you cast this spell using a spell slot of 3rd level or higher, you can target one additional creature for each slot level above 2nd.</p>"
+      "value": "<p>You touch a creature and bestow upon it a magical enhancement. Choose one of the following effects; the target gains that effect until the spell ends.</p><p><strong><em>Bear's Endurance.</em></strong> The target has advantage on constitution checks. It also gains 2d6 temporary hit points, which are lost when the spell ends.</p><p><strong><em>Bull's Strength.</em></strong> The target has advantage on strength checks, and his or her carrying capacity doubles.</p><p><strong><em>Cat's Grace.</em></strong> The target has advantage on dexterity checks. It also doesn't take damage from falling 20 feet or less if it isn't incapacitated.</p><p><strong><em>Eagle's Splendor.</em></strong> The target has advantage on Charisma checks.</p><p><strong><em>Fox's Cunning.</em></strong> The target has advantage on intelligence checks.</p><p><strong><em>Owl's Wisdom.</em></strong> The target has advantage on wisdom checks.</p><p><strong><em>At Higher Levels.</em></strong> When you cast this spell using a spell slot of 3rd level or higher, you can target one additional creature for each slot level above 2nd.</p>"
     },
     "source": {
       "rules": "2014",
@@ -152,12 +152,16 @@
       "paladinSpell": false,
       "contentLocale": {
         "name": "Улучшение характеристики",
-        "description": "<p>Коснись существа, чтобы временно усилить одну из его характеристик.</p>",
+        "description": "<p>Коснись существа и выбери один эффект до окончания заклинания. Выносливость медведя даёт преимущество на проверки Телосложения и 2к6 временных хитов. Сила быка даёт преимущество на проверки Силы и удваивает грузоподъёмность. Ловкость кошки даёт преимущество на проверки Ловкости и позволяет не получать урон от падения с высоты не более 20 футов, если цель дееспособна.</p><p>Великолепие орла даёт преимущество на проверки Харизмы. Хитрость лисы даёт его на проверки Интеллекта. Мудрость совы даёт его на проверки Мудрости. Временные хиты от медвежьей выносливости исчезают вместе с заклинанием.</p><p><strong><em>На больших уровнях.</em></strong> За каждый круг ячейки выше 2-го можно выбрать ещё одну цель.</p>",
         "oldDescription": "5c3a3464",
         "oldBook": "SRD 5.1",
         "activities": {
           "38V0wnjhbPgl3No8": "Сотворить"
-        }
+        },
+        "previousDescriptions": [
+          "35846150",
+          "b7e0ea68"
+        ]
       }
     }
   },

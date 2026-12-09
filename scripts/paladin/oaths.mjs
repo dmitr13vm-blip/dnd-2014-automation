@@ -53,8 +53,8 @@ async function save(actor, ability, dc, { disadvantage=false, source, target }={
   if (source && target && activePower(source.actor, "elder-champion") && source.disposition !== target.disposition
     && measureWithin(source, target, 10)) disadvantage = true;
   const [roll] = await actor.rollSavingThrow({
-    ability, target: dc, rolls: [{ options: { disadvantage } }]
-  }) ?? [];
+    ability, target: dc, ...(disadvantage ? { rolls: [{ options: { disadvantage: true } }] } : {})
+  }, { configure: true }) ?? [];
   if (!roll) return null;
   return roll.total >= dc;
 }
@@ -67,9 +67,10 @@ async function oathEffect(item, target, key, {
     const flag = effect.getFlag(MODULE, "oath");
     return flag.key === key && flag.actor === item.actor.uuid;
   });
+  const condition = CONFIG.statusEffects?.find?.(entry => entry.id === statuses[0]);
   const effectData = {
     name: local(`Channel.${key}`),
-    img: item.img, origin: item.uuid, type: "base",
+    img: condition?.img ?? item.img, origin: item.uuid, type: "base",
     statuses, duration: { value: seconds, units: "seconds" }, system: { changes },
     flags: { [MODULE]: { oath: { key, actor: item.actor.uuid, expires: game.time.worldTime + seconds, ...data } } }
   };
@@ -159,10 +160,10 @@ async function abjureEnemy(item, pool, source) {
   const selected = await targetsFromForm(source, 60, target => target !== source && canSee(source, target));
   if (!selected || !checkWrites(selected.targets) || !(await spendUses(pool, 1))) return;
   const [token] = selected.targets;
+  if (effectImmune(token.actor, "frightened")) return;
   const disadvantage = ["fiend", "undead"].includes(creatureKind(token.actor));
   const result = await save(token.actor, "wis", paladinSaveDC(item.actor), { disadvantage, source, target: token });
   if (result === null) return;
-  if (!result && effectImmune(token.actor, "frightened")) return;
   await oathEffect(item, token, "abjure-enemy", {
     statuses: result ? [] : ["frightened"],
     changes: [movementChange(result ? "multiply" : "override", result ? 0.5 : 0)],

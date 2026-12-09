@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Create up to ten berries. Eating one takes an action, restores 1 hit point and feeds a creature for a day.</p>",
+      "value": "<p>Up to ten berries appear in your hand and are infused with magic for the duration. A creature can use its action to eat one berry. Eating a berry restores 1 hit point, and the berry provides enough nourishment to sustain a creature for a day.</p><p>The berries lose their potency if they have not been consumed within 24 hours of the casting of this spell.</p>",
       "chat": ""
     },
     "source": {
@@ -139,7 +139,11 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Чудо-ягоды",
-        "description": "<p>Создай до десяти ягод. Одно действие съедает ягоду, восстанавливает 1 хит и даёт дневное питание.</p>"
+        "description": "<p>В руке появляется до десяти ягод, которые сохраняют магию 24 часа. Существо может действием съесть одну ягоду, восстановить 1 хит и получить питание на один день.</p>",
+        "previousDescriptions": [
+          "64caf81f",
+          "79085344"
+        ]
       },
       "originSpell": true
     }

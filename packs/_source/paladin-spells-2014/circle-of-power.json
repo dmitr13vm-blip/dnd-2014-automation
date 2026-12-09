@@ -1,7 +1,7 @@
 {
   "name": "Circle of Power",
   "type": "spell",
-  "img": "systems/dnd5e/icons/svg/items/spell.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "system": {
     "source": {
       "rules": "2014",
@@ -46,7 +46,7 @@
     "prepared": 0,
     "ability": "cha",
     "description": {
-      "value": "<p>For the duration, you and friendly creatures within 30 feet of you have advantage on saving throws against spells and other magical effects. When an effect normally deals half damage if such a saving throw succeeds, a creature in the aura instead takes no damage on a success.</p>"
+      "value": "<p>For the duration, a 30-foot aura moves with you. Friendly creatures in the aura, including you, have advantage on saving throws against spells and other magical effects.</p><p>When one of those effects would deal half damage on a successful saving throw, a protected creature instead takes no damage on a success.</p>"
     }
   },
   "effects": [],
@@ -58,10 +58,15 @@
       "paladinOptionalSpell": false,
       "contentLocale": {
         "name": "Круг силы",
-        "description": "<p>До конца заклинания ты и дружественные существа в пределах 30 футов получаете преимущество на спасброски от заклинаний и других магических эффектов. Если успешный спасбросок от такого эффекта обычно оставляет половину урона, существо в ауре при успехе совсем не получает урон.</p>",
+        "description": "<p>От тебя исходит аура радиусом 30 футов, перемещающаяся вместе с тобой до окончания заклинания. Дружественные существа внутри, включая тебя, совершают с преимуществом спасброски против заклинаний и других магических эффектов.</p><p>Если такой эффект позволяет при успешном спасброске получить половину урона, защищённое существо при успехе не получает урона вовсе.</p>",
         "oldDescription": "1033f38a",
         "oldName": "Circle Of Power",
-        "oldBook": "Player's Handbook (2014)"
+        "oldBook": "Player's Handbook (2014)",
+        "previousImage": "systems/dnd5e/icons/svg/items/spell.svg",
+        "previousDescriptions": [
+          "c491b3d8",
+          "0fd590fa"
+        ]
       }
     }
   }

@@ -2,7 +2,7 @@
   "folder": null,
   "name": "Dancing Lights (medium)",
   "type": "npc",
-  "img": "",
+  "img": "modules/dnd-2014-automation/assets/portraits/dancing-lights.webp",
   "system": {
     "identifier": "dancing-lights-medium",
     "currency": {
@@ -514,7 +514,7 @@
     "appendNumber": false,
     "prependAdjective": false,
     "texture": {
-      "src": "",
+      "src": "modules/dnd-2014-automation/assets/tokens/dancing-lights.webp",
       "scaleX": 1,
       "scaleY": 1,
       "tint": "#ffffff",
@@ -610,7 +610,9 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Пляшущие огоньки (фигура)",
-        "description": "<p>Магические огоньки в форме Среднего гуманоида.</p>"
+        "description": "<p>Магические огоньки в форме Среднего гуманоида.</p>",
+        "previousTokenImage": "",
+        "previousImage": ""
       },
       "spellSummon": "dancing-lights-medium"
     }

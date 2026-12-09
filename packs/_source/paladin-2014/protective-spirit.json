@@ -2,7 +2,7 @@
   "_id": "DlaPLate00000017",
   "_key": "!items!DlaPLate00000017",
   "name": "Protective Spirit",
-  "img": "systems/dnd5e/icons/svg/activity/heal.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/radiant-shield.webp",
   "type": "feat",
   "system": {
     "identifier": "protective-spirit",
@@ -33,7 +33,8 @@
         "name": "Дух-защитник",
         "description": "<p><strong>Защитный дух.</strong> В конце своего хода в бою, пока ты дееспособен и у тебя меньше половины хитов, восстанови 1к6 + половина уровня паладина хитов.</p>",
         "oldDescription": "1bb098b3",
-        "oldBook": "Xanathar's Guide to Everything"
+        "oldBook": "Xanathar's Guide to Everything",
+        "previousImage": "systems/dnd5e/icons/svg/activity/heal.svg"
       }
     }
   }

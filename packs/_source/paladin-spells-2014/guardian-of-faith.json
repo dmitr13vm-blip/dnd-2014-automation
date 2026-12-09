@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>A Large Spectral Guardian appears and hovers for the duration in an unoccupied space of your choice that you can see within range. The guardian occupies that space and is indistinct except for a gleaming sword and shield emblazoned with the symbol of your deity.</p><p>Any creature hostile to you that moves to a space within 10 feet of the guardian for the first time on a turn must succeed on a Dexterity saving throw. The creature takes 20 radiant damage on a failed save, or half as much damage on a successful one. The guardian vanishes when it has dealt a total of 60 damage.</p>"
+      "value": "<p>A Large spectral guardian appears and hovers for the duration in an unoccupied space of your choice that you can see within range. The guardian occupies that space and is indistinct except for a gleaming sword and shield emblazoned with the symbol of your deity.</p><p>Any creature hostile to you that moves to a space within 10 feet of the guardian for the first time on a turn must succeed on a dexterity saving throw. The creature takes 20 radiant damage on a failed save, or half as much damage on a successful one. The guardian vanishes when it has dealt a total of 60 damage.</p>"
     },
     "source": {
       "book": "PHB",
@@ -263,13 +263,17 @@
       "paladinOptionalSpell": false,
       "contentLocale": {
         "name": "Страж веры",
-        "description": "<p>Призови стража, который ранит приближающихся врагов и исчезает после суммарных 60 единиц урона.</p>",
+        "description": "<p>В свободном месте появляется Большой призрачный страж с сияющим мечом и щитом. Он занимает это место и остаётся до окончания заклинания.</p><p>Враждебное тебе существо, которое впервые за ход перемещается в пространство в пределах 10 футов от стража, совершает спасбросок Ловкости. При провале оно получает 20 урона излучением, при успехе — 10. Страж исчезает после того, как суммарно нанесёт 60 урона.</p>",
         "oldDescription": "c245d54c",
         "oldBook": "SRD 5.1",
         "activities": {
           "uVCIRuG6Klnsa2wx": "Призвать стража веры",
           "EWTxq50DDmAOzOFR": "Спасбросок от удара стража"
-        }
+        },
+        "previousDescriptions": [
+          "f37b1817",
+          "a7f339a4"
+        ]
       }
     }
   },

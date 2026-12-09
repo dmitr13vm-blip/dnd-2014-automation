@@ -2,7 +2,7 @@
   "_id": "DlaPalSteed00008",
   "name": "Peryton",
   "type": "npc",
-  "img": "icons/svg/pawprint.svg",
+  "img": "modules/dnd-2014-automation/assets/portraits/peryton.webp",
   "system": {
     "identifier": "peryton",
     "abilities": {
@@ -566,7 +566,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "icons/svg/pawprint.svg",
+      "src": "modules/dnd-2014-automation/assets/tokens/peryton.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,
@@ -1209,7 +1209,9 @@
         "name": "Перитон",
         "description": "<p>Дух-скакун паладина. Тип духа выбирается при призыве.</p>",
         "oldDescription": "76699e25",
-        "oldBook": "Monster Manual (2014)"
+        "oldBook": "Monster Manual (2014)",
+        "previousTokenImage": "icons/svg/pawprint.svg",
+        "previousImage": "icons/svg/pawprint.svg"
       }
     }
   },

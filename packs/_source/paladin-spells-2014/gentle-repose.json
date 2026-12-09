@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Touch remains. For 10 days, the body does not decay and cannot become undead. This time does not count against the time limit of magic that returns the creature to life.</p>"
+      "value": "<p>You touch a corpse or other remains. For the duration, the target is protected from decay and can't become undead.</p><p>The spell also effectively extends the time limit on raising the target from the dead, since days spent under the influence of this spell don't count against the time limit of spells such as raise dead.</p>"
     },
     "source": {
       "book": "PHB",
@@ -140,7 +140,11 @@
       "paladinTceSpell": true,
       "contentLocale": {
         "name": "Нетленные останки",
-        "description": "<p>Коснись останков. В течение 10 дней тело не разлагается и не может стать нежитью. Это время не засчитывается в ограничения заклинаний, возвращающих существо к жизни.</p>"
+        "description": "<p>Коснись трупа или останков. На 10 дней они защищены от разложения, а тело не может стать нежитью. Дни под действием этого заклинания не засчитываются в сроки таких заклинаний воскрешения, как Оживление.</p><p>Для обряда положи на глаза тела по медной монете. Они должны оставаться на месте всё время.</p>",
+        "previousDescriptions": [
+          "6c522773",
+          "ca490678"
+        ]
       }
     }
   },

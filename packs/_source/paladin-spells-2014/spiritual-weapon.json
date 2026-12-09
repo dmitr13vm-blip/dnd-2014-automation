@@ -5,7 +5,7 @@
   "img": "icons/weapons/hammers/hammer-double-glowing-yellow.webp",
   "system": {
     "description": {
-      "value": "<p>You create a floating, spectral weapon within range that lasts for the duration or until you cast this spell again. When you cast the spell, you can make a melee spell attack against a creature within 5 feet of the weapon. On a hit, the target takes force damage equal to 1d8 + your spellcasting ability modifier.</p><p>As a bonus action on your turn, you can move the weapon up to 20 feet and repeat the attack against a creature within 5 feet of it.</p><p>The weapon can take whatever form you choose. Clerics of deities who are associated with a particular weapon (as St. Cuthbert is known for his mace and Thor for his hammer) make this spell's effect resemble that weapon.</p><p><strong>At Higher Levels.</strong> When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d8 for every two slot levels above the 2nd.</p>"
+      "value": "<p>You create a floating, spectral weapon within range that lasts for the duration or until you cast this spell again. When you cast the spell, you can make a melee spell attack against a creature within 5 feet of the weapon. On a hit, the target takes force damage equal to 1d8 + your spellcasting ability modifier.</p><p>As a bonus action on your turn, you can move the weapon up to 20 feet and repeat the attack against a creature within 5 feet of it.</p><p>The weapon can take whatever form you choose. Clerics of deities who are associated with a particular weapon (as St. Cuthbert is known for his mace and Thor for his hammer) make this spell's effect resemble that weapon.</p><p><strong><em>At Higher Levels.</em></strong> When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d8 for every two slot levels above the 2nd.</p>"
     },
     "source": {
       "rules": "2014",
@@ -232,13 +232,17 @@
       "paladinSpell": false,
       "contentLocale": {
         "name": "Духовное оружие",
-        "description": "<p>Вызови призрачное оружие, которым можно совершать рукопашные атаки заклинанием.</p>",
+        "description": "<p>Создай парящее призрачное оружие в пределах дальности. При сотворении можешь совершить рукопашную атаку заклинанием против существа в пределах 5 футов от оружия. При попадании оно получает 1к8 урона силовым полем плюс модификатор твоей заклинательной характеристики.</p><p>В каждый следующий ход бонусным действием можно переместить оружие на 20 футов и повторить атаку по существу в пределах 5 футов от него. Оно исчезает по окончании заклинания или при повторном сотворении.</p><p><strong><em>На больших уровнях.</em></strong> Урон увеличивается на 1к8 за каждые два круга ячейки выше 2-го.</p>",
         "oldDescription": "6fc085d4",
         "oldBook": "SRD 5.1",
         "activities": {
           "vdlxZxKmIlZiZ2Ij": "Создать духовное оружие",
           "edJeSEGfYmZKzrPa": "Переместить духовное оружие и атаковать"
-        }
+        },
+        "previousDescriptions": [
+          "e48a6fe0",
+          "391090fd"
+        ]
       }
     }
   },

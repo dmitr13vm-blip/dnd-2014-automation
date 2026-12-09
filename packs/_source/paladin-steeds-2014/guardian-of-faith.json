@@ -1,7 +1,7 @@
 {
   "name": "Guardian of Faith",
   "type": "npc",
-  "img": "",
+  "img": "modules/dnd-2014-automation/assets/portraits/guardian-of-faith.webp",
   "system": {
     "identifier": "guardian-of-faith",
     "currency": {
@@ -627,7 +627,7 @@
     "width": 2,
     "height": 2,
     "texture": {
-      "src": "",
+      "src": "modules/dnd-2014-automation/assets/tokens/guardian-of-faith.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",
@@ -963,7 +963,9 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Страж веры",
-        "description": "<p>Призрачный страж. Враг, впервые за ход переместившийся в пределы 10 футов от него, совершает спасбросок Ловкости. Урон излучением — 20 при провале и 10 при успехе. Страж исчезает после нанесения 60 урона.</p>"
+        "description": "<p>Призрачный страж. Враг, впервые за ход переместившийся в пределы 10 футов от него, совершает спасбросок Ловкости. Урон излучением — 20 при провале и 10 при успехе. Страж исчезает после нанесения 60 урона.</p>",
+        "previousTokenImage": "",
+        "previousImage": ""
       },
       "spellSummon": "guardian-of-faith"
     }

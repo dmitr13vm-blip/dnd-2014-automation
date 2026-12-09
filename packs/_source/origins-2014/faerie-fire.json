@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Each object in a 20-foot cube within range is outlined in blue, green, or violet light (your choice). Any creature in the area when the spell is cast is also outlined in light if it fails a Dexterity saving throw. For the duration, objects and affected creatures shed &amp;reference[dim light] in a 10-foot radius.</p><p>Any attack roll against an affected creature or object has advantage if the attacker can see it, and the affected creature or object can't benefit from being &amp;reference[invisible apply=false].</p>",
+      "value": "<p>Each object in a 20-foot cube within range is outlined in blue, green, or violet light (your choice). Any creature in the area when the spell is cast is also outlined in light if it fails a dexterity saving throw. For the duration, objects and affected creatures shed dim light in a 10-foot radius.</p><p>Any attack roll against an affected creature or object has advantage if the attacker can see it, and the affected creature or object can't benefit from being invisible.</p>",
       "chat": ""
     },
     "source": {
@@ -153,7 +153,11 @@
       "originSpell": true,
       "contentLocale": {
         "name": "Огонь фей",
-        "description": "<p>Существа в кубе 20 футов совершают спасбросок Ловкости. При провале они светятся, не получают преимуществ невидимости и дают преимущество атакам по себе.</p>"
+        "description": "<p>Каждый предмет в кубе с ребром 20 футов обводится синим, зелёным или фиолетовым светом по твоему выбору. Существа в области тоже начинают светиться, если провалят спасбросок Ловкости. Цели испускают тусклый свет на 10 футов и не получают преимуществ невидимости. Броски атаки против светящейся цели совершаются с преимуществом, если нападающий её видит.</p>",
+        "previousDescriptions": [
+          "d0e1b168",
+          "856e6f06"
+        ]
       }
     }
   },

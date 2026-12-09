@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOathAb0007",
   "name": "Control Undead",
   "type": "feat",
-  "img": "systems/dnd5e/icons/svg/damage/necrotic.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "system": {
     "identifier": "control-undead",
     "source": {
@@ -44,7 +44,8 @@
         "oldBook": "Dungeon Master's Guide (2014)",
         "activities": {
           "DlaChannelAb0007": "Подчинение нежити"
-        }
+        },
+        "previousImage": "systems/dnd5e/icons/svg/damage/necrotic.svg"
       }
     }
   }

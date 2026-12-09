@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Create a disk that carries up to 500 pounds and follows behind you over ordinary terrain.</p>",
+      "value": "<p>This spell creates a circular, horizontal plane of force, 3 feet in diameter and 1 inch thick, that floats 3 feet above the ground in an unoccupied space of your choice that you can see within range. The disk remains for the duration, and can hold up to 500 pounds. If more weight is placed on it, the spell ends, and everything on the disk falls to the ground.</p><p>The disk is immobile while you are within 20 feet of it. If you move more than 20 feet away from it, the disk follows you so that it remains within 20 feet of you. If can move across uneven terrain, up or down stairs, slopes and the like, but it can't cross an elevation change of 10 feet or more. For example, the disk can't move across a 10-foot-deep pit, nor could it leave such a pit if it was created at the bottom.</p><p>If you move more than 100 feet away from the disk (typically because it can't move around an obstacle to follow you), the spell ends.</p>",
       "chat": ""
     },
     "source": {
@@ -132,7 +132,11 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Парящий диск",
-        "description": "<p>Создай диск, который перевозит до 500 фунтов и следует за тобой по обычной местности.</p>"
+        "description": "<p>Создай парящий горизонтальный диск из силового поля диаметром 3 фута и толщиной 1 дюйм. Он находится в 3 футах над землёй и переносит до 500 фунтов. Если превысить предел, заклинание заканчивается.</p><p>Диск неподвижен, пока ты в пределах 20 футов. Когда ты удаляешься, он следует за тобой и старается держаться в пределах 20 футов. Он преодолевает неровности и ступени, но не перепады высоты от 10 футов. Если он не может следовать и ты удалишься более чем на 100 футов, заклинание заканчивается.</p>",
+        "previousDescriptions": [
+          "e964390d",
+          "2873deb5"
+        ]
       },
       "originSpell": true
     }

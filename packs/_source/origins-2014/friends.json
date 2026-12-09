@@ -28,7 +28,7 @@
       }
     },
     "description": {
-      "value": "<p>You have advantage on Charisma checks directed at one nonhostile creature for up to one minute. After the spell, it recognizes that you used magic to influence it.</p>"
+      "value": "<p>Choose a creature that is not hostile toward you. For the duration you have advantage on Charisma checks directed at it. When the spell ends the creature realizes you affected its mood with magic and becomes hostile toward you. The GM determines how the creature expresses its hostility.</p>"
     },
     "identifier": "friends",
     "ability": "int",
@@ -55,7 +55,11 @@
       "originSpell": true,
       "contentLocale": {
         "name": "Дружба",
-        "description": "<p>На время концентрации у тебя преимущество к проверкам Харизмы, обращённым к выбранному невраждебному существу. После окончания оно понимает, что ты повлиял на него магией.</p>"
+        "description": "<p>Выбери одно существо, которое не настроено к тебе враждебно. Пока действуют чары, ты совершаешь с преимуществом проверки Харизмы, обращённые к этому существу. После окончания цель понимает, что на её отношение влияла магия, и становится враждебной. Как она выразит враждебность, решает ведущий.</p>",
+        "previousDescriptions": [
+          "77ee8924",
+          "5d7378dd"
+        ]
       }
     }
   }

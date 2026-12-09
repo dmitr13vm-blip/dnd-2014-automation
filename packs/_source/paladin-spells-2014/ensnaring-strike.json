@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalSpell00055",
   "type": "spell",
   "name": "Ensnaring Strike",
-  "img": "systems/dnd5e/icons/svg/items/spell.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "system": {
     "identifier": "ensnaring-strike",
     "source": {
@@ -11,7 +11,7 @@
       "book": "PHB"
     },
     "description": {
-      "value": "<p>The next time you hit with a weapon attack during the spell, vines force the target to make a Strength save. A Large or bigger target rolls with advantage. Failure restrains the target and deals 1d6 piercing damage at the start of each of its turns. The restrained creature or someone who can touch it can spend an action making a Strength check against your spell save DC to free it. The ongoing damage increases by 1d6 for each slot level above 1st.</p>"
+      "value": "<p>The next time you hit with a weapon attack, thorny vines spring from the point of impact. The target makes a Strength saving throw, with advantage if it is Large or larger. On a failure the vines restrain it for the duration. On a success the vines vanish.</p><p>A restrained target takes 1d6 piercing damage at the start of each of its turns. It, or another creature that can reach it, may use an action to make a Strength check against your spell save DC. A success frees it.</p><p><strong><em>At Higher Levels.</em></strong> Add 1d6 to the recurring damage per slot level above 1st.</p>"
     },
     "level": 1,
     "method": "spell",
@@ -56,9 +56,14 @@
       "paladinSpell": false,
       "contentLocale": {
         "name": "Опутывающий удар",
-        "description": "<p>При следующем попадании атакой оружием до конца заклинания цель совершает спасбросок Силы. Большая цель или крупнее бросает с преимуществом. При провале лозы опутывают цель, и она получает 1к6 колющего урона в начале каждого своего хода. Опутанное существо или кто-то, кто может его коснуться, может действием совершить проверку Силы против Сл твоих заклинаний, чтобы его освободить. Периодический урон увеличивается на 1к6 за каждый круг ячейки выше 1-го.</p>",
+        "description": "<p>При первом попадании атакой оружием до окончания заклинания из точки попадания вырастают колючие лозы. Цель делает спасбросок Силы. Существо Большого размера или крупнее бросает с преимуществом. При провале цель опутана до окончания заклинания, при успехе лозы исчезают.</p><p>В начале каждого своего хода опутанная цель получает 1к6 колющего урона. Цель или существо, которое может до неё дотянуться, может действием совершить проверку Силы против СЛ твоих заклинаний. При успехе цель освобождается.</p><p><strong><em>На больших уровнях.</em></strong> Урон вырастает на 1к6 за каждый круг ячейки выше 1-го.</p>",
         "oldDescription": "7fd849c6",
-        "oldBook": "Player's Handbook (2014)"
+        "oldBook": "Player's Handbook (2014)",
+        "previousImage": "systems/dnd5e/icons/svg/items/spell.svg",
+        "previousDescriptions": [
+          "0aa01c1b",
+          "f32bf9a7"
+        ]
       }
     }
   },

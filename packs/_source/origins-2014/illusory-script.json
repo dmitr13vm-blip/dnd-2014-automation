@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Hide a message in writing with a false or unintelligible reading for anyone you did not designate.</p>",
+      "value": "<p>You write on parchment, paper, or some other suitable writing material and imbue it with a potent illusion that lasts for the duration.</p><p>To you and any creatures you designate when you cast the spell, the writing appears normal, written in your hand, and conveys whatever meaning you intended when you wrote the text. To all others, the writing appears as if it were written in an unknown or magical script that is unintelligible. Alternatively, you can cause the writing to appear to be an entirely different message, written in a different hand and language, though the language must be one you know.</p><p>Should the spell be dispelled, the original script and the illusion both disappear.</p><p>A creature with truesight can read the hidden message.</p>",
       "chat": ""
     },
     "source": {
@@ -128,7 +128,11 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Тайнопись",
-        "description": "<p>Скрой текст в письменах. Для всех, кого ты не указал, он выглядит ложным посланием или нечитаемым.</p>"
+        "description": "<p>Напиши текст на пергаменте, бумаге или другом подходящем материале. Ты и выбранные при сотворении существа видите обычный текст, написанный твоей рукой. Для остальных он выглядит непонятным или как другое послание. Язык альтернативного текста должен быть тебе известен.</p><p>Если чары рассеять, исчезнут и иллюзия, и настоящий текст. Существо с истинным зрением видит настоящий текст. Чернила со свинцом стоимостью не менее 10 зм расходуются.</p>",
+        "previousDescriptions": [
+          "faf329bf",
+          "917ff72e"
+        ]
       },
       "originSpell": true
     }

@@ -2,7 +2,7 @@
   "_id": "DlaPLate00000010",
   "_key": "!items!DlaPLate00000010",
   "name": "Divine Allegiance",
-  "img": "systems/dnd5e/icons/svg/checked-shield.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/radiant-shield.webp",
   "type": "feat",
   "system": {
     "identifier": "divine-allegiance",
@@ -33,7 +33,8 @@
         "name": "Божественная верность",
         "description": "<p><strong>Божественная верность.</strong> Реакцией прими на себя урон другого существа в 5 футах. Перенесённый урон нельзя уменьшить или предотвратить.</p>",
         "oldDescription": "b3085b47",
-        "oldBook": "Sword Coast Adventurer's Guide"
+        "oldBook": "Sword Coast Adventurer's Guide",
+        "previousImage": "systems/dnd5e/icons/svg/checked-shield.svg"
       }
     }
   }

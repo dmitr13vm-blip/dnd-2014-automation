@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Choose a creature that you can see within range. The target must succeed on a Wisdom saving throw or be &amp;Reference[Paralyzed] for the duration. This spell has no effect on undead. At the end of each of its turns, the target can make another Wisdom saving throw. On a success, the spell ends on the target.</p><p><strong>At Higher Levels.</strong> When you cast this spell using a spell slot of 6th level or higher, you can target one additional creature for each slot level above 5th. The creatures must be within 30 feet of each other when you target them.</p>"
+      "value": "<p>Choose a creature you can see and reach. The target must make a saving throw of Wisdom or be paralyzed for the duration of the spell. This spell has no effect against the undead. At the end of each round, the target can make a new saving throw of Wisdom. If successful, the spell ends for the creature.</p><p><strong><em>At Higher Levels.</em></strong> When you cast this spell using a level 6 or higher location, you can target an additional creature for each level of location beyond the fifth. The creatures must be within 30 feet o f each other when you target them.</p>"
     },
     "source": {
       "book": "PHB",
@@ -156,12 +156,16 @@
       "paladinOptionalSpell": false,
       "contentLocale": {
         "name": "Удержание чудовища",
-        "description": "<p>Парализуй цель при провале спасброска Мудрости. Она повторяет спасбросок в конце хода.</p>",
+        "description": "<p>Выбери видимое существо в пределах дальности. При провале спасброска Мудрости оно парализовано до окончания заклинания. Нежить не подвержена заклинанию. В конце каждого своего хода цель повторяет спасбросок и освобождается при успехе.</p><p><strong><em>На больших уровнях.</em></strong> По одному дополнительному существу за каждый круг ячейки выше 5-го. При выборе все цели должны находиться в пределах 30 футов друг от друга.</p>",
         "oldDescription": "a4a92a5d",
         "oldBook": "SRD 5.1",
         "activities": {
           "dFpKVSjb8Qm2BNTl": "Сотворить"
-        }
+        },
+        "previousDescriptions": [
+          "37c00871",
+          "da6a1e4c"
+        ]
       }
     }
   },

@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>You attempt to send one creature that you can see within range to another plane of existence. The target must succeed on a Charisma saving throw or be banished.</p><p>If the target is native to the plane of existence you're on, you banish the target to a harmless demiplane. While there, the target is &amp;Reference[incapacitated]. The target remains there until the spell ends, at which point the target reappears in the space it left or in the nearest unoccupied space if that space is occupied.</p><p>If the target is native to a different plane of existence than the one you're on, the target is banished with a faint popping noise, returning to its home plane. If the spell ends before 1 minute has passed, the target reappears in the space it left or in the nearest unoccupied space if that space is occupied. Otherwise, the target doesn't return.</p><p><strong>At Higher Levels.</strong> When you cast this spell using a spell slot of 5th level or higher, you can target one additional creature for each slot level above 4th.</p>"
+      "value": "<p>You attempt to send one creature that you can see within range to another plane of existence. The target must succeed on a charisma saving throw or be banished.</p><p>If the target is native to the plane of existence you're on, you banish the target to a harmless demiplane. While there, the target is incapacitated. The target remains there until the spell ends, at which point the target reappears in the space it left or in the nearest unoccupied space if that space is occupied.</p><p>If the target is native to a different plane of existence than the one you're on, the target is banished with a faint popping noise, returning to its home plane. If the spell ends before 1 minute has passed, the target reappears in the space it left or in the nearest unoccupied space if that space is occupied. Otherwise, the target doesn't return.</p><p><strong><em>At Higher Levels.</em></strong> When you cast this spell using a spell slot of 5th level or higher, you can target one additional creature for each slot level above 4th.</p>"
     },
     "source": {
       "book": "PHB",
@@ -146,12 +146,16 @@
       "paladinOptionalSpell": false,
       "contentLocale": {
         "name": "Изгнание",
-        "description": "<p>При провале спасброска Харизмы цель изгнана на время концентрации. Место изгнания и возвращение зависят от родного плана.</p>",
+        "description": "<p>Видимая цель в пределах дальности совершает спасбросок Харизмы. При провале она перемещается на другой план. Если цель родом с текущего плана, она оказывается в безвредном карманном измерении, недееспособна и остаётся там до окончания заклинания. Затем она возвращается в прежнюю точку или ближайшее свободное место.</p><p>Цель родом с другого плана возвращается на родной план. Если твоя концентрация прервётся до истечения 1 минуты, цель возвратится. Если заклинание продержится всю минуту, она останется на родном плане.</p><p><strong><em>На больших уровнях.</em></strong> Одно дополнительное существо за каждый круг ячейки выше 4-го.</p>",
         "oldDescription": "759a97dd",
         "oldBook": "SRD 5.1",
         "activities": {
           "dnd5eactivity000": "Сотворить"
-        }
+        },
+        "previousDescriptions": [
+          "4b57a496",
+          "5881b92c"
+        ]
       }
     }
   },

@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalFeat000012",
   "name": "Improved Divine Smite",
   "type": "feat",
-  "img": "systems/dnd5e/icons/svg/damage/radiant.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "system": {
     "identifier": "improved-divine-smite",
     "source": {
@@ -30,7 +30,8 @@
         "name": "Улучшенная божественная кара",
         "description": "<p><strong>Улучшенная божественная кара.</strong> При каждом попадании рукопашным оружием наноси дополнительно 1d8 урона излучением.</p>",
         "oldDescription": "13dac300",
-        "oldBook": "SRD 5.1"
+        "oldBook": "SRD 5.1",
+        "previousImage": "systems/dnd5e/icons/svg/damage/radiant.svg"
       }
     }
   }

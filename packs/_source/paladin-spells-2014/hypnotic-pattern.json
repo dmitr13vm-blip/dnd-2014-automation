@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>You create a twisting pattern of colors that weaves through the air inside a 30-foot cube within range. The pattern appears for a moment and vanishes. Each creature in the area who sees the pattern must make a Wisdom saving throw. On a failed save, the creature becomes &amp;Reference[charmed] for the duration. While charmed by this spell, the creature is &amp;Reference[incapacitated] and has a speed of 0.</p><p>The spell ends for an affected creature if it takes any damage or if someone else uses an action to shake the creature out of its stupor.</p>"
+      "value": "<p>You create a twisting pattern of colors that weaves through the air inside a 30-foot cube within range. The pattern appears for a moment and vanishes. Each creature in the area who sees the pattern must make a wisdom saving throw. On a failed save, the creature becomes charmed for the duration. While charmed by this spell, the creature is incapacitated and has a speed of 0.</p><p>The spell ends for an affected creature if it takes any damage or if someone else uses an action to shake the creature out of its stupor.</p>"
     },
     "source": {
       "book": "PHB",
@@ -145,12 +145,16 @@
       "paladinOptionalSpell": false,
       "contentLocale": {
         "name": "Гипнотический узор",
-        "description": "<p>Провалившие спасбросок Мудрости очарованы, недвижимы и недееспособны до прекращения эффекта.</p>",
+        "description": "<p>На миг создай переливающийся узор в кубе с ребром 30 футов. Каждое существо в области, которое видит узор, совершает спасбросок Мудрости. При провале оно очаровано на время действия заклинания. Пока оно очаровано этим эффектом, оно недееспособно и его скорость равна 0.</p><p>Воздействие на конкретную цель заканчивается, если она получает урон или если другое существо действием выводит её из оцепенения.</p>",
         "oldDescription": "bf491b8c",
         "oldBook": "SRD 5.1",
         "activities": {
           "dnd5eactivity000": "Сотворить"
-        }
+        },
+        "previousDescriptions": [
+          "94ab87ad",
+          "2376c250"
+        ]
       }
     }
   },
@@ -185,31 +189,31 @@
       "system": {
         "changes": [
           {
-            "key": "system.attributes.movement.burrow",
+            "key": "system.attributes.movement.speeds.burrow",
             "value": 0,
             "priority": null,
             "type": "override"
           },
           {
-            "key": "system.attributes.movement.climb",
+            "key": "system.attributes.movement.speeds.climb",
             "value": 0,
             "priority": null,
             "type": "override"
           },
           {
-            "key": "system.attributes.movement.fly",
+            "key": "system.attributes.movement.speeds.fly",
             "value": 0,
             "priority": null,
             "type": "override"
           },
           {
-            "key": "system.attributes.movement.swim",
+            "key": "system.attributes.movement.speeds.swim",
             "value": 0,
             "priority": null,
             "type": "override"
           },
           {
-            "key": "system.attributes.movement.walk",
+            "key": "system.attributes.movement.speeds.walk",
             "value": 0,
             "priority": null,
             "type": "override"

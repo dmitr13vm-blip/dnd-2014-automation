@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>This spell bestows hope and vitality. Choose any number of creatures within range. For the duration, each target has advantage on Wisdom saving throws and death saving throws, and regains the maximum number of hit points possible from any healing.</p>"
+      "value": "<p>This spell bestows hope and vitality. Choose any number of creatures within range. For the duration, each target has advantage on wisdom saving throws and death saving throws, and regains the maximum number of hit points possible from any healing.</p>"
     },
     "source": {
       "book": "PHB",
@@ -142,12 +142,16 @@
       "paladinOptionalSpell": false,
       "contentLocale": {
         "name": "Маяк надежды",
-        "description": "<p>Выбранные существа получают преимущество к спасброскам Мудрости и от смерти. Исцеление восстанавливает максимум хитов, пока длится концентрация.</p>",
+        "description": "<p>Выбери любое число существ в пределах дальности. На время действия заклинания они получают преимущество на спасброски Мудрости и спасброски от смерти. Когда эти существа восстанавливают хиты, они получают максимум хитов, который мог бы дать применённый источник лечения.</p>",
         "oldDescription": "f4cccb6c",
         "oldBook": "SRD 5.1",
         "activities": {
           "neGH93QTgzddzbRa": "Сотворить"
-        }
+        },
+        "previousDescriptions": [
+          "b1f3944b",
+          "7c653324"
+        ]
       }
     }
   },

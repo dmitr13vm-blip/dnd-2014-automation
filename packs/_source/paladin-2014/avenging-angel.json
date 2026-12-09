@@ -2,7 +2,7 @@
   "_id": "DlaPLate00000009",
   "_key": "!items!DlaPLate00000009",
   "name": "Avenging Angel",
-  "img": "systems/dnd5e/icons/svg/movement/fly.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "type": "feat",
   "system": {
     "identifier": "avenging-angel",
@@ -60,7 +60,8 @@
         "name": "Ангел-мститель",
         "description": "<p><strong>Ангел отмщения.</strong> На час получи полёт 60 футов. Враг при первом за бой входе или начале хода в 30 футах совершает спасбросок Мудрости. При провале он испуган на минуту или до урона. Атаки по нему совершаются с преимуществом.</p>",
         "oldDescription": "f7a70bbb",
-        "oldBook": "Player's Handbook (2014)"
+        "oldBook": "Player's Handbook (2014)",
+        "previousImage": "systems/dnd5e/icons/svg/movement/fly.svg"
       }
     }
   }

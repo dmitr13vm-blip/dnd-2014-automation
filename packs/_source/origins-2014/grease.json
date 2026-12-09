@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Cover an area in grease as difficult terrain. Creatures can fall prone when it appears or when they enter or end their turn there.</p>",
+      "value": "<p>Slick grease covers the ground in a 10-foot square centered on a point within range and turns it into difficult terrain for the duration.</p><p>When the grease appears, each creature standing in its area must succeed on a dexterity saving throw or fall prone. A creature that enters the area or ends its turn there must also succeed on a dexterity saving throw or fall prone.</p>",
       "chat": ""
     },
     "source": {
@@ -213,7 +213,11 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Скольжение",
-        "description": "<p>Покрой область скользкой смазкой и преврати её в труднопроходимую местность. Существа могут упасть при появлении области, входе в неё или окончании в ней хода.</p>"
+        "description": "<p>Скользкий жир покрывает квадрат с ребром 10 футов. Это труднопроходимая местность. Существа в области делают спасбросок Ловкости при появлении жира. При провале они падают ничком. Тот же спасбросок делают существа, которые входят в область или заканчивают там ход.</p>",
+        "previousDescriptions": [
+          "03b6db1e",
+          "88300429"
+        ]
       },
       "originSpell": true
     }

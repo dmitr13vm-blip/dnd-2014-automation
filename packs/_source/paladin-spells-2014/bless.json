@@ -5,7 +5,7 @@
   "img": "icons/magic/symbols/runes-carved-stone-yellow.webp",
   "system": {
     "description": {
-      "value": "<p>You bless up to three creatures of your choice within range. Whenever a target makes an attack roll or a saving throw before the spell ends, the target can roll 1d4 and add the number rolled to the attack roll or saving throw.</p>\n<p><strong>At Higher Levels.</strong> When you cast this spell using a spell slot of 2nd level or higher, you can target one additional creature for each slot level above 1st.</p>"
+      "value": "<p>You bless up to three creatures of your choice within range. Whenever a target makes an attack roll or a saving throw before the spell ends, the target can roll a d4 and add the number rolled to the attack roll or saving throw.</p><p><strong><em>At Higher Levels.</em></strong> When you cast this spell using a spell slot of 2nd level or higher, you can target one additional creature for each slot level above 1st.</p>"
     },
     "source": {
       "rules": "2014",
@@ -203,12 +203,16 @@
       "paladinSpell": true,
       "contentLocale": {
         "name": "Благословение",
-        "description": "<p>До трёх существ в пределах дальности получают 1к4 к каждому броску атаки и спасброску до окончания заклинания. За каждый круг ячейки выше 1-го можно выбрать ещё одно существо.</p>",
+        "description": "<p>Вы благословляете до трёх существ на свой выбор в пределах дистанции. Каждый раз, когда до окончания заклинания цель совершает бросок атаки или спасбросок, она может бросить к4 и добавить выпавшее число к результату.</p><p><strong><em>На больших уровнях.</em></strong> Если вы накладываете это заклинание, используя ячейку 2-го уровня или выше, вы можете сделать целью одно дополнительное существо за каждый уровень ячейки выше 1-го.</p>",
         "oldDescription": "8d4b91a3",
         "oldBook": "SRD 5.1",
         "activities": {
           "dnd5eactivity000": "Сотворить"
-        }
+        },
+        "previousDescriptions": [
+          "f7efed0a",
+          "ff3ef76b"
+        ]
       }
     }
   },

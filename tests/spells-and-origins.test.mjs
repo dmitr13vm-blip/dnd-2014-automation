@@ -171,3 +171,22 @@ test("Divine Favor adds the chosen formula and damage type to the native damage 
   assert.equal(config.rolls[1].options.type, "fire");
   assert.equal(config.rolls[1].data.prof, 3);
 });
+
+
+test("every spell in both spell catalogs has bilingual body text and a retained translation fingerprint", async () => {
+  const spells = [...await documents("paladin-spells-2014"), ...await documents("origins-2014")]
+    .filter(document => document.type === "spell");
+  assert.equal(spells.length, 176);
+  for (const spell of spells) {
+    const localized = spell.flags[moduleId].contentLocale;
+    assert.ok(spell.system.description.value.startsWith("<p>"), spell.name);
+    assert.ok(localized.description.startsWith("<p>"), spell.name);
+    assert.ok(localized.previousDescriptions.every(hash => /^[a-f0-9]{8}$/.test(hash)), spell.name);
+  }
+  const byKey = new Map(spells.map(spell => [spell.system.identifier, spell]));
+  const description = key => byKey.get(key).flags[moduleId].contentLocale.description;
+  assert.match(description("bless"), /три|трёх/);
+  assert.match(description("bless"), /На больших уровнях/);
+  assert.match(description("divine-favor"), /1к4/);
+  assert.match(description("command"), /Падай/);
+});

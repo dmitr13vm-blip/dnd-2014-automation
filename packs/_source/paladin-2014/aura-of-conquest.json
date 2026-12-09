@@ -2,7 +2,7 @@
   "_id": "DlaPLate00000013",
   "_key": "!items!DlaPLate00000013",
   "name": "Aura of Conquest",
-  "img": "systems/dnd5e/icons/svg/statuses/frightened.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
   "type": "feat",
   "system": {
     "identifier": "aura-of-conquest",
@@ -33,7 +33,8 @@
         "name": "Аура покорения",
         "description": "<p><strong>Аура завоевания.</strong> Пока ты дееспособен, в радиусе 10 футов существа, испуганные тобой, теряют скорость и в начале хода получают психический урон в половину уровня паладина. Полное укрытие блокирует ауру, на 18-м уровне радиус 30 футов.</p>",
         "oldDescription": "03ce8afc",
-        "oldBook": "Xanathar's Guide to Everything"
+        "oldBook": "Xanathar's Guide to Everything",
+        "previousImage": "systems/dnd5e/icons/svg/statuses/frightened.svg"
       }
     }
   }

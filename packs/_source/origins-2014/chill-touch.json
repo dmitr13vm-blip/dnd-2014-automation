@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>You create a ghostly, skeletal hand in the space of a creature within range. Make a ranged spell attack against the creature to assail it with the chill of the grave. On a hit, the target takes 1d8 Necrotic damage, and it can't regain hit points until the start of your next turn. Until then, the hand clings to the target.</p><p>If you hit an undead target, it also has disadvantage on attack rolls against you until the end of your next turn.</p><p>This spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).</p>",
+      "value": "<p>You create a ghostly, skeletal hand in the space of a creature within range. Make a ranged spell attack against the creature to assail it with the chill of the grave. On a hit, the target takes 1d8 necrotic damage, and it can't regain hit points until the start of your next turn. Until then, the hand clings to the target.</p><p>If you hit an undead target, it also has disadvantage on attack rolls against you until the end of your next turn.</p><p>This spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).</p>",
       "chat": ""
     },
     "source": {
@@ -172,7 +172,11 @@
       "originSpell": true,
       "contentLocale": {
         "name": "Леденящее прикосновение",
-        "description": "<p>При попадании дальней атакой заклинанием цель получает некротический урон и временно не может лечиться.</p>"
+        "description": "<p>Создай призрачную руку у существа в пределах дальности и соверши дальнобойную атаку заклинанием. При попадании цель получает 1к8 некротического урона и не может восстанавливать хиты до начала твоего следующего хода. До этого момента рука цепляется за неё. Если цель — нежить, она также атакует тебя с помехой до конца твоего следующего хода.</p><p>Урон увеличивается на 1к8 на 5-м, 11-м и 17-м уровнях.</p>",
+        "previousDescriptions": [
+          "91587497",
+          "8c6dc063"
+        ]
       }
     }
   },

@@ -24,6 +24,12 @@ export const AUTOMATION_RULES = {
       "min": 0.0,
       "max": 1000.0
     },
+    "grappleBreakDistance": {
+      "type": "number",
+      "default": 5,
+      "min": 0,
+      "max": 1000
+    },
     "biteHealingPercent": {
       "type": "number",
       "default": 100.0,

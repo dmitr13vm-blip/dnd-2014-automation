@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>A 60-foot-radius sphere of light spreads out from a point you choose within range. The sphere is bright and sheds dim for an additional 60 feet.</p><p>If you chose a point on an object you are holding or one that isn't being worn or carried, the light shines from the object and moves with it. Completely covering the affected object with an opaque object, such as a bowl or a helm, blocks the light.</p><p>If any of this spell's area overlaps with an area of darkness created by a spell of 3rd level or lower, the spell that created the darkness is dispelled.</p>"
+      "value": "<p>A 60-foot-radius sphere of light spreads out from a point you choose within range. The sphere is bright light and sheds dim light for an additional 60 feet.</p><p>If you chose a point on an object you are holding or one that isn't being worn or carried, the light shines from the object and moves with it. Completely covering the affected object with an opaque object, such as a bowl or a helm, blocks the light.</p><p>If any of this spell's area overlaps with an area of darkness created by a spell of 3rd level or lower, the spell that created the darkness is dispelled.</p>"
     },
     "source": {
       "book": "PHB",
@@ -217,13 +217,17 @@
       "paladinOptionalSpell": false,
       "contentLocale": {
         "name": "Дневной свет",
-        "description": "<p>На час создай яркий свет на 60 футов и тусклый ещё на 60. Он рассеивает тьму от заклинания не выше 3-го круга.</p>",
+        "description": "<p>Из точки в пределах дальности исходит яркий свет радиусом 60 футов и ещё 60 футов тусклого света. Если точка выбрана на предмете, который ты держишь или который никто не несёт, свет перемещается вместе с ним. Непрозрачное покрытие блокирует свет.</p><p>Если область света пересекается с магической тьмой от заклинания 3-го круга или ниже, эта тьма рассеивается. Этот свет не считается солнечным светом.</p>",
         "oldDescription": "99ea5633",
         "oldBook": "SRD 5.1",
         "activities": {
           "dnd5eactivity000": "Сотворить",
           "SrAIyQ5bcIehzgmX": "Сотворить дневной свет на предмете"
-        }
+        },
+        "previousDescriptions": [
+          "824929fb",
+          "25dfcbb1"
+        ]
       }
     }
   },

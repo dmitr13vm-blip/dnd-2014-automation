@@ -1,7 +1,7 @@
 {
   "name": "Aura of Life",
   "type": "spell",
-  "img": "systems/dnd5e/icons/svg/items/spell.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
   "system": {
     "source": {
       "rules": "2014",
@@ -46,7 +46,7 @@
     "prepared": 0,
     "ability": "cha",
     "description": {
-      "value": "<p>For the duration, you and nonhostile creatures within 30 feet of you have resistance to necrotic damage, and your hit point maximums cannot be reduced. A nonhostile living creature at 0 hit points regains 1 hit point when it starts its turn in the aura.</p>"
+      "value": "<p>For the duration, a life-giving aura extends 30 feet from you and moves with you. Friendly creatures in it, including you, have resistance to necrotic damage and cannot have their hit point maximum reduced.</p><p>A living friendly creature that starts its turn in the aura with 0 hit points regains 1 hit point.</p>"
     }
   },
   "effects": [],
@@ -58,10 +58,15 @@
       "paladinOptionalSpell": false,
       "contentLocale": {
         "name": "Аура жизни",
-        "description": "<p>До конца заклинания ты и невраждебные существа в пределах 30 футов получаете сопротивление некротическому урону. Ваш максимум хитов нельзя уменьшить. Если живое невраждебное существо начинает ход в ауре с 0 хитов, оно восстанавливает 1 хит.</p>",
+        "description": "<p>Пока длится заклинание, от тебя исходит аура радиусом 30 футов. Она перемещается вместе с тобой. Все дружественные существа в ней, включая тебя, получают сопротивление некротическому урону, а их максимум хитов не может уменьшаться.</p><p>Живое дружественное существо в ауре восстанавливает 1 хит, если начинает там свой ход с 0 хитов.</p>",
         "oldDescription": "add2aec1",
         "oldName": "Aura Of Life",
-        "oldBook": "Player's Handbook (2014)"
+        "oldBook": "Player's Handbook (2014)",
+        "previousImage": "systems/dnd5e/icons/svg/items/spell.svg",
+        "previousDescriptions": [
+          "c6be5d41",
+          "687c9332"
+        ]
       }
     }
   }

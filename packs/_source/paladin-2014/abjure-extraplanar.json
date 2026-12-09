@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOathAb0018",
   "name": "Abjure Extraplanar",
   "type": "feat",
-  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
   "system": {
     "identifier": "abjure-extraplanar",
     "source": {
@@ -44,7 +44,8 @@
         "oldBook": "Tasha’s Cauldron of Everything",
         "activities": {
           "DlaChannelAb0018": "Изгнание инопланарных"
-        }
+        },
+        "previousImage": "systems/dnd5e/icons/svg/items/feature.svg"
       }
     }
   }

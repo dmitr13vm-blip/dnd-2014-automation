@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>You gain the ability to comprehend and verbally communicate with beasts for the duration. The knowledge and awareness of many beasts is limited by their intelligence, but at minimum, beasts can give you information about nearby locations and monsters, including whatever they can perceive or have perceived within the past day. You might be able to persuade a beast to perform a small favor for you, at the DM's discretion.</p>"
+      "value": "<p>You gain the ability to comprehend and verbally communicate with beasts for the duration. The knowledge and awareness of many beasts is limited by their intelligence, but at a minimum, beasts can give you information about nearby locations and monsters, including whatever they can perceive or have perceived within the past day. You might be able to persuade a beast to perform a small favor for you, at the GM's discretion.</p>"
     },
     "source": {
       "rules": "2014",
@@ -131,12 +131,16 @@
       "paladinSpell": false,
       "contentLocale": {
         "name": "Разговор с животными",
-        "description": "<p>Понимай зверей и разговаривай с ними десять минут.</p>",
+        "description": "<p>На время действия заклинания ты понимаешь речь зверей и можешь говорить с ними. Их знания ограничены интеллектом и опытом, но они могут сообщить о близлежащих местах, существах и недавних событиях. По решению ведущего зверя можно уговорить оказать небольшую услугу.</p>",
         "oldDescription": "6dabfc77",
         "oldBook": "SRD 5.1",
         "activities": {
           "dnd5eactivity000": "Сотворить"
-        }
+        },
+        "previousDescriptions": [
+          "57e60b47",
+          "97712c0f"
+        ]
       }
     }
   },

@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Create an unseen force that can perform simple tasks at your direction but cannot attack.</p>",
+      "value": "<p>This spell creates an invisible, mindless, shapeless force that performs simple tasks at your command until the spell ends. The servant springs into existence in an unoccupied space on the ground within range. It has AC 10, 1 hit point, and a Strength of 2, and it can't attack. If it drops to 0 hit points, the spell ends.</p><p>Once on each of your turns as a bonus action, you can mentally command the servant to move up to 15 feet and interact with an object. The servant can perform simple tasks that a human servant could do, such as fetching things, cleaning, mending, folding clothes, lighting fires, serving food, and pouring wine. Once you give the command, the servant performs the task to the best of its ability until it completes the task, then waits for your next command.</p><p>If you command the servant to perform a task that would move it more than 60 feet away from you, the spell ends.</p>",
       "chat": ""
     },
     "source": {
@@ -141,7 +141,11 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Невидимый слуга",
-        "description": "<p>Создай невидимую силу, которая выполняет простые поручения и не может атаковать.</p>"
+        "description": "<p>В свободном месте появляется невидимая бесформенная сила. Она имеет КД 10, 1 хит и Силу 2, не может атаковать и исчезает при 0 хитов. Бонусным действием можешь мысленно приказать ей переместиться до 15 футов и взаимодействовать с предметом.</p><p>Слуга выполняет простые дела, доступные человеку, например убирается, подаёт пищу, зажигает огонь или приносит вещи. Он выполняет поручение, пока не завершит, затем ждёт нового. Если поручение уведёт его дальше 60 футов от тебя, заклинание заканчивается.</p>",
+        "previousDescriptions": [
+          "2f26b43b",
+          "38f0d749"
+        ]
       },
       "originSpell": true
     }

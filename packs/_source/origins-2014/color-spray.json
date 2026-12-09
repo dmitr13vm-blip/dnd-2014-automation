@@ -5,7 +5,7 @@
   "img": "icons/magic/light/projectile-beams-salvo-yellow.webp",
   "system": {
     "description": {
-      "value": "<p>Roll 6d10 and blind creatures from lowest current hit points up to the total until the end of your next turn. Creatures unable to see and unconscious creatures are exempt.</p>",
+      "value": "<p>A dazzling array of flashing, colored light springs from your hand. Roll 6d10; the total is how many hit points of creatures this spell can effect. Creatures in a 15-foot cone originating from you are affected in ascending order of their current hit points (ignoring unconscious creatures and creatures that can't see).</p><p>Starting with the creature that has the lowest current hit points, each creature affected by this spell is blinded until the spell ends. Subtract each creature's hit points from the total before moving on to the creature with the next lowest hit points. A creature's hit points must be equal to or less than the remaining total for that creature to be affected.</p><p><strong><em>At Higher Levels.</em></strong> When you cast this spell using a spell slot of 2nd level or higher, roll an additional 2d10 for each slot level above 1st.</p>",
       "chat": ""
     },
     "source": {
@@ -195,7 +195,11 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Цветные брызги",
-        "description": "<p>Брось 6к10. Начиная с меньших текущих хитов, ослепи цели в пределах суммы до конца своего следующего хода. Невидящие и бессознательные существа не учитываются.</p>"
+        "description": "<p>Брось 6к10. Результат показывает, на сколько текущих хитов существ действует вспышка. Учитывай существ в конусе 15 футов в порядке возрастания текущих хитов, за исключением бессознательных и тех, кто не может видеть. Если хитов цели не больше оставшейся суммы, она слепнет до конца твоего следующего хода. Вычти её хиты и перейди к следующей цели.</p><p><strong><em>На больших уровнях.</em></strong> К запасу добавляется 2к10 за каждый круг ячейки выше 1-го.</p>",
+        "previousDescriptions": [
+          "48f82844",
+          "33817aca"
+        ]
       },
       "originSpell": true
     }

@@ -27,7 +27,7 @@
       }
     },
     "description": {
-      "value": "<p>Your choice of effect is a brief harmless wind, moving a light object, or pushing a Medium or smaller creature five feet on a failed Strength save.</p>"
+      "value": "<p>Choose one effect within range. Push a Medium or smaller creature 5 feet away from you if it fails a Strength saving throw. Or move an unattended object weighing no more than 5 pounds up to 10 feet away without causing damage. Or make a harmless effect with air, such as rustling leaves or fabric.</p>"
     },
     "identifier": "gust",
     "ability": "int",
@@ -54,7 +54,11 @@
       "originSpell": true,
       "contentLocale": {
         "name": "Порыв",
-        "description": "<p>Небольшой порыв ветра может оттолкнуть Среднее или меньшее существо на 5 футов при провале спасброска Силы, сдвинуть лёгкий предмет или создать безвредный эффект.</p>"
+        "description": "<p>Выбери одно действие воздуха в пределах дальности. Существо Среднего размера или меньше совершает спасбросок Силы, при провале отодвигаясь от тебя на 5 футов. Или отодвинь на 10 футов предмет весом до 5 фунтов, который никто не носит и не несёт, без нанесения урона. Или создай безвредное движение воздуха, например шелест листьев или шорох ткани.</p>",
+        "previousDescriptions": [
+          "97febf04",
+          "cb5f03be"
+        ]
       }
     }
   }

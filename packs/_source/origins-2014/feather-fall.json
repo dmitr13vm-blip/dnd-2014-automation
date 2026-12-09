@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Slow falling targets to 60 feet per round. They take no falling damage if they land before the spell ends.</p>",
+      "value": "<p>Choose up to five falling creatures within range. A falling creature's rate of descent slows to 60 feet per round until the spell ends. If the creature lands before the spell ends, it takes no falling damage and can land on its feet, and the spell ends for that creature.</p>",
       "chat": ""
     },
     "source": {
@@ -134,7 +134,11 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Падение пёрышком",
-        "description": "<p>Цели падают со скоростью 60 футов за раунд. При приземлении до конца заклинания они не получают урон.</p>"
+        "description": "<p>Когда ты или видимое существо в пределах дальности падаете, выбери до пяти падающих существ в пределах дальности. Их скорость падения становится 60 футов за раунд. Если цель приземлится до завершения заклинания, она не получает урона от падения и может приземлиться на ноги. Для неё заклинание заканчивается.</p>",
+        "previousDescriptions": [
+          "18e1c782",
+          "3c1fae46"
+        ]
       },
       "originSpell": true
     }

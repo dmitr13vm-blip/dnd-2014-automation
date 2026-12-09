@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>You touch a creature. If it is poisoned, you neutralize the poison. If more than one poison afflicts the target, you neutralize one poison that you know is present, or you neutralize one at random.</p><p>For the duration, the target has advantage on saving throws against being &amp;Reference[poisoned apply=false], and it has resistance to poison damage.</p>"
+      "value": "<p>You touch a creature. If it is poisoned, you neutralize the poison. If more than one poison afflicts the target, you neutralize one poison that you know is present, or you neutralize one at random.</p><p>For the duration, the target has advantage on saving throws against being poisoned, and it has resistance to poison damage.</p>"
     },
     "source": {
       "rules": "2014",
@@ -135,12 +135,16 @@
       "paladinSpell": true,
       "contentLocale": {
         "name": "Защита от яда",
-        "description": "<p>Нейтрализуй один яд и дай существу защиту от яда на час.</p>",
+        "description": "<p>Коснись существа. Если оно отравлено, нейтрализуй один яд, который на него действует. При нескольких ядах выбери известный тебе или определи случайно.</p><p>На время действия цель получает сопротивление урону ядом и преимущество на спасброски против отравления.</p>",
         "oldDescription": "f4f0015b",
         "oldBook": "SRD 5.1",
         "activities": {
           "dnd5eactivity000": "Сотворить"
-        }
+        },
+        "previousDescriptions": [
+          "f887e32a",
+          "9e8049cd"
+        ]
       }
     }
   },

@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalSpell00051",
   "type": "spell",
   "name": "Searing Smite",
-  "img": "systems/dnd5e/icons/svg/items/spell.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "system": {
     "identifier": "searing-smite",
     "source": {
@@ -11,7 +11,7 @@
       "book": "PHB"
     },
     "description": {
-      "value": "<p>Your next melee weapon hit during the spell deals an extra 1d6 fire damage and ignites the target. At the start of each of its turns until the spell ends, the target makes a Constitution save. On failure it takes 1d6 fire damage. On success the spell ends. The flames also go out if the target or a creature within reach spends an action to put them out, or an effect such as immersion extinguishes them. The initial damage increases by 1d6 per slot level above 1st.</p>"
+      "value": "<p>The first time you hit with a melee weapon attack, add 1d6 fire damage to the hit and ignite the target. At the start of each of its turns the target makes a Constitution saving throw. It takes 1d6 fire damage on a failure. On a success the flames and the spell end.</p><p>The target or a creature within reach can use an action to put out the flames. Other effects that extinguish the flames, such as immersion in water, also end the spell.</p><p><strong><em>At Higher Levels.</em></strong> Increase the starting extra damage by 1d6 per slot level above 1st. The recurring fire damage is unchanged.</p>"
     },
     "level": 1,
     "method": "spell",
@@ -56,9 +56,14 @@
       "paladinSpell": true,
       "contentLocale": {
         "name": "Опаляющая кара",
-        "description": "<p>Следующее попадание рукопашной атакой оружием до конца заклинания наносит дополнительно 1к6 урона огнём и поджигает цель. В начале каждого своего хода цель совершает спасбросок Телосложения. При провале она получает 1к6 урона огнём, при успехе заклинание заканчивается. Цель или существо в досягаемости может погасить огонь действием. Пламя также гаснет при погружении в воду или схожем воздействии. Начальный урон увеличивается на 1к6 за каждый круг ячейки выше 1-го.</p>",
+        "description": "<p>При первом попадании рукопашным оружием до окончания заклинания оно причиняет дополнительно 1к6 урона огнём и поджигает цель. В начале каждого своего хода горящая цель совершает спасбросок Телосложения. При провале она получает 1к6 урона огнём, при успехе горение прекращается.</p><p>Цель или существо рядом может потратить действие и потушить пламя. Если его гасит другой эффект, например погружение в воду, заклинание также заканчивается.</p><p><strong><em>На больших уровнях.</em></strong> Начальный дополнительный урон увеличивается на 1к6 за каждый круг ячейки выше 1-го. Урон продолжающегося горения не меняется.</p>",
         "oldDescription": "f56e0e71",
-        "oldBook": "Player's Handbook (2014)"
+        "oldBook": "Player's Handbook (2014)",
+        "previousImage": "systems/dnd5e/icons/svg/items/spell.svg",
+        "previousDescriptions": [
+          "fa837fce",
+          "1cfaaf65"
+        ]
       }
     }
   },

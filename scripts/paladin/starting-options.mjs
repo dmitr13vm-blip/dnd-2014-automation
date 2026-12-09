@@ -1,13 +1,10 @@
 import { contentLanguage } from "../content-language.mjs";
-import { chooseOath, chooseOathDocument, hasOath } from "./actions.mjs";
+import { OATH_ADVANCEMENT, oathDocuments } from "./actions.mjs";
 import { escape, form, local, runOnce, select, warn } from "./foundry.mjs";
 import { MODULE, paladinLevel } from "./rules.mjs";
 
 const EQUIPMENT_PACK = `${MODULE}.equipment-2014`;
-const OATH_ADVANCEMENT = "DlaPalOathAdv003";
 const offeredEquipment = new Set();
-const offeredOath = new Set();
-const seenOathFlows = new WeakSet();
 
 function startingPaladin(actor) {
   const item = actor.classes?.paladin;
@@ -100,24 +97,31 @@ export async function offerStartingOptions(actor, closing) {
     offeredEquipment.add(actor.uuid);
     await startingEquipment(actor);
   }
-  if (paladinLevel(actor) >= 3 && !hasOath(actor) && !offeredOath.has(actor.uuid)) {
-    offeredOath.add(actor.uuid);
-    await chooseOath(actor);
-  }
 }
 
-export function openNativeOath(flow) {
+export async function openNativeOath(flow, html) {
   const actor = flow.manager?.actor;
   const advancement = flow.advancement;
-  if (!actor?.isOwner || advancement?.id !== OATH_ADVANCEMENT || advancement.value?.uuid
-    || seenOathFlows.has(flow)) return;
-  seenOathFlows.add(flow);
-  offeredOath.add(actor.uuid);
-  return runOnce(`${actor.uuid}.paladin-oath`, async () => {
-    const oath = await chooseOathDocument();
-    if (oath && flow.rendered && !advancement.value?.uuid) {
-      await advancement.apply(flow.level, { uuid: oath.uuid });
-      if (flow.rendered) flow.render();
+  const placeholder = html?.querySelector('[data-action="browse"]');
+  if (!actor?.isOwner || advancement?.id !== OATH_ADVANCEMENT || advancement.value?.uuid || !placeholder) return;
+  const oaths = await oathDocuments();
+  if (!oaths.length || advancement.value?.uuid || !placeholder.isConnected) return;
+
+  const field = placeholder.ownerDocument.createElement("select");
+  field.className = "full-width";
+  field.setAttribute("aria-label", local("SacredOath"));
+  field.add(new Option(placeholder.textContent.trim(), "", true, true));
+  field.options[0].disabled = true;
+  for (const oath of oaths) field.add(new Option(oath.name, oath.uuid));
+  placeholder.replaceWith(field);
+  field.addEventListener("change", async () => {
+    if (!oaths.some(oath => oath.uuid === field.value) || !flow.rendered) return;
+    field.disabled = true;
+    try {
+      await advancement.apply(flow.level, { uuid: field.value });
+      if (flow.rendered) await flow.render();
+    } finally {
+      field.disabled = false;
     }
   });
 }

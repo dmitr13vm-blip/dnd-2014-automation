@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Make a ranged spell attack. Choose acid, cold, fire, lightning, poison, or thunder for the damage.</p>"
+      "value": "<p>Choose acid, cold, fire, lightning, poison, or thunder and make a ranged spell attack against a creature you can see within range. The orb deals 3d8 damage of that type on a hit. It requires a diamond worth at least 50 gp, which the spell does not consume.</p><p><strong><em>At Higher Levels.</em></strong> Increase the damage by 1d8 per slot level above 1st.</p>"
     },
     "source": {
       "book": "PHB",
@@ -110,7 +110,11 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Хроматическая сфера",
-        "description": "<p>Соверши дальнобойную атаку заклинанием. Выбери урон кислотой, холодом, огнём, электричеством, ядом или звуком.</p>"
+        "description": "<p>Брось сферу энергии в видимую цель в пределах дальности. Выбери кислоту, холод, огонь, электричество, яд или звук и соверши дальнобойную атаку заклинанием. При попадании цель получает 3к8 урона выбранного типа. Для заклинания нужен алмаз стоимостью не менее 50 зм, который не расходуется.</p><p><strong><em>На больших уровнях.</em></strong> Урон увеличивается на 1к8 за каждый круг ячейки выше 1-го.</p>",
+        "previousDescriptions": [
+          "f8bdff4a",
+          "0eff2a6b"
+        ]
       },
       "originSpell": true
     }

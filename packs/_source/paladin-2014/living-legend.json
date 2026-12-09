@@ -2,7 +2,7 @@
   "_id": "DlaPLate00000021",
   "_key": "!items!DlaPLate00000021",
   "name": "Living Legend",
-  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "type": "feat",
   "system": {
     "identifier": "living-legend",
@@ -60,7 +60,8 @@
         "name": "Живая легенда",
         "description": "<p><strong>Живая легенда.</strong> На минуту получи преимущество на проверки Харизмы. Раз за свой ход можешь превратить промах оружием в попадание. Реакцией можешь перебросить проваленный спасбросок и принять новый результат. До отдыха повторы требуют ячейки 5-го круга.</p>",
         "oldDescription": "779a37cf",
-        "oldBook": "Tasha's Cauldron of Everything"
+        "oldBook": "Tasha's Cauldron of Everything",
+        "previousImage": "systems/dnd5e/icons/svg/items/feature.svg"
       }
     }
   }

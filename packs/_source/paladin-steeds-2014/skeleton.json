@@ -2,7 +2,7 @@
   "_id": "DlaSpellAlly0001",
   "name": "Skeleton",
   "type": "npc",
-  "img": null,
+  "img": "modules/dnd-2014-automation/assets/portraits/skeleton.webp",
   "system": {
     "identifier": "skeleton",
     "abilities": {
@@ -569,7 +569,7 @@
       "priority": 0
     },
     "texture": {
-      "src": null,
+      "src": "modules/dnd-2014-automation/assets/tokens/skeleton.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,
@@ -1048,7 +1048,9 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Скелет",
-        "description": "<p>Скелет, оживлённый заклинанием.</p>"
+        "description": "<p>Скелет, оживлённый заклинанием.</p>",
+        "previousTokenImage": "",
+        "previousImage": ""
       },
       "spellSummon": "skeleton"
     }

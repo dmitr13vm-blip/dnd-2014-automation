@@ -136,12 +136,16 @@
       "blessedWarriorSpell": true,
       "contentLocale": {
         "name": "Уход за умирающим",
-        "description": "<p>Коснись живого существа с нулём хитов, чтобы стабилизировать его.</p>",
+        "description": "<p>Коснись живого существа с 0 хитов. Оно становится стабилизированным. Заклинание не действует на нежить и конструктов и не восстанавливает хиты.</p>",
         "oldDescription": "0b9bac83",
         "oldBook": "SRD 5.1",
         "activities": {
           "dnd5eactivity000": "Сотворить"
-        }
+        },
+        "previousDescriptions": [
+          "d6dd0c30",
+          "da2f14ee"
+        ]
       }
     }
   },

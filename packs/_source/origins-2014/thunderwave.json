@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Creatures in a cube make Constitution saves. On a failure they take thunder damage and are pushed 10 feet. Success halves damage without a push.</p>",
+      "value": "<p>A wave of thunderous force sweeps out from you. Each creature in a 15-foot cube originating from you must make a constitution saving throw. On a failed save, a creature takes 2d8 thunder damage and is pushed 10 feet away from you. On a successful save, the creature takes half as much damage and isn't pushed.</p><p>In addition, unsecured objects that are completely within the area of effect are automatically pushed 10 feet away from you by the spell's effect, and the spell emits a thunderous boom audible out to 300 feet.</p><p><strong><em>At Higher Levels.</em></strong> When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d8 for each slot level above 1st.</p>",
       "chat": ""
     },
     "source": {
@@ -152,7 +152,11 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Волна грома",
-        "description": "<p>Существа в кубе совершают спасбросок Телосложения. При провале получают урон звуком и отталкиваются на 10 футов. При успехе получают половину урона и остаются на месте.</p>"
+        "description": "<p>Волна грома расходится от тебя, заполняя куб с ребром 15 футов. Каждое существо в кубе совершает спасбросок Телосложения. При провале оно получает 2к8 урона звуком и отталкивается на 10 футов, при успехе получает половину урона и остаётся на месте. Незакреплённые предметы целиком в области тоже отбрасываются на 10 футов. Гром слышен в пределах 300 футов.</p><p><strong><em>На больших уровнях.</em></strong> Урон растёт на 1к8 за каждый круг ячейки выше 1-го.</p>",
+        "previousDescriptions": [
+          "dd117f1f",
+          "f14a65e8"
+        ]
       },
       "originSpell": true
     }

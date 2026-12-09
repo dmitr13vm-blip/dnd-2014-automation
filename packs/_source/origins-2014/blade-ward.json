@@ -27,7 +27,7 @@
       }
     },
     "description": {
-      "value": "<p>You resist bludgeoning, piercing and slashing damage dealt by weapon attacks until the end of your next turn.</p>"
+      "value": "<p>Trace a protective sign in the air. Until the end of your next turn, you have resistance to bludgeoning, piercing, and slashing damage dealt by weapon attacks.</p>"
     },
     "identifier": "blade-ward",
     "ability": "int",
@@ -54,7 +54,11 @@
       "originSpell": true,
       "contentLocale": {
         "name": "Защита от оружия",
-        "description": "<p>До конца своего следующего хода получаешь сопротивление дробящему, колющему и рубящему урону атак оружием.</p>"
+        "description": "<p>Начерти в воздухе защитный знак. До конца своего следующего хода ты получаешь сопротивление дробящему, колющему и рубящему урону от атак оружием.</p>",
+        "previousDescriptions": [
+          "bfc509d1",
+          "7eb302e7"
+        ]
       }
     }
   }

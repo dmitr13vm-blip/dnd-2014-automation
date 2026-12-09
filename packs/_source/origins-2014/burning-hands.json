@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Targets in a cone make Dexterity saves against fire damage, taking half on a success. Loose flammable items ignite.</p>",
+      "value": "<p>As you hold your hands with thumbs touching and fingers spread, a thin sheet of flames shoots forth from your outstretched fingertips. Each creature in a 15-foot cone must make a dexterity saving throw. A creature takes 3d6 fire damage on a failed save, or half as much damage on a successful one.</p><p>The fire ignites any flammable objects in the area that aren't being worn or carried.</p><p><strong><em>At Higher Levels.</em></strong> When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d6 for each slot level above 1st.</p>",
       "chat": ""
     },
     "source": {
@@ -152,7 +152,11 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Огненные ладони",
-        "description": "<p>Цели в конусе совершают спасброски Ловкости против урона огнём. При успехе урон вдвое меньше. Горючие предметы в области загораются.</p>"
+        "description": "<p>Из протянутых рук вырывается огненный конус длиной 15 футов. Каждое существо в нём совершает спасбросок Ловкости. При провале оно получает 3к6 урона огнём, при успехе — половину. Легковоспламеняющиеся предметы в области загораются, если их никто не несёт и не носит.</p><p><strong><em>На больших уровнях.</em></strong> Урон вырастает на 1к6 за каждый круг ячейки выше 1-го.</p>",
+        "previousDescriptions": [
+          "030d182e",
+          "683aa922"
+        ]
       },
       "originSpell": true
     }

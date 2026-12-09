@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOathAb0010",
   "name": "Turn the Tide",
   "type": "feat",
-  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "system": {
     "identifier": "turn-the-tide",
     "source": {
@@ -44,7 +44,8 @@
         "oldBook": "Sword Coast Adventurer's Guide",
         "activities": {
           "DlaChannelAb0010": "Перелом хода битвы"
-        }
+        },
+        "previousImage": "systems/dnd5e/icons/svg/items/feature.svg"
       }
     }
   }

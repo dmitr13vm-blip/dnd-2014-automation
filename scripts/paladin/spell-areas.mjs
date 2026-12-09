@@ -96,7 +96,8 @@ function tickKey(combat) {
 async function damageFromArea(token, area, combat) {
   const { actor } = token;
   const turn = tickKey(combat);
-  if (actor.getFlag(MODULE, `areaTurns.${area.cast}`) === turn || actor.statuses.has("dead")) return;
+  const receipt = actor.getFlag(MODULE, `areaTurns.${area.cast}`);
+  if (receipt === turn || receipt?.turn === turn || receipt?.failed || actor.statuses.has("dead")) return;
   const activity = readDocument(area.activity);
   if (!activity) return;
   const cast = game.messages.get(area.cast);
@@ -108,9 +109,10 @@ async function damageFromArea(token, area, combat) {
     const caster = readDocument(area.source)?.actor;
     const users = [...game.users].filter(user => user.isGM || caster?.testUserPermission(user, "OWNER")
       || actor.testUserPermission(user, "OWNER"));
-    await ChatMessage.create({ content: `<p>${escape(local(save.total < dc ? "TruthFailed" : "TruthSaved", { actor: token.name }))}</p>`,
+    const failed = save.total < dc;
+    await actor.setFlag(MODULE, `areaTurns.${area.cast}`, { turn, failed });
+    await ChatMessage.create({ content: `<p>${escape(local(failed ? "TruthFailed" : "TruthSaved", { actor: token.name }))}</p>`,
       whisper: users.map(user => user.id) });
-    await actor.setFlag(MODULE, `areaTurns.${area.cast}`, turn);
     return;
   }
   let item = activity.item;

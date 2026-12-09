@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>You touch one object that is no larger than 10 feet in any dimension. Until the spell ends, the object sheds &amp;reference[bright light] in a 20-foot radius and &amp;reference[dim light] for an additional 20 feet. The light can be colored as you like. Completely covering the object with something opaque blocks the light. The spell ends if you cast it again or dismiss it as an action.</p><p>If you target an object held or worn by a hostile creature, that creature must succeed on a Dexterity saving throw to avoid the spell.</p>",
+      "value": "<p>You touch one object that is no larger than 10 feet in any dimension. Until the spell ends, the object sheds bright light in a 20-foot radius and dim light for an additional 20 feet. The light can be colored as you like. Completely covering the object with something opaque blocks the light. The spell ends if you cast it again or dismiss it as an action.</p><p>If you target an object held or worn by a hostile creature, that creature must succeed on a dexterity saving throw to avoid the spell.</p>",
       "chat": ""
     },
     "source": {
@@ -208,7 +208,11 @@
       "originSpell": true,
       "contentLocale": {
         "name": "Свет",
-        "description": "<p>Предмет испускает яркий свет на 20 футов и тусклый ещё на 20 футов в течение часа.</p>"
+        "description": "<p>Коснись предмета размером до 10 футов в любом измерении. Он испускает яркий свет в радиусе 20 футов и тусклый свет ещё на 20 футов. Цвет света можно выбрать. Непрозрачное покрытие блокирует свет. Заклинание прекращается, если ты сотворишь его снова или завершишь действием.</p><p>Если ты выбираешь предмет, который носит или держит враждебное существо, оно может избежать заклинания успешным спасброском Ловкости.</p>",
+        "previousDescriptions": [
+          "35045866",
+          "8fa9c37b"
+        ]
       }
     }
   },

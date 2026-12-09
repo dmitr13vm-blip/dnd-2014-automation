@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Choose an ability. The cursed target makes checks of that ability with disadvantage and takes an extra 1d6 necrotic damage each time you hit it with an attack.</p>"
+      "value": "<p>Curse a visible creature within range. Whenever you hit it with an attack, add 1d6 necrotic damage. Choose an ability. The target has disadvantage on ability checks using it. After the target drops to 0 hit points, you can use a bonus action on a subsequent turn to curse a new creature. Remove Curse ends the spell on the target.</p><p><strong><em>At Higher Levels.</em></strong> A 3rd- or 4th-level slot allows concentration for up to 8 hours. A slot of 5th level or higher allows it for up to 24 hours.</p>"
     },
     "source": {
       "book": "PHB",
@@ -68,7 +68,11 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Сглаз",
-        "description": "<p>Выбери характеристику. Проклятая цель совершает её проверки с помехой, а каждое твоё попадание атакой по цели наносит дополнительно 1к6 урона некротической энергией.</p>"
+        "description": "<p>Прокляни видимое существо в пределах дальности. Каждый раз, когда ты попадаешь по нему атакой, цель получает дополнительно 1к6 некротического урона. Выбери характеристику. Цель совершает с помехой проверки по ней, включая умения на её основе. Если цель упадёт до 0 хитов до окончания заклинания, в один из следующих ходов можешь бонусным действием перенести проклятие на другую цель. Снятие проклятия завершает эффект.</p><p><strong><em>На больших уровнях.</em></strong> Ячейка 3-го или 4-го круга даёт концентрацию до 8 часов, 5-го и выше — до 24 часов.</p>",
+        "previousDescriptions": [
+          "58b6e600",
+          "bb508361"
+        ]
       },
       "originSpell": true
     }

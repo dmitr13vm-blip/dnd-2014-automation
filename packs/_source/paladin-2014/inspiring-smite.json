@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOathAb0016",
   "name": "Inspiring Smite",
   "type": "feat",
-  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "system": {
     "identifier": "inspiring-smite",
     "source": {
@@ -44,7 +44,8 @@
         "oldBook": "Tasha’s Cauldron of Everything",
         "activities": {
           "DlaChannelAb0016": "Вдохновляющая кара"
-        }
+        },
+        "previousImage": "systems/dnd5e/icons/svg/items/feature.svg"
       }
     }
   }

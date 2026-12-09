@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Creatures within 10 feet make Strength saves against necrotic damage. On a failure they lose reactions until their next turn. Success halves the damage.</p>"
+      "value": "<p>Tendrils of darkness lash creatures within 10 feet of you. Each affected creature makes a Strength saving throw. On a failure it takes 2d6 necrotic damage and loses its reactions until the start of its next turn. On a success it takes half damage and keeps its reactions.</p><p><strong><em>At Higher Levels.</em></strong> Increase the damage by 1d6 for each slot level above 1st.</p>"
     },
     "source": {
       "book": "PHB",
@@ -110,7 +110,11 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Руки Хадара",
-        "description": "<p>Существа в 10 футах совершают спасбросок Силы против урона некротической энергией. При провале теряют реакции до своего следующего хода. При успехе урон вдвое меньше.</p>"
+        "description": "<p>Из тебя вырываются щупальца тьмы. Все другие существа в пределах 10 футов совершают спасбросок Силы. При провале цель получает 2к6 некротического урона и не может совершать реакции до начала своего следующего хода. При успехе она получает половину урона и сохраняет реакции.</p><p><strong><em>На больших уровнях.</em></strong> Урон увеличивается на 1к6 за каждый круг ячейки выше 1-го.</p>",
+        "previousDescriptions": [
+          "cc747ee3",
+          "757514fe"
+        ]
       },
       "originSpell": true
     }

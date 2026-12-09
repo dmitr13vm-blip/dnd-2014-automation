@@ -11,7 +11,7 @@
       "rules": "2014"
     },
     "description": {
-      "value": "<p>Choose any creatures you can see within 5 feet. Each takes 1d6 radiant damage on a failed Constitution save. Add a die at levels 5, 11, and 17.</p>"
+      "value": "<p>Speak a divine word. Each creature you choose and can see within 5 feet makes a Constitution saving throw. On a failure it takes 1d6 radiant damage.</p><p>The damage becomes 2d6 at 5th level, 3d6 at 11th level, and 4d6 at 17th level.</p>"
     },
     "level": 0,
     "school": "evo",
@@ -82,7 +82,11 @@
       "paladinSpell": false,
       "contentLocale": {
         "name": "Слово сияния",
-        "description": "<p>Выбери видимых существ в пределах 5 футов. Каждое получает 1к6 урона излучением при провале спасброска Телосложения. На 5-м, 11-м и 17-м уровнях добавляется кость.</p>"
+        "description": "<p>Произнеси священное слово. Каждое выбранное тобой видимое существо в пределах 5 футов совершает спасбросок Телосложения. При провале оно получает 1к6 урона излучением.</p><p>На 5-м, 11-м и 17-м уровнях урон увеличивается до 2к6, 3к6 и 4к6 соответственно.</p>",
+        "previousDescriptions": [
+          "c5b03654",
+          "14039375"
+        ]
       }
     }
   }

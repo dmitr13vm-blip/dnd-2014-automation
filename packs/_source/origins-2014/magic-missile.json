@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Three darts each deal 1d4 + 1 force damage and automatically hit designated creatures unless blocked by Shield.</p>",
+      "value": "<p>You create three glowing darts of magical force. Each dart hits a creature of your choice that you can see within range. A dart deals 1d4 + 1 force damage to its target. The darts all strike simultaneously, and you can direct them to hit one creature or several.</p><p><strong><em>At Higher Levels.</em></strong> When you cast this spell using a spell slot of 2nd level or higher, the spell creates one more dart for each slot level above 1st.</p>",
       "chat": ""
     },
     "source": {
@@ -150,7 +150,11 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Волшебная стрела",
-        "description": "<p>Три стрелы наносят по 1к4 + 1 урона силовым полем по выбранным существам. От них защищает заклинание «Щит».</p>"
+        "description": "<p>Создай три сияющих снаряда. Каждый поражает выбранное тобой видимое существо в пределах дальности и наносит 1к4 + 1 урона силовым полем. Все снаряды попадают одновременно и могут быть направлены в одну или разные цели.</p><p><strong><em>На больших уровнях.</em></strong> Создай один дополнительный снаряд за каждый круг ячейки выше 1-го.</p>",
+        "previousDescriptions": [
+          "3aafda2b",
+          "ed46e78b"
+        ]
       },
       "originSpell": true
     }

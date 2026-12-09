@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>You touch a creature, and that creature must succeed on a Wisdom saving throw or become cursed for the duration of the spell. When you cast this spell, choose the nature of the curse from the following options:</p><ul><li><p>Choose one ability score. While cursed, the target has disadvantage on ability checks and saving throws made with that ability score.</p></li><li><p>While cursed, the target has disadvantage on attack rolls against you.</p></li><li><p>While cursed, the target must make a Wisdom saving throw at the start of each of its turns. If it fails, it wastes its action that turn doing nothing.</p></li><li><p>While the target is cursed, your attacks and spells deal an extra 1d8 necrotic damage to the target.</p></li></ul><p>A remove curse spell ends this effect. At the DM's option, you may choose an alternative curse effect, but it should be no more powerful than those described above. The DM has final say on such a curse's effect.</p><p><strong>At Higher Levels.</strong> If you cast this spell using a spell slot of 4th level or higher, the duration is concentration, up to 10 minutes. If you use a spell slot of 5th level or higher, the duration is 8 hours. If you use a spell slot of 7th level or higher, the duration is 24 hours. If you use a 9th level spell slot, the spell lasts until it is dispelled. Using a spell slot of 5th level or higher grants a duration that doesn't require concentration.</p>"
+      "value": "<p>You touch a creature, and that creature must succeed on a wisdom saving throw or become cursed for the duration of the spell. When you cast this spell, choose the nature of the curse from the following options:</p><ul><li>Choose one ability score. While cursed, the target has disadvantage on ability checks and saving throws made with that ability score.</li><li>While cursed, the target has disadvantage on attack rolls against you.</li><li>While cursed, the target must make a wisdom saving throw at the start of each of its turns. If it fails, it wastes its action that turn doing nothing.</li><li>While the target is cursed, your attacks and spells deal an extra 1d8 necrotic damage to the target.</li></ul><p>A remove curse spell ends this effect. At the GM's option, you may choose an alternative curse effect, but it should be no more powerful than those described above. The GM has final say on such a curse's effect.</p><p><strong><em>At Higher Levels.</em></strong> If you cast this spell using a spell slot of 4th level or higher, the duration is concentration, up to 10 minutes. If you use a spell slot of 5th level or higher, the duration is 8 hours. If you use a spell slot of 7th level or higher, the duration is 24 hours. If you use a 9th level spell slot, the spell lasts until it is dispelled. Using a spell slot of 5th level or higher grants a duration that doesn't require concentration.</p>"
     },
     "source": {
       "book": "PHB",
@@ -208,9 +208,13 @@
       "paladinOptionalSpell": false,
       "contentLocale": {
         "name": "Проклятие",
-        "description": "<p>При провале спасброска Мудрости цель получает выбранное проклятие.</p>",
+        "description": "<p>Коснись существа. Оно совершает спасбросок Мудрости, при провале ты налагаешь одно проклятие. Варианты: выбери характеристику, проверки и спасброски по ней совершаются с помехой; цель атакует тебя с помехой; в начале каждого своего хода цель делает спасбросок Мудрости и при провале тратит действие впустую; твои атаки и заклинания причиняют цели дополнительно 1к8 некротического урона.</p><p>Снятие проклятия завершает заклинание. С разрешения ведущего можно придумать проклятие сопоставимой силы.</p><p><strong><em>На больших уровнях.</em></strong> При использовании ячейки 4-го круга длительность становится «концентрация, до 10 минут». На 5-м или 6-м круге — 8 часов, на 7-м или 8-м — 24 часа. Ячейка 9-го круга даёт длительность до рассеивания. Применения с 5-го круга больше не требуют концентрации.</p>",
         "oldDescription": "ee93eb03",
-        "oldBook": "SRD 5.1"
+        "oldBook": "SRD 5.1",
+        "previousDescriptions": [
+          "f0aa9d4d",
+          "9892d175"
+        ]
       }
     }
   },

@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>You touch one object that is no larger than 10 feet in any dimension. Until the spell ends, the object sheds bright in a 20-foot radius and dim for an additional 20 feet. The light can be colored as you like. Completely covering the object with something opaque blocks the light. The spell ends if you cast it again or dismiss it as an action.</p><p>If you target an object held or worn by a hostile creature, that creature must succeed on a Dexterity saving throw to avoid the spell.</p>"
+      "value": "<p>You touch one object that is no larger than 10 feet in any dimension. Until the spell ends, the object sheds bright light in a 20-foot radius and dim light for an additional 20 feet. The light can be colored as you like. Completely covering the object with something opaque blocks the light. The spell ends if you cast it again or dismiss it as an action.</p><p>If you target an object held or worn by a hostile creature, that creature must succeed on a dexterity saving throw to avoid the spell.</p>"
     },
     "source": {
       "rules": "2014",
@@ -203,13 +203,17 @@
       "blessedWarriorSpell": true,
       "contentLocale": {
         "name": "Свет",
-        "description": "<p>Предмет светится один час.</p>",
+        "description": "<p>Коснись предмета размером до 10 футов в любом измерении. Он испускает яркий свет в радиусе 20 футов и тусклый свет ещё на 20 футов. Цвет света можно выбрать. Непрозрачное покрытие блокирует свет. Заклинание прекращается, если ты сотворишь его снова или завершишь действием.</p><p>Если ты выбираешь предмет, который носит или держит враждебное существо, оно может избежать заклинания успешным спасброском Ловкости.</p>",
         "oldDescription": "d0a1cbec",
         "oldBook": "SRD 5.1",
         "activities": {
           "A0r24ncbAuYRHrRX": "Спасбросок против света",
           "x3oDVP0hPkb9fAa1": "Сотворить"
-        }
+        },
+        "previousDescriptions": [
+          "6ade3ce0",
+          "6fbf5e74"
+        ]
       }
     }
   },

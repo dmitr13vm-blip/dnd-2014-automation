@@ -2,7 +2,7 @@
   "_id": "DlaPLate00000006",
   "_key": "!items!DlaPLate00000006",
   "name": "Elder Champion",
-  "img": "systems/dnd5e/icons/svg/activity/transform.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "type": "feat",
   "system": {
     "identifier": "elder-champion",
@@ -60,7 +60,8 @@
         "name": "Древний защитник",
         "description": "<p><strong>Древний защитник.</strong> На минуту преобразись. В начале хода восстанавливай 10 хитов. Можешь творить заклинания паладина за бонусное действие вместо обычного. У врагов в 10 футах помеха на спасброски против этих заклинаний и Божественного канала.</p>",
         "oldDescription": "21166121",
-        "oldBook": "Player's Handbook (2014)"
+        "oldBook": "Player's Handbook (2014)",
+        "previousImage": "systems/dnd5e/icons/svg/activity/transform.svg"
       }
     }
   }

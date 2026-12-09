@@ -1,7 +1,7 @@
 {
   "name": "Holy Weapon",
   "type": "spell",
-  "img": "systems/dnd5e/icons/svg/items/spell.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "system": {
     "source": {
       "rules": "2014",
@@ -103,7 +103,7 @@
     "prepared": 0,
     "ability": "cha",
     "description": {
-      "value": "<p>Touch a weapon. For the duration it becomes magical, sheds bright light for 30 feet and dim light for another 30, and deals 2d8 extra radiant damage on weapon hits. As a bonus action, you can end the spell in a burst. Creatures you choose that you can see within 30 feet of the weapon make Constitution saves. Failure deals 4d8 radiant damage and blinds for one minute. Success halves the damage and avoids blindness. A creature can repeat the save at the end of each turn to end its blindness.</p>"
+      "value": "<p>Touch a weapon and fill it with radiant energy. For the duration, it becomes magical, sheds bright light for 30 feet and dim light for another 30 feet, and deals an extra 2d8 radiant damage when its attacks hit.</p><p>You may end the spell as a bonus action to release a burst. Each creature you choose and can see within 30 feet of the weapon makes a Constitution saving throw. On a failure it takes 4d8 radiant damage and is blinded for 1 minute. On a success it takes half damage without blindness. A blinded creature repeats the save at the end of each of its turns, ending the blindness on a success.</p>"
     }
   },
   "effects": [
@@ -134,12 +134,17 @@
       "paladinOptionalSpell": true,
       "contentLocale": {
         "name": "Святое оружие",
-        "description": "<p>Коснись оружия. До конца заклинания оно становится магическим, даёт яркий свет на 30 футов и тусклый ещё на 30, а его попадания наносят дополнительно 2к8 урона излучением. Бонусным действием можешь закончить заклинание вспышкой. Выбранные видимые существа в пределах 30 футов от оружия совершают спасбросок Телосложения. При провале они получают 4к8 урона излучением и ослеплены на 1 минуту. При успехе урон уменьшается вдвое и ослепления нет. В конце каждого своего хода существо может повторить спасбросок, чтобы закончить ослепление.</p>",
+        "description": "<p>Коснись оружия. Пока действует заклинание, оно становится магическим, испускает яркий свет на 30 футов и ещё столько же тусклого, а его атаки при попадании причиняют дополнительно 2к8 урона излучением.</p><p>Бонусным действием можешь закончить заклинание вспышкой. Выбери видимых существ в пределах 30 футов от оружия. Каждое совершает спасбросок Телосложения. При провале цель получает 4к8 урона излучением и ослеплена на 1 минуту. При успехе она получает половину урона и не слепнет. Ослеплённая цель повторяет спасбросок в конце каждого хода и снимает ослепление при успехе.</p>",
         "oldDescription": "f4bb1253",
         "oldBook": "Xanathar's Guide to Everything",
         "activities": {
           "DlaTierHolyBurst": "Рассеять вспышкой излучения"
-        }
+        },
+        "previousImage": "systems/dnd5e/icons/svg/items/spell.svg",
+        "previousDescriptions": [
+          "af72d127",
+          "28d57f3e"
+        ]
       }
     }
   }

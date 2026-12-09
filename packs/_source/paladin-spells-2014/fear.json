@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>You project a phantasmal image of a creature's worst fears. Each creature in a 30-foot cone must succeed on a Wisdom saving throw or drop whatever it is holding and become &amp;Reference[Frightened] for the duration.</p><p>While Frightened by this spell, a creature must take the Dash action and move away from you by the safest available route on each of its turns, unless there is nowhere to move. If the creature ends its turn in a location where it doesn't have line of sight to you, the creature can make a Wisdom saving throw. On a successful save, the spell ends for that creature.</p>"
+      "value": "<p>You project a phantasmal image of a creature's worst fears. Each creature in a 30-foot cone must succeed on a wisdom saving throw or drop whatever it is holding and become frightened for the duration.</p><p>While frightened by this spell, a creature must take the Dash action and move away from you by the safest available route on each of its turns, unless there is nowhere to move. If the creature ends its turn in a location where it doesn't have line of sight to you, the creature can make a wisdom saving throw. On a successful save, the spell ends for that creature.</p>"
     },
     "source": {
       "book": "PHB",
@@ -145,12 +145,16 @@
       "paladinOptionalSpell": false,
       "contentLocale": {
         "name": "Страх",
-        "description": "<p>Провалившие спасбросок Мудрости цели пугаются, роняют предметы и отступают.</p>",
+        "description": "<p>Покажи существам в 30-футовом конусе образ их самого сильного страха. Каждый совершает спасбросок Мудрости. При провале цель роняет всё, что держит, и испугана тобой до окончания заклинания.</p><p>Пока цель испугана этим заклинанием, каждый свой ход она использует Рывок и движется от тебя самым безопасным путём, если есть куда бежать. Если цель заканчивает ход там, где тебя не видит, она повторяет спасбросок. При успехе страх заканчивается.</p>",
         "oldDescription": "845045e8",
         "oldBook": "SRD 5.1",
         "activities": {
           "dnd5eactivity000": "Сотворить"
-        }
+        },
+        "previousDescriptions": [
+          "218cf10b",
+          "3fdbd588"
+        ]
       }
     }
   },

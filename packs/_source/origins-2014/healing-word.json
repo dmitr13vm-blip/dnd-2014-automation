@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Restore 1d4 plus your spellcasting modifier to a creature in range. Constructs and undead are excluded.</p>",
+      "value": "<p>A creature of your choice that you can see within range regains hit points equal to 1d4 + your spellcasting ability modifier. This spell has no effect on undead or constructs.</p><p><strong><em>At Higher Levels.</em></strong> When you cast this spell using a spell slot of 2nd level or higher, the healing increases by 1d4 for each slot level above 1st.</p>",
       "chat": ""
     },
     "source": {
@@ -140,7 +140,11 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Лечащее слово",
-        "description": "<p>Восстанови выбранному существу 1к4 плюс модификатор базовой характеристики хитов. Конструкты и нежить исключены.</p>"
+        "description": "<p>Видимое существо в пределах дальности восстанавливает 1к4 хитов плюс модификатор твоей заклинательной характеристики. Нежить и конструкты не получают лечения.</p><p><strong><em>На больших уровнях.</em></strong> Лечение увеличивается на 1к4 за каждый круг ячейки выше 1-го.</p>",
+        "previousDescriptions": [
+          "9850637b",
+          "414188dd"
+        ]
       },
       "originSpell": true
     }

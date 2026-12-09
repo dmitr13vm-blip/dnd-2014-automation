@@ -2,7 +2,7 @@
   "_id": "DlaTceSpell00004",
   "_key": "!items!DlaTceSpell00004",
   "type": "spell",
-  "img": "systems/dnd5e/icons/svg/schools/con.svg",
+  "img": "modules/dnd-2014-automation/assets/portraits/celestial-spirit-avenger.webp",
   "system": {
     "identifier": "summon-celestial",
     "level": 5,
@@ -78,7 +78,7 @@
       "rules": "2014"
     },
     "description": {
-      "value": "<p>Summon a celestial spirit in a space you can see within range, choosing Avenger or Defender. The spirit obeys you and takes its turn immediately after yours. It disappears at 0 HP or when the spell ends. At higher slot levels it gains AC, HP, and damage.</p>"
+      "value": "<p>A celestial spirit appears in an unoccupied space you can see within range. Choose the Avenger’s ranged offense or the Defender’s melee attack and protection for an ally. Use the corresponding Celestial Spirit stat block. Its AC, hit points, attacks and damage use the specified slot level.</p><p>The spirit is friendly to you and your allies. It shares your initiative and acts immediately after you. It obeys spoken commands without using your action. Without orders it Dodges and moves to avoid danger. It disappears at 0 hit points or when the spell ends.</p><p><strong><em>At Higher Levels.</em></strong> Use the level of the slot for the relevant values in the stat block.</p>"
     }
   },
   "effects": [],
@@ -90,7 +90,12 @@
       "paladinTceSpell": true,
       "contentLocale": {
         "name": "Призыв небожителя",
-        "description": "<p>Призови духа небожителя в видимую свободную клетку в пределах дальности, выбрав Мстителя или Защитника. Дух подчиняется тебе и ходит сразу после тебя. Он исчезает при 0 хитов или по окончании заклинания. С ячейкой более высокого круга его КД, хиты и урон растут.</p>"
+        "description": "<p>Призови небесного духа в свободное видимое место в пределах дальности. Выбери форму Мстителя с дальнобойной атакой или Защитника с рукопашной атакой и временными хитами для союзника. Используй соответствующий профиль небесного духа. КД, хиты, число атак и урон зависят от круга использованной ячейки.</p><p>Дух дружественен тебе и союзникам. Он разделяет твою инициативу и ходит сразу после тебя. Твои устные приказы не требуют действия. Без приказа он Уклоняется и избегает опасности. Дух исчезает при 0 хитов или окончании заклинания.</p><p><strong><em>На больших уровнях.</em></strong> Используй круг ячейки для всех параметров профиля, в которых указан круг заклинания.</p>",
+        "previousImage": "systems/dnd5e/icons/svg/schools/con.svg",
+        "previousDescriptions": [
+          "f3f754a6",
+          "2511ae2a"
+        ]
       }
     }
   }

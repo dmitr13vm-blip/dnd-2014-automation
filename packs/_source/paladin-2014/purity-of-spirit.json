@@ -2,7 +2,7 @@
   "_id": "DlaPLate00000002",
   "_key": "!items!DlaPLate00000002",
   "name": "Purity of Spirit",
-  "img": "systems/dnd5e/icons/svg/checked-shield.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
   "type": "feat",
   "system": {
     "identifier": "purity-of-spirit",
@@ -34,7 +34,8 @@
         "name": "Чистота духа",
         "description": "<p><strong>Чистота духа.</strong> На тебе постоянно действует защита от зла и добра.</p>",
         "oldDescription": "1aea563c",
-        "oldBook": "Player's Handbook (2014)"
+        "oldBook": "Player's Handbook (2014)",
+        "previousImage": "systems/dnd5e/icons/svg/checked-shield.svg"
       }
     }
   }

@@ -3,7 +3,7 @@
   "name": "Dancing Lights (tiny)",
   "type": "npc",
   "_id": "DlaSpellAlly0006",
-  "img": "",
+  "img": "modules/dnd-2014-automation/assets/portraits/dancing-lights.webp",
   "system": {
     "identifier": "dancing-lights-tiny",
     "currency": {
@@ -515,7 +515,7 @@
     "appendNumber": false,
     "prependAdjective": false,
     "texture": {
-      "src": "",
+      "src": "modules/dnd-2014-automation/assets/tokens/dancing-lights.webp",
       "scaleX": 1,
       "scaleY": 1,
       "tint": "#ffffff",
@@ -612,7 +612,9 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Пляшущий огонёк",
-        "description": "<p>Магический огонёк, дающий тусклый свет.</p>"
+        "description": "<p>Магический огонёк, дающий тусклый свет.</p>",
+        "previousTokenImage": "",
+        "previousImage": ""
       },
       "spellSummon": "dancing-lights-tiny"
     }

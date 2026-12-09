@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>This spell repairs a single break or tear in an object you touch, such as a broken chain link, two halves of a broken key, a torn cloak, or a leaking wineskin. As long as the break or tear is no larger than 1 foot in any dimension, you mend it, leaving no trace of the former damage.</p><p>This spell can physically repair a magic item or construct, but the spell can't restore magic to such an object.</p>",
+      "value": "<p>This spell repairs a single break or tear in an object you touch, such as a broken key, a torn cloak, or a leaking wineskin. As long as the break or tear is no longer than 1 foot in any dimension, you mend it, leaving no trace of the former damage.</p><p>This spell can physically repair a magic item or construct, but the spell can't restore magic to such an object.</p>",
       "chat": ""
     },
     "source": {
@@ -133,7 +133,11 @@
       "originSpell": true,
       "contentLocale": {
         "name": "Починка",
-        "description": "<p>Почини один разрыв или перелом размером не более 1 фута.</p>"
+        "description": "<p>Почини один разрыв или излом предмета, которого касаешься, например звено цепи, две половины ключа, дырку в бурдюке или разорванный плащ. Повреждение не может превышать 1 фут в любом измерении. После ремонта не остаётся следов.</p><p>Можно починить магический предмет или конструкт физически, но восстановить утраченную магию этим заклинанием нельзя.</p>",
+        "previousDescriptions": [
+          "94bfa213",
+          "64d8f6d9"
+        ]
       }
     }
   },

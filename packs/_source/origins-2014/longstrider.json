@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Increase a touched creature’s speed by 10 feet for the duration.</p>",
+      "value": "<p>You touch a creature. The target's speed increases by 10 feet until the spell ends.</p><p><strong><em>At Higher Levels.</em></strong> When you cast this spell using a spell slot of 2nd level or higher, you can target one additional creature for each spell slot above 1st.</p>",
       "chat": ""
     },
     "source": {
@@ -134,7 +134,11 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Скороход",
-        "description": "<p>Увеличь скорость существа, которого коснулся, на 10 футов на время заклинания.</p>"
+        "description": "<p>Коснись существа. Пока действует заклинание, его скорость увеличивается на 10 футов.</p><p><strong><em>На больших уровнях.</em></strong> Можно выбрать дополнительное существо за каждый круг ячейки выше 1-го.</p>",
+        "previousDescriptions": [
+          "dcff27fd",
+          "e6681df9"
+        ]
       },
       "originSpell": true
     }

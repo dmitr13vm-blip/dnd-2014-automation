@@ -11,7 +11,7 @@
       "rules": "2014"
     },
     "description": {
-      "value": "<p>Choose a creature you can see within 60 feet. On a failed Wisdom save it takes 1d8 necrotic damage, or 1d12 if it is missing any hit points. Add a die at levels 5, 11, and 17.</p>"
+      "value": "<p>Point at a visible creature within range. It makes a Wisdom saving throw against a funeral toll. On a failure it takes 1d8 necrotic damage. If it is already missing any hit points, roll 1d12 instead.</p><p>Increase the number of dice to two at 5th level, three at 11th level, and four at 17th level.</p>"
     },
     "level": 0,
     "school": "nec",
@@ -82,7 +82,11 @@
       "paladinSpell": false,
       "contentLocale": {
         "name": "Погребальный звон",
-        "description": "<p>Видимое существо в пределах 60 футов совершает спасбросок Мудрости. При провале оно получает 1к8 некротического урона или 1к12, если уже потеряло хиты. На 5-м, 11-м и 17-м уровнях добавляется кость.</p>"
+        "description": "<p>Укажи на видимое существо в пределах дальности. Оно слышит погребальный звон и совершает спасбросок Мудрости. При провале получает 1к8 некротического урона. Если у цели уже недостаёт хотя бы одного хита, вместо этого бросается 1к12.</p><p>На 5-м, 11-м и 17-м уровнях число костей увеличивается до двух, трёх и четырёх соответственно.</p>",
+        "previousDescriptions": [
+          "08c5a5fa",
+          "bc05f7ef"
+        ]
       }
     }
   }

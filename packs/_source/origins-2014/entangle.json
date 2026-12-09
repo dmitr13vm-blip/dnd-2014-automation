@@ -4,7 +4,7 @@
   "img": "icons/magic/nature/root-vine-entangle-foot-green.webp",
   "system": {
     "description": {
-      "value": "<p>Vegetation makes the area difficult terrain. Creatures there on casting make Strength saves or become restrained and can use an action to attempt a Strength check to escape.</p>",
+      "value": "<p>Grasping weeds and vines sprout from the ground in a 20-foot square starting form a point within range. For the duration, these plants turn the ground in the area into difficult terrain.</p><p>A creature in the area when you cast the spell must succeed on a strength saving throw or be restrained by the entangling plants until the spell ends. A creature restrained by the plants can use its action to make a Strength check against your spell save DC. On a success, it frees itself.</p><p>When the spell ends, the conjured plants wilt away.</p>",
       "chat": ""
     },
     "source": {
@@ -265,7 +265,11 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Опутывание",
-        "description": "<p>Растительность превращает область в труднопроходимую местность. Существа внутри при сотворении совершают спасбросок Силы. Опутанное существо может действием попытаться освободиться проверкой Силы.</p>"
+        "description": "<p>Сорняки и лозы покрывают квадрат с ребром 20 футов. Земля становится труднопроходимой. Каждое существо в области при сотворении совершает спасбросок Силы. При провале оно опутано лозами до окончания заклинания. Оно может потратить действие на проверку Силы против СЛ твоих заклинаний и освободиться при успехе. По окончании заклинания лозы увядают.</p>",
+        "previousDescriptions": [
+          "28470fcf",
+          "26fe4802"
+        ]
       },
       "originSpell": true
     }

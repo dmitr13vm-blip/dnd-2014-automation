@@ -2,7 +2,7 @@
   "_id": "DlaPLate00000016",
   "_key": "!items!DlaPLate00000016",
   "name": "Aura of the Guardian",
-  "img": "systems/dnd5e/icons/svg/checked-shield.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
   "type": "feat",
   "system": {
     "identifier": "aura-of-the-guardian",
@@ -33,7 +33,8 @@
         "name": "Аура стража",
         "description": "<p><strong>Аура стража.</strong> Реакцией прими урон цели в радиусе 10 футов, с 18-го уровня в 30 футах. Перенесённый урон нельзя уменьшить, остальные эффекты остаются на исходной цели.</p>",
         "oldDescription": "ef818907",
-        "oldBook": "Xanathar's Guide to Everything"
+        "oldBook": "Xanathar's Guide to Everything",
+        "previousImage": "systems/dnd5e/icons/svg/checked-shield.svg"
       }
     }
   }

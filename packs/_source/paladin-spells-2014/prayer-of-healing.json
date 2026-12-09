@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Choose up to six creatures you can see within range. Each regains 2d8 plus your spellcasting ability modifier HP. Undead and constructs do not benefit. For each slot level above 2nd, the healing increases by 1d8.</p>"
+      "value": "<p>After 10 minutes of prayer, choose up to six creatures you can see within range. Each regains hit points equal to 2d8 plus your spellcasting ability modifier. Undead and constructs cannot receive this healing.</p><p><strong><em>At Higher Levels.</em></strong> Each target regains an extra 1d8 hit points per slot level above 2nd.</p>"
     },
     "source": {
       "book": "PHB",
@@ -144,7 +144,11 @@
       "paladinTceSpell": true,
       "contentLocale": {
         "name": "Молитва лечения",
-        "description": "<p>Выбери до шести видимых существ в пределах дальности. Каждое восстанавливает 2к8 хитов плюс модификатор базовой характеристики заклинаний. Нежить и конструкты не получают лечения. За каждый круг ячейки выше 2-го лечение увеличивается на 1к8.</p>"
+        "description": "<p>Выбери до шести видимых существ в пределах дистанции. Каждое восстанавливает 2к8 хитов плюс модификатор твоей заклинательной характеристики. Заклинание не лечит нежить и конструктов. Сотворение занимает 10 минут.</p><p><strong><em>На больших уровнях.</em></strong> Лечение каждой цели увеличивается на 1к8 за каждый круг ячейки выше 2-го.</p>",
+        "previousDescriptions": [
+          "98ecd45e",
+          "e98eef65"
+        ]
       }
     }
   },

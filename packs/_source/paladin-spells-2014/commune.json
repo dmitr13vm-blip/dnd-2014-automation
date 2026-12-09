@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>You contact your deity or a divine proxy and ask up to three questions that can be answered with a yes or no. You must ask your questions before the spell ends. You receive a correct answer for each question.</p><p>Divine beings aren't necessarily omniscient, so you might receive \"unclear\" as an answer if a question pertains to information that lies beyond the deity's knowledge. In a case where a one-word answer could be misleading or contrary to the deity's interests, the DM might offer a short phrase as an answer instead.</p><p>If you cast the spell two or more times before finishing your next long rest, there is a cumulative 25 percent chance for each casting after the first that you get no answer. The DM makes this roll in secret.</p>"
+      "value": "<p>You contact your deity or a divine proxy and ask up to three questions that can be answered with a yes or no. You must ask your questions before the spell ends. You receive a correct answer for each question.</p><p>Divine beings aren't necessarily omniscient, so you might receive \"unclear\" as an answer if a question pertains to information that lies beyond the deity's knowledge. In a case where a one-word answer could be misleading or contrary to the deity's interests, the GM might offer a short phrase as an answer instead.</p><p>If you cast the spell two or more times before finishing your next long rest, there is a cumulative 25 percent chance for each casting after the first that you get no answer. The GM makes this roll in secret.</p>"
     },
     "source": {
       "book": "PHB",
@@ -136,12 +136,16 @@
       "paladinOptionalSpell": false,
       "contentLocale": {
         "name": "Общение",
-        "description": "<p>Задай божеству до трёх вопросов, на которые можно ответить кратко.</p>",
+        "description": "<p>Обратись к своему божеству или его посланнику. До окончания заклинания можно задать до трёх вопросов, на которые можно ответить «да» или «нет». Ответы верны в пределах знаний божества. Если оно не знает ответа, ты услышишь «неясно». Чтобы избежать двусмысленности или если одно слово вводит в заблуждение, ведущий может дать короткую фразу.</p><p>После первого сотворения до следующего продолжительного отдыха каждая повторная попытка увеличивает накопленный шанс остаться без ответа на 25%. Ведущий делает этот бросок тайно.</p>",
         "oldDescription": "203325cb",
         "oldBook": "SRD 5.1",
         "activities": {
           "0C0RsE07sDVMp6pA": "Сотворить"
-        }
+        },
+        "previousDescriptions": [
+          "ebbcf1c0",
+          "9bcd2fab"
+        ]
       }
     }
   },

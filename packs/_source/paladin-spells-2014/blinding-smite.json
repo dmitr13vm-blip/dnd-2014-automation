@@ -1,7 +1,7 @@
 {
   "name": "Blinding Smite",
   "type": "spell",
-  "img": "systems/dnd5e/icons/svg/items/spell.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "system": {
     "source": {
       "rules": "2014",
@@ -46,7 +46,7 @@
     "prepared": 0,
     "ability": "cha",
     "description": {
-      "value": "<p>Your first melee weapon hit during the spell deals 3d8 extra radiant damage. The target makes a Constitution saving throw or is blinded for the duration. A blinded target repeats the save at the end of each of its turns, ending the effect on itself on a success.</p>"
+      "value": "<p>The first time you hit with a melee weapon attack during the spell, the attack deals an extra 3d8 radiant damage. The target makes a Constitution saving throw. On a failure it is blinded for the spell’s duration. At the end of each of its turns it repeats the save, ending the blindness on a success.</p>"
     }
   },
   "effects": [],
@@ -58,9 +58,14 @@
       "paladinOptionalSpell": false,
       "contentLocale": {
         "name": "Ослепляющая кара",
-        "description": "<p>Первое попадание рукопашной атакой оружием до конца заклинания наносит дополнительно 3к8 урона излучением. Цель совершает спасбросок Телосложения. При провале она ослеплена до конца заклинания. В конце каждого своего хода ослеплённая цель повторяет спасбросок и прекращает эффект на себе при успехе.</p>",
+        "description": "<p>Когда ты впервые попадаешь рукопашной атакой оружием до окончания заклинания, цель получает дополнительно 3к8 урона излучением. Она совершает спасбросок Телосложения. При провале она слепнет до окончания заклинания. В конце каждого своего хода цель повторяет спасбросок. Успех прекращает ослепление.</p>",
         "oldDescription": "45772a78",
-        "oldBook": "Player's Handbook (2014)"
+        "oldBook": "Player's Handbook (2014)",
+        "previousImage": "systems/dnd5e/icons/svg/items/spell.svg",
+        "previousDescriptions": [
+          "cb7b12e0",
+          "d800f494"
+        ]
       }
     }
   }

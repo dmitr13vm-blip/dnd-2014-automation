@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Flame-like radiance descends on a creature that you can see within range. The target must succeed on a Dexterity saving throw or take 1d8 radiant damage. The target gains no benefit from cover for this saving throw.</p><p>The spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).</p>"
+      "value": "<p>Flame-like radiance descends on a creature that you can see within range. The target must succeed on a dexterity saving throw or take 1d8 radiant damage. The target gains no benefit from cover for this saving throw.</p><p>The spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).</p>"
     },
     "source": {
       "rules": "2014",
@@ -151,12 +151,16 @@
       "blessedWarriorSpell": true,
       "contentLocale": {
         "name": "Священное пламя",
-        "description": "<p>Видимое существо совершает спасбросок Ловкости против урона излучением.</p>",
+        "description": "<p>Излучение обрушивается на видимое существо в пределах дальности. Цель совершает спасбросок Ловкости или получает 1к8 урона излучением. Для этого спасброска она не получает бонуса от укрытия.</p><p>Урон увеличивается на 1к8 на 5-м, 11-м и 17-м уровнях персонажа.</p>",
         "oldDescription": "8c1124cf",
         "oldBook": "SRD 5.1",
         "activities": {
           "dnd5eactivity000": "Сотворить"
-        }
+        },
+        "previousDescriptions": [
+          "dc88fecd",
+          "4428a6aa"
+        ]
       }
     }
   },

@@ -1,7 +1,7 @@
 {
   "name": "Banishing Smite",
   "type": "spell",
-  "img": "systems/dnd5e/icons/svg/items/spell.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "system": {
     "source": {
       "rules": "2014",
@@ -46,7 +46,7 @@
     "prepared": 0,
     "ability": "cha",
     "description": {
-      "value": "<p>Your next weapon hit during the spell adds 5d10 force damage. If the hit leaves the target with 50 hit points or fewer, it is banished. A creature native to another plane goes home. A creature native to this plane goes to a harmless demiplane, is incapacitated there, and returns when the spell ends. It returns to the space it left or the nearest unoccupied space.</p>"
+      "value": "<p>The first time you hit a creature with a weapon attack during the spell, the hit deals an extra 5d10 force damage. If the hit leaves the target with 50 hit points or fewer, the spell banishes it.</p><p>A target native to a different plane returns to its home plane. A target native to the current plane becomes incapacitated in a harmless demiplane. When the spell ends it returns to the space it left, or to the nearest unoccupied space if necessary.</p>"
     }
   },
   "effects": [],
@@ -58,9 +58,14 @@
       "paladinOptionalSpell": false,
       "contentLocale": {
         "name": "Изгоняющая кара",
-        "description": "<p>Следующее попадание атакой оружием до конца заклинания наносит дополнительно 5к10 урона силовым полем. Если после попадания у цели остаётся 50 хитов или меньше, она изгоняется. Уроженец другого плана возвращается на свой план. Уроженец этого плана попадает в безопасный демиплан, где он недееспособен. По окончании заклинания он возвращается в прежнюю или ближайшую свободную клетку.</p>",
+        "description": "<p>Когда ты впервые попадаешь по существу атакой оружием до окончания заклинания, атака причиняет ему дополнительно 5к10 урона силовым полем. Если после этой атаки у цели остаётся 50 хитов или меньше, она изгоняется.</p><p>Существо, родное для другого плана, возвращается туда. Существо, родное для текущего плана, исчезает в безвредном карманном измерении и остаётся недееспособным до окончания заклинания. Затем оно возвращается на прежнее место или в ближайшее свободное пространство, если оно занято.</p>",
         "oldDescription": "1397a58c",
-        "oldBook": "Player's Handbook (2014)"
+        "oldBook": "Player's Handbook (2014)",
+        "previousImage": "systems/dnd5e/icons/svg/items/spell.svg",
+        "previousDescriptions": [
+          "85486c9e",
+          "7a93f1f1"
+        ]
       }
     }
   }

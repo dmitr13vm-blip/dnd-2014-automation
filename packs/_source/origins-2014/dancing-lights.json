@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>You create up to four torch-sized lights within range, making them appear as torches, lanterns, or glowing orbs that hover in the air for the duration. You can also combine the four lights into one glowing vaguely humanoid form of Medium size. Whichever form you choose, each light sheds &amp;reference[dim light] in a 10-foot radius.</p><p>As a bonus action on your turn, you can move the lights up to 60 feet to a new spot within range. A light must be within 20 feet of another light created by this spell, and a light winks out if it exceeds the spell's range.</p>",
+      "value": "<p>You create up to four torch-sized lights within range, making them appear as torches, lanterns, or glowing orbs that hover in the air for the duration. You can also combine the four lights into one glowing vaguely humanoid form of Medium size. Whichever form you choose, each light sheds dim light in a 10-foot radius.</p><p>As a bonus action on your turn, you can move the lights up to 60 feet to a new spot within range. A light must be within 20 feet of another light created by this spell, and a light winks out if it exceeds the spell's range.</p>",
       "chat": ""
     },
     "source": {
@@ -172,7 +172,11 @@
       "originSpell": true,
       "contentLocale": {
         "name": "Пляшущие огоньки",
-        "description": "<p>Создай до четырёх движущихся огней. Каждый даёт тусклый свет в радиусе 10 футов.</p>"
+        "description": "<p>Создай до четырёх огоньков размером с факел в пределах дальности. Они могут выглядеть как факелы, фонари или шары либо объединиться в одну светящуюся фигуру Среднего размера. Каждый источник испускает тусклый свет в радиусе 10 футов.</p><p>Бонусным действием можно сдвинуть огни на 60 футов в пределах дальности. Каждый огонёк должен находиться в пределах 20 футов от другого огонька. Огонёк за пределами дальности гаснет.</p>",
+        "previousDescriptions": [
+          "175a6b6c",
+          "fd367fa2"
+        ]
       }
     }
   },

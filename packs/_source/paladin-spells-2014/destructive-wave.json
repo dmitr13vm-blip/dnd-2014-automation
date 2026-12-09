@@ -1,7 +1,7 @@
 {
   "name": "Destructive Wave",
   "type": "spell",
-  "img": "systems/dnd5e/icons/svg/items/spell.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "system": {
     "source": {
       "rules": "2014",
@@ -92,7 +92,7 @@
     "prepared": 0,
     "ability": "cha",
     "description": {
-      "value": "<p>Creatures you choose within 30 feet make Constitution saves. On a failure, a creature takes 5d6 thunder damage and 5d6 damage of your choice, radiant or necrotic, and falls prone. On a success, it takes half damage and stays standing.</p>"
+      "value": "<p>Strike the ground and choose any creatures within 30 feet. Each makes a Constitution saving throw. On a failure a target takes 5d6 thunder damage and 5d6 of either radiant or necrotic damage, your choice, and falls prone. On a success it takes half damage and stays standing.</p>"
     }
   },
   "effects": [
@@ -120,9 +120,14 @@
       "paladinOptionalSpell": false,
       "contentLocale": {
         "name": "Разрушительная волна",
-        "description": "<p>Выбранные тобой существа в пределах 30 футов совершают спасброски Телосложения. При провале существо получает 5к6 урона звуком и 5к6 урона излучением или некротической энергией по твоему выбору, после чего падает ничком. При успехе оно получает половину урона и не падает.</p>",
+        "description": "<p>Ударь по земле. Каждое выбранное тобой существо в пределах 30 футов совершает спасбросок Телосложения. При провале оно получает 5к6 урона звуком и 5к6 урона излучением или некротической энергией по твоему выбору и падает ничком. При успехе оно получает половину урона и не падает.</p>",
         "oldDescription": "7982358b",
-        "oldBook": "Player's Handbook (2014)"
+        "oldBook": "Player's Handbook (2014)",
+        "previousImage": "systems/dnd5e/icons/svg/items/spell.svg",
+        "previousDescriptions": [
+          "785ad7ac",
+          "129555a0"
+        ]
       }
     }
   }

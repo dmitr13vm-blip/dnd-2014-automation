@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOath000003",
   "name": "Oath of Vengeance",
   "type": "subclass",
-  "img": "systems/dnd5e/icons/svg/subclass.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "system": {
     "identifier": "oath-of-vengeance",
     "classIdentifier": "paladin",
@@ -92,7 +92,8 @@
         "name": "Клятва мести",
         "description": "<p>Паладины Клятвы мести преследуют виновников тяжких злодеяний, направляют силы против величайшего зла и помогают жертвам тех, кого не смогли остановить. Варианты Божественного канала — «Отречение от врага» и «Обет вражды». На 7-м, 15-м и 20-м уровнях они получают «Неумолимого мстителя», «Душу мести» и «Ангела-мстителя».</p>",
         "oldDescription": "811c9dc5",
-        "oldBook": "Player's Handbook (2014)"
+        "oldBook": "Player's Handbook (2014)",
+        "previousImage": "systems/dnd5e/icons/svg/subclass.svg"
       }
     }
   }

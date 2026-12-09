@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalFeat000007",
   "name": "Sacred Oath",
   "type": "feat",
-  "img": "systems/dnd5e/icons/svg/subclass.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "system": {
     "identifier": "sacred-oath",
     "source": {
@@ -40,7 +40,8 @@
         "oldBook": "SRD 5.1",
         "activities": {
           "DlaChooseOath001": "Выбрать священную клятву"
-        }
+        },
+        "previousImage": "systems/dnd5e/icons/svg/subclass.svg"
       }
     }
   }

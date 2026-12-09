@@ -1,6 +1,6 @@
 import { automationEnabled, passesRule, requirementMode, ruleValue } from "./rule-config.mjs";
 import { activePower } from "./paladin/progression.mjs";
-import { measureWithin } from "./geometry.mjs";
+import { measureDistance, measureWithin, toSceneDistance } from "./geometry.mjs";
 import { activeToken, confirmRule, enqueue, escape, form, local, noTotalCover, readDocument, registerMovementRule, runOnce, select, warn } from "./paladin/foundry.mjs";
 import { MODULE } from "./paladin/rules.mjs";
 
@@ -230,7 +230,7 @@ async function applyGrip(message) {
   await target.createEmbeddedDocuments("ActiveEffect", [{
     ...nativeStatus("grappled"), name: local("VampireGrip"), origin: activity.item.uuid,
     flags: { [MODULE]: { vampireGrip: { attack: message.id, source: source.uuid,
-      sourceToken: sourceToken.uuid, targetToken: token.uuid } } }
+      sourceToken: sourceToken.uuid, targetToken: token.uuid, initialDistance: measureDistance(sourceToken, token) } } }
   }]);
 }
 
@@ -252,19 +252,61 @@ async function escapeGrip(actor) {
   }
 }
 
-async function cleanGrips(scene) {
-  if (!game.user.isActiveGM || !scene) return;
+function teleportMovement(move) {
+  const waypoints = move?.passed?.waypoints?.length ? move.passed.waypoints : move?.pending?.waypoints;
+  // Foundry marks forced displacement as teleport-like for movement costs, but a shove is still displacement.
+  return waypoints?.some(({ action }) => !["displace", "fall"].includes(action)
+    && (CONFIG.Token?.movement?.actions?.[action]?.teleport || ["blink", "teleport"].includes(action)));
+}
+
+function restrictGrappledMovement(token, move) {
+  if (!["dragging", "keyboard"].includes(move.method) || teleportMovement(move) || !move.pending?.distance) return;
+  if (move.pending.waypoints.length && move.pending.waypoints.every(waypoint =>
+    ["displace", "fall"].includes(waypoint.action))) return;
+  const effect = grips(token.actor).find(effect => {
+    const grip = effect.getFlag(MODULE, "vampireGrip");
+    return grip.targetToken === token.uuid && spawnAutomated(readDocument(grip.sourceToken)?.actor);
+  });
+  if (effect) return { key: "VampireGripMovement", document: readDocument(effect.origin) };
+}
+
+async function cleanGrips(scene, movement) {
   const actors = new Set([...scene.tokens].map(token => token.actor).filter(Boolean));
   for (const actor of actors) {
-    const released = grips(actor).filter(effect => {
+    if (!actor.isOwner) continue;
+    const released = [];
+    for (const effect of grips(actor)) {
       const grip = effect.getFlag(MODULE, "vampireGrip");
       const source = readDocument(grip.sourceToken);
       const target = readDocument(grip.targetToken);
-      return !source?.actor || !target || source.parent !== target.parent
-        || !source.actor.system.attributes.hp.value || hasStatus(source.actor, [...INCAPACITATED, "dead"])
-        || !passesRule(measureWithin(source, target, setting("grappleReach", readDocument(effect.origin) ?? source.actor)),
-          source.actor);
-    }).map(effect => effect.id);
+      if (!source?.actor || !target || source.parent !== target.parent
+        || !source.actor.system.attributes.hp.value || hasStatus(source.actor, [...INCAPACITATED, "dead"])) {
+        released.push(effect.id);
+        continue;
+      }
+      const moved = movement?.token;
+      const isSource = moved?.uuid === source.uuid;
+      const isTarget = moved?.uuid === target.uuid;
+      if (grip.initialDistance !== undefined && !isSource && !isTarget) continue;
+      if ((isSource || isTarget) && teleportMovement(movement.move)) {
+        released.push(effect.id);
+        continue;
+      }
+      const origin = movement?.move.origin;
+      const initialDistance = grip.initialDistance ?? measureDistance(source, target, {
+        from: isSource ? origin : undefined, to: isTarget ? origin : undefined
+      });
+      const threshold = toSceneDistance(scene.grid, setting("grappleBreakDistance", readDocument(effect.origin) ?? source.actor));
+      const positions = movement?.move.passed?.waypoints?.length ? movement.move.passed.waypoints : [undefined];
+      const separated = positions.some(position => {
+        const distance = measureDistance(source, target, {
+          from: isSource ? position : undefined, to: isTarget ? position : undefined
+        }) - initialDistance;
+        return distance > 0 && distance + 1e-6 >= threshold;
+      });
+      if (separated) released.push(effect.id);
+      else if (grip.initialDistance === undefined) await effect.setFlag(MODULE, "vampireGrip", { ...grip, initialDistance });
+    }
     if (released.length) await actor.deleteEmbeddedDocuments("ActiveEffect", released);
   }
 }
@@ -490,6 +532,7 @@ export function registerVampireHooks(supported, waitForAttack) {
   Hooks.once?.("setup", () => installAttackCheck(supported));
   const turns = new Map();
   const healing = new Map();
+  const gripUpdates = new Map();
   Hooks.on("combatTurnChange", (combat, previous, current) => {
     if (!supported() || !game.user.isActiveGM
       || (previous?.combatantId === current?.combatantId && previous?.round === current?.round)) return;
@@ -528,15 +571,18 @@ export function registerVampireHooks(supported, waitForAttack) {
     if (supported()) restoreBiteReduction(actor, result, config);
   });
   registerMovementRule(supported, blockResidence);
+  registerMovementRule(supported, restrictGrappledMovement);
   Hooks.on("updateChatMessage", (message, changes) => {
     if (supported() && changes.flags?.[MODULE]?.vampireGrapple) {
       void runOnce(`${message.id}.vampire-grip`, () => applyGrip(message));
     }
   });
-  const releaseBrokenGrips = scene => {
-    if (supported()) void runOnce(`${scene?.id}.vampire-grips`, () => cleanGrips(scene));
+  const releaseBrokenGrips = (scene, movement) => {
+    if (scene && supported() && game.user.isActiveGM) {
+      void enqueue(gripUpdates, scene.id, () => runOnce(`${scene.id}.vampire-grips`, () => cleanGrips(scene, movement)));
+    }
   };
-  Hooks.on("updateToken", token => releaseBrokenGrips(token.parent));
+  Hooks.on("moveToken", (token, move) => releaseBrokenGrips(token.parent, { token, move }));
   Hooks.on("deleteToken", token => releaseBrokenGrips(token.parent));
   Hooks.on("updateActor", (actor, changes, _options, userId) => {
     if (!supported()) return;

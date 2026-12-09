@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>When you are damaged by a creature within 60 feet of you that you can see, you point your finger, and the creature that damaged you is momentarily surrounded by hellish flames. The creature must make a Dexterity saving throw. It takes 2d10 fire damage on a failed save, or half as much damage on a successful one.</p><p><strong>At Higher Levels.</strong> When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d10 for each slot level above 1st.</p>"
+      "value": "<p>You point your finger, and the creature that damaged you is momentarily surrounded by hellish flames. The creature must make a dexterity saving throw. It takes 2d10 fire damage on a failed save, or half as much damage on a successful one.</p><p><strong><em>At Higher Levels.</em></strong> When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d10 for each slot level above 1st.</p>"
     },
     "source": {
       "rules": "2014",
@@ -151,12 +151,16 @@
       "paladinSpell": false,
       "contentLocale": {
         "name": "Адское возмездие",
-        "description": "<p>Нанёсшее тебе урон существо совершает спасбросок Ловкости против урона огнём.</p>",
+        "description": "<p>Реакцией укажи на видимое существо в пределах 60 футов, которое только что причинило тебе урон. Его охватывает адское пламя. Оно совершает спасбросок Ловкости и получает 2к10 урона огнём при провале или половину при успехе.</p><p><strong><em>На больших уровнях.</em></strong> Урон увеличивается на 1к10 за каждый круг ячейки выше 1-го.</p>",
         "oldDescription": "857daf0f",
         "oldBook": "SRD 5.1",
         "activities": {
           "dnd5eactivity000": "Сотворить"
-        }
+        },
+        "previousDescriptions": [
+          "bf446185",
+          "cec2829c"
+        ]
       }
     }
   },

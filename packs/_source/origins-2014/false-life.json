@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Gain 1d4 + 4 temporary hit points for the duration.</p>",
+      "value": "<p>Bolstering yourself with a necromantic facsimile of life, you gain 1d4 + 4 temporary hit points for the duration.</p><p><strong><em>At Higher Levels.</em></strong> When you cast this spell using a spell slot of 2nd level or higher, you gain 5 additional temporary hit points for each slot level above 1st.</p>",
       "chat": ""
     },
     "source": {
@@ -148,7 +148,11 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Псевдожизнь",
-        "description": "<p>До окончания заклинания получи 1к4 + 4 временных хита.</p>"
+        "description": "<p>На время действия заклинания ты получаешь 1к4 + 4 временных хита.</p><p><strong><em>На больших уровнях.</em></strong> Получи ещё 5 временных хитов за каждый круг ячейки выше 1-го.</p>",
+        "previousDescriptions": [
+          "74c58510",
+          "7e644794"
+        ]
       },
       "originSpell": true
     }

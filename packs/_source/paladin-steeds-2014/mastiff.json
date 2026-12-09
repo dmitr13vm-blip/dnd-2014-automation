@@ -2,7 +2,7 @@
   "_id": "DlaPalSteed00005",
   "name": "Mastiff",
   "type": "npc",
-  "img": "icons/svg/pawprint.svg",
+  "img": "modules/dnd-2014-automation/assets/portraits/mastiff.webp",
   "system": {
     "identifier": "mastiff",
     "abilities": {
@@ -561,7 +561,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "icons/svg/pawprint.svg",
+      "src": "modules/dnd-2014-automation/assets/tokens/mastiff.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,
@@ -914,7 +914,7 @@
       "_id": "x7CCsBHt25vK3iX4",
       "name": "Keen Hearing and Smell",
       "type": "feat",
-      "img": "icons/svg/pawprint.svg",
+      "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
       "system": {
         "description": {
           "value": "<p>The monster has advantage on Wisdom (Perception) checks that rely on hearing or smell.</p>"
@@ -958,7 +958,8 @@
           "contentLocale": {
             "name": "Острый слух и нюх",
             "description": "<p>Зверь совершает с преимуществом проверки Мудрости (Внимательность), полагающиеся на слух или обоняние.</p>",
-            "oldDescription": "885ebfff"
+            "oldDescription": "885ebfff",
+            "previousImage": "icons/svg/pawprint.svg"
           }
         }
       },
@@ -973,7 +974,9 @@
         "name": "Мастиф",
         "description": "<p>Дух, призванный паладином. Используй параметры формы с типом существа, выбранным при призыве.</p>",
         "oldDescription": "0aa472b2",
-        "oldBook": "SRD 5.1"
+        "oldBook": "SRD 5.1",
+        "previousTokenImage": "icons/svg/pawprint.svg",
+        "previousImage": "icons/svg/pawprint.svg"
       }
     }
   },

@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>You call forth spirits to protect you. They flit around you to a distance of 15 feet for the duration. If you are good or neutral, their spectral form appears angelic or fey (your choice). If you are evil, they appear fiendish.</p><p>When you cast this spell, you can designate any number of creatures you can see to be unaffected by it. An affected creature's speed is halved in the area, and when the creature enters the area for the first time on a turn or starts its turn there, it must make a Wisdom saving throw. On a failed save, the creature takes 3d8 radiant damage (if you are good or neutral) or 3d8 necrotic damage (if you are evil). On a successful save, the creature takes half as much damage.</p><p><strong>At Higher Levels.</strong> When you cast this spell using a spell slot of 4th level or higher, the damage increases by 1d8 for each slot level above 3rd.</p>"
+      "value": "<p>You call forth spirits to protect you. They flit around you to a distance of 15 feet for the duration. If you are good or neutral, their spectral form appears angelic or fey (your choice). If you are evil, they appear fiendish.</p><p>When you cast this spell, you can designate any number of creatures you can see to be unaffected by it. An affected creature's speed is halved in the area, and when the creature enters the area for the first time on a turn or starts its turn there, it must make a wisdom saving throw. On a failed save, the creature takes 3d8 radiant damage (if you are good or neutral) or 3d8 necrotic damage (if you are evil). On a successful save, the creature takes half as much damage.</p><p><strong><em>At Higher Levels.</em></strong> When you cast this spell using a spell slot of 4th level or higher, the damage increases by 1d8 for each slot level above 3rd.</p>"
     },
     "source": {
       "book": "PHB",
@@ -220,13 +220,17 @@
       "paladinOptionalSpell": false,
       "contentLocale": {
         "name": "Духовные стражи",
-        "description": "<p>Выбери существ, которых духи пощадят. Остальные замедляются и получают урон в области со спасброском Мудрости.</p>",
+        "description": "<p>Духи охраняют тебя в радиусе 15 футов, перемещаясь вместе с тобой. При сотворении выбери видимых существ, которых духи не затронут. У прочих существ скорость в области уменьшается вдвое.</p><p>Существо, впервые за ход вошедшее в область или начавшее ход в ней, совершает спасбросок Мудрости. При провале оно получает 3к8 урона излучением, если твой персонаж добрый или нейтральный, либо некротического урона, если он злой. При успехе — половину.</p><p><strong><em>На больших уровнях.</em></strong> Урон увеличивается на 1к8 за каждый круг ячейки выше 3-го.</p>",
         "oldDescription": "f58e3ddd",
         "oldBook": "SRD 5.1",
         "activities": {
           "dnd5eactivity000": "Спасбросок в начале хода или при входе",
           "0vosgb6402pwvwVt": "Сотворить"
-        }
+        },
+        "previousDescriptions": [
+          "9d778c45",
+          "0f15e189"
+        ]
       }
     }
   },

@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>A creature that can hear you makes a Wisdom save against psychic damage. On a failure it uses its reaction, if available, to move away from you without entering obvious danger.</p>"
+      "value": "<p>Choose a creature within range and whisper a note only that creature hears. On a failed Wisdom saving throw it takes 3d6 psychic damage and immediately uses its reaction, if available, to move as far as its speed allows away from you. It avoids obvious dangers. On a success it takes half damage without moving. A deafened target automatically succeeds.</p><p><strong><em>At Higher Levels.</em></strong> Add 1d6 damage per slot level above 1st.</p>"
     },
     "source": {
       "book": "PHB",
@@ -98,7 +98,11 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Диссонирующий шёпот",
-        "description": "<p>Существо, которое тебя слышит, совершает спасбросок Мудрости против психического урона. При провале оно тратит доступную реакцию, чтобы удалиться от тебя, избегая явной опасности.</p>"
+        "description": "<p>Видимая цель не обязательна, но выбранное существо в пределах дальности должно слышать твой шёпот. Оно совершает спасбросок Мудрости. При провале получает 3к6 психического урона и сразу тратит доступную реакцию, чтобы как можно дальше удалиться от тебя, избегая явно опасных мест. При успехе получает половину урона и не перемещается. Оглохшая цель автоматически преуспевает.</p><p><strong><em>На больших уровнях.</em></strong> Урон повышается на 1к6 за каждый круг ячейки выше 1-го.</p>",
+        "previousDescriptions": [
+          "731b2894",
+          "a16a4081"
+        ]
       },
       "originSpell": true
     }

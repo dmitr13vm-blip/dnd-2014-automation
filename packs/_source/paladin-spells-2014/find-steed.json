@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>You summon a spirit that assumes the form of an unusually intelligent, strong, and loyal steed, creating a long-lasting bond with it. Appearing in an unoccupied space within range, the steed takes on a form that you choose, such as a warhorse, a pony, a camel, an elk, or a mastiff. (Your DM might allow other animals to be summoned as steeds.) The steed has the statistics of the chosen form, though it is a celestial, fey, or fiend (your choice) instead of its normal type. Additionally, if your steed has an Intelligence of 5 or less, its Intelligence becomes 6, and it gains the ability to understand one language of your choice that you speak.</p><p>Your steed serves you as a mount, both in combat and out, and you have an instinctive bond with it that allows you to fight as a seamless unit. While mounted on your steed, you can make any spell you cast that targets only you also target your steed.</p><p>When the steed drops to 0 hit points, it disappears, leaving behind no physical form. You can also dismiss your steed at any time as an action, causing it to disappear. In either case, casting this spell again summons the same steed, restored to its hit point maximum.</p><p>While your steed is within 1 mile of you, you can communicate with it telepathically.</p><p>You can't have more than one steed bonded by this spell at a time. As an action, you can release the steed from its bond at any time, causing it to disappear.</p>"
+      "value": "<p>You summon a spirit that assumes the form of an unusually intelligent, strong, and loyal steed, creating a long-lasting bond with it. Appearing in an unoccupied space within range, the steed takes on a form that you choose, such as a warhorse, a pony, a camel, an elk, or a mastiff. (Your GM might allow other animals to be summoned as steeds.) The steed has the statistics of the chosen form, though it is a celestial, fey, or fiend (your choice) instead of its normal type. Additionally, if your steed has an Intelligence of 5 or less, its Intelligence becomes 6, and it gains the ability to understand one language of your choice that you speak.</p><p>Your steed serves you as a mount, both in combat and out, and you have an instinctive bond with it that allows you to fight as a seamless unit. While mounted on your steed, you can make any spell you cast that targets only you also target your steed.</p><p>When the steed drops to 0 hit points, it disappears, leaving behind no physical form. You can also dismiss your steed at any time as an action, causing it to disappear. In either case, casting this spell again summons the same steed, restored to its hit point maximum.</p><p>While your steed is within 1 mile of you, you can communicate with it telepathically.</p><p>You can't have more than one steed bonded by this spell at a time. As an action, you can release the steed from its bond at any time, causing it to disappear.</p>"
     },
     "source": {
       "rules": "2014",
@@ -206,12 +206,16 @@
       "paladinSpell": true,
       "contentLocale": {
         "name": "Поиск скакуна",
-        "description": "<p>Призови верного духа-скакуна. Выбери его форму вместе с ведущим.</p>",
+        "description": "<p>Призови духа в свободное место в пределах дальности. Обычно он принимает облик боевого коня, пони, верблюда, лося или мастифа. Используй характеристики выбранной формы, но тип духа — небожитель, фея или исчадие по твоему выбору. Если его Интеллект не выше 5, он становится 6, и скакун понимает один известный тебе язык.</p><p>Скакун служит тебе в бою и вне его. Пока едешь на нём, можешь распространить на него заклинание, которое направлено исключительно на тебя. Вы можете мысленно общаться в пределах 1 мили.</p><p>Скакун исчезает при 0 хитов или когда ты отпускаешь его действием. Новое сотворение возвращает того же скакуна с полными хитами. Одновременно можно иметь лишь одного связанного скакуна. Действием можно окончательно разорвать связь.</p>",
         "oldDescription": "17c243aa",
         "oldBook": "SRD 5.1",
         "activities": {
           "dnd5eactivity000": "Призвать скакуна"
-        }
+        },
+        "previousDescriptions": [
+          "a8e973fe",
+          "e28a4446"
+        ]
       }
     }
   },

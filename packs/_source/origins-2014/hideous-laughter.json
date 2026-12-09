@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>An eligible creature makes a Wisdom save or falls prone and becomes incapacitated. It can save when damaged or at the end of its turns.</p>",
+      "value": "<p>A creature of your choice that you can see within range perceives everything as hilariously funny and falls into fits of laughter if this spell affects it. The target must succeed on a wisdom saving throw or fall prone, becoming incapacitated and unable to stand up for the duration. A creature with an Intelligence score of 4 or less isn't affected.</p><p>At the end of each of its turns, and each time it takes damage, the target can make another wisdom saving throw. The target had advantage on the saving throw if it's triggered by damage. On a success, the spell ends.</p>",
       "chat": ""
     },
     "source": {
@@ -141,7 +141,11 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Жуткий смех",
-        "description": "<p>Подходящее существо совершает спасбросок Мудрости. При провале оно падает и недееспособно. Оно может повторить спасбросок от урона или в конце хода.</p>"
+        "description": "<p>Видимое существо совершает спасбросок Мудрости. При провале оно падает ничком, становится недееспособным и не может подняться до окончания заклинания. Существо с Интеллектом 4 или ниже не подвержено эффекту.</p><p>В конце каждого своего хода и каждый раз при получении урона цель повторяет спасбросок. Если он вызван уроном, она бросает с преимуществом. При успехе заклинание заканчивается.</p>",
+        "previousDescriptions": [
+          "64e5d84f",
+          "8ebae80f"
+        ]
       },
       "originSpell": true
     }
@@ -168,7 +172,8 @@
       "description": "<p>You perceives everything as hilariously funny and fall into fits of laughter. You are &amp;reference[Incapacitated apply=false] and unable to stand up for the Duration.</p><p>At the end of each of your turns, and each time you take damage, you can make another Wisdom saving throw. You have advantage on the saving throw if it's triggered by damage. On a success, the spell ends.</p>",
       "tint": "#ffffff",
       "statuses": [
-        "incapacitated"
+        "incapacitated",
+        "prone"
       ],
       "sort": 0,
       "flags": {

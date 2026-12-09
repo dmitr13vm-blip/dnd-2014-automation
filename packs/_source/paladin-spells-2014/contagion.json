@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Your touch inflicts disease. Make a melee spell attack against a creature within your reach. On a hit, you afflict the creature with a disease of your choice from any of the ones described below.</p><p>At the end of each of the target's turns, it must make a Constitution saving throw. After failing three of these saving throws, the disease's effects last for the duration, and the creature stops making these saves. After succeeding on three of these saving throws, the creature recovers from the disease, and the spell ends.</p><p>Since this spell induces a natural disease in its target, any effect that removes a disease or otherwise ameliorates a disease's effects apply to it.</p><p><strong>Blinding Sickness. </strong>Pain grips the creature's mind, and its eyes turn milky white. The creature has disadvantage on Wisdom checks and Wisdom saving throws and is blinded.</p><p><strong>Filth Fever.</strong> A raging fever sweeps through the creature's body. The creature has disadvantage on Strength checks, Strength saving throws, and attack rolls that use Strength.</p><p><strong>Flesh Rot. </strong>The creature's flesh decays. The creature has disadvantage on Charisma checks and vulnerability to all damage.</p><p><strong>Mindfire.</strong> The creature's mind becomes feverish. The creature has disadvantage on Intelligence checks and Intelligence saving throws, and the creature behaves as if under the effects of the confusion spell during combat.</p><p><strong>Seizure. </strong>The creature is overcome with shaking. The creature has disadvantage on Dexterity checks, Dexterity saving throws, and attack rolls that use Dexterity.</p><p><strong>Slimy Doom.</strong> The creature begins to bleed uncontrollably. The creature has disadvantage on Constitution checks and Constitution saving throws. In addition, whenever the creature takes damage, it is stunned until the end of its next turn.</p>"
+      "value": "<p>Your touch inflicts disease. Make a melee spell attack against a creature within your reach. On a hit, you afflict the creature with a disease of your choice from any of the ones described below.</p><p>At the end of each of the target's turns, it must make a constitution saving throw. After failing three of these saving throws, the disease's effects last for the duration, and the creature stops making these saves. After succeeding on three of these saving throws, the creature recovers from the disease, and the spell ends.</p><p>Since this spell induces a natural disease in its target, any effect that removes a disease or otherwise ameliorates a disease's effects apply to it.</p><p><strong><em>Blinding Sickness.</em></strong> Pain grips the creature's mind, and its eyes turn milky white. The creature has disadvantage on wisdom checks and wisdom saving throws and is blinded.</p><p><strong><em>Filth Fever.</em></strong> A raging fever sweeps through the creature's body. The creature has disadvantage on strength checks, strength saving throws, and attack rolls that use Strength.</p><p><strong><em>Flesh Rot.</em></strong> The creature's flesh decays. The creature has disadvantage on Charisma checks and vulnerability to all damage.</p><p><strong><em>Mindfire.</em></strong> The creature's mind becomes feverish. The creature has disadvantage on intelligence checks and intelligence saving throws, and the creature behaves as if under the effects of the confusion spell during combat.</p><p><strong><em>Seizure.</em></strong> The creature is overcome with shaking. The creature has disadvantage on dexterity checks, dexterity saving throws, and attack rolls that use Dexterity.</p><p><strong><em>Slimy Doom.</em></strong> The creature begins to bleed uncontrollably. The creature has disadvantage on constitution checks and constitution saving throws. In addition, whenever the creature takes damage, it is stunned until the end of its next turn.</p>"
     },
     "source": {
       "book": "PHB",
@@ -394,14 +394,18 @@
       "paladinOptionalSpell": false,
       "contentLocale": {
         "name": "Заражение",
-        "description": "<p>Рукопашная атака заклинанием подвергает цель выбранной болезни. Её ход определяют спасброски Телосложения.</p>",
+        "description": "<p>Соверши рукопашную атаку заклинанием касанием. При попадании выбери одну из приведённых болезней. В конце каждого своего хода цель делает спасбросок Телосложения. После трёх провалов болезнь действует до окончания заклинания, а спасброски прекращаются. После трёх успехов цель выздоравливает и заклинание заканчивается. Болезнь также можно лечить способностями и заклинаниями, которые снимают или облегчают обычные болезни.</p><p>Гниение плоти. Помеха к проверкам Харизмы и уязвимость ко всему урону. Безумие. Помеха к проверкам и спасброскам Мудрости, в бою цель ведёт себя как под Смятением. Слепая болезнь. Цель слепа и совершает с помехой проверки и спасброски Мудрости. Грязная лихорадка. Помеха к проверкам и спасброскам Силы и атакам Силой. Судороги. Помеха к проверкам и спасброскам Ловкости и атакам Ловкостью. Слизистая гибель. Помеха к проверкам и спасброскам Телосложения, при получении урона цель оглушена до конца своего следующего хода.</p>",
         "oldDescription": "8d704cdc",
         "oldBook": "SRD 5.1",
         "activities": {
           "dSOAotUiZwU8xIlV": "Сотворить",
           "WWmYQQAcFBcp9BgI": "Спасбросок против болезни",
           "JHDzsuyXxSyhdNM6": "Применить болезнь"
-        }
+        },
+        "previousDescriptions": [
+          "2c1c5a45",
+          "94154b5f"
+        ]
       }
     }
   },
@@ -702,7 +706,8 @@
       "tint": "#ffffff",
       "transfer": false,
       "statuses": [
-        "blinded"
+        "blinded",
+        "diseased"
       ],
       "showIcon": 1,
       "sort": 0,
@@ -748,7 +753,9 @@
       "description": "",
       "tint": "#ffffff",
       "transfer": false,
-      "statuses": [],
+      "statuses": [
+        "diseased"
+      ],
       "showIcon": 1,
       "sort": 0,
       "flags": {
@@ -794,7 +801,9 @@
       "description": "",
       "tint": "#ffffff",
       "transfer": false,
-      "statuses": [],
+      "statuses": [
+        "diseased"
+      ],
       "showIcon": 1,
       "sort": 0,
       "flags": {
@@ -840,7 +849,9 @@
       "description": "",
       "tint": "#ffffff",
       "transfer": false,
-      "statuses": [],
+      "statuses": [
+        "diseased"
+      ],
       "showIcon": 1,
       "sort": 0,
       "flags": {
@@ -886,7 +897,9 @@
       "description": "",
       "tint": "#ffffff",
       "transfer": false,
-      "statuses": [],
+      "statuses": [
+        "diseased"
+      ],
       "showIcon": 1,
       "sort": 0,
       "flags": {
@@ -932,7 +945,9 @@
       "description": "",
       "tint": "#ffffff",
       "transfer": false,
-      "statuses": [],
+      "statuses": [
+        "diseased"
+      ],
       "showIcon": 1,
       "sort": 0,
       "flags": {

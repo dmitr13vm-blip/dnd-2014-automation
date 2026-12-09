@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOathAb0008",
   "name": "Dreadful Aspect",
   "type": "feat",
-  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
   "system": {
     "identifier": "dreadful-aspect",
     "source": {
@@ -44,7 +44,8 @@
         "oldBook": "Dungeon Master's Guide (2014)",
         "activities": {
           "DlaChannelAb0008": "Ужасающий облик"
-        }
+        },
+        "previousImage": "systems/dnd5e/icons/svg/items/feature.svg"
       }
     }
   }

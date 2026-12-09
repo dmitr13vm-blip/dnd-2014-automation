@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>For the duration, you can read the thoughts of certain creatures. When you cast the spell and as your action on each turn until the spell ends, you can focus your mind on any one creature that you can see within 30 feet of you. If the creature you choose has an Intelligence of 3 or lower or doesn't speak any language, the creature is unaffected.</p><p>You initially learn the surface thoughts of the creature—what is most on its mind in that moment. As an action, you can either shift your attention to another creature's thoughts or attempt to probe deeper into the same creature's mind. If you probe deeper, the target must make a Wisdom saving throw. If it fails, you gain insight into its reasoning (if any), its emotional state, and something that looms large in its mind (such as something it worries over, loves, or hates). If it succeeds, the spell ends. Either way, the target knows that you are probing into its mind, and unless you shift your attention to another creature's thoughts, the creature can use its action on its turn to make an Intelligence check contested by your Intelligence check; if it succeeds, the spell ends.</p><p>Questions verbally directed at the target creature naturally shape the course of its thoughts, so this spell is particularly effective as part of an interrogation.</p><p>You can also use this spell to detect the presence of thinking creatures you can't see. When you cast the spell or as your action during the duration, you can search for thoughts within 30 feet of you. The spell can penetrate barriers, but 2 feet of rock, 2 inches of any metal other than lead, or a thin sheet of lead blocks you. You can't detect a creature with an Intelligence of 3 or lower or one that doesn't speak any language.</p><p>Once you detect the presence of a creature in this way, you can read its thoughts for the rest of the duration as described above, even if you can't see it, but it must still be within range.</p>"
+      "value": "<p>For the duration, you can read the thoughts of certain creatures. When you cast the spell and as your action on each turn until the spell ends, you can focus your mind on any one creature that you can see within 30 feet of you. If the creature you choose has an Intelligence of 3 or lower or doesn't speak any language, the creature is unaffected.</p><p>You initially learn the surface thoughts of the creature - what is most on its mind in that moment. As an action, you can either shift your attention to another creature's thoughts or attempt to probe deeper into the same creature's mind. If you probe deeper, the target must make a Wisdom saving throw. If it fails, you gain insight into its reasoning (if any), its emotional state, and something that looms large in its mind (such as something it worries over, loves, or hates). If it succeeds, the spell ends. Either way, the target knows that you are probing into its mind, and unless you shift your attention to another creature's thoughts, the creature can use its action on its turn to make an Intelligence check contested by your Intelligence check; if it succeeds, the spell ends.</p><p>Questions verbally directed at the target creature naturally shape the course of its thoughts, so this spell is particularly effective as part of an interrogation.</p><p>You can also use this spell to detect the presence of thinking creatures you can't see. When you cast the spell or as your action during the duration, you can search for thoughts within 30 feet of you. The spell can penetrate barriers, but 2 feet of rock, 2 inches of any metal other than lead, or a thin sheet of lead blocks you. You can't detect a creature with an Intelligence of 3 or lower or one that doesn't speak any language.</p><p>Once you detect the presence of a creature in this way, you can read its thoughts for the rest of the duration as described above, even if you can't see it, but it must still be within range.</p>"
     },
     "source": {
       "rules": "2014",
@@ -271,14 +271,18 @@
       "paladinSpell": false,
       "contentLocale": {
         "name": "Обнаружение мыслей",
-        "description": "<p>Пока длится концентрация, улавливай мысли и пробуй прочитать разум существа.</p>",
+        "description": "<p>Действием на каждом своём ходу выбери видимое существо в пределах 30 футов. Ты считываешь его поверхностные мысли. Существо с Интеллектом 3 или ниже либо не говорящее ни на одном языке не поддаётся заклинанию. Вопрос, заданный вслух, может направить его мысли.</p><p>Действием можешь перейти к другой цели или проникнуть глубже. При глубоком чтении цель делает спасбросок Мудрости. При провале ты узнаёшь её ход рассуждений, эмоциональное состояние и то, что занимает её мысли. При успехе заклинание заканчивается. В обоих случаях цель узнаёт о попытке и может действием закончить заклинание, победив тебя в состязании проверок Интеллекта.</p><p>Также можно действием искать мыслящих существ в пределах 30 футов, даже невидимых. Преграды из 2 футов камня, 2 дюймов другого металла или тонкого слоя свинца блокируют это обнаружение. Обнаруженное существо можно читать при соблюдении дальности, даже если ты его не видишь.</p>",
         "oldDescription": "9dd989d0",
         "oldBook": "SRD 5.1",
         "activities": {
           "dnd5eactivity000": "Проникнуть глубже",
           "4fEAJ03h9fqnI9qO": "Сотворить",
           "ceF5r9EVkL64Cq0m": "Обнаружить присутствие"
-        }
+        },
+        "previousDescriptions": [
+          "127b0418",
+          "622a4046"
+        ]
       }
     }
   },

@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>A target that can hear you makes a Wisdom save or takes psychic damage and has disadvantage on its next attack before the end of its next turn.</p>",
+      "value": "<p>You unleash a string of insults laced with subtle enchantments at a creature you can see within range. If the target can hear you (though it need not understand you), it must succeed on a wisdom saving throw or take 1d4 psychic damage and have disadvantage on the next attack roll it makes before the end of its next turn.</p><p>This spell's damage increases by 1d4 when you reach 5th level (2d4), 11th level (3d4), and 17th level (4d4).</p>",
       "chat": ""
     },
     "source": {
@@ -161,7 +161,11 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Злая насмешка",
-        "description": "<p>Слышащая тебя цель совершает спасбросок Мудрости. При провале она получает психический урон и помеху на следующую атаку до конца своего следующего хода.</p>"
+        "description": "<p>Высмей видимое существо в пределах дальности. Если оно слышит тебя, ему не обязательно понимать слова. Оно совершает спасбросок Мудрости. При провале получает 1к4 психического урона и совершает с помехой следующий бросок атаки до конца своего следующего хода.</p><p>Урон увеличивается на 1к4 на 5-м, 11-м и 17-м уровнях.</p>",
+        "previousDescriptions": [
+          "1e9ebbcf",
+          "b01eaaed"
+        ]
       },
       "originSpell": true
     }

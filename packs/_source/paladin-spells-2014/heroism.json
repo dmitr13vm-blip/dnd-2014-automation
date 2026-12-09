@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>A willing creature you touch is imbued with bravery. Until the spell ends, the creature is immune to being Frightened and gains Temporary Hit Points equal to your Spellcasting ability modifier at the start of each of its turns. When the spell ends, the target loses any remaining temporary hit points from this spell.</p><p><strong>At Higher Levels.</strong> When you cast this spell using a spell slot of 2nd level or higher, you can target one additional creature for each slot level above 1st.</p>"
+      "value": "<p>A willing creature you touch is imbued with bravery. Until the spell ends, the creature is immune to being frightened and gains temporary hit points equal to your spellcasting ability modifier at the start of each of its turns. When the spell ends, the target loses any remaining temporary hit points from this spell.</p>"
     },
     "source": {
       "rules": "2014",
@@ -202,13 +202,17 @@
       "paladinSpell": true,
       "contentLocale": {
         "name": "Героизм",
-        "description": "<p>Согласное существо получает иммунитет к испугу и временные хиты в начале каждого хода, пока длится концентрация.</p>",
+        "description": "<p>Коснись согласного существа. До окончания заклинания оно невосприимчиво к испугу и в начале каждого своего хода получает временные хиты в количестве, равном модификатору твоей заклинательной характеристики. Оставшиеся временные хиты от этого заклинания исчезают, когда оно завершается.</p><p><strong><em>На больших уровнях.</em></strong> По одному дополнительному существу за каждый круг ячейки выше 1-го.</p>",
         "oldDescription": "e187f325",
         "oldBook": "SRD 5.1",
         "activities": {
           "dnd5eactivity000": "Дать временные хиты",
           "s8S50epEPffDG1NB": "Сотворить"
-        }
+        },
+        "previousDescriptions": [
+          "490118dc",
+          "43e42528"
+        ]
       }
     }
   },

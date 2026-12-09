@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>A humanoid makes a Wisdom save, with advantage if you or your friends are fighting it. A failure charms it until the spell ends or you or your companions harm it.</p>",
+      "value": "<p>You attempt to charm a humanoid you can see within range. It must make a wisdom saving throw, and does so with advantage if you or your companions are fighting it. If it fails the saving throw, it is charmed by you until the spell ends or until you or your companions do anything harmful to it. The charmed creature regards you as a friendly acquaintance. When the spell ends, the creature knows it was charmed by you.</p><p><strong><em>At Higher Levels.</em></strong> When you cast this spell using a spell slot of 2nd level or higher, you can target one additional creature for each slot level above 1st. The creatures must be within 30 feet of each other when you target them.</p>",
       "chat": ""
     },
     "source": {
@@ -144,7 +144,11 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Очарование личности",
-        "description": "<p>Гуманоид совершает спасбросок Мудрости с преимуществом, если ты или союзники с ним сражаетесь. При провале цель очарована до конца заклинания или первого вреда от вас.</p>"
+        "description": "<p>Выбери видимого гуманоида. Он совершает спасбросок Мудрости с преимуществом, если сражается с тобой или твоими спутниками. При провале он очарован тобой до завершения заклинания или пока ты либо твои спутники не причините ему вред. Он считает тебя дружественным знакомым. После окончания он понимает, что был очарован.</p><p><strong><em>На больших уровнях.</em></strong> За каждый круг ячейки выше 1-го можно выбрать дополнительного гуманоида. Все цели должны находиться не дальше 30 футов друг от друга.</p>",
+        "previousDescriptions": [
+          "36aefe14",
+          "e2421ebe"
+        ]
       },
       "originSpell": true
     }

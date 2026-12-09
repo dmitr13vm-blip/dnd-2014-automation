@@ -1,7 +1,7 @@
 {
   "name": "Ceremony",
   "type": "spell",
-  "img": "systems/dnd5e/icons/svg/items/spell.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "system": {
     "source": {
       "rules": "2014",
@@ -49,7 +49,7 @@
     "prepared": 0,
     "ability": "cha",
     "description": {
-      "value": "<p>Perform a rite with one hour of casting. Atonement restores an earlier alignment with a DC 20 Insight check. Bless Water makes a vial of holy water. Coming of Age adds 1d4 to a young humanoid’s ability checks for 24 hours. Dedication adds 1d4 to a humanoid’s saving throws for 24 hours. Funeral Rite protects a corpse from becoming undead for seven days unless Wish intervenes. Wedding grants two willing adult humanoids +2 AC for seven days while they are within 30 feet of each other. Coming of Age and Dedication each benefit an individual once. Wedding may benefit a creature again only if widowed.</p>"
+      "value": "<p>Choose one of the following rites. Its recipients must be within 10 feet throughout the casting. The rite consumes 25 gp of powdered silver.</p><p><strong>Atonement.</strong> Touch a willing creature whose alignment changed. A DC 20 Insight check restores its former alignment on a success.</p><p><strong>Bless Water.</strong> Touch a vial of water and turn it into holy water.</p><p><strong>Coming of Age.</strong> Touch a young humanoid. For the next 24 hours it can add a d4 to its ability checks. This benefit can be received only once.</p><p><strong>Dedication.</strong> Touch a humanoid who wishes to serve your deity. For 24 hours it can add a d4 to its saving throws. It can receive this benefit only once.</p><p><strong>Funeral Rite.</strong> Touch a corpse. For 7 days it cannot become undead except by means of Wish.</p><p><strong>Wedding.</strong> Touch willing adult humanoids. For 7 days each gains +2 AC within 30 feet of another participant in the rite. A participant can receive this benefit again only if widowed.</p>"
     },
     "materials": {
       "value": "Powdered silver worth 25 gp, which the spell consumes",
@@ -66,9 +66,14 @@
       "paladinOptionalSpell": true,
       "contentLocale": {
         "name": "Церемония",
-        "description": "<p>Обряд занимает час. «Искупление» возвращает прежнее мировоззрение при успешной проверке Проницательности Сл 20. «Благословение воды» создаёт флакон святой воды. «Совершеннолетие» даёт молодому гуманоиду 1к4 к проверкам на 24 часа. «Посвящение» даёт гуманоиду 1к4 к спасброскам на 24 часа. «Погребение» защищает тело от превращения в нежить на семь дней, кроме воздействия «Исполнения желаний». «Свадьба» даёт двум согласным взрослым гуманоидам +2 к КД на семь дней, пока они не дальше 30 футов друг от друга. Совершеннолетие и посвящение дают бонус один раз, свадьба повторно даёт его только овдовевшему существу.</p>",
+        "description": "<p>Выбери один обряд. Цели должны находиться в пределах 10 футов на протяжении сотворения. Расходуется толчёное серебро стоимостью 25 зм.</p><p>Искупление. Коснись согласного существа, мировоззрение которого изменилось. При успешной проверке Проницательности СЛ 20 оно возвращается к прежнему мировоззрению.</p><p>Освящение воды. Коснись фляги воды, превращая её в святую воду.</p><p>Взросление. Коснись молодого гуманоида. В течение следующих 24 часов он может прибавлять к4 к любой проверке характеристик. Каждый может получить эту пользу лишь раз.</p><p>Посвящение. Коснись гуманоида, желающего посвятить себя твоему божеству. В течение 24 часов он может прибавлять к4 к спасброскам. Каждый может получить эту пользу лишь раз.</p><p>Погребальный обряд. Коснись тела. В течение 7 дней его нельзя превратить в нежить иначе чем заклинанием Исполнение желаний.</p><p>Свадьба. Коснись согласных взрослых гуманоидов. В течение 7 дней у каждой цели +2 к КД, пока она находится в пределах 30 футов от другой цели обряда. Существо может пройти обряд снова, только овдовев.</p>",
         "oldDescription": "9386e3ed",
-        "oldBook": "Xanathar's Guide to Everything"
+        "oldBook": "Xanathar's Guide to Everything",
+        "previousImage": "systems/dnd5e/icons/svg/items/spell.svg",
+        "previousDescriptions": [
+          "53e488ce",
+          "f1f3e0f5"
+        ]
       }
     }
   }

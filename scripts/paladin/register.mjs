@@ -201,7 +201,7 @@ export function registerPaladinHooks(legacy) {
     void runOnce(`${actor.uuid}.paladin-options`, () => offerStartingOptions(actor));
   });
 
-  Hooks.on("renderSubclassFlow", flow => { if (supported()) void openNativeOath(flow); });
+  Hooks.on("renderSubclassFlow", (flow, html) => { if (supported()) void openNativeOath(flow, html); });
 
   Hooks.on("closeAdvancementManager", manager => {
     const actor = manager.actor;

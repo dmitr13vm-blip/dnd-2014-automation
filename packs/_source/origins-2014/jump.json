@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Triple a touched creature’s jumping distance for the duration.</p>",
+      "value": "<p>You touch a creature. The creature's jump distance is tripled until the spell ends.</p>",
       "chat": ""
     },
     "source": {
@@ -134,7 +134,11 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Прыжок",
-        "description": "<p>Утрой дальность прыжков существа, которого коснулся, на время заклинания.</p>"
+        "description": "<p>Коснись существа. Пока действует заклинание, его дистанция прыжка утраивается.</p>",
+        "previousDescriptions": [
+          "2ee99e4d",
+          "ebdd9d1f"
+        ]
       },
       "originSpell": true
     }

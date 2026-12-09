@@ -2,7 +2,7 @@
   "_id": "DlaPalSteed00003",
   "name": "Camel",
   "type": "npc",
-  "img": "icons/svg/pawprint.svg",
+  "img": "modules/dnd-2014-automation/assets/portraits/camel.webp",
   "system": {
     "identifier": "camel",
     "abilities": {
@@ -561,7 +561,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "icons/svg/pawprint.svg",
+      "src": "modules/dnd-2014-automation/assets/tokens/camel.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,
@@ -829,7 +829,9 @@
         "name": "Верблюд",
         "description": "<p>Дух, призванный паладином. Используй параметры формы с типом существа, выбранным при призыве.</p>",
         "oldDescription": "0aa472b2",
-        "oldBook": "SRD 5.1"
+        "oldBook": "SRD 5.1",
+        "previousTokenImage": "icons/svg/pawprint.svg",
+        "previousImage": "icons/svg/pawprint.svg"
       }
     }
   },

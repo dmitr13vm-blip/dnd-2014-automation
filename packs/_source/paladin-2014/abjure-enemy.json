@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOathAb0005",
   "name": "Abjure Enemy",
   "type": "feat",
-  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
   "system": {
     "identifier": "abjure-enemy",
     "source": {
@@ -44,7 +44,8 @@
         "oldBook": "Player's Handbook (2014)",
         "activities": {
           "DlaChannelAb0005": "Отречение от врага"
-        }
+        },
+        "previousImage": "systems/dnd5e/icons/svg/items/feature.svg"
       }
     }
   }

@@ -2,7 +2,7 @@
   "_id": "DlaPLate00000003",
   "_key": "!items!DlaPLate00000003",
   "name": "Holy Nimbus",
-  "img": "systems/dnd5e/icons/svg/damage/radiant.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
   "type": "feat",
   "system": {
     "identifier": "holy-nimbus",
@@ -61,7 +61,8 @@
         "name": "Святой нимб",
         "description": "<p>Действием ты создаёшь сияние солнечного света на 1 минуту. Яркий свет распространяется на 30 футов, тусклый — ещё на 30. Враг, начинающий свой ход в ярком свете, получает 10 урона излучением. Пока сияние действует, ты совершаешь с преимуществом спасброски против заклинаний исчадий и нежити. Особенность восстанавливается после продолжительного отдыха.</p>",
         "oldDescription": "5ca1e173",
-        "oldBook": "Player's Handbook (2014)"
+        "oldBook": "Player's Handbook (2014)",
+        "previousImage": "systems/dnd5e/icons/svg/damage/radiant.svg"
       }
     }
   }

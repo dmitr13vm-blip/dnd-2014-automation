@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>A creature you touch regains a number of hit points equal to 1d8 + your spellcasting ability modifier. This spell has no effect on undead or constructs.</p><p><strong>At Higher Levels.</strong> When you cast this spell using a spell slot of 2nd level or higher, the healing increases by 1d8 for each slot level above 1st.</p>"
+      "value": "<p>A creature you touch regains a number of hit points equal to 1d8 + your spellcasting ability modifier. This spell has no effect on undead or constructs.</p><p><strong><em>At Higher Levels.</em></strong> When you cast this spell using a spell slot of 2nd level or higher, the healing increases by 1d8 for each slot level above 1st.</p>"
     },
     "source": {
       "rules": "2014",
@@ -138,12 +138,16 @@
       "paladinSpell": true,
       "contentLocale": {
         "name": "Лечение ран",
-        "description": "<p>Существо, которого ты касаешься, восстанавливает 1к8 хитов плюс твой модификатор базовой характеристики заклинаний. Нежить и конструкты не получают лечения. За каждый круг ячейки выше 1-го лечение увеличивается на 1к8.</p>",
+        "description": "<p>Существо, которого ты касаешься, восстанавливает хиты в количестве 1к8 + модификатор твоей заклинательной характеристики. Нежить и конструкты не получают лечения.</p><p><strong><em>На больших уровнях.</em></strong> Лечение увеличивается на 1к8 за каждый круг ячейки выше 1-го.</p>",
         "oldDescription": "9e4493ec",
         "oldBook": "SRD 5.1",
         "activities": {
           "dnd5eactivity000": "Сотворить"
-        }
+        },
+        "previousDescriptions": [
+          "b34e6b45",
+          "50bc9092"
+        ]
       }
     }
   },

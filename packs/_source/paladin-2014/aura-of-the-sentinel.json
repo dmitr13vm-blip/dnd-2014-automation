@@ -2,7 +2,7 @@
   "_id": "DlaPLate00000022",
   "_key": "!items!DlaPLate00000022",
   "name": "Aura of the Sentinel",
-  "img": "systems/dnd5e/icons/svg/activity/check.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
   "type": "feat",
   "system": {
     "identifier": "aura-of-the-sentinel",
@@ -49,7 +49,8 @@
         "name": "Аура часового",
         "description": "<p><strong>Аура дозорного.</strong> Пока ты дееспособен, ты и выбранные существа в 10 футах прибавляете к инициативе твой бонус владения. На 18-м уровне радиус 30 футов.</p>",
         "oldDescription": "62c6ff46",
-        "oldBook": "Tasha's Cauldron of Everything"
+        "oldBook": "Tasha's Cauldron of Everything",
+        "previousImage": "systems/dnd5e/icons/svg/activity/check.svg"
       }
     }
   }

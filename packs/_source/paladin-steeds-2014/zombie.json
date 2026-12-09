@@ -2,7 +2,7 @@
   "_id": "DlaSpellAlly0002",
   "name": "Zombie",
   "type": "npc",
-  "img": null,
+  "img": "modules/dnd-2014-automation/assets/portraits/zombie.webp",
   "system": {
     "identifier": "zombie",
     "abilities": {
@@ -566,7 +566,7 @@
       "priority": 0
     },
     "texture": {
-      "src": null,
+      "src": "modules/dnd-2014-automation/assets/tokens/zombie.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,
@@ -957,7 +957,9 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Зомби",
-        "description": "<p>Труп, оживлённый заклинанием.</p>"
+        "description": "<p>Труп, оживлённый заклинанием.</p>",
+        "previousTokenImage": "",
+        "previousImage": ""
       },
       "spellSummon": "zombie"
     }

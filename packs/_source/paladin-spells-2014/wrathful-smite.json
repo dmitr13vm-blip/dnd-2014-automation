@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalSpell00053",
   "type": "spell",
   "name": "Wrathful Smite",
-  "img": "systems/dnd5e/icons/svg/items/spell.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "system": {
     "identifier": "wrathful-smite",
     "source": {
@@ -11,7 +11,7 @@
       "book": "PHB"
     },
     "description": {
-      "value": "<p>Your next melee weapon hit during the spell deals 1d6 extra psychic damage. A creature it hits makes a Wisdom save. On failure it is frightened of you until the spell ends. A frightened creature can spend its action making a Wisdom check against your spell save DC. Success ends this spell.</p>"
+      "value": "<p>Your first hit with a melee weapon attack before the spell ends deals an extra 1d6 psychic damage. A creature hit must make a Wisdom saving throw. On a failure it is frightened of you for the duration.</p><p>As an action, the creature can make a Wisdom check against your spell save DC and end the spell on a success.</p>"
     },
     "level": 1,
     "method": "spell",
@@ -56,9 +56,14 @@
       "paladinSpell": true,
       "contentLocale": {
         "name": "Гневная кара",
-        "description": "<p>Следующее попадание рукопашной атакой оружием до конца заклинания наносит дополнительно 1к6 психического урона. Существо при попадании совершает спасбросок Мудрости. При провале оно боится тебя до конца заклинания. Испуганное существо может действием совершить проверку Мудрости против Сл твоих заклинаний. При успехе заклинание заканчивается.</p>",
+        "description": "<p>При первом попадании рукопашной атакой оружием до окончания заклинания цель получает дополнительно 1к6 психического урона. Существо совершает спасбросок Мудрости. При провале оно испугано тобой до окончания заклинания.</p><p>Чтобы прекратить страх, цель может действием совершить проверку Мудрости против СЛ твоих заклинаний. При успехе заклинание заканчивается.</p>",
         "oldDescription": "dcd5ab84",
-        "oldBook": "Player's Handbook (2014)"
+        "oldBook": "Player's Handbook (2014)",
+        "previousImage": "systems/dnd5e/icons/svg/items/spell.svg",
+        "previousDescriptions": [
+          "a3daced1",
+          "d3967c1a"
+        ]
       }
     }
   },

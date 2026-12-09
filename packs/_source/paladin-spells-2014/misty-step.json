@@ -120,8 +120,9 @@
           "requireMagic": false
         },
         "teleport": {
-          "override": false,
-          "units": "ft"
+          "override": true,
+          "units": "ft",
+          "value": "30"
         }
       }
     },
@@ -136,12 +137,16 @@
       "paladinSpell": false,
       "contentLocale": {
         "name": "Туманный шаг",
-        "description": "<p>Телепортируйся в видимое свободное место в пределах 30 футов.</p>",
+        "description": "<p>Серебристый туман на мгновение окутывает тебя. Ты телепортируешься на расстояние до 30 футов в свободное место, которое видишь.</p>",
         "oldDescription": "0229b67b",
         "oldBook": "SRD 5.1",
         "activities": {
           "jJNyKYNO9N4a3PZh": "Сотворить"
-        }
+        },
+        "previousDescriptions": [
+          "4fa99ec1",
+          "39f3a21e"
+        ]
       }
     }
   },

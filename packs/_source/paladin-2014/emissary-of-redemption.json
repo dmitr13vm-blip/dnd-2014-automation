@@ -2,7 +2,7 @@
   "_id": "DlaPLate00000018",
   "_key": "!items!DlaPLate00000018",
   "name": "Emissary of Redemption",
-  "img": "systems/dnd5e/icons/svg/damage/radiant.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/healing-gauntlet.webp",
   "type": "feat",
   "system": {
     "identifier": "emissary-of-redemption",
@@ -33,7 +33,8 @@
         "name": "Посланник искупления",
         "description": "<p><strong>Посланник искупления.</strong> Получи сопротивление урону других существ и возвращай нападающему половину полученного урона излучением. Обе защиты прекращаются против цели, которую ты атакуешь, ранишь иным способом или выбираешь целью заклинания, до продолжительного отдыха.</p>",
         "oldDescription": "65c2187c",
-        "oldBook": "Xanathar's Guide to Everything"
+        "oldBook": "Xanathar's Guide to Everything",
+        "previousImage": "systems/dnd5e/icons/svg/damage/radiant.svg"
       }
     }
   }

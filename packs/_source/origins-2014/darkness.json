@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Magical &amp;reference[darkness] spreads from a point you choose within range to fill a 15-foot-radius sphere for the duration. The darkness spreads around corners. A creature with &amp;reference[darkvision] can't see through this darkness, and nonmagical light can't illuminate it.</p><p>If the point you choose is on an object you are holding or one that isn't being worn or carried, the darkness emanates from the object and moves with it. Completely covering the source of the darkness with an opaque object, such as a bowl or a helm, blocks the darkness.</p><p>If any of this spell's area overlaps with an area of light created by a spell of 2nd level or lower, the spell that created the light is dispelled.</p>",
+      "value": "<p>Magical darkness spreads from a point you choose within range to fill a 15-foot-radius sphere for the duration. The darkness spreads around corners. A creature with darkvision can't see through this darkness, and nonmagical light can't illuminate it.</p><p>If the point you choose is on an object you are holding or one that isn't being worn or carried, the darkness emanates from the object and moves with it. Completely covering the source of the darkness with an opaque object, such as a bowl or a helm, blocks the darkness.</p><p>If any of this spell's area overlaps with an area of light created by a spell of 2nd level or lower, the spell that created the light is dispelled.</p>",
       "chat": ""
     },
     "source": {
@@ -239,7 +239,11 @@
       "originSpell": true,
       "contentLocale": {
         "name": "Тьма",
-        "description": "<p>Магическая тьма заполняет сферу радиусом 15 футов. Обычный свет и тёмное зрение не действуют внутри.</p>"
+        "description": "<p>Из выбранной точки распространяется магическая тьма радиусом 15 футов. Она огибает углы. Тёмное зрение не позволяет увидеть в ней, и немагический свет не освещает её.</p><p>Если выбрать предмет, который держишь, или предмет, который никто не носит и не несёт, тьма перемещается с ним. Непрозрачное покрытие полностью блокирует её. Если её область пересекает свет заклинания 2-го круга или ниже, заклинание, создающее свет, рассеивается.</p>",
+        "previousDescriptions": [
+          "39f5512c",
+          "af15d72a"
+        ]
       }
     }
   },

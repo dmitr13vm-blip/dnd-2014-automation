@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalSpell00052",
   "type": "spell",
   "name": "Thunderous Smite",
-  "img": "systems/dnd5e/icons/svg/items/spell.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "system": {
     "identifier": "thunderous-smite",
     "source": {
@@ -11,7 +11,7 @@
       "book": "PHB"
     },
     "description": {
-      "value": "<p>Your first melee weapon hit during the spell deals 2d6 extra thunder damage, audible within 300 feet. If the target is a creature, it must succeed on a Strength save or be pushed 10 feet away from you and knocked prone.</p>"
+      "value": "<p>Your first hit with a melee weapon attack is audible out to 300 feet and deals an extra 2d6 thunder damage. A creature hit by it must make a Strength saving throw. On a failure it is pushed 10 feet away from you and knocked prone.</p>"
     },
     "level": 1,
     "method": "spell",
@@ -56,9 +56,14 @@
       "paladinSpell": true,
       "contentLocale": {
         "name": "Громовая кара",
-        "description": "<p>Первое попадание рукопашной атакой оружием до конца заклинания наносит дополнительно 2к6 урона звуком. Грохот слышно в пределах 300 футов. Если цель — существо, то при провале спасброска Силы её отталкивает на 10 футов от тебя и сбивает с ног.</p>",
+        "description": "<p>При первом попадании рукопашным оружием до конца заклинания раздаётся гром, слышимый в пределах 300 футов, и цель получает дополнительно 2к6 урона звуком. Существо делает спасбросок Силы. При провале оно отталкивается на 10 футов от тебя и падает ничком.</p>",
         "oldDescription": "5756a190",
-        "oldBook": "Player's Handbook (2014)"
+        "oldBook": "Player's Handbook (2014)",
+        "previousImage": "systems/dnd5e/icons/svg/items/spell.svg",
+        "previousDescriptions": [
+          "99d8b240",
+          "a527d1ee"
+        ]
       }
     }
   },

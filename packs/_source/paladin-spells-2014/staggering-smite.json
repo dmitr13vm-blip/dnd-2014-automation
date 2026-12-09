@@ -1,7 +1,7 @@
 {
   "name": "Staggering Smite",
   "type": "spell",
-  "img": "systems/dnd5e/icons/svg/items/spell.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "system": {
     "source": {
       "rules": "2014",
@@ -46,7 +46,7 @@
     "prepared": 0,
     "ability": "cha",
     "description": {
-      "value": "<p>The next melee weapon hit adds 4d6 psychic damage. A failed Wisdom save imposes disadvantage on attacks and ability checks and prevents reactions until the end of the target’s next turn.</p>"
+      "value": "<p>Your first hit with a melee weapon attack before the spell ends deals an extra 4d6 psychic damage. The target makes a Wisdom saving throw. On a failure it cannot take reactions and has disadvantage on attacks and ability checks until the end of its next turn.</p>"
     }
   },
   "effects": [],
@@ -58,9 +58,14 @@
       "paladinOptionalSpell": false,
       "contentLocale": {
         "name": "Ошеломляющая кара",
-        "description": "<p>Следующее попадание рукопашным оружием добавляет 4к6 психического урона. При провале спасброска Мудрости цель получает помеху к атакам и проверкам и лишается реакций до конца следующего хода.</p>",
+        "description": "<p>При первом попадании рукопашной атакой оружием до окончания заклинания цель получает дополнительно 4к6 психического урона. Она совершает спасбросок Мудрости. При провале до конца своего следующего хода она совершает с помехой броски атаки и проверки характеристик и не может использовать реакции.</p>",
         "oldDescription": "e01afd6f",
-        "oldBook": "Player's Handbook (2014)"
+        "oldBook": "Player's Handbook (2014)",
+        "previousImage": "systems/dnd5e/icons/svg/items/spell.svg",
+        "previousDescriptions": [
+          "3fbf65b5",
+          "c25c7049"
+        ]
       }
     }
   }

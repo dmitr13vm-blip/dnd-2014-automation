@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOathAb0011",
   "name": "Conquering Presence",
   "type": "feat",
-  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "system": {
     "identifier": "conquering-presence",
     "source": {
@@ -44,7 +44,8 @@
         "oldBook": "Xanathar’s Guide to Everything",
         "activities": {
           "DlaChannelAb0011": "Присутствие завоевателя"
-        }
+        },
+        "previousImage": "systems/dnd5e/icons/svg/items/feature.svg"
       }
     }
   }

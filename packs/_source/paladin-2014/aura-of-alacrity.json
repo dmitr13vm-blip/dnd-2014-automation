@@ -2,7 +2,7 @@
   "_id": "DlaPLate00000019",
   "_key": "!items!DlaPLate00000019",
   "name": "Aura of Alacrity",
-  "img": "systems/dnd5e/icons/svg/movement/walk.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
   "type": "feat",
   "system": {
     "identifier": "aura-of-alacrity",
@@ -33,7 +33,8 @@
         "name": "Аура стремительности",
         "description": "<p><strong>Аура проворства.</strong> Твоя скорость ходьбы увеличивается на 10 футов. Союзники, начинающие ход в 5 футах от тебя, получают тот же бонус до конца хода, пока ты дееспособен. На 18-м уровне радиус 10 футов.</p>",
         "oldDescription": "06a4d625",
-        "oldBook": "Tasha's Cauldron of Everything"
+        "oldBook": "Tasha's Cauldron of Everything",
+        "previousImage": "systems/dnd5e/icons/svg/movement/walk.svg"
       }
     }
   }

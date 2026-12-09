@@ -78,12 +78,21 @@ function entryFor(doc) {
     if (embedded) return embedded;
   }
   if (flags?.testEnemy === "vampire-spawn") return vampire;
+  if (doc.documentName === "Actor" && flags?.contentLocale) {
+    const matches = Object.values(content["paladin-steeds-2014"]).filter(entry =>
+      entry.names.ru === flags.contentLocale.name && [entry.names.en, entry.names.ru].includes(doc._source?.name));
+    return matches.length === 1 ? matches[0] : undefined;
+  }
   const identifier = `${doc.type}:${doc.system?.identifier}`;
   if (flags?.originSpell) return originByIdentifier.get(identifier);
   if (flags && ["contentLocale", "paladinFeature", "paladinOath", "paladinSpell", "paladinStyle",
     "paladinChannel", "paladinLate", "legacyWeapon", "gearKey"].some(key => key in flags)) {
     return byIdentifier.get(identifier);
   }
+}
+
+export function updatedAppearance(doc) {
+  return doc ? entryFor(doc)?.appearance : undefined;
 }
 
 function nameFor(name, entry, language) {
@@ -107,7 +116,7 @@ export function localizeDocument(doc, language=contentLanguage()) {
   if (description && typeof sourceDescription?.value === "string") {
     const original = sourceDescription.value;
     if (Object.values(entry.descriptions).includes(original)
-      || descriptionFingerprint(original) === entry.previous.description) {
+      || [entry.previous.description, ...(entry.previous.descriptions ?? [])].includes(descriptionFingerprint(original))) {
       description.value = entry.descriptions[language];
     }
   }

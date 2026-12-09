@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>You attempt to suppress strong emotions in a group of people. Each humanoid in a 20-foot-radius sphere centered on a point you choose within range must make a Charisma saving throw; a creature can choose to fail this saving throw if it wishes. If a creature fails its saving throw, choose one of the following two effects. You can suppress any effect causing a target to be charmed or frightened. When this spell ends, any suppressed effect resumes, provided that its duration has not expired in the meantime.</p><p>Alternatively, you can make a target indifferent about creatures of your choice that it is hostile toward. This indifference ends if the target is attacked or harmed by a spell or if it witnesses any of its friends being harmed. When the spell ends, the creature becomes hostile again, unless the DM rules otherwise.</p>"
+      "value": "<p>You attempt to suppress strong emotions in a group of people. Each humanoid in a 20-foot-radius sphere centered on a point you choose within range must make a charisma saving throw; a creature can choose to fail this saving throw if it wishes. If a creature fails its saving throw, choose one of the following two effects. You can suppress any effect causing a target to be charmed or frightened. When this spell ends, any suppressed effect resumes, provided that its duration has not expired in the meantime.</p><p>Alternatively, you can make a target indifferent about creatures of your choice that it is hostile toward. This indifference ends if the target is attacked or harmed by a spell or if it witnesses any of its friends being harmed. When the spell ends, the creature becomes hostile again, unless the GM rules otherwise.</p>"
     },
     "source": {
       "rules": "2014",
@@ -146,12 +146,16 @@
       "paladinSpell": false,
       "contentLocale": {
         "name": "Умиротворение",
-        "description": "<p>Приглуши враждебность или подави очарование и испуг, пока концентрируешься.</p>",
+        "description": "<p>Каждый гуманоид в сфере радиусом 20 футов с центром в выбранной точке совершает спасбросок Харизмы. Существо может добровольно провалить его. Для каждой провалившей цели выбери один из эффектов.</p><p>Приостанови один эффект, из-за которого цель очарована или испугана. Он восстанавливается после окончания заклинания, если его собственная длительность не истекла. Или сделай цель безразличной к выбранным существам, враждебным ей. Безразличие заканчивается, если на цель напали, ей причинили вред заклинанием или она увидела, как навредили одному из её друзей. По завершении заклинания цель вновь становится враждебной, если ведущий не решит иначе.</p>",
         "oldDescription": "b6c9285a",
         "oldBook": "SRD 5.1",
         "activities": {
           "dnd5eactivity000": "Сотворить"
-        }
+        },
+        "previousDescriptions": [
+          "f8874df5",
+          "de5e3cbd"
+        ]
       }
     }
   },

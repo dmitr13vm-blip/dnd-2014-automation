@@ -2,7 +2,7 @@
   "_id": "DlaSpellAlly0003",
   "name": "Spiritual Weapon",
   "type": "npc",
-  "img": "",
+  "img": "modules/dnd-2014-automation/assets/portraits/spiritual-weapon.webp",
   "system": {
     "currency": {
       "pp": 0,
@@ -621,7 +621,7 @@
     "width": 0.5,
     "height": 0.5,
     "texture": {
-      "src": "",
+      "src": "modules/dnd-2014-automation/assets/tokens/spiritual-weapon.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",
@@ -882,7 +882,9 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Духовное оружие",
-        "description": "<p>Бестелесное оружие под контролем заклинателя. По команде перемещается на 20 футов и использует модификатор атаки заклинателя.</p>"
+        "description": "<p>Бестелесное оружие под контролем заклинателя. По команде перемещается на 20 футов и использует модификатор атаки заклинателя.</p>",
+        "previousTokenImage": "",
+        "previousImage": ""
       },
       "spellSummon": "spiritual-weapon"
     }

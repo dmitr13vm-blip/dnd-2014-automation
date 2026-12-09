@@ -84,13 +84,15 @@
         }
       },
       "movement": {
-        "burrow": 0,
-        "climb": 30,
-        "fly": 0,
-        "swim": 0,
-        "walk": 30,
         "units": "ft",
-        "hover": false
+        "hover": false,
+        "speeds": {
+          "burrow": 0,
+          "climb": "@attributes.movement.speeds.walk",
+          "fly": 0,
+          "swim": 0,
+          "walk": 30
+        }
       },
       "attunement": {
         "max": 3
@@ -569,7 +571,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/dnd-2014-automation/assets/vampire-spawn.png",
+      "src": "modules/dnd-2014-automation/assets/tokens/vampire-spawn.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,
@@ -1527,7 +1529,7 @@
       "_id": "5yLwUhN95b3XXY4J",
       "name": "Spider Climb",
       "type": "feat",
-      "img": "systems/dnd5e/icons/svg/movement/climb.svg",
+      "img": "modules/dnd-2014-automation/assets/abilities/healing-gauntlet.webp",
       "system": {
         "description": {
           "value": "<p>The vampire can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.</p>"
@@ -1570,7 +1572,8 @@
             "name": "Паучье лазание",
             "description": "<p>Вампир лазает по трудным поверхностям, в том числе по потолку вниз головой, без проверок характеристик.</p>",
             "oldDescription": "4a06a868",
-            "oldBook": "SRD 5.1"
+            "oldBook": "SRD 5.1",
+            "previousImage": "systems/dnd5e/icons/svg/movement/climb.svg"
           }
         }
       },
@@ -1588,7 +1591,8 @@
         "oldDescription": "2dc306aa",
         "oldName": "Vampire Spawn · Порождение вампира",
         "oldBook": "SRD 5.1",
-        "languages": "языки, которые знало при жизни"
+        "languages": "языки, которые знало при жизни",
+        "previousTokenImage": "modules/dnd-2014-automation/assets/vampire-spawn.png"
       }
     }
   },

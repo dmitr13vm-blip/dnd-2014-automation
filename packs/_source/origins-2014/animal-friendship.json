@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>A beast of Intelligence 3 or less makes a Wisdom save or is charmed. Harm from you or your allies ends the spell.</p>",
+      "value": "<p>This spell lets you convince a beast that you mean it no harm. Choose a beast that you can see within range. It must see and hear you. If the beast's Intelligence is 4 or higher, the spell fails. Otherwise, the beast must succeed on a wisdom saving throw or be charmed by you for the spell's duration. If you or one of your companions harms the target, the spells ends.</p>",
       "chat": ""
     },
     "source": {
@@ -145,7 +145,11 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Дружба с животными",
-        "description": "<p>Зверь с Интеллектом не выше 3 совершает спасбросок Мудрости. При провале он очарован. Вред от тебя или союзников прекращает эффект.</p>"
+        "description": "<p>Выбери видимого зверя в пределах дальности, который видит и слышит тебя. На зверя с Интеллектом 4 и выше заклинание не действует. Иначе он совершает спасбросок Мудрости. При провале он очарован тобой до завершения заклинания. Если ты или твой спутник причините ему вред, эффект заканчивается.</p><p><strong><em>На больших уровнях.</em></strong> Можно выбрать одного дополнительного зверя за каждый круг ячейки выше 1-го.</p>",
+        "previousDescriptions": [
+          "5565920a",
+          "af77fb30"
+        ]
       },
       "originSpell": true
     }

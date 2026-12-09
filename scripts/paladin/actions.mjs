@@ -243,32 +243,26 @@ export function hasOath(actor) {
   return actor.itemTypes.subclass?.some(item => item.system.classIdentifier === "paladin");
 }
 
-export async function chooseOathDocument() {
-  const documents = (await paladinDocuments({ type: "subclass" })).filter(item =>
+export const OATH_ADVANCEMENT = "DlaPalOathAdv003";
+
+export async function oathDocuments() {
+  return (await paladinDocuments({ type: "subclass" })).filter(item =>
     item.getFlag(MODULE, "paladinOath") && (item.system.identifier !== "oathbreaker" || game.user.isGM));
-  if (!documents.length) return warn("NoOaths");
-  const choice = await form(local("SacredOath"), select("oath", local("SacredOath"),
-    documents.map(item => [item.id, local(`Oath.${item.system.identifier}`)])));
-  return documents.find(item => item.id === choice?.get("oath"));
 }
 
-export async function chooseOath(actor) {
+export function chooseOath(actor) {
+  if (!actor.isOwner) return;
   if (hasOath(actor)) return warn("OathAlreadyChosen");
-  const selected = await chooseOathDocument();
-  if (!selected || hasOath(actor)) return;
-
-  // Grant our package's level 3 features to an existing actor as well as native advancement on a fresh actor.
-  await copyFromCompendium(actor, selected);
-  const pack = game.packs.get(`${MODULE}.paladin-2014`);
-  const grants = [...selected.system.advancement.values()].filter(advance =>
-    advance.type === "ItemGrant" && advance.level <= paladinLevel(actor));
-  const ids = grants.flatMap(grant => grant.configuration.items.map(row => row.uuid.split(".").at(-1)));
-  for (const id of ids) {
-    const feature = await pack.getDocument(id);
-    if (feature && !actor.items.some(item => item.system.identifier === feature.system.identifier)) {
-      await copyFromCompendium(actor, feature);
-    }
-  }
+  const item = actor.classes?.paladin;
+  const Manager = dnd5e.applications.advancement.AdvancementManager;
+  const manager = new Manager(actor);
+  const clone = manager.clone.items.get(item?.id);
+  const advancement = clone?.advancement.byType.Subclass?.find(entry => entry.id === OATH_ADVANCEMENT);
+  if (!advancement || paladinLevel(actor) < advancement.level) return warn("NoOaths");
+  const flow = Manager.flowsForLevel(clone, advancement.level).find(entry => entry.advancement.id === advancement.id);
+  if (!flow) return warn("NoOaths");
+  manager.steps.push({ type: "forward", flow });
+  return manager.render(true);
 }
 
 export async function extraAttack(actor) {

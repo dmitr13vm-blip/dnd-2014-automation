@@ -2,7 +2,7 @@
   "_id": "DlaTceSpell00003",
   "_key": "!items!DlaTceSpell00003",
   "type": "spell",
-  "img": "systems/dnd5e/icons/svg/schools/nec.svg",
+  "img": "modules/dnd-2014-automation/assets/portraits/guardian-of-faith.webp",
   "system": {
     "identifier": "spirit-shroud",
     "level": 3,
@@ -46,7 +46,7 @@
       "rules": "2014"
     },
     "description": {
-      "value": "<p>Choose cold, necrotic, or radiant. While you concentrate, any attack you make that hits a creature within 10 feet deals an additional 1d8 of that type. The target cannot regain HP until the start of your next turn. Creatures you choose that start their turns within 10 feet of you lose 10 feet of speed until their next turn. The damage increases by 1d8 for every two slot levels above 3rd.</p>"
+      "value": "<p>Choose cold, necrotic, or radiant. For the duration, when your attack hits a creature within 10 feet, deal 1d8 extra damage of that type. A creature that takes this damage cannot regain hit points until the beginning of your next turn.</p><p>Any creature you choose and can see that starts its turn within 10 feet has its speed reduced by 10 feet until the start of your next turn.</p><p><strong><em>At Higher Levels.</em></strong> Increase the extra damage by 1d8 for every two slot levels above 3rd.</p>"
     }
   },
   "effects": [],
@@ -58,7 +58,12 @@
       "paladinTceSpell": true,
       "contentLocale": {
         "name": "Покров духов",
-        "description": "<p>Выбери урон холодом, некротический урон или урон излучением. Пока ты концентрируешься, попадание любой твоей атакой по существу в пределах 10 футов наносит дополнительно 1к8 урона выбранного типа. Цель не восстанавливает хиты до начала твоего следующего хода. Скорость выбранных тобой существ, начинающих ход в пределах 10 футов, уменьшается на 10 футов до начала их следующего хода. Урон увеличивается на 1к8 за каждые два круга ячейки выше 3-го.</p>"
+        "description": "<p>Выбери холод, некротическую энергию или излучение. Пока длится заклинание, каждое твоё попадание по существу в пределах 10 футов наносит дополнительно 1к8 урона выбранного типа. Получивший этот урон не может восстанавливать хиты до начала твоего следующего хода.</p><p>Любое видимое существо по твоему выбору, начавшее ход в пределах 10 футов, теряет 10 футов скорости до начала твоего следующего хода.</p><p><strong><em>На больших уровнях.</em></strong> За каждые два круга ячейки выше 3-го дополнительный урон увеличивается на 1к8.</p>",
+        "previousImage": "systems/dnd5e/icons/svg/schools/nec.svg",
+        "previousDescriptions": [
+          "240e5609",
+          "0f8c91f4"
+        ]
       }
     }
   }

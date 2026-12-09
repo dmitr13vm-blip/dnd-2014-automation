@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOathAb0001",
   "name": "Sacred Weapon",
   "type": "feat",
-  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "system": {
     "identifier": "sacred-weapon",
     "source": {
@@ -45,7 +45,8 @@
         "oldBook": "SRD 5.1",
         "activities": {
           "DlaChannelAb0001": "Священное оружие"
-        }
+        },
+        "previousImage": "systems/dnd5e/icons/svg/items/feature.svg"
       }
     }
   }

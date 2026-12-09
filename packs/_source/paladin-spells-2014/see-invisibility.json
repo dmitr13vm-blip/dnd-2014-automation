@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>For the duration, you see invisible creatures and objects as if they were visible, and you can see into the Ethereal Plane. Ethereal creatures and objects appear ghostly and translucent.</p>"
+      "value": "<p>For the duration of the spell, you see invisible creatures and objects as if they were visible, and you can see through Ethereal. The ethereal objects and creatures appear ghostly translucent.</p>"
     },
     "source": {
       "rules": "2014",
@@ -132,12 +132,16 @@
       "paladinSpell": false,
       "contentLocale": {
         "name": "Видение невидимого",
-        "description": "<p>В течение часа видь невидимые предметы и существ, а также Эфирный план.</p>",
+        "description": "<p>На время действия заклинания ты видишь невидимых существ и предметы, словно они видимы. Ты также видишь в Эфирном плане. Его обитатели и предметы выглядят призрачными и полупрозрачными.</p>",
         "oldDescription": "efd3ed71",
         "oldBook": "SRD 5.1",
         "activities": {
           "dnd5eactivity000": "Сотворить"
-        }
+        },
+        "previousDescriptions": [
+          "eebd5730",
+          "09e5a7a0"
+        ]
       }
     }
   },

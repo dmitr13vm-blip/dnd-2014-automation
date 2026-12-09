@@ -2,7 +2,7 @@
   "_id": "DlaPLate00000001",
   "_key": "!items!DlaPLate00000001",
   "name": "Aura of Devotion",
-  "img": "systems/dnd5e/icons/svg/statuses/charmed.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
   "type": "feat",
   "system": {
     "identifier": "aura-of-devotion",
@@ -34,7 +34,8 @@
         "name": "Аура преданности",
         "description": "<p><strong>Аура преданности.</strong> Пока ты в сознании, ты и дружественные существа в 10 футах защищены от очарования. На 18-м уровне радиус 30 футов.</p>",
         "oldDescription": "09da76a3",
-        "oldBook": "Player's Handbook (2014)"
+        "oldBook": "Player's Handbook (2014)",
+        "previousImage": "systems/dnd5e/icons/svg/statuses/charmed.svg"
       }
     }
   }

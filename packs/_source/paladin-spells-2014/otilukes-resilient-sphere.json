@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>A sphere of shimmering force encloses a creature or object of Large size or smaller within range. An unwilling creature must make a Dexterity saving throw. On a failed save, the creature is enclosed for the duration.</p><p>Nothing—not physical Objects, energy, or other spell effects—can pass through the barrier, in or out, though a creature in the sphere can breathe there. The sphere is immune to all damage, and a creature or object inside can't be damaged by attacks or Effects originating from outside, nor can a creature inside the sphere damage anything outside it.</p><p>The sphere is weightless and just large enough to contain the creature or object inside. An enclosed creature can use its action to push against the sphere's walls and thus roll the sphere at up to half the creature's speed. Similarly, the globe can be picked up and moved by other creatures.</p><p>A disintegrate spell targeting the globe destroys it without harming anything inside it.</p>"
+      "value": "<p>A sphere of shimmering force encloses a creature or object of Large size or smaller within range. An unwilling creature must make a dexterity saving throw. On a failed save, the creature is enclosed for the duration.</p><p>Nothing--not physical objects, energy, or other spell effects--can pass through the barrier, in or out, though a creature in the sphere can breathe there. The sphere is immune to all damage, and a creature or object inside can't be damaged by attacks or effects originating from outside, nor can a creature inside the sphere damage anything outside it.</p><p>The sphere is weightless and just large enough to contain the creature or object inside. An enclosed creature can use its action to push against the sphere's walls and thus roll the sphere at up to half the creature's speed. Similarly, the globe can be picked up and moved by other creatures.</p><p>A disintegrate spell targeting the globe destroys it without harming anything inside it.</p>"
     },
     "source": {
       "book": "PHB",
@@ -146,12 +146,16 @@
       "paladinOptionalSpell": false,
       "contentLocale": {
         "name": "Упругий шар Отилюка",
-        "description": "<p>Заключи существо не больше крупного или предмет в силовую сферу. Несогласная цель сопротивляется спасброском Ловкости.</p>",
+        "description": "<p>Сфера силового поля окружает видимое существо или предмет Большого размера или меньше. Несогласное существо совершает спасбросок Ловкости. При успехе сфера вокруг него не образуется.</p><p>Через сферу не проходят физические предметы, энергия и эффекты заклинаний. Она невосприимчива к урону, находящиеся внутри могут дышать. Сфера невесома и достаточно велика для цели. Существо внутри может действием толкаться о стенку и перекатывать сферу на половину своей скорости. Другие существа могут поднять и передвинуть её.</p><p>Расщепление уничтожает сферу, не повреждая то, что внутри.</p>",
         "oldDescription": "a4224100",
         "oldBook": "SRD 5.1",
         "activities": {
           "dnd5eactivity000": "Сотворить"
-        }
+        },
+        "previousDescriptions": [
+          "19d950cb",
+          "621dce01"
+        ]
       }
     }
   },

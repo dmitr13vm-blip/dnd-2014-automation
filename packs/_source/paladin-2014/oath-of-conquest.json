@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOath000006",
   "name": "Oath of Conquest",
   "type": "subclass",
-  "img": "systems/dnd5e/icons/svg/subclass.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/radiant-shield.webp",
   "system": {
     "identifier": "oath-of-conquest",
     "classIdentifier": "paladin",
@@ -92,7 +92,8 @@
         "name": "Клятва покорения",
         "description": "<p>Паладины Клятвы покорения добиваются порядка, ломая волю врагов. Их принципы требуют подавлять надежду, без исключений добиваться повиновения и оставаться достаточно сильными, чтобы править. На 3-м уровне они получают «Присутствие завоевателя» и «Направленный удар», на 7-м, 15-м и 20-м — «Ауру покорения», «Презрительный отпор» и «Непобедимого завоевателя».</p>",
         "oldDescription": "811c9dc5",
-        "oldBook": "Xanathar’s Guide to Everything"
+        "oldBook": "Xanathar’s Guide to Everything",
+        "previousImage": "systems/dnd5e/icons/svg/subclass.svg"
       }
     }
   }

@@ -5,7 +5,7 @@
   "img": "icons/equipment/chest/robe-layered-blue.webp",
   "system": {
     "description": {
-      "value": "<p>A willing creature without armor uses 13 + its Dexterity modifier for base AC. Wearing armor ends the spell.</p>",
+      "value": "<p>You touch a willing creature who isn't wearing armor, and a protective magical force surrounds it until the spell ends. The target's base AC becomes 13 + its Dexterity modifier. The spell ends if the target dons armor or if you dismiss the spell as an action.</p>",
       "chat": ""
     },
     "source": {
@@ -192,7 +192,11 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Доспехи мага",
-        "description": "<p>Согласная цель без доспеха получает базовый КД 13 + модификатор Ловкости. Надетый доспех прекращает эффект.</p>"
+        "description": "<p>Коснись согласного существа без надетого доспеха. Его базовый КД становится равен 13 + модификатор Ловкости. Эффект заканчивается, если цель надевает доспех, либо если ты прекращаешь заклинание действием.</p>",
+        "previousDescriptions": [
+          "a68e288a",
+          "d99f52c7"
+        ]
       },
       "originSpell": true
     }

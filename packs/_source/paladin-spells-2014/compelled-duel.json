@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalSpell00054",
   "type": "spell",
   "name": "Compelled Duel",
-  "img": "systems/dnd5e/icons/svg/items/spell.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "system": {
     "identifier": "compelled-duel",
     "source": {
@@ -11,7 +11,7 @@
       "book": "PHB"
     },
     "description": {
-      "value": "<p>Choose a creature you can see within range. If it fails a Wisdom save, it has disadvantage on attacks against creatures other than you. It must also succeed on a Wisdom save each time it attempts to move into a space more than 30 feet from you. Success removes that movement restriction for its current turn. The spell ends if you attack another creature, cast a spell targeting another hostile creature, an ally damages the target or casts a harmful spell on it, or you end your turn more than 30 feet from the target.</p>"
+      "value": "<p>Choose a creature you can see within range. If it fails a Wisdom saving throw, it has disadvantage on attacks against creatures other than you. Any attempt to move into a space more than 30 feet from you requires another Wisdom saving throw. A successful save allows the target to move freely for the rest of that turn.</p><p>The spell ends if you attack anyone else, cast a spell on another hostile creature, if an ally damages the target or uses a harmful spell against it, or if you end your turn more than 30 feet away from the target.</p>"
     },
     "level": 1,
     "method": "spell",
@@ -64,9 +64,14 @@
       "paladinSpell": true,
       "contentLocale": {
         "name": "Вызов на дуэль",
-        "description": "<p>Выбери видимое существо в пределах дальности. При провале спасброска Мудрости оно совершает с помехой атаки по всем, кроме тебя. Оно также совершает спасбросок Мудрости при каждой попытке переместиться дальше 30 футов от тебя. При успехе ограничение движения снимается до конца его текущего хода. Заклинание заканчивается, если ты атакуешь другое существо, выбираешь другое враждебное существо целью заклинания, твой союзник наносит цели урон или накладывает на неё вредоносное заклинание либо ты заканчиваешь ход дальше 30 футов от цели.</p>",
+        "description": "<p>Выбери видимое существо в пределах дистанции. При провале спасброска Мудрости оно атакует всех, кроме тебя, с помехой. Каждый раз при попытке переместиться в точку дальше 30 футов от тебя цель совершает спасбросок Мудрости. При успехе ограничение движения снимается до конца её текущего хода.</p><p>Заклинание заканчивается, если ты атакуешь другое существо, сотворяешь заклинание на другую враждебную цель, если союзник наносит цели урон или накладывает на неё вредоносное заклинание, либо если ты заканчиваешь свой ход дальше 30 футов от цели.</p>",
         "oldDescription": "b7469826",
-        "oldBook": "Player's Handbook (2014)"
+        "oldBook": "Player's Handbook (2014)",
+        "previousImage": "systems/dnd5e/icons/svg/items/spell.svg",
+        "previousDescriptions": [
+          "0462d328",
+          "c34c9b5f"
+        ]
       }
     }
   },

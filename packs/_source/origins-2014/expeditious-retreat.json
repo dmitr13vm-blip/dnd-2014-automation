@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Dash as part of the casting and as a bonus action on later turns while concentrating.</p>",
+      "value": "<p>This spell allows you to move at an incredible pace. When you cast this spell, and then as a bonus action on each of your turns until the spell ends, you can take the Dash action.</p>",
       "chat": ""
     },
     "source": {
@@ -133,7 +133,11 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Поспешное отступление",
-        "description": "<p>Сделай Рывок при сотворении. Пока держишь концентрацию, можешь делать Рывок бонусным действием в свои ходы.</p>"
+        "description": "<p>При сотворении этого заклинания, а затем бонусным действием в каждый свой ход, пока оно действует, ты можешь совершать Рывок.</p>",
+        "previousDescriptions": [
+          "2905fa02",
+          "8ea617af"
+        ]
       },
       "originSpell": true
     }

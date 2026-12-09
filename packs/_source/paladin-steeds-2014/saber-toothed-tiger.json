@@ -2,7 +2,7 @@
   "_id": "DlaPalSteed00011",
   "name": "Saber-Toothed Tiger",
   "type": "npc",
-  "img": "icons/svg/pawprint.svg",
+  "img": "modules/dnd-2014-automation/assets/portraits/saber-toothed-tiger.webp",
   "system": {
     "identifier": "saber-toothed-tiger",
     "abilities": {
@@ -561,7 +561,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "icons/svg/pawprint.svg",
+      "src": "modules/dnd-2014-automation/assets/tokens/saber-toothed-tiger.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,
@@ -1233,7 +1233,9 @@
         "name": "Саблезубый тигр",
         "description": "<p>Дух-скакун паладина. Тип духа выбирается при призыве.</p>",
         "oldDescription": "76699e25",
-        "oldBook": "SRD 5.1"
+        "oldBook": "SRD 5.1",
+        "previousTokenImage": "icons/svg/pawprint.svg",
+        "previousImage": "icons/svg/pawprint.svg"
       }
     }
   },

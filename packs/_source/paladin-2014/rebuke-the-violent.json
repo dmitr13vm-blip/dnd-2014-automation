@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOathAb0014",
   "name": "Rebuke the Violent",
   "type": "feat",
-  "img": "systems/dnd5e/icons/svg/items/feature.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
   "system": {
     "identifier": "rebuke-the-violent",
     "source": {
@@ -44,7 +44,8 @@
         "oldBook": "Xanathar’s Guide to Everything",
         "activities": {
           "DlaChannelAb0014": "Упрёк жестокому"
-        }
+        },
+        "previousImage": "systems/dnd5e/icons/svg/items/feature.svg"
       }
     }
   }

@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readFile, readdir } from "node:fs/promises";
 import { test } from "node:test";
 
-import { noTotalCover } from "../scripts/paladin/foundry.mjs";
+import { form, noTotalCover } from "../scripts/paladin/foundry.mjs";
 import { MODULE } from "../scripts/paladin/rules.mjs";
 import { offerStartingOptions, openNativeOath } from "../scripts/paladin/starting-options.mjs";
 import { applyAutomaticDamage, registerWeaponCombat, rollWeaponDamage } from "../scripts/weapon-combat.mjs";
@@ -109,7 +109,7 @@ test("paladin equipment is offered once, owned, equipped and packed without usin
   });
 });
 
-test("oath modal hands the module subclass to the native advancement once", async () => {
+test("the built-in advancement presents the module's oath options in its own window", async () => {
   const oath = document("paladin-2014", await json(new URL("paladin-2014/oath-of-devotion.json", source)));
   const advancement = {
     id: "DlaPalOathAdv003", value: {},
@@ -120,18 +120,41 @@ test("oath modal hands the module subclass to the native advancement once", asyn
     }
   };
   let renders = 0;
+  let select;
+  let choose;
+  const placeholder = {
+    isConnected: true, textContent: "Choose Subclass",
+    ownerDocument: { createElement: () => ({
+      options: [], add(option) { this.options.push(option); }, setAttribute() {},
+      addEventListener(_name, listener) { choose = listener; }
+    }) },
+    replaceWith(field) { select = field; this.isConnected = false; }
+  };
   const flow = { manager: { actor: { uuid: "Actor.paladin-3", isOwner: true } }, advancement, level: 3,
     rendered: true, render: () => renders++ };
   await scopedGlobals({
-    foundry: { applications: { api: { DialogV2: { wait: async () => new Map([["oath", oath.id]]) } } } },
+    Option: class { constructor(label, value) { Object.assign(this, { label, value }); } },
     game: { user: { isGM: false }, i18n: { localize: key => key },
       packs: new Map([[`${MODULE}.paladin-2014`, { getDocuments: async () => [oath] }]]) }
   }, async () => {
-    await openNativeOath(flow);
-    await openNativeOath(flow);
+    await openNativeOath(flow, { querySelector: () => placeholder });
+    assert.equal(select.options[1].value, oath.uuid);
+    assert.equal(advancement.value.uuid, undefined);
+    select.value = oath.uuid;
+    await choose();
     assert.equal(advancement.value.uuid, oath.uuid);
     assert.equal(renders, 1);
   });
+});
+
+test("cancelling a Foundry form cannot become a string consumed as FormData", async () => {
+  const wait = async options => {
+    const cancel = options.buttons.find(button => button.action === "cancel");
+    return cancel.callback() ?? cancel.action;
+  };
+  await scopedGlobals({
+    foundry: { applications: { api: { DialogV2: { wait } } } }
+  }, async () => assert.equal(await form("Divine Smite", "", { cancelLabel: "Continue without smite" }), null));
 });
 
 test("total cover blocks sense through a closed wall but allows open doors and exposed large tokens", async () => {
@@ -223,7 +246,8 @@ test("the original vampire spawn portrait and usable encounter actor are package
   const vampire = await json(new URL("enemies-2014/vampire-spawn.json", source));
   const image = await readFile(new URL("../assets/vampire-spawn.png", import.meta.url));
   assert.equal(vampire.img, `modules/${MODULE}/assets/vampire-spawn.png`);
-  assert.equal(vampire.prototypeToken.texture.src, vampire.img);
+  assert.equal(vampire.prototypeToken.texture.src, `modules/${MODULE}/assets/tokens/vampire-spawn.webp`);
+  assert.equal(vampire.system.attributes.movement.speeds.climb, "@attributes.movement.speeds.walk");
   assert.equal(image.readUInt32BE(0), 0x89504e47);
   assert.equal(vampire.prototypeToken.disposition, -1);
   assert.equal(vampire.system.attributes.hp.max, 82);
@@ -232,4 +256,24 @@ test("the original vampire spawn portrait and usable encounter actor are package
   assert.ok(["Bite", "Claws"].every(name => vampire.items.some(item => item.name === name
     && Object.values(item.system.activities).some(activity => activity.type === "attack"))));
   assert.ok(!JSON.stringify(vampire).includes("Compendium.dnd5e."));
+});
+
+
+test("every creature in the module has a packaged portrait and transparent round token", async () => {
+  const packs = ["paladin-steeds-2014", "enemies-2014"];
+  const modulePath = `modules/${MODULE}/`;
+  for (const pack of packs) {
+    const folder = new URL(pack + "/", source);
+    const files = (await readdir(folder)).filter(name => name.endsWith(".json"));
+    for (const file of files) {
+      const creature = await json(new URL(file, folder));
+      for (const asset of [creature.img, creature.prototypeToken.texture.src]) {
+        assert.ok(asset.startsWith(modulePath), creature.name);
+        await readFile(new URL("../" + asset.slice(modulePath.length), import.meta.url));
+      }
+      const token = await readFile(new URL("../" + creature.prototypeToken.texture.src.slice(modulePath.length), import.meta.url));
+      assert.equal(token.toString("ascii", 8, 12), "WEBP");
+      assert.ok(token.includes(Buffer.from("ALPH")), creature.name);
+    }
+  }
 });

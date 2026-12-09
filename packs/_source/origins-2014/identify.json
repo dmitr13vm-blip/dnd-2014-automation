@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Learn a touched item’s magic properties or which spells affect a touched creature.</p>",
+      "value": "<p>You choose one object that you must touch throughout the casting of the spell. If it is a magic item or some other magic-imbued object, you learn its properties and how to use them, whether it requires attunement to use, and how many charges it has, if any. You learn whether any spells are affecting the item and what they are. If the item was created by a spell, you learn which spell created it.</p><p>If you instead touch a creature throughout the casting, you learn what spells, if any, are currently affecting it.</p>",
       "chat": ""
     },
     "source": {
@@ -131,7 +131,11 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Опознание",
-        "description": "<p>Узнай магические свойства предмета, которого касаешься, либо какие заклинания действуют на существо, которого касаешься.</p>"
+        "description": "<p>Касайся выбранного предмета всё время сотворения. Если предмет магический, ты узнаёшь его свойства, применение, необходимость настройки, число зарядов, заклинания, действующие на предмет, и заклинание, которым предмет был создан, если оно было.</p><p>Если вместо предмета касаешься существа, узнаёшь, какие заклинания в данный момент действуют на нём. Нужна жемчужина стоимостью не менее 100 зм, она не расходуется.</p>",
+        "previousDescriptions": [
+          "cb829a38",
+          "7c421475"
+        ]
       },
       "originSpell": true
     }

@@ -2,7 +2,7 @@
   "_id": "DlaPLate00000012",
   "_key": "!items!DlaPLate00000012",
   "name": "Exalted Champion",
-  "img": "systems/dnd5e/icons/svg/original-class.svg",
+  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
   "type": "feat",
   "system": {
     "identifier": "exalted-champion",
@@ -60,7 +60,8 @@
         "name": "Возвышенный защитник",
         "description": "<p><strong>Возвышенный защитник.</strong> На час получи сопротивление немагическому урону оружия. Ты и союзники в 30 футах совершаете спасброски Мудрости с преимуществом, союзники также получают преимущество к спасброскам от смерти. Завершается при смерти или недееспособности.</p>",
         "oldDescription": "f4b51db7",
-        "oldBook": "Sword Coast Adventurer's Guide"
+        "oldBook": "Sword Coast Adventurer's Guide",
+        "previousImage": "systems/dnd5e/icons/svg/original-class.svg"
       }
     }
   }
