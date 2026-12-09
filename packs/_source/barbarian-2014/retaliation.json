@@ -1,0 +1,51 @@
+{
+  "_id": "DlaB860dd125d63a",
+  "name": "Retaliation",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/berserker.webp",
+  "effects": [],
+  "system": {
+    "identifier": "retaliation",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>When a creature within 5 feet damages you, you can use your reaction for one melee weapon attack against it.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 14",
+    "advancement": [],
+    "activities": {
+      "DlaB685b87ad8d23": {
+        "_id": "DlaB685b87ad8d23",
+        "name": "Retaliate",
+        "type": "utility",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "retaliation",
+      "contentLocale": {
+        "name": "Возмездие",
+        "description": "<p>Если существо в 5 футах наносит тебе урон, реакцией можешь совершить по нему рукопашную атаку оружием.</p>",
+        "activities": {
+          "DlaB685b87ad8d23": "Ответить ударом"
+        }
+      },
+      "barbarianActions": {
+        "DlaB685b87ad8d23": "retaliation"
+      }
+    }
+  },
+  "_key": "!items!DlaB860dd125d63a"
+}

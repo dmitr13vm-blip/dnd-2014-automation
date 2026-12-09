@@ -1,0 +1,51 @@
+{
+  "_id": "DlaB0034435a47bd",
+  "name": "Spirit Shield",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/ancestral-guardian.webp",
+  "effects": [],
+  "system": {
+    "identifier": "spirit-shield",
+    "source": {
+      "rules": "2014",
+      "book": "XGE"
+    },
+    "description": {
+      "value": "<p>While raging, use your reaction when another visible creature within 30 feet takes damage to reduce it by 2d6, 3d6 at level 10, or 4d6 at level 14.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 6",
+    "advancement": [],
+    "activities": {
+      "DlaBcc295c5607d6": {
+        "_id": "DlaBcc295c5607d6",
+        "name": "Reduce Damage",
+        "type": "utility",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "spirit-shield",
+      "contentLocale": {
+        "name": "Щит предков",
+        "description": "<p>В ярости реакцией можешь уменьшить урон по другому видимому существу в 30 футах на 2к6, с 10-го уровня на 3к6, с 14-го на 4к6.</p>",
+        "activities": {
+          "DlaBcc295c5607d6": "Уменьшить урон"
+        }
+      },
+      "barbarianActions": {
+        "DlaBcc295c5607d6": "spirit-shield"
+      }
+    }
+  },
+  "_key": "!items!DlaB0034435a47bd"
+}

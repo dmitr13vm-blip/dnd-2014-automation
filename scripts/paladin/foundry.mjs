@@ -47,6 +47,12 @@ export async function confirmRule(condition, key, data, document) {
 
 const movementRules = [];
 
+export function teleportMovement(move) {
+  const waypoints = move?.passed?.waypoints?.length ? move.passed.waypoints : move?.pending?.waypoints;
+  return waypoints?.some(({ action }) => !["displace", "fall"].includes(action)
+    && (CONFIG.Token?.movement?.actions?.[action]?.teleport || ["blink", "teleport"].includes(action)));
+}
+
 export function registerMovementRule(supported, check) {
   movementRules.push({ supported, check });
   if (movementRules.length !== 1) return;

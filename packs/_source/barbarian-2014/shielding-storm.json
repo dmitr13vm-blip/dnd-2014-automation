@@ -1,0 +1,33 @@
+{
+  "_id": "DlaBc5d946112e95",
+  "name": "Shielding Storm",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/storm-herald.webp",
+  "effects": [],
+  "system": {
+    "identifier": "shielding-storm",
+    "source": {
+      "rules": "2014",
+      "book": "XGE"
+    },
+    "description": {
+      "value": "<p>Chosen creatures inside your Storm Aura gain the damage resistance of your Storm Soul.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 10",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "shielding-storm",
+      "contentLocale": {
+        "name": "Защита бури",
+        "description": "<p>Выбранные существа внутри «Ауры бури» получают сопротивление урону твоей «Души бури».</p>"
+      }
+    }
+  },
+  "_key": "!items!DlaBc5d946112e95"
+}

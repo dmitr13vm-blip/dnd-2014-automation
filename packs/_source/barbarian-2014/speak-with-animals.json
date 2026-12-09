@@ -1,0 +1,183 @@
+{
+  "_id": "DlaBcf1637b2e174",
+  "name": "Speak with Animals",
+  "type": "spell",
+  "system": {
+    "description": {
+      "value": "<p>You gain the ability to comprehend and verbally communicate with beasts for the duration. The knowledge and awareness of many beasts is limited by their intelligence, but at a minimum, beasts can give you information about nearby locations and monsters, including whatever they can perceive or have perceived within the past day. You might be able to persuade a beast to perform a small favor for you, at the GM's discretion.</p>"
+    },
+    "source": {
+      "rules": "2014",
+      "book": "PHB",
+      "license": "CC-BY-4.0"
+    },
+    "activation": {
+      "type": "action",
+      "condition": "",
+      "value": 1
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "affects": {
+        "type": "self",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "",
+        "contiguous": false,
+        "type": ""
+      }
+    },
+    "range": {
+      "units": "self",
+      "special": ""
+    },
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "level": 1,
+    "school": "div",
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "ritual"
+    ],
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [
+          {
+            "_id": "5y2fw4tIHJG90LhP"
+          }
+        ],
+        "range": {
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "sort": 0,
+        "name": "Cast",
+        "img": "",
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        }
+      }
+    },
+    "identifier": "speak-with-animals",
+    "method": "spell",
+    "prepared": 0,
+    "ability": "cha"
+  },
+  "sort": 0,
+  "flags": {
+    "dnd-2014-automation": {
+      "paladinSpell": false,
+      "contentLocale": {
+        "name": "Разговор с животными",
+        "description": "<p>На время действия заклинания ты понимаешь речь зверей и можешь говорить с ними. Их знания ограничены интеллектом и опытом, но они могут сообщить о близлежащих местах, существах и недавних событиях. По решению ведущего зверя можно уговорить оказать небольшую услугу.</p>",
+        "oldDescription": "6dabfc77",
+        "oldBook": "SRD 5.1",
+        "activities": {
+          "dnd5eactivity000": "Сотворить"
+        },
+        "previousDescriptions": [
+          "57e60b47",
+          "97712c0f"
+        ]
+      },
+      "barbarianFeature": "speak-with-animals"
+    }
+  },
+  "img": "icons/creatures/abilities/wolf-howl-moon-white.webp",
+  "effects": [
+    {
+      "name": "Speak with Animals",
+      "img": "icons/creatures/abilities/wolf-howl-moon-white.webp",
+      "transfer": false,
+      "_id": "5y2fw4tIHJG90LhP",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "disabled": false,
+      "duration": {
+        "value": 600,
+        "units": "seconds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "start": null,
+      "showIcon": 1,
+      "_key": "!items.effects!DlaPalSpell00021.5y2fw4tIHJG90LhP"
+    }
+  ],
+  "_key": "!items!DlaBcf1637b2e174"
+}

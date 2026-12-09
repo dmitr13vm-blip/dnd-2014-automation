@@ -1,0 +1,51 @@
+{
+  "_id": "DlaB8e2c0b5790bb",
+  "name": "Divine Fury",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/zealot.webp",
+  "effects": [],
+  "system": {
+    "identifier": "divine-fury",
+    "source": {
+      "rules": "2014",
+      "book": "XGE"
+    },
+    "description": {
+      "value": "<p>Your first weapon hit on each of your turns while raging deals 1d6 plus half your barbarian level in extra radiant or necrotic damage. Choose the damage type when you gain the feature.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 3",
+    "advancement": [],
+    "activities": {
+      "DlaBff8df58c6f0c": {
+        "_id": "DlaBff8df58c6f0c",
+        "name": "Choose Damage Type",
+        "type": "utility",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "divine-fury",
+      "contentLocale": {
+        "name": "Божественная ярость",
+        "description": "<p>Первое попадание оружием в каждый твой ход в ярости наносит дополнительно 1к6 + половина уровня варвара урона излучением или некротической энергией. Тип урона выбери при получении умения.</p>",
+        "activities": {
+          "DlaBff8df58c6f0c": "Выбрать тип урона"
+        }
+      },
+      "barbarianActions": {
+        "DlaBff8df58c6f0c": "divine-fury"
+      }
+    }
+  },
+  "_key": "!items!DlaB8e2c0b5790bb"
+}

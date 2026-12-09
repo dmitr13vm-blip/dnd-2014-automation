@@ -1,0 +1,52 @@
+{
+  "_id": "DlaB3a206a9ccd67",
+  "name": "Totem Spirit: Eagle",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/totem-warrior.webp",
+  "effects": [],
+  "system": {
+    "identifier": "totem-3-eagle",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>While raging without heavy armor, take Dash as a bonus action. Attacks of opportunity against you have disadvantage.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 3",
+    "advancement": [],
+    "activities": {
+      "DlaB713d0239c926": {
+        "_id": "DlaB713d0239c926",
+        "name": "Dash",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "totem-3-eagle",
+      "contentLocale": {
+        "name": "Дух тотема — Орёл",
+        "description": "<p>В ярости без тяжёлого доспеха можешь совершить Рывок бонусным действием. Провоцированные атаки по тебе получают помеху.</p>",
+        "activities": {
+          "DlaB713d0239c926": "Рывок"
+        }
+      },
+      "barbarianActions": {
+        "DlaB713d0239c926": "totem-3-eagle"
+      },
+      "barbarianPath": "totem-warrior"
+    }
+  },
+  "_key": "!items!DlaB3a206a9ccd67"
+}

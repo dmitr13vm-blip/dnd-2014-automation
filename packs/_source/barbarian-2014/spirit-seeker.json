@@ -1,0 +1,33 @@
+{
+  "_id": "DlaB9953dae38a26",
+  "name": "Spirit Seeker",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/totem-warrior.webp",
+  "effects": [],
+  "system": {
+    "identifier": "spirit-seeker",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>You can cast Beast Sense and Speak with Animals as rituals.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 3",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "spirit-seeker",
+      "contentLocale": {
+        "name": "Искатель духов",
+        "description": "<p>Можешь накладывать «Животное чутьё» и «Разговор с животными» как ритуалы.</p>"
+      }
+    }
+  },
+  "_key": "!items!DlaB9953dae38a26"
+}

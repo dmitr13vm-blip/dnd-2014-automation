@@ -1,0 +1,63 @@
+{
+  "_id": "DlaB3e1b519c3422",
+  "name": "Form of the Beast",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/beast.webp",
+  "effects": [],
+  "system": {
+    "identifier": "form-of-the-beast",
+    "source": {
+      "rules": "2014",
+      "book": "TCE"
+    },
+    "description": {
+      "value": "<p>When entering rage choose one natural weapon: bite (1d8 piercing and once per turn heal proficiency bonus if below half HP), claws (1d6 slashing and one extra claw attack when you attack with a claw as part of the Attack action), or tail (1d8 piercing, reach, and reaction for 1d8 AC against a hit from within 10 feet).</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 3",
+    "advancement": [],
+    "activities": {
+      "DlaB1dcf823bf3c1": {
+        "_id": "DlaB1dcf823bf3c1",
+        "name": "Extra Claw",
+        "type": "utility",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        }
+      },
+      "DlaB832350fb9bfa": {
+        "_id": "DlaB832350fb9bfa",
+        "name": "Tail Defense",
+        "type": "utility",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "form-of-the-beast",
+      "contentLocale": {
+        "name": "Облик зверя",
+        "description": "<p>При входе в ярость выбери природное оружие. Укус наносит 1к8 колющего и раз в ход восстанавливает бонус мастерства хитов, если осталось меньше половины. Когти наносят 1к6 рубящего и дают ещё одну атаку когтями при действии «Атака». Хвост наносит 1к8 колющего, имеет досягаемость и реакцией прибавляет 1к8 к КД против попадания с расстояния до 10 футов.</p>",
+        "activities": {
+          "DlaB1dcf823bf3c1": "Дополнительная атака когтями",
+          "DlaB832350fb9bfa": "Защита хвостом"
+        }
+      },
+      "barbarianActions": {
+        "DlaB1dcf823bf3c1": "beast-claw-follow-up",
+        "DlaB832350fb9bfa": "beast-tail-defense"
+      }
+    }
+  },
+  "_key": "!items!DlaB3e1b519c3422"
+}

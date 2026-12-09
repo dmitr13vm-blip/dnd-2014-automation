@@ -2,12 +2,17 @@ import { activeToken, availableUses, escape, form, local, readDocument, runOnce,
 import { reserveReaction, reactionAvailable } from "./combat.mjs";
 import { canAct, lateFeature } from "./progression.mjs";
 import { legacyFeature, MODULE } from "./rules.mjs";
+import { moduleText } from "../content-language.mjs";
 
 const pending = new Map();
 const promptActions = new Set([
   "undying-sentinel", "divine-allegiance", "aura-of-the-guardian", "glorious-defense", "glorious-counter",
   "soul-of-vengeance", "relentless-avenger", "living-legend", "living-legend-save", "vigilant-rebuke",
-  "mortal-bulwark", "mortal-plane", "elder-champion", "rebuke-the-violent", "counterspell", "ceremony-consent"
+  "mortal-bulwark", "mortal-plane", "elder-champion", "rebuke-the-violent", "counterspell", "ceremony-consent",
+  "barbarian-hunt-consent", "barbarian-hunt-damage", "barbarian-impel-consent", "barbarian-crushing-throw",
+  "barbarian-infectious-fury", "barbarian-forced-attack", "barbarian-tail-defense", "barbarian-spirit-shield",
+  "barbarian-retaliation", "barbarian-unstable-backlash", "barbarian-desert-retort", "barbarian-sea-retort",
+  "barbarian-grapple-defense"
 ]);
 let clientDecisions = Promise.resolve();
 
@@ -18,9 +23,14 @@ function owner(actor) {
 }
 
 function takingAttack(actor, request, choice) {
-  if (!["soul-of-vengeance", "glorious-counter"].includes(request.action)) return;
+  if (!["soul-of-vengeance", "glorious-counter", "barbarian-retaliation", "barbarian-forced-attack"].includes(request.action)) return;
   void import("./reactions.mjs").then(({ rollCounter }) => rollCounter(actor, choice, request.details.token))
     .catch(error => Hooks.onError(MODULE, error, { log: "error", notify: "error" }));
+}
+
+function promptLabel(action) {
+  if (action.startsWith("barbarian-")) return moduleText(`Barbarian.Decisions.${action}.title`);
+  return local(action === "ceremony-consent" ? "CeremonyConsent" : `Late.${action}`);
 }
 
 function resource(actor, key) {
@@ -44,9 +54,10 @@ function show(actor, request) {
     if (request.spend && !availableUses(resource(actor, request.spend))) return;
     if (request.reaction && !reactionAvailable(activeToken(actor))) return;
     const consent = action === "ceremony-consent";
-    const label = consent ? local("CeremonyConsent") : local(`Late.${action}`);
+    const label = promptLabel(action);
     const content = `<p>${escape(consent ? local("CeremonyConsentPrompt", { ...details, rite: local(`Rite.${details.rite}`) })
-      : local(`Prompt.${action}`, details))}</p>`
+      : action.startsWith("barbarian-") ? moduleText(`Barbarian.Decisions.${action}.prompt`, details)
+        : local(`Prompt.${action}`, details))}</p>`
       + (choices.length > 1 ? select("option", label, choices.map(({ id, name }) => [id, name])) : "");
     const response = await form(label, content, { modal: true, cancelLabel: local("SkipChoice") });
     if (!response || (request.expires && Date.now() >= request.expires)) return;
@@ -84,7 +95,7 @@ export async function chooseFor(actor, action, details={}, {
   });
   try {
     await ChatMessage.create({
-      whisper: [recipient.id], content: `<p>${escape(local(action === "ceremony-consent" ? "CeremonyConsent" : `Late.${action}`))}</p>`,
+      whisper: [recipient.id], content: `<p>${escape(promptLabel(action))}</p>`,
       flags: { [MODULE]: { optionalPaladinRequest: request } }
     });
   } catch (error) {

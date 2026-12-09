@@ -1,4 +1,5 @@
 import { automationEnabled, passesRule, requirementMode } from "./rule-config.mjs";
+import { barbarianDamageRiders, handleBarbarianHit } from "./barbarian/path-combat.mjs";
 import { backgroundAttackRiders, finishBackgroundRiders } from "./background-combat.mjs";
 import { isPaladinSpell } from "./paladin/progression.mjs";
 import { prepareSpellRider } from "./paladin/spell-effects.mjs";
@@ -41,6 +42,7 @@ function netAttack(activity) {
 
 function weaponAttack(activity) {
   return activity?.type === "attack" && automationEnabled("weapons", activity.item) && (activity.item?.type === "weapon"
+    || activity.item?.getFlag?.(MODULE, "barbarianWeapon")
     || isPaladinSpell(activity.item)
     || activity.item?.getFlag?.(MODULE, "originSpell") || activity.item?.getFlag?.(MODULE, "backgroundSpell")
     || activity.actor?.getFlag?.(MODULE, "spellSummon") === "spiritual-weapon"
@@ -117,11 +119,13 @@ export async function rollWeaponDamage(attack, activity) {
   if (!targets.length && !untargeted) return;
 
   if (targets.length && await offerClaws(attack, activity, targets[0])) return;
+  await handleBarbarianHit(attack, activity, targets, untargeted);
+  const barbarian = await barbarianDamageRiders(attack, activity, targets, untargeted);
   const smite = await offerDivineSmite(attack, activity, targets, { untargeted });
   if (smite?.target) targets = [smite.target];
   const spell = prepareSpellRider(attack, targets, { untargeted });
   const originRiders = await backgroundAttackRiders(attack, activity, targets);
-  if (!untargeted && !smite && !spell && !originRiders.length && !autoWeaponDamage()) return;
+  if (!untargeted && !smite && !spell && !originRiders.length && !barbarian.rolls.length && !autoWeaponDamage()) return;
   const { ability, ammunitionItem: ammunition, mode: attackMode } = attack.system;
   const flags = { automaticDamage: { attack: attack.id, kind: "weapon" } };
   const damage = { ability, ammunition, attackMode, isCritical: Boolean(attack.rolls[0]?.isCritical) };
@@ -136,6 +140,7 @@ export async function rollWeaponDamage(attack, activity) {
     if (smite.slot) await smite.actor.update({ [`system.spells.${smite.slot.key}.value`]: smite.slot.value - 1 });
   }
   if (originRiders.length) (damage.rolls ??= []).push(...originRiders.map(rider => rider.roll));
+  if (barbarian.rolls.length) (damage.rolls ??= []).push(...barbarian.rolls);
   try {
     const rolls = await activity.rollDamage(damage, {
       configure: true, options: { defaultButton: damage.isCritical ? "critical" : "normal" }
@@ -144,6 +149,7 @@ export async function rollWeaponDamage(attack, activity) {
       system: { origin: attack.id, targets }, flags: { [MODULE]: flags }
     } });
     if (rolls?.length && originRiders.length) await finishBackgroundRiders(originRiders, rolls[0].parent);
+    if (rolls?.length) await barbarian.commit?.();
   } finally {
     if (spell && rolledDamage(attack) && spell.actor.getFlag(MODULE, "pendingSmite")?.effect === spell.pending.effect) {
       await spell.actor.unsetFlag(MODULE, "pendingSmite");

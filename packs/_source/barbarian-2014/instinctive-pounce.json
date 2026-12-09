@@ -1,0 +1,51 @@
+{
+  "_id": "DlaB22b4973495c3",
+  "name": "Instinctive Pounce",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/berserker.webp",
+  "effects": [],
+  "system": {
+    "identifier": "instinctive-pounce",
+    "source": {
+      "rules": "2014",
+      "book": "TCE"
+    },
+    "description": {
+      "value": "<p>As part of the bonus action used to enter rage, you may move up to half your speed.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 7",
+    "advancement": [],
+    "activities": {
+      "DlaB13da3d440d33": {
+        "_id": "DlaB13da3d440d33",
+        "name": "Move",
+        "type": "utility",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "instinctive-pounce",
+      "contentLocale": {
+        "name": "Инстинктивный бросок",
+        "description": "<p>В рамках бонусного действия входа в ярость можешь переместиться на расстояние до половины скорости.</p>",
+        "activities": {
+          "DlaB13da3d440d33": "Переместиться"
+        }
+      },
+      "barbarianActions": {
+        "DlaB13da3d440d33": "instinctive-pounce"
+      }
+    }
+  },
+  "_key": "!items!DlaB22b4973495c3"
+}

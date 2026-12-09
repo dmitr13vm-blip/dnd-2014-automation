@@ -1,7 +1,8 @@
 import { automationEnabled, passesRule, requirementMode, ruleValue } from "./rule-config.mjs";
 import { activePower } from "./paladin/progression.mjs";
 import { measureDistance, measureWithin, toSceneDistance } from "./geometry.mjs";
-import { activeToken, confirmRule, enqueue, escape, form, local, noTotalCover, readDocument, registerMovementRule, runOnce, select, warn } from "./paladin/foundry.mjs";
+import { activeToken, confirmRule, enqueue, escape, form, local, noTotalCover, readDocument, registerMovementRule, runOnce, select,
+  teleportMovement, warn } from "./paladin/foundry.mjs";
 import { MODULE } from "./paladin/rules.mjs";
 
 const DAMAGE = Symbol("vampireDamage");
@@ -250,13 +251,6 @@ async function escapeGrip(actor) {
   if (roll?.total >= dc && actor.effects.has(effect.id)) {
     await actor.deleteEmbeddedDocuments("ActiveEffect", [effect.id]);
   }
-}
-
-function teleportMovement(move) {
-  const waypoints = move?.passed?.waypoints?.length ? move.passed.waypoints : move?.pending?.waypoints;
-  // Foundry marks forced displacement as teleport-like for movement costs, but a shove is still displacement.
-  return waypoints?.some(({ action }) => !["displace", "fall"].includes(action)
-    && (CONFIG.Token?.movement?.actions?.[action]?.teleport || ["blink", "teleport"].includes(action)));
 }
 
 function restrictGrappledMovement(token, move) {

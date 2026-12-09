@@ -1,0 +1,33 @@
+{
+  "_id": "DlaBd129f2ea1bc2",
+  "name": "Controlled Surge",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/wild-magic.webp",
+  "effects": [],
+  "system": {
+    "identifier": "controlled-surge",
+    "source": {
+      "rules": "2014",
+      "book": "TCE"
+    },
+    "description": {
+      "value": "<p>Roll two d8s for a surge and choose either result. If the dice match, choose any effect instead.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 14",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "controlled-surge",
+      "contentLocale": {
+        "name": "Управляемый всплеск",
+        "description": "<p>При броске всплеска бросай два к8 и выбирай результат. При одинаковых значениях можешь выбрать любой эффект.</p>"
+      }
+    }
+  },
+  "_key": "!items!DlaBd129f2ea1bc2"
+}

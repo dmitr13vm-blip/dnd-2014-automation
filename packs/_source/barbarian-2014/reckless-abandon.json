@@ -1,0 +1,33 @@
+{
+  "_id": "DlaB8536b850133c",
+  "name": "Reckless Abandon",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/battlerager.webp",
+  "effects": [],
+  "system": {
+    "identifier": "reckless-abandon",
+    "source": {
+      "rules": "2014",
+      "book": "SCAG"
+    },
+    "description": {
+      "value": "<p>When you use Reckless Attack while raging, gain temporary HP equal to your Constitution modifier (minimum 1). They expire with your rage.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 6",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "reckless-abandon",
+      "contentLocale": {
+        "name": "Безрассудное упорство",
+        "description": "<p>Когда используешь «Безрассудную атаку» в ярости, получаешь временные хиты в размере модификатора Телосложения, минимум 1. Они исчезают в конце ярости.</p>"
+      }
+    }
+  },
+  "_key": "!items!DlaB8536b850133c"
+}

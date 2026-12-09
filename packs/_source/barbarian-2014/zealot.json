@@ -1,0 +1,95 @@
+{
+  "_id": "DlaBf661bbd359b9",
+  "name": "Path of the Zealot",
+  "type": "subclass",
+  "img": "modules/dnd-2014-automation/assets/barbarian/zealot.webp",
+  "effects": [],
+  "system": {
+    "identifier": "zealot",
+    "source": {
+      "rules": "2014",
+      "book": "XGE"
+    },
+    "description": {
+      "value": "<p>Divine power drives your rage and keeps you fighting beyond mortal limits.</p>"
+    },
+    "classIdentifier": "barbarian",
+    "advancement": [
+      {
+        "_id": "DlaB8c2eae02123b",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB8e2c0b5790bb",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaBa3bda0395b67",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 3
+      },
+      {
+        "_id": "DlaB5ae3e57879af",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB20518415c22a",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 6
+      },
+      {
+        "_id": "DlaB970b214026f5",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB4a522b14f069",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 10
+      },
+      {
+        "_id": "DlaB55f150c6f1dc",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB997c1bf8ca28",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 14
+      }
+    ]
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "zealot",
+      "contentLocale": {
+        "name": "Путь фанатика",
+        "description": "<p>Божественная сила питает твою ярость и позволяет сражаться даже за пределами смертных возможностей.</p>"
+      },
+      "barbarianPath": "zealot"
+    }
+  },
+  "_key": "!items!DlaBf661bbd359b9"
+}

@@ -1,0 +1,61 @@
+{
+  "_id": "DlaBd3cfab65b7aa",
+  "name": "Call the Hunt",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/beast.webp",
+  "effects": [],
+  "system": {
+    "identifier": "call-the-hunt",
+    "source": {
+      "rules": "2014",
+      "book": "TCE"
+    },
+    "description": {
+      "value": "<p>When starting rage choose willing creatures within 30 feet up to your Constitution modifier (minimum one). Gain 5 temporary HP per creature. Each can add 1d6 damage to one attack hit per turn during your rage. Proficiency bonus uses per long rest.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 14",
+    "advancement": [],
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "activities": {
+      "DlaBb742fe067efc": {
+        "_id": "DlaBb742fe067efc",
+        "name": "Invite Hunters",
+        "type": "utility",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "call-the-hunt",
+      "contentLocale": {
+        "name": "Зов охоты",
+        "description": "<p>В начале ярости выбери согласных существ в 30 футах количеством до модификатора Телосложения, минимум одно. Получи 5 временных хитов за каждого. Каждый может добавить 1к6 к урону одного попадания в ход до конца твоей ярости. Применения равны бонусу мастерства за продолжительный отдых.</p>",
+        "activities": {
+          "DlaBb742fe067efc": "Позвать на охоту"
+        }
+      },
+      "barbarianActions": {
+        "DlaBb742fe067efc": "call-the-hunt"
+      }
+    }
+  },
+  "_key": "!items!DlaBd3cfab65b7aa"
+}

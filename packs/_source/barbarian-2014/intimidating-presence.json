@@ -1,0 +1,51 @@
+{
+  "_id": "DlaB9a3c16394b47",
+  "name": "Intimidating Presence",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/berserker.webp",
+  "effects": [],
+  "system": {
+    "identifier": "intimidating-presence",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Choose a visible creature within 30 feet that can see or hear you. If it fails a Wisdom save (DC 8 + proficiency + Charisma), it is frightened until the end of your next turn. You can extend that duration on later turns. It ends if the target ends its turn more than 60 feet away or out of sight. A successful save gives the creature 24 hours of immunity.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 10",
+    "advancement": [],
+    "activities": {
+      "DlaB7aac859e237f": {
+        "_id": "DlaB7aac859e237f",
+        "name": "Intimidate",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "intimidating-presence",
+      "contentLocale": {
+        "name": "Устрашающее присутствие",
+        "description": "<p>Выбери видимое существо в 30 футах, которое видит или слышит тебя. При провале спасброска Мудрости (Сл 8 + бонус мастерства + модификатор Харизмы) оно испугано до конца твоего следующего хода. Действием можешь продлевать испуг. Он заканчивается, если цель завершает ход вне поля зрения или дальше 60 футов. Успех даёт цели иммунитет на 24 часа.</p>",
+        "activities": {
+          "DlaB7aac859e237f": "Запугать"
+        }
+      },
+      "barbarianActions": {
+        "DlaB7aac859e237f": "intimidating-presence"
+      }
+    }
+  },
+  "_key": "!items!DlaB9a3c16394b47"
+}

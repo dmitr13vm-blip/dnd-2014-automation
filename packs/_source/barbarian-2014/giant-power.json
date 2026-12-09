@@ -1,0 +1,51 @@
+{
+  "_id": "DlaB34cc7a412cac",
+  "name": "Giant’s Power",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/giant.webp",
+  "effects": [],
+  "system": {
+    "identifier": "giant-power",
+    "source": {
+      "rules": "2014",
+      "book": "BPGG"
+    },
+    "description": {
+      "value": "<p>Learn Giant or another language if you already know it. Learn Druidcraft or Thaumaturgy with Wisdom as your spellcasting ability.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 3",
+    "advancement": [],
+    "activities": {
+      "DlaBb4b10686a7d2": {
+        "_id": "DlaBb4b10686a7d2",
+        "name": "Choose Cantrip",
+        "type": "utility",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "giant-power",
+      "contentLocale": {
+        "name": "Сила великана",
+        "description": "<p>Выучи великаний или другой язык, если уже знаешь великаний. Выбери «Искусство друидов» или «Чудотворство» с Мудростью в качестве базовой характеристики.</p>",
+        "activities": {
+          "DlaBb4b10686a7d2": "Выбрать заговор"
+        }
+      },
+      "barbarianActions": {
+        "DlaBb4b10686a7d2": "giant-power"
+      }
+    }
+  },
+  "_key": "!items!DlaB34cc7a412cac"
+}

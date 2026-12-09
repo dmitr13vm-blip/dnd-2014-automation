@@ -111,9 +111,11 @@ export function registerActivityVisuals() {
   });
   Hooks.on("createChatMessage", visualize);
   Hooks.on("createActiveEffect", effect => {
-    if (!active() || !(effect.getFlag(MODULE, "oath") || effect.getFlag(MODULE, "paladinPower"))) return;
+    if (!active()) return;
+    const rage = effect.getFlag(MODULE, "barbarianRage");
+    if (!(rage || effect.getFlag(MODULE, "oath") || effect.getFlag(MODULE, "paladinPower"))) return;
     const tokens = (effect.parent?.getActiveTokens?.() ?? []).map(token => token.document);
-    if (tokens.length) play(null, tokens, { color: COLORS.radiant, shape: "ward" });
+    if (tokens.length) play(null, tokens, { color: rage ? COLORS.fire : COLORS.radiant, shape: rage ? "burst" : "ward" });
   });
   Hooks.on("combatTurnChange", (combat, previous, current) => {
     if (!active() || !current?.round || previous?.round === current.round && previous?.combatantId === current.combatantId) return;

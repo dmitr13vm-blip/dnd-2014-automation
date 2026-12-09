@@ -1,0 +1,91 @@
+{
+  "_id": "DlaB1bf417bd8716",
+  "name": "Path of the Beast",
+  "type": "subclass",
+  "img": "modules/dnd-2014-automation/assets/barbarian/beast.webp",
+  "effects": [],
+  "system": {
+    "identifier": "beast",
+    "source": {
+      "rules": "2014",
+      "book": "TCE"
+    },
+    "description": {
+      "value": "<p>Your rage manifests a natural weapon and eventually spreads the hunt to your allies.</p>"
+    },
+    "classIdentifier": "barbarian",
+    "advancement": [
+      {
+        "_id": "DlaBc59af9251f00",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB3e1b519c3422",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 3
+      },
+      {
+        "_id": "DlaBccf2ebf76404",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB076897d6156f",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 6
+      },
+      {
+        "_id": "DlaB6d533481d09c",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB47e9cbe51f2f",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 10
+      },
+      {
+        "_id": "DlaB96e5facb0e47",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaBd3cfab65b7aa",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 14
+      }
+    ]
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "beast",
+      "contentLocale": {
+        "name": "Путь зверя",
+        "description": "<p>В ярости ты обретаешь природное оружие, а со временем можешь призвать союзников на охоту.</p>"
+      },
+      "barbarianPath": "beast"
+    }
+  },
+  "_key": "!items!DlaB1bf417bd8716"
+}

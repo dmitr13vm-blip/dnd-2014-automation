@@ -1,0 +1,56 @@
+{
+  "_id": "DlaB13ddd6903065",
+  "name": "Brutal Critical",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/berserker.webp",
+  "effects": [
+    {
+      "_id": "DlaBa6cb51ba60d6",
+      "name": "Brutal Critical",
+      "img": "modules/dnd-2014-automation/assets/barbarian/berserker.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "flags.dnd5e.meleeCriticalDamageDice",
+            "type": "add",
+            "value": "@scale.barbarian.brutal-critical"
+          }
+        ]
+      },
+      "flags": {
+        "dnd-2014-automation": {
+          "barbarianEffectName": "Свирепый критический удар"
+        }
+      },
+      "_key": "!items.effects!DlaB13ddd6903065.DlaBa6cb51ba60d6"
+    }
+  ],
+  "system": {
+    "identifier": "brutal-critical",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>On a melee critical hit, roll an additional weapon damage die. Increase this to two at level 13 and three at level 17.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 9",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "brutal-critical",
+      "contentLocale": {
+        "name": "Свирепый критический удар",
+        "description": "<p>При критическом попадании в ближнем бою брось дополнительную кость урона оружия. С 13-го уровня бросай две дополнительные кости, с 17-го — три.</p>"
+      }
+    }
+  },
+  "_key": "!items!DlaB13ddd6903065"
+}

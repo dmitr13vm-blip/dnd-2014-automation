@@ -1,0 +1,33 @@
+{
+  "_id": "DlaB79f9e40f028a",
+  "name": "Primal Knowledge",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/berserker.webp",
+  "effects": [],
+  "system": {
+    "identifier": "primal-knowledge",
+    "source": {
+      "rules": "2014",
+      "book": "TCE"
+    },
+    "description": {
+      "value": "<p>As an optional class feature, gain proficiency in one more barbarian class skill at levels 3 and 10.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 3",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "primal-knowledge",
+      "contentLocale": {
+        "name": "Первобытное знание",
+        "description": "<p>Дополнительная возможность класса. На 3-м и 10-м уровнях можешь получить владение ещё одним навыком из списка варвара.</p>"
+      }
+    }
+  },
+  "_key": "!items!DlaB79f9e40f028a"
+}

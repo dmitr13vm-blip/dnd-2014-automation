@@ -1,0 +1,57 @@
+{
+  "_id": "DlaB937a9f551e42",
+  "name": "Aspect of the Beast: Tiger",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/totem-warrior.webp",
+  "effects": [],
+  "system": {
+    "identifier": "totem-6-tiger",
+    "source": {
+      "rules": "2014",
+      "book": "SCAG"
+    },
+    "description": {
+      "value": "<p>Choose two proficiencies among Athletics, Acrobatics, Stealth and Survival.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 6",
+    "advancement": [
+      {
+        "_id": "DlaB518636efc5f4",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "skills:ath",
+                "skills:acr",
+                "skills:ste",
+                "skills:sur"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0
+      }
+    ]
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "totem-6-tiger",
+      "contentLocale": {
+        "name": "Аспект зверя — Тигр",
+        "description": "<p>Выбери два владения из Атлетики, Акробатики, Скрытности и Выживания.</p>"
+      },
+      "barbarianPath": "totem-warrior"
+    }
+  },
+  "_key": "!items!DlaB937a9f551e42"
+}

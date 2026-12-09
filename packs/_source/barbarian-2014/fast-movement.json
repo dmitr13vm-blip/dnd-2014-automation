@@ -1,0 +1,56 @@
+{
+  "_id": "DlaB69cf164dcc3e",
+  "name": "Fast Movement",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/berserker.webp",
+  "effects": [
+    {
+      "_id": "DlaB4895609a7043",
+      "name": "Fast Movement",
+      "img": "modules/dnd-2014-automation/assets/barbarian/berserker.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "type": "add",
+            "value": 10
+          }
+        ]
+      },
+      "flags": {
+        "dnd-2014-automation": {
+          "barbarianEffectName": "Быстрое передвижение"
+        }
+      },
+      "_key": "!items.effects!DlaB69cf164dcc3e.DlaB4895609a7043"
+    }
+  ],
+  "system": {
+    "identifier": "fast-movement",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Your speed increases by 10 feet while you are not wearing heavy armor.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 5",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "fast-movement",
+      "contentLocale": {
+        "name": "Быстрое передвижение",
+        "description": "<p>Пока ты не носишь тяжёлый доспех, твоя скорость увеличивается на 10 футов.</p>"
+      }
+    }
+  },
+  "_key": "!items!DlaB69cf164dcc3e"
+}

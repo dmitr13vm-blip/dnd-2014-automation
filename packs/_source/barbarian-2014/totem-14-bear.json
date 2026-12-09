@@ -1,0 +1,34 @@
+{
+  "_id": "DlaB7fa2609a9e76",
+  "name": "Totemic Attunement: Bear",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/totem-warrior.webp",
+  "effects": [],
+  "system": {
+    "identifier": "totem-14-bear",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>While raging, hostile creatures within 5 feet that can see or hear you and can be frightened have disadvantage attacking anyone else.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 14",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "totem-14-bear",
+      "contentLocale": {
+        "name": "Настройка на тотем — Медведь",
+        "description": "<p>В ярости враги в 5 футах, которые видят или слышат тебя и могут испугаться, получают помеху на атаки по другим целям.</p>"
+      },
+      "barbarianPath": "totem-warrior"
+    }
+  },
+  "_key": "!items!DlaB7fa2609a9e76"
+}

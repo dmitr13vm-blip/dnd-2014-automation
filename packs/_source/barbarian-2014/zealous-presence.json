@@ -1,0 +1,70 @@
+{
+  "_id": "DlaB4a522b14f069",
+  "name": "Zealous Presence",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/zealot.webp",
+  "effects": [],
+  "system": {
+    "identifier": "zealous-presence",
+    "source": {
+      "rules": "2014",
+      "book": "XGE"
+    },
+    "description": {
+      "value": "<p>Once per long rest, use a bonus action to give up to ten other creatures within 60 feet that can hear you advantage on attacks and saves until your next turn.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 10",
+    "advancement": [],
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "activities": {
+      "DlaBb93380c14c9d": {
+        "_id": "DlaBb93380c14c9d",
+        "name": "Rally",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "zealous-presence",
+      "contentLocale": {
+        "name": "Ревностное присутствие",
+        "description": "<p>Раз за продолжительный отдых бонусным действием дай до десяти другим существам в 60 футах, которые слышат тебя, преимущество на атаки и спасброски до начала твоего следующего хода.</p>",
+        "activities": {
+          "DlaBb93380c14c9d": "Воодушевить"
+        }
+      },
+      "barbarianActions": {
+        "DlaBb93380c14c9d": "zealous-presence"
+      }
+    }
+  },
+  "_key": "!items!DlaB4a522b14f069"
+}

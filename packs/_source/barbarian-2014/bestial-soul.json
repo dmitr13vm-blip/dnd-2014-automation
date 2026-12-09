@@ -1,0 +1,63 @@
+{
+  "_id": "DlaB076897d6156f",
+  "name": "Bestial Soul",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/beast.webp",
+  "effects": [],
+  "system": {
+    "identifier": "bestial-soul",
+    "source": {
+      "rules": "2014",
+      "book": "TCE"
+    },
+    "description": {
+      "value": "<p>Beast weapons count as magical. After a short or long rest choose to climb difficult surfaces including ceilings without an ability check, swim and breathe underwater, or add an Athletics check to one jump per turn.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 6",
+    "advancement": [],
+    "activities": {
+      "DlaB22e21e5e4e33": {
+        "_id": "DlaB22e21e5e4e33",
+        "name": "Choose Adaptation",
+        "type": "utility",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        }
+      },
+      "DlaBdba256de6ace": {
+        "_id": "DlaBdba256de6ace",
+        "name": "Extend Jump",
+        "type": "utility",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "bestial-soul",
+      "contentLocale": {
+        "name": "Звериная душа",
+        "description": "<p>Природное оружие облика считается магическим. После короткого или продолжительного отдыха выбери лазание по сложным поверхностям и потолку без проверки, плавание с дыханием под водой или увеличение одного прыжка за ход на результат Атлетики.</p>",
+        "activities": {
+          "DlaB22e21e5e4e33": "Выбрать приспособление",
+          "DlaBdba256de6ace": "Увеличить прыжок"
+        }
+      },
+      "barbarianActions": {
+        "DlaB22e21e5e4e33": "bestial-soul",
+        "DlaBdba256de6ace": "bestial-jump"
+      }
+    }
+  },
+  "_key": "!items!DlaB076897d6156f"
+}

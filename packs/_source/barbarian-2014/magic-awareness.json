@@ -1,0 +1,70 @@
+{
+  "_id": "DlaB3a25f33c9d18",
+  "name": "Magic Awareness",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/wild-magic.webp",
+  "effects": [],
+  "system": {
+    "identifier": "magic-awareness",
+    "source": {
+      "rules": "2014",
+      "book": "TCE"
+    },
+    "description": {
+      "value": "<p>Until the end of your next turn, sense spells and magic items within 60 feet outside total cover. You learn a sensed spell’s school. Uses equal proficiency per long rest.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 3",
+    "advancement": [],
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "activities": {
+      "DlaB1c28364cb638": {
+        "_id": "DlaB1c28364cb638",
+        "name": "Sense Magic",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "magic-awareness",
+      "contentLocale": {
+        "name": "Магическая осведомлённость",
+        "description": "<p>До конца твоего следующего хода чувствуешь заклинания и магические предметы в 60 футах за исключением полного укрытия. Узнаёшь школы обнаруженных заклинаний. Применения равны бонусу мастерства за продолжительный отдых.</p>",
+        "activities": {
+          "DlaB1c28364cb638": "Почувствовать магию"
+        }
+      },
+      "barbarianActions": {
+        "DlaB1c28364cb638": "magic-awareness"
+      }
+    }
+  },
+  "_key": "!items!DlaB3a25f33c9d18"
+}

@@ -1,0 +1,52 @@
+{
+  "_id": "DlaBc046530bebd5",
+  "name": "Totemic Attunement: Elk",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/totem-warrior.webp",
+  "effects": [],
+  "system": {
+    "identifier": "totem-14-elk",
+    "source": {
+      "rules": "2014",
+      "book": "SCAG"
+    },
+    "description": {
+      "value": "<p>While raging, use a bonus action to move through a Large or smaller creature. On a failed Strength save it falls prone and takes 1d12 + Strength bludgeoning damage.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 14",
+    "advancement": [],
+    "activities": {
+      "DlaBdea26be8b5ac": {
+        "_id": "DlaBdea26be8b5ac",
+        "name": "Totemic Attunement",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "totem-14-elk",
+      "contentLocale": {
+        "name": "Настройка на тотем — Олень",
+        "description": "<p>В ярости бонусным действием пройди через пространство существа не больше Большого. При провале спасброска Силы оно падает ничком и получает 1к12 + модификатор Силы дробящего урона.</p>",
+        "activities": {
+          "DlaBdea26be8b5ac": "Настройка на тотем"
+        }
+      },
+      "barbarianActions": {
+        "DlaBdea26be8b5ac": "totem-14-elk"
+      },
+      "barbarianPath": "totem-warrior"
+    }
+  },
+  "_key": "!items!DlaBc046530bebd5"
+}

@@ -1,0 +1,91 @@
+{
+  "_id": "DlaB30e5b5df5e9d",
+  "name": "Path of the Ancestral Guardian",
+  "type": "subclass",
+  "img": "modules/dnd-2014-automation/assets/barbarian/ancestral-guardian.webp",
+  "effects": [],
+  "system": {
+    "identifier": "ancestral-guardian",
+    "source": {
+      "rules": "2014",
+      "book": "XGE"
+    },
+    "description": {
+      "value": "<p>Ancestral spirits guard your allies and punish their attackers.</p>"
+    },
+    "classIdentifier": "barbarian",
+    "advancement": [
+      {
+        "_id": "DlaB50b75fbd0e54",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB6f42f0aa6fb2",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 3
+      },
+      {
+        "_id": "DlaB2b1a455dacef",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB0034435a47bd",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 6
+      },
+      {
+        "_id": "DlaBc806c5551d14",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB575d0aff14d7",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 10
+      },
+      {
+        "_id": "DlaB8f9a11691aaf",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB618170e1d3ec",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 14
+      }
+    ]
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "ancestral-guardian",
+      "contentLocale": {
+        "name": "Путь предка-хранителя",
+        "description": "<p>Духи предков защищают союзников и воздают нападающим.</p>"
+      },
+      "barbarianPath": "ancestral-guardian"
+    }
+  },
+  "_key": "!items!DlaB30e5b5df5e9d"
+}

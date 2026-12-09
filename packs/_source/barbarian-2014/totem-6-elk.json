@@ -1,0 +1,34 @@
+{
+  "_id": "DlaBb5684f33fbbf",
+  "name": "Aspect of the Beast: Elk",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/totem-warrior.webp",
+  "effects": [],
+  "system": {
+    "identifier": "totem-6-elk",
+    "source": {
+      "rules": "2014",
+      "book": "SCAG"
+    },
+    "description": {
+      "value": "<p>Double your travel pace and that of up to ten companions within 60 feet while conscious.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 6",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "totem-6-elk",
+      "contentLocale": {
+        "name": "Аспект зверя — Олень",
+        "description": "<p>Твой темп путешествия и темп до десяти спутников в 60 футах удваивается, пока ты в сознании.</p>"
+      },
+      "barbarianPath": "totem-warrior"
+    }
+  },
+  "_key": "!items!DlaBb5684f33fbbf"
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "DlaB204b79ea9a37",
+  "name": "Relentless Rage",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/berserker.webp",
+  "effects": [],
+  "system": {
+    "identifier": "relentless-rage",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>If a blow reduces you to 0 HP while raging and does not kill you outright, make a DC 10 Constitution save to stay at 1 HP. The DC increases by 5 with each use until a short or long rest.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 11",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "relentless-rage",
+      "contentLocale": {
+        "name": "Непреклонная ярость",
+        "description": "<p>Если во время ярости хиты падают до 0 и ты не погибаешь мгновенно, совершай спасбросок Телосложения Сл 10. При успехе остаётся 1 хит. За каждую попытку Сл повышается на 5 до короткого или продолжительного отдыха.</p>"
+      }
+    }
+  },
+  "_key": "!items!DlaB204b79ea9a37"
+}

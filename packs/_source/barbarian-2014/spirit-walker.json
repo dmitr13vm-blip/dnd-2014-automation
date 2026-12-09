@@ -1,0 +1,33 @@
+{
+  "_id": "DlaBf55b71ceff72",
+  "name": "Spirit Walker",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/totem-warrior.webp",
+  "effects": [],
+  "system": {
+    "identifier": "spirit-walker",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>You can cast Commune with Nature as a ritual.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 10",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "spirit-walker",
+      "contentLocale": {
+        "name": "Говорящий с духами",
+        "description": "<p>Можешь накладывать «Общение с природой» как ритуал.</p>"
+      }
+    }
+  },
+  "_key": "!items!DlaBf55b71ceff72"
+}

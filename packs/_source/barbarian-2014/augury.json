@@ -1,0 +1,81 @@
+{
+  "_id": "DlaBd9de3149bf11",
+  "name": "Augury",
+  "type": "spell",
+  "system": {
+    "description": {
+      "value": "<p>Ask about a specific plan within the next half hour. The GM gives a sign for good results, bad results, both, or neither. Circumstances can change. Repeated castings after a long rest may produce an unreliable answer.</p>"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "activation": {
+      "value": 1,
+      "type": "minute"
+    },
+    "duration": {
+      "value": "0",
+      "units": "inst"
+    },
+    "target": {
+      "affects": {
+        "type": "self"
+      }
+    },
+    "range": {
+      "units": "self"
+    },
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "level": 2,
+    "school": "div",
+    "materials": {
+      "value": "Divination tokens worth 25 gp",
+      "cost": 25,
+      "consumed": false,
+      "supply": 0
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "ritual"
+    ],
+    "activities": {
+      "DlaBarSpiritCast": {
+        "_id": "DlaBarSpiritCast",
+        "name": "Cast",
+        "type": "utility",
+        "consumption": {
+          "spellSlot": false,
+          "targets": []
+        }
+      }
+    },
+    "identifier": "augury",
+    "method": "spell",
+    "prepared": 0,
+    "ability": "cha"
+  },
+  "sort": 0,
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "augury",
+      "paladinSpell": false,
+      "contentLocale": {
+        "name": "Гадание",
+        "description": "<p>Спроси о конкретном плане на ближайшие полчаса. Ведущий даёт знак хорошего результата, плохого, обоих или ни одного. Обстоятельства могут измениться. Повторные применения до продолжительного отдыха могут дать ненадёжный ответ.</p>",
+        "activities": {
+          "DlaBarSpiritCast": "Сотворить"
+        }
+      }
+    }
+  },
+  "img": "modules/dnd-2014-automation/assets/barbarian/ancestral-guardian.webp",
+  "effects": [],
+  "_key": "!items!DlaBd9de3149bf11"
+}

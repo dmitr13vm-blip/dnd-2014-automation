@@ -7,7 +7,7 @@ import { content } from "../scripts/generated/content.mjs";
 
 const moduleId = "dnd-2014-automation";
 
-test("the content of all six compendiums has both languages and a rulebook source", async () => {
+test("the content of all manifest compendiums has both languages and a rulebook source", async () => {
   const manifest = JSON.parse(await readFile(new URL("../module.json", import.meta.url), "utf8"));
   const valid = new Set(Object.keys(manifest.flags.dnd5e.sourceBooks));
   const entries = Object.values(content).flatMap(Object.values);
@@ -17,7 +17,7 @@ test("the content of all six compendiums has both languages and a rulebook sourc
     assert.match(entry.names.ru, /[а-яё]/i, entry.key);
     assert.match(entry.descriptions.ru, /[а-яё]/i, entry.key);
   }
-  assert.equal(Object.keys(content).length, 6);
+  assert.deepEqual(Object.keys(content), manifest.packs.map(pack => pack.name));
 });
 
 test("an imported module weapon localizes without altering its saved name, description, or source", () => {

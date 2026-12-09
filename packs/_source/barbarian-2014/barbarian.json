@@ -1,0 +1,482 @@
+{
+  "_id": "DlaBcf8108731757",
+  "name": "Barbarian (2014)",
+  "type": "class",
+  "img": "modules/dnd-2014-automation/assets/barbarian/berserker.webp",
+  "effects": [],
+  "system": {
+    "identifier": "barbarian",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>A d12 martial class with Rage, primal paths and the full level 1–20 advancement. Multiclassing requires Strength 13.</p>"
+    },
+    "hd": {
+      "denomination": "d12",
+      "spent": 0
+    },
+    "levels": 1,
+    "primaryAbility": {
+      "value": [
+        "str"
+      ],
+      "all": true
+    },
+    "startingEquipment": [
+      {
+        "type": "OR",
+        "_id": "DlaB6c67d96c7b9c",
+        "group": "",
+        "sort": 100000,
+        "requiresProficiency": false
+      },
+      {
+        "type": "linked",
+        "_id": "DlaB787cec6c51d8",
+        "group": "DlaB6c67d96c7b9c",
+        "sort": 200000,
+        "requiresProficiency": false,
+        "key": "Compendium.dnd-2014-automation.equipment-2014.Item.DlaGearWpn000018",
+        "count": 1
+      },
+      {
+        "type": "weapon",
+        "_id": "DlaB43f5da94a0dd",
+        "group": "DlaB6c67d96c7b9c",
+        "sort": 300000,
+        "requiresProficiency": false,
+        "key": "martialM",
+        "count": 1
+      },
+      {
+        "type": "OR",
+        "_id": "DlaB617005488e89",
+        "group": "",
+        "sort": 400000,
+        "requiresProficiency": false
+      },
+      {
+        "type": "linked",
+        "_id": "DlaB4eb0ad4fe00c",
+        "group": "DlaB617005488e89",
+        "sort": 500000,
+        "requiresProficiency": false,
+        "key": "Compendium.dnd-2014-automation.equipment-2014.Item.DlaGearWpn000004",
+        "count": 2
+      },
+      {
+        "type": "weapon",
+        "_id": "DlaBe37976f8d780",
+        "group": "DlaB617005488e89",
+        "sort": 600000,
+        "requiresProficiency": false,
+        "key": "simpleM",
+        "count": 1
+      },
+      {
+        "type": "linked",
+        "_id": "DlaB8da076f2f5d9",
+        "group": "",
+        "sort": 700000,
+        "requiresProficiency": false,
+        "key": "Compendium.dnd-2014-automation.equipment-2014.Item.DlaGearBnd000002",
+        "count": 1
+      },
+      {
+        "type": "linked",
+        "_id": "DlaBa297341d8a0e",
+        "group": "",
+        "sort": 800000,
+        "requiresProficiency": false,
+        "key": "Compendium.dnd-2014-automation.equipment-2014.Item.DlaGearWpn000005",
+        "count": 4
+      }
+    ],
+    "wealth": "2d4 * 10",
+    "advancement": [
+      {
+        "_id": "DlaB882899cedbf7",
+        "type": "HitPoints",
+        "configuration": {},
+        "value": {}
+      },
+      {
+        "_id": "DlaB36969787340b",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "armor:lgt",
+            "armor:med",
+            "armor:shl"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "classRestriction": "primary",
+        "level": 1
+      },
+      {
+        "_id": "DlaBab5e2d25c55f",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "armor:shl"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "classRestriction": "secondary",
+        "level": 1
+      },
+      {
+        "_id": "DlaBeb6197beb155",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "weapon:sim",
+            "weapon:mar"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 1
+      },
+      {
+        "_id": "DlaB68da9e1d6ff0",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "saves:str",
+            "saves:con"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "classRestriction": "primary",
+        "level": 1
+      },
+      {
+        "_id": "DlaB0700599ca237",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "skills:ani",
+                "skills:ath",
+                "skills:itm",
+                "skills:nat",
+                "skills:per",
+                "skills:sur"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "classRestriction": "primary",
+        "level": 1
+      },
+      {
+        "_id": "DlaBarbarianPath",
+        "type": "Subclass",
+        "level": 3,
+        "configuration": {},
+        "value": {},
+        "title": "Primal Path"
+      },
+      {
+        "_id": "DlaBedc5a93941e1",
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "rages",
+          "type": "number",
+          "scale": {
+            "1": {
+              "value": 2
+            },
+            "3": {
+              "value": 3
+            },
+            "6": {
+              "value": 4
+            },
+            "12": {
+              "value": 5
+            },
+            "17": {
+              "value": 6
+            },
+            "20": {
+              "value": 0
+            }
+          }
+        },
+        "value": {},
+        "title": "Rages"
+      },
+      {
+        "_id": "DlaB70980a86c959",
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "rage-damage",
+          "type": "number",
+          "scale": {
+            "1": {
+              "value": 2
+            },
+            "9": {
+              "value": 3
+            },
+            "16": {
+              "value": 4
+            }
+          }
+        },
+        "value": {},
+        "title": "Rage Damage"
+      },
+      {
+        "_id": "DlaB4e134d7970c8",
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "brutal-critical",
+          "type": "number",
+          "scale": {
+            "9": {
+              "value": 1
+            },
+            "13": {
+              "value": 2
+            },
+            "17": {
+              "value": 3
+            }
+          }
+        },
+        "value": {},
+        "title": "Brutal Critical"
+      },
+      {
+        "_id": "DlaBbf9553ce73f5",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaBe59389d9c817",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB27ac54a41a39",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 1
+      },
+      {
+        "_id": "DlaB9ee5a06c73bf",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB21bd6cd257a5",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB32f02411bb18",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 2
+      },
+      {
+        "_id": "DlaB45428f63245e",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB95c375baaa1b",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB69cf164dcc3e",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 5
+      },
+      {
+        "_id": "DlaBf685901de0f6",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaBbf8d7513f295",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 7
+      },
+      {
+        "_id": "DlaB978c929d4ed8",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB13ddd6903065",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 9
+      },
+      {
+        "_id": "DlaB7eec88621d5d",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB204b79ea9a37",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 11
+      },
+      {
+        "_id": "DlaBdeb41f365ded",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB2633fde7dbaa",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 15
+      },
+      {
+        "_id": "DlaB26303ebe4b47",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaBb701dce90161",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 18
+      },
+      {
+        "_id": "DlaBfa50c323aa1b",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaBc687c27af242",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 20
+      },
+      {
+        "_id": "DlaB0dbebe26da7b",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "cap": 2
+        },
+        "value": {},
+        "level": 4
+      },
+      {
+        "_id": "DlaBd19f6766fcc5",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "cap": 2
+        },
+        "value": {},
+        "level": 8
+      },
+      {
+        "_id": "DlaB0f4d172d66f0",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "cap": 2
+        },
+        "value": {},
+        "level": 12
+      },
+      {
+        "_id": "DlaBfde62645b96f",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "cap": 2
+        },
+        "value": {},
+        "level": 16
+      },
+      {
+        "_id": "DlaB669cd3cd95ae",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "points": 2,
+          "cap": 2
+        },
+        "value": {},
+        "level": 19
+      }
+    ]
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "barbarian",
+      "contentLocale": {
+        "name": "Варвар (2014)",
+        "description": "<p>Боевой класс с костью хитов к12, яростью и путями дикости. Развитие с 1-го по 20-й уровень. Для мультиклассирования нужна Сила 13.</p>"
+      }
+    }
+  },
+  "_key": "!items!DlaBcf8108731757"
+}

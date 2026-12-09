@@ -1,0 +1,33 @@
+{
+  "_id": "DlaBa3bda0395b67",
+  "name": "Warrior of the Gods",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/zealot.webp",
+  "effects": [],
+  "system": {
+    "identifier": "warrior-of-the-gods",
+    "source": {
+      "rules": "2014",
+      "book": "XGE"
+    },
+    "description": {
+      "value": "<p>A spell whose sole effect is restoring you to life requires no material components to do so.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 3",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "warrior-of-the-gods",
+      "contentLocale": {
+        "name": "Воин богов",
+        "description": "<p>Заклинанию, единственный эффект которого — вернуть тебя к жизни, для этого не требуются материальные компоненты.</p>"
+      }
+    }
+  },
+  "_key": "!items!DlaBa3bda0395b67"
+}

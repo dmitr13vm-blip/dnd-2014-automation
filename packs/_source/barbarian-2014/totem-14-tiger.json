@@ -1,0 +1,52 @@
+{
+  "_id": "DlaB35896aca0f14",
+  "name": "Totemic Attunement: Tiger",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/totem-warrior.webp",
+  "effects": [],
+  "system": {
+    "identifier": "totem-14-tiger",
+    "source": {
+      "rules": "2014",
+      "book": "SCAG"
+    },
+    "description": {
+      "value": "<p>After moving 20 feet straight toward a Large or smaller target before your melee weapon attack, you can attack it again as a bonus action while raging.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 14",
+    "advancement": [],
+    "activities": {
+      "DlaBa404c0109b34": {
+        "_id": "DlaBa404c0109b34",
+        "name": "Totemic Attunement",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "totem-14-tiger",
+      "contentLocale": {
+        "name": "Настройка на тотем — Тигр",
+        "description": "<p>Если ты прошёл 20 футов прямо к цели не больше Большой перед рукопашной атакой оружием, можешь в ярости бонусным действием атаковать её ещё раз.</p>",
+        "activities": {
+          "DlaBa404c0109b34": "Настройка на тотем"
+        }
+      },
+      "barbarianActions": {
+        "DlaBa404c0109b34": "totem-14-tiger"
+      },
+      "barbarianPath": "totem-warrior"
+    }
+  },
+  "_key": "!items!DlaB35896aca0f14"
+}

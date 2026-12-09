@@ -1,0 +1,51 @@
+{
+  "_id": "DlaBfafa9db24ce1",
+  "name": "Mighty Impel",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/giant.webp",
+  "effects": [],
+  "system": {
+    "identifier": "mighty-impel",
+    "source": {
+      "rules": "2014",
+      "book": "BPGG"
+    },
+    "description": {
+      "value": "<p>While raging, use a bonus action to throw a Medium or smaller creature within reach to visible free space within 30 feet. An unwilling creature can avoid it with a Strength save (DC 8 + proficiency + Strength modifier). An unsupported creature falls normally.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 10",
+    "advancement": [],
+    "activities": {
+      "DlaB82862cd89858": {
+        "_id": "DlaB82862cd89858",
+        "name": "Throw Creature",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "mighty-impel",
+      "contentLocale": {
+        "name": "Пробуждение мощи",
+        "description": "<p>В ярости бонусным действием можешь бросить существо не больше Среднего в пределах досягаемости в видимое свободное пространство до 30 футов. Несогласное существо может избежать броска спасброском Силы (Сл 8 + мастерство + модификатор Силы). Без опоры оно падает.</p>",
+        "activities": {
+          "DlaB82862cd89858": "Бросить существо"
+        }
+      },
+      "barbarianActions": {
+        "DlaB82862cd89858": "mighty-impel"
+      }
+    }
+  },
+  "_key": "!items!DlaBfafa9db24ce1"
+}

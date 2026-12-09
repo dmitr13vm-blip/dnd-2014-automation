@@ -1,0 +1,34 @@
+{
+  "_id": "DlaB0af9fcea1590",
+  "name": "Totem Spirit: Tiger",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/totem-warrior.webp",
+  "effects": [],
+  "system": {
+    "identifier": "totem-3-tiger",
+    "source": {
+      "rules": "2014",
+      "book": "SCAG"
+    },
+    "description": {
+      "value": "<p>While raging, add 10 feet to a long jump and 3 feet to a high jump.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 3",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "totem-3-tiger",
+      "contentLocale": {
+        "name": "Дух тотема — Тигр",
+        "description": "<p>В ярости прыгаешь на 10 футов дальше и на 3 фута выше.</p>"
+      },
+      "barbarianPath": "totem-warrior"
+    }
+  },
+  "_key": "!items!DlaB0af9fcea1590"
+}

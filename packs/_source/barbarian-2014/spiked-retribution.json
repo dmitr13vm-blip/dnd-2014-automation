@@ -1,0 +1,33 @@
+{
+  "_id": "DlaB5fdf8bc2112a",
+  "name": "Spiked Retribution",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/battlerager.webp",
+  "effects": [],
+  "system": {
+    "identifier": "spiked-retribution",
+    "source": {
+      "rules": "2014",
+      "book": "SCAG"
+    },
+    "description": {
+      "value": "<p>A creature within 5 feet that hits you with a melee attack takes 3 piercing damage while you rage in spiked armor and are not incapacitated.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 14",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "spiked-retribution",
+      "contentLocale": {
+        "name": "Шипастое возмездие",
+        "description": "<p>Если в ярости и в шипованном доспехе по тебе попадают рукопашной атакой с расстояния до 5 футов, атакующий получает 3 колющего урона. Ты должен быть дееспособен.</p>"
+      }
+    }
+  },
+  "_key": "!items!DlaB5fdf8bc2112a"
+}

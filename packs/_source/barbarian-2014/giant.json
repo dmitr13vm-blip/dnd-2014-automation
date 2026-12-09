@@ -1,0 +1,95 @@
+{
+  "_id": "DlaB0b132ea2f6cd",
+  "name": "Path of the Giant",
+  "type": "subclass",
+  "img": "modules/dnd-2014-automation/assets/barbarian/giant.webp",
+  "effects": [],
+  "system": {
+    "identifier": "giant",
+    "source": {
+      "rules": "2014",
+      "book": "BPGG"
+    },
+    "description": {
+      "value": "<p>Primal giant magic increases your size and reach and infuses thrown weapons.</p>"
+    },
+    "classIdentifier": "barbarian",
+    "advancement": [
+      {
+        "_id": "DlaBc67c4cace5b3",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB34cc7a412cac",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaBd90ffe42dd37",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 3
+      },
+      {
+        "_id": "DlaB39ad150f0313",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB7c7a9f8096b7",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 6
+      },
+      {
+        "_id": "DlaB0ff5de097f2e",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaBfafa9db24ce1",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 10
+      },
+      {
+        "_id": "DlaB866f70f4268d",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaBdf27fe64d4a7",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 14
+      }
+    ]
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "giant",
+      "contentLocale": {
+        "name": "Путь великана",
+        "description": "<p>Первобытная магия великанов увеличивает твой размер и досягаемость и наполняет метательное оружие стихией.</p>"
+      },
+      "barbarianPath": "giant"
+    }
+  },
+  "_key": "!items!DlaB0b132ea2f6cd"
+}

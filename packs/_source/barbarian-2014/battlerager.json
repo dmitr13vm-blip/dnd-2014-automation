@@ -1,0 +1,91 @@
+{
+  "_id": "DlaB2daafa32c2e0",
+  "name": "Path of the Battlerager",
+  "type": "subclass",
+  "img": "modules/dnd-2014-automation/assets/barbarian/battlerager.webp",
+  "effects": [],
+  "system": {
+    "identifier": "battlerager",
+    "source": {
+      "rules": "2014",
+      "book": "SCAG"
+    },
+    "description": {
+      "value": "<p>Dwarven battleragers turn spiked armor into a weapon. The GM can allow other ancestries to follow this path.</p>"
+    },
+    "classIdentifier": "barbarian",
+    "advancement": [
+      {
+        "_id": "DlaBa07e73e47b47",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaBc3674eef8a6c",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 3
+      },
+      {
+        "_id": "DlaBe984035731f1",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB8536b850133c",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 6
+      },
+      {
+        "_id": "DlaB5410d3e7b9ec",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB32edf35d8cd1",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 10
+      },
+      {
+        "_id": "DlaB4be97f107984",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB5fdf8bc2112a",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 14
+      }
+    ]
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "battlerager",
+      "contentLocale": {
+        "name": "Путь бушующего в бою",
+        "description": "<p>Дварфы этого пути превращают шипованный доспех в оружие. Ведущий может разрешить этот путь представителям других рас.</p>"
+      },
+      "barbarianPath": "battlerager"
+    }
+  },
+  "_key": "!items!DlaB2daafa32c2e0"
+}

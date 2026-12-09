@@ -1,0 +1,33 @@
+{
+  "_id": "DlaB32f02411bb18",
+  "name": "Danger Sense",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/berserker.webp",
+  "effects": [],
+  "system": {
+    "identifier": "danger-sense",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>You have advantage on Dexterity saving throws against effects you can see while you are neither blinded, deafened nor incapacitated.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 2",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "danger-sense",
+      "contentLocale": {
+        "name": "Чувство опасности",
+        "description": "<p>Получаешь преимущество на спасброски Ловкости против видимых эффектов, пока ты не ослеплён, не оглох и дееспособен.</p>"
+      }
+    }
+  },
+  "_key": "!items!DlaB32f02411bb18"
+}

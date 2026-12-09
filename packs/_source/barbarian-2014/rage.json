@@ -1,0 +1,82 @@
+{
+  "_id": "DlaBe59389d9c817",
+  "name": "Rage",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/berserker.webp",
+  "effects": [],
+  "system": {
+    "identifier": "rage",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Enter rage as a bonus action. Without heavy armor you gain advantage on Strength checks and saves, add Rage Damage to Strength-based melee weapon hits, and resist bludgeoning, piercing and slashing. You cannot cast or concentrate on spells. Rage lasts up to one minute and can be ended as a bonus action. It otherwise ends when you are unconscious or end a turn without attacking a hostile creature or taking damage since your last turn. All uses return after a long rest.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 1",
+    "advancement": [],
+    "uses": {
+      "max": "@scale.barbarian.rages",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "activities": {
+      "DlaB4b897756c646": {
+        "_id": "DlaB4b897756c646",
+        "name": "Rage",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        }
+      },
+      "DlaBa289ec1dbac2": {
+        "_id": "DlaBa289ec1dbac2",
+        "name": "End Rage",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "rage",
+      "contentLocale": {
+        "name": "Ярость",
+        "description": "<p>Войди в ярость бонусным действием. Без тяжёлого доспеха получаешь преимущество на проверки и спасброски Силы, бонус ярости к урону рукопашных атак оружием от Силы и сопротивление дробящему, колющему и рубящему урону. Во время ярости нельзя накладывать заклинания и поддерживать концентрацию. Ярость длится до минуты и может быть окончена бонусным действием. Она заканчивается досрочно при потере сознания или в конце хода, если с прошлого хода ты не атаковал врага и не получал урона. Применения восстанавливаются после продолжительного отдыха.</p>",
+        "activities": {
+          "DlaB4b897756c646": "Впасть в ярость",
+          "DlaBa289ec1dbac2": "Прекратить ярость"
+        }
+      },
+      "barbarianActions": {
+        "DlaB4b897756c646": "rage",
+        "DlaBa289ec1dbac2": "end-rage"
+      }
+    }
+  },
+  "_key": "!items!DlaBe59389d9c817"
+}

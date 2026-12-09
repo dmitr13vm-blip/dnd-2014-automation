@@ -1,0 +1,33 @@
+{
+  "_id": "DlaB997c1bf8ca28",
+  "name": "Rage Beyond Death",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/zealot.webp",
+  "effects": [],
+  "system": {
+    "identifier": "rage-beyond-death",
+    "source": {
+      "rules": "2014",
+      "book": "XGE"
+    },
+    "description": {
+      "value": "<p>At 0 HP you do not fall unconscious while raging. You still make death saves and suffer failures. Death from failed death saves waits until rage ends, and only occurs if you still have 0 HP.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 14",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "rage-beyond-death",
+      "contentLocale": {
+        "name": "Ярость превыше смерти",
+        "description": "<p>Ты не теряешь сознание от 0 хитов в ярости. Продолжай делать спасброски от смерти и отмечать провалы. Смерть от провалов откладывается до конца ярости и наступает, если у тебя всё ещё 0 хитов.</p>"
+      }
+    }
+  },
+  "_key": "!items!DlaB997c1bf8ca28"
+}

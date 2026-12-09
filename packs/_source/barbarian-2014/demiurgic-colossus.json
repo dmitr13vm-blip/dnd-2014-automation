@@ -1,0 +1,33 @@
+{
+  "_id": "DlaBdf27fe64d4a7",
+  "name": "Demiurgic Colossus",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/giant.webp",
+  "effects": [],
+  "system": {
+    "identifier": "demiurgic-colossus",
+    "source": {
+      "rules": "2014",
+      "book": "BPGG"
+    },
+    "description": {
+      "value": "<p>While raging, reach increases by 10 feet and you may grow to Large or Huge. Mighty Impel works on Large or smaller creatures. Elemental Cleaver adds 2d6 instead of 1d6.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 14",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "demiurgic-colossus",
+      "contentLocale": {
+        "name": "Демиург-колосс",
+        "description": "<p>В ярости досягаемость увеличивается на 10 футов, а размер можно увеличить до Большого или Огромного. «Пробуждение мощи» работает на целях размера Большой и меньше. «Стихийный тесак» добавляет 2к6 вместо 1к6.</p>"
+      }
+    }
+  },
+  "_key": "!items!DlaBdf27fe64d4a7"
+}

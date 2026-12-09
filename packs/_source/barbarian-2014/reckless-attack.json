@@ -1,0 +1,33 @@
+{
+  "_id": "DlaB21bd6cd257a5",
+  "name": "Reckless Attack",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/berserker.webp",
+  "effects": [],
+  "system": {
+    "identifier": "reckless-attack",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>On your first attack on your turn, you may attack recklessly. You gain advantage on Strength-based melee weapon attacks this turn, and attacks against you have advantage until your next turn.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 2",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "reckless-attack",
+      "contentLocale": {
+        "name": "Безрассудная атака",
+        "description": "<p>При первой атаке в свой ход можешь атаковать безрассудно. До конца этого хода рукопашные атаки оружием от Силы совершаются с преимуществом, а атаки по тебе имеют преимущество до начала твоего следующего хода.</p>"
+      }
+    }
+  },
+  "_key": "!items!DlaB21bd6cd257a5"
+}

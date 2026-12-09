@@ -1,0 +1,95 @@
+{
+  "_id": "DlaBd9e89071a9a7",
+  "name": "Path of Wild Magic",
+  "type": "subclass",
+  "img": "modules/dnd-2014-automation/assets/barbarian/wild-magic.webp",
+  "effects": [],
+  "system": {
+    "identifier": "wild-magic",
+    "source": {
+      "rules": "2014",
+      "book": "TCE"
+    },
+    "description": {
+      "value": "<p>Magic erupts when you rage, and you gradually gain control over which effect manifests.</p>"
+    },
+    "classIdentifier": "barbarian",
+    "advancement": [
+      {
+        "_id": "DlaBdfeed35928a4",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB3a25f33c9d18",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB2c7451a3c5b2",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 3
+      },
+      {
+        "_id": "DlaB057f7f7915df",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB338a129c3fd4",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 6
+      },
+      {
+        "_id": "DlaB1fafe876f305",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB8fda6ec56527",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 10
+      },
+      {
+        "_id": "DlaBd74142f197c9",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaBd129f2ea1bc2",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 14
+      }
+    ]
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "wild-magic",
+      "contentLocale": {
+        "name": "Путь дикой магии",
+        "description": "<p>В ярости из тебя вырывается магия. Со временем ты получаешь больше контроля над её проявлениями.</p>"
+      },
+      "barbarianPath": "wild-magic"
+    }
+  },
+  "_key": "!items!DlaBd9e89071a9a7"
+}

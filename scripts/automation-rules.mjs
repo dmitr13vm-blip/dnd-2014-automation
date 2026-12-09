@@ -1,4 +1,17 @@
 export const AUTOMATION_RULES = {
+  "barbarian-rage": {
+    seconds: { type: "number", min: 6, max: 3600, default: 60 },
+    damageBonus: { type: "number", min: 0, max: 100, default: null },
+    elkSpeed: { type: "number", min: 0, max: 100, default: 15 },
+    relentlessDC: { type: "number", min: 0, max: 100, default: 10 },
+    relentlessStep: { type: "number", min: 0, max: 100, default: 5 }
+  },
+  "barbarian-paths": {
+    huntTemp: { type: "number", min: 0, max: 100, default: 5 },
+    stormRadius: { type: "number", min: 0, max: 1000, default: 10 },
+    spikedDamage: { type: "number", min: 0, max: 100, default: 3 },
+    spiritShield: { type: "formula", default: null }
+  },
   "vampire": {
     "escapeDC": {
       "type": "number",

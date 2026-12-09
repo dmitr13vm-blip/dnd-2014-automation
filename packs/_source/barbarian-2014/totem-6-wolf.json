@@ -1,0 +1,34 @@
+{
+  "_id": "DlaB8d716a5cbff0",
+  "name": "Aspect of the Beast: Wolf",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/totem-warrior.webp",
+  "effects": [],
+  "system": {
+    "identifier": "totem-6-wolf",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Track at a fast pace and move stealthily at a normal pace.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 6",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "totem-6-wolf",
+      "contentLocale": {
+        "name": "Аспект зверя — Волк",
+        "description": "<p>Можешь выслеживать на быстром темпе и двигаться скрытно на нормальном темпе.</p>"
+      },
+      "barbarianPath": "totem-warrior"
+    }
+  },
+  "_key": "!items!DlaB8d716a5cbff0"
+}

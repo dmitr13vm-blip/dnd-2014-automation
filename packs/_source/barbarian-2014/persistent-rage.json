@@ -1,0 +1,33 @@
+{
+  "_id": "DlaB2633fde7dbaa",
+  "name": "Persistent Rage",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/berserker.webp",
+  "effects": [],
+  "system": {
+    "identifier": "persistent-rage",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Your rage only ends early when you fall unconscious or choose to end it.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 15",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "persistent-rage",
+      "contentLocale": {
+        "name": "Непрерывная ярость",
+        "description": "<p>Ярость оканчивается досрочно только при потере сознания или по твоему решению.</p>"
+      }
+    }
+  },
+  "_key": "!items!DlaB2633fde7dbaa"
+}

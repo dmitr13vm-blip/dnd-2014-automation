@@ -1,0 +1,57 @@
+{
+  "_id": "DlaB849f964faaef",
+  "name": "Aspect of the Beast: Bear",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/totem-warrior.webp",
+  "effects": [
+    {
+      "_id": "DlaBcd2512513a84",
+      "name": "Aspect of the Beast",
+      "img": "modules/dnd-2014-automation/assets/barbarian/berserker.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "flags.dnd5e.powerfulBuild",
+            "type": "override",
+            "value": true
+          }
+        ]
+      },
+      "flags": {
+        "dnd-2014-automation": {
+          "barbarianEffectName": "Аспект зверя"
+        }
+      },
+      "_key": "!items.effects!DlaB849f964faaef.DlaBcd2512513a84"
+    }
+  ],
+  "system": {
+    "identifier": "totem-6-bear",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Double carrying capacity. Roll with advantage when using Strength to push, pull, lift or break objects.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 6",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "totem-6-bear",
+      "contentLocale": {
+        "name": "Аспект зверя — Медведь",
+        "description": "<p>Твоя грузоподъёмность удваивается. Получаешь преимущество на проверки Силы, чтобы толкать, тянуть, поднимать или ломать предметы.</p>"
+      },
+      "barbarianPath": "totem-warrior"
+    }
+  },
+  "_key": "!items!DlaB849f964faaef"
+}

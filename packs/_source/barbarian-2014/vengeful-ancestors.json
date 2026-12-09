@@ -1,0 +1,33 @@
+{
+  "_id": "DlaB618170e1d3ec",
+  "name": "Vengeful Ancestors",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/ancestral-guardian.webp",
+  "effects": [],
+  "system": {
+    "identifier": "vengeful-ancestors",
+    "source": {
+      "rules": "2014",
+      "book": "XGE"
+    },
+    "description": {
+      "value": "<p>When Spirit Shield reduces damage from an attack, the attacker takes force damage equal to the damage prevented.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 14",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "vengeful-ancestors",
+      "contentLocale": {
+        "name": "Мстительные предки",
+        "description": "<p>Если «Щит предков» уменьшает урон атаки, атакующий получает столько же урона силовым полем.</p>"
+      }
+    }
+  },
+  "_key": "!items!DlaB618170e1d3ec"
+}

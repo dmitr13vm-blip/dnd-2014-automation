@@ -1,0 +1,51 @@
+{
+  "_id": "DlaBd11282ae45c0",
+  "name": "Raging Storm",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/storm-herald.webp",
+  "effects": [],
+  "system": {
+    "identifier": "raging-storm",
+    "source": {
+      "rules": "2014",
+      "book": "XGE"
+    },
+    "description": {
+      "value": "<p>Desert: react after an aura target hits you, forcing a Dexterity save against fire. Sea: react after hitting a creature in the aura and force a Strength save or knock it prone. Tundra: when using the aura, choose a creature and force a Strength save or reduce its speed to 0 until your next turn.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 14",
+    "advancement": [],
+    "activities": {
+      "DlaBe2ae7d7f011d": {
+        "_id": "DlaBe2ae7d7f011d",
+        "name": "Storm Reaction",
+        "type": "utility",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "raging-storm",
+      "contentLocale": {
+        "name": "Бушующая буря",
+        "description": "<p>Пустыня: реакцией после попадания по тебе существа из ауры потребуй спасбросок Ловкости против огня. Море: реакцией после попадания по существу из ауры потребуй спасбросок Силы, при провале оно падает ничком. Тундра: при активации ауры выбери существо. При провале спасброска Силы его скорость становится 0 до твоего следующего хода.</p>",
+        "activities": {
+          "DlaBe2ae7d7f011d": "Реакция бури"
+        }
+      },
+      "barbarianActions": {
+        "DlaBe2ae7d7f011d": "raging-storm"
+      }
+    }
+  },
+  "_key": "!items!DlaBd11282ae45c0"
+}

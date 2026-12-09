@@ -92,7 +92,10 @@ export function registerTurnActions() {
   Hooks.on("dnd5e.postRollAttack", (rolls, { subject }) => {
     const message = rolls[0]?.parent;
     if (message?.author?.id !== game.user.id) return;
-    void runOnce(`${message.id}.record-attack`, () => noteSpent(subject.actor, subject.activation?.type, message.getAssociatedToken?.()));
+    const override = message.getFlag(MODULE, "barbarianAttackActivation");
+    const reaction = message.getFlag(MODULE, "paladinCounter") || message.getFlag(MODULE, "paladinOpportunity");
+    const type = override ?? (reaction ? "reaction" : subject.activation?.type);
+    void runOnce(`${message.id}.record-attack`, () => noteSpent(subject.actor, type, message.getAssociatedToken?.()));
   });
   Hooks.on("createChatMessage", message => {
     if (!tracked() || !game.user.isActiveGM) return;

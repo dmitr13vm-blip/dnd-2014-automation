@@ -1,0 +1,51 @@
+{
+  "_id": "DlaB20518415c22a",
+  "name": "Fanatical Focus",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/zealot.webp",
+  "effects": [],
+  "system": {
+    "identifier": "fanatical-focus",
+    "source": {
+      "rules": "2014",
+      "book": "XGE"
+    },
+    "description": {
+      "value": "<p>Reroll a failed saving throw while raging once per rage. Use the new roll.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 6",
+    "advancement": [],
+    "activities": {
+      "DlaB3e4dac52f175": {
+        "_id": "DlaB3e4dac52f175",
+        "name": "Reroll Saving Throw",
+        "type": "utility",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "fanatical-focus",
+      "contentLocale": {
+        "name": "Фанатичная сосредоточенность",
+        "description": "<p>Один раз за ярость можешь перебросить проваленный спасбросок. Используй новый результат.</p>",
+        "activities": {
+          "DlaB3e4dac52f175": "Перебросить спасбросок"
+        }
+      },
+      "barbarianActions": {
+        "DlaB3e4dac52f175": "fanatical-focus"
+      }
+    }
+  },
+  "_key": "!items!DlaB20518415c22a"
+}

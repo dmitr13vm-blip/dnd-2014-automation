@@ -1,0 +1,34 @@
+{
+  "_id": "DlaBee66d4970daa",
+  "name": "Totem Spirit: Elk",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/totem-warrior.webp",
+  "effects": [],
+  "system": {
+    "identifier": "totem-3-elk",
+    "source": {
+      "rules": "2014",
+      "book": "SCAG"
+    },
+    "description": {
+      "value": "<p>While raging without heavy armor, add 15 feet to walking speed.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 3",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "totem-3-elk",
+      "contentLocale": {
+        "name": "Дух тотема — Олень",
+        "description": "<p>В ярости без тяжёлого доспеха скорость ходьбы увеличивается на 15 футов.</p>"
+      },
+      "barbarianPath": "totem-warrior"
+    }
+  },
+  "_key": "!items!DlaBee66d4970daa"
+}

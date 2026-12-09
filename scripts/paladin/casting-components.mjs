@@ -1,6 +1,9 @@
 import { MODULE } from "./rules.mjs";
-import { activeToken, confirmRule, local, runOnce, warn } from "./foundry.mjs";
+import { activeToken, confirmRule, local, readDocument, runOnce, warn } from "./foundry.mjs";
 import { automationEnabled } from "../rule-config.mjs";
+import { feature } from "../barbarian/rules.mjs";
+
+const RESURRECTION = new Set(["revivify", "raise-dead", "reincarnate", "resurrection", "true-resurrection"]);
 
 const NORMALIZATIONS = {
   "ceremony": /powdered.silver|silver.dust|толч[её]н.*серебр|серебр.*порош/i,
@@ -47,7 +50,13 @@ function verbalBlocked(actor) {
     && (region.includedInLevel?.(token.level) ?? true) && region.testPoint(token.getCenterPoint()));
 }
 
-export function castingRequirements(activity) {
+function freeResurrection(activity, message) {
+  if (!RESURRECTION.has(identifier(activity.item))) return false;
+  const targets = message?.data?.system?.targets ?? [];
+  return targets.length === 1 && !!feature(readDocument(targets[0].token)?.actor, "warrior-of-the-gods");
+}
+
+export function castingRequirements(activity, message) {
   const { actor, item } = activity;
   const properties = item.system.properties;
   const materials = item.system.materials;
@@ -59,7 +68,7 @@ export function castingRequirements(activity) {
   const hands = equipment.filter(held).reduce((count, item) => count + (item.getFlag?.(MODULE, "heldHands") === 2 ? 2 : 1), 0);
   const hasFreeHand = hands < 2;
   const somatic = properties?.has("somatic");
-  const material = properties?.has("material");
+  const material = properties?.has("material") && !freeResurrection(activity, message);
   const specific = material && (materials?.cost > 0 || materials?.consumed);
   const candidates = material ? specificMaterials(actor, item) : [];
   const component = candidates[0];
@@ -92,7 +101,7 @@ export function registerCastingRequirements() {
 
   Hooks.on("dnd5e.preUseActivity", (activity, usage, dialog, message) => {
     if (!enabled(activity) || usage.dlaCastingConfirmed) return;
-    const { errors } = castingRequirements(activity);
+    const { errors } = castingRequirements(activity, message);
     if (!errors.length) return;
     const proceed = async () => {
       for (const { key, data } of errors) if (!await confirmRule(false, key, data, activity.item)) return;
@@ -102,9 +111,9 @@ export function registerCastingRequirements() {
     return false;
   });
 
-  Hooks.on("dnd5e.activityConsumption", (activity, usage, _message, updates) => {
+  Hooks.on("dnd5e.activityConsumption", (activity, usage, message, updates) => {
     if (!enabled(activity) || usage.consume === false) return;
-    const { errors, component, usesSupply } = castingRequirements(activity);
+    const { errors, component, usesSupply } = castingRequirements(activity, message);
     if (errors.length && !usage.dlaCastingConfirmed) return warn(errors[0].key, errors[0].data);
     if (!component && !usesSupply) return;
     const owner = activity.actor;

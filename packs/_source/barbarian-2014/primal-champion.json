@@ -1,0 +1,71 @@
+{
+  "_id": "DlaBc687c27af242",
+  "name": "Primal Champion",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/berserker.webp",
+  "effects": [
+    {
+      "_id": "DlaB705c222e5265",
+      "name": "Primal Champion",
+      "img": "modules/dnd-2014-automation/assets/barbarian/berserker.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.abilities.str.value",
+            "type": "add",
+            "value": 4
+          },
+          {
+            "key": "system.abilities.str.max",
+            "type": "upgrade",
+            "value": 24
+          },
+          {
+            "key": "system.abilities.con.value",
+            "type": "add",
+            "value": 4
+          },
+          {
+            "key": "system.abilities.con.max",
+            "type": "upgrade",
+            "value": 24
+          }
+        ]
+      },
+      "flags": {
+        "dnd-2014-automation": {
+          "barbarianEffectName": "Первобытный чемпион"
+        }
+      },
+      "_key": "!items.effects!DlaBc687c27af242.DlaB705c222e5265"
+    }
+  ],
+  "system": {
+    "identifier": "primal-champion",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Your Strength and Constitution each increase by 4, and their maximums become 24.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 20",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "primal-champion",
+      "contentLocale": {
+        "name": "Первобытный чемпион",
+        "description": "<p>Сила и Телосложение увеличиваются на 4. Максимум обеих характеристик становится 24.</p>"
+      }
+    }
+  },
+  "_key": "!items!DlaBc687c27af242"
+}

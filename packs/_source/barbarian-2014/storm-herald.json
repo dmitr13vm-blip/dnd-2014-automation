@@ -1,0 +1,91 @@
+{
+  "_id": "DlaB60d248e7821b",
+  "name": "Path of the Storm Herald",
+  "type": "subclass",
+  "img": "modules/dnd-2014-automation/assets/barbarian/storm-herald.webp",
+  "effects": [],
+  "system": {
+    "identifier": "storm-herald",
+    "source": {
+      "rules": "2014",
+      "book": "XGE"
+    },
+    "description": {
+      "value": "<p>Choose desert, sea or tundra. You can change that choice on gaining a level in this class.</p>"
+    },
+    "classIdentifier": "barbarian",
+    "advancement": [
+      {
+        "_id": "DlaB95347da22c15",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB92fd073d032e",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 3
+      },
+      {
+        "_id": "DlaB40e540630bd1",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaBfab96d98e671",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 6
+      },
+      {
+        "_id": "DlaB506035fa67ca",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaBc5d946112e95",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 10
+      },
+      {
+        "_id": "DlaBfa4efc043871",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaBd11282ae45c0",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 14
+      }
+    ]
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "storm-herald",
+      "contentLocale": {
+        "name": "Путь буревестника",
+        "description": "<p>Выбери пустыню, море или тундру. При повышении уровня в этом классе выбор можно поменять.</p>"
+      },
+      "barbarianPath": "storm-herald"
+    }
+  },
+  "_key": "!items!DlaB60d248e7821b"
+}

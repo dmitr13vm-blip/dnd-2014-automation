@@ -1,0 +1,63 @@
+{
+  "_id": "DlaB92fd073d032e",
+  "name": "Storm Aura",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/storm-herald.webp",
+  "effects": [],
+  "system": {
+    "identifier": "storm-aura",
+    "source": {
+      "rules": "2014",
+      "book": "XGE"
+    },
+    "description": {
+      "value": "<p>A 10-foot aura appears on entering rage and can be activated again as a bonus action. Desert deals fire damage to all other creatures. Sea targets one creature with lightning and allows a Dexterity save for half. Tundra grants temporary HP to chosen creatures. The aura does not extend through total cover.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 3",
+    "advancement": [],
+    "activities": {
+      "DlaB467f566fec09": {
+        "_id": "DlaB467f566fec09",
+        "name": "Activate Aura",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      },
+      "DlaB3876a81327c1": {
+        "_id": "DlaB3876a81327c1",
+        "name": "Choose Environment",
+        "type": "utility",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "storm-aura",
+      "contentLocale": {
+        "name": "Аура бури",
+        "description": "<p>При входе в ярость срабатывает аура на 10 футов. Её можно активировать снова бонусным действием. Пустыня обжигает всех остальных существ. Море бьёт одну цель электричеством, спасбросок Ловкости уменьшает урон вдвое. Тундра даёт выбранным временные хиты. Полное укрытие блокирует ауру.</p>",
+        "activities": {
+          "DlaB467f566fec09": "Активировать ауру",
+          "DlaB3876a81327c1": "Выбрать стихию"
+        }
+      },
+      "barbarianActions": {
+        "DlaB467f566fec09": "storm-aura",
+        "DlaB3876a81327c1": "storm-environment"
+      }
+    }
+  },
+  "_key": "!items!DlaB92fd073d032e"
+}

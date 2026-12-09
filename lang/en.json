@@ -395,7 +395,7 @@
       "PreciseStrike": "Use Precise Strike for advantage on this attack?",
       "WardingBondTarget": "Choose one other creature within touching distance for Warding Bond.",
       "SpellTooManyTargets": "Choose no more than the maximum number of targets for this spell.",
-      "BlessTargetLimit": "Bless can affect up to {count} creatures with this spell slot.",
+      "ScaledSpellTargetLimit": "{spell} can affect up to {count} creatures with this spell slot.",
       "GearContainerFull": "This item exceeds the capacity of {container}.",
       "TruthSaved": "{actor} succeeded on the Zone of Truth saving throw.",
       "TruthFailed": "{actor} failed the save and cannot speak a deliberate lie while within the Zone of Truth.",
@@ -451,7 +451,10 @@
         "eyes": "Change the appearance of your eyes"
       },
       "ExtinguishSmite": "Put out the flames",
-      "ExtinguishSmitePrompt": "Use your action to extinguish the flames from Searing Smite?"
+      "ExtinguishSmitePrompt": "Use your action to extinguish the flames from Searing Smite?",
+      "GrappleMoveBlocked": "A grappled creature cannot move normally.",
+      "ContestedSkillRequest": "{target}, roll {skill} for the grapple contest.",
+      "ContestedSkillButton": "Roll {ability}"
     },
     "RuleFields": {
       "vampire": {
@@ -727,6 +730,21 @@
         "Title": "Background starting equipment",
         "autoEquipment": "Automatically grant the starting equipment",
         "gold": "Starting gold override"
+      },
+      "barbarian-rage": {
+        "seconds": "Rage duration, seconds",
+        "damageBonus": "Override Rage Damage",
+        "elkSpeed": "Elk walking speed bonus",
+        "relentlessDC": "Starting Relentless Rage DC",
+        "relentlessStep": "Relentless Rage DC increase",
+        "Title": "Barbarian Rage"
+      },
+      "barbarian-paths": {
+        "huntTemp": "Temporary HP per hunter",
+        "stormRadius": "Storm Aura radius, feet",
+        "spikedDamage": "Spiked Retribution damage",
+        "spiritShield": "Spirit Shield dice formula",
+        "Title": "Barbarian Primal Paths"
       }
     },
     "Rules": {
@@ -760,8 +778,151 @@
         "weapons": "Weapon attacks and damage",
         "vampire": "Vampire Spawn",
         "origins": "Ancestry and background automation",
-        "auras": "Aura of Protection"
+        "auras": "Aura of Protection",
+        "barbarian": "Barbarian"
       }
+    },
+    "Barbarian": {
+      "Rage": "Rage",
+      "Reckless": "Reckless Attack",
+      "Choose": "Choose",
+      "Movement": "Movement",
+      "PrimalPath": "Primal Path",
+      "Options": "Tasha’s barbarian options",
+      "OptionsHint": "Offer optional features when advancing a 2014 barbarian.",
+      "PrimalKnowledge": "Primal Knowledge. Choose one additional skill.",
+      "StartingGear": "Choose barbarian equipment",
+      "StartingWeapons": "Choose the main weapon",
+      "StartingBackup": "Choose the backup weapons",
+      "Handaxes": "Two handaxes",
+      "TailDefense": "Tail Defense",
+      "TriggeredReaction": "This feature is offered when its trigger occurs.",
+      "SelectionLimit": "Choose up to {count} creatures.",
+      "MoveManual": "{name}. Move the token up to {distance} ft.",
+      "NoSpellInRage": "You cannot cast a spell while raging.",
+      "RecklessPrompt": "Attack recklessly? Your Strength melee weapon attacks have advantage this turn. Attacks against you have advantage until your next turn.",
+      "DangerPrompt": "Can you see the effect that triggered this Dexterity save?",
+      "FanaticalPrompt": "Reroll the failed save once this rage? Use the new result.",
+      "FrenzyPrompt": "Frenzy during this rage and gain exhaustion when it ends?",
+      "PouncePrompt": "Move up to half your speed as part of this rage?",
+      "SurprisedRage": "To act while surprised, enter rage first.",
+      "FuryPsychic": "Deal psychic damage",
+      "FuryAttack": "Force a melee attack",
+      "UnknownTarget": "an unseen target",
+      "UseGrantedSpells": "Choose Augury or Clairvoyance on the Spells tab.",
+      "IntimidationImmune": "{target} is immune to your Intimidating Presence for now.",
+      "AutoFanatical": "The reroll is offered after a failed save with a known DC.",
+      "NoFailedSave": "Roll the saving throw first.",
+      "NeedRage": "This feature requires Rage.",
+      "NeedRageProceed": "This feature requires Rage. Continue anyway?",
+      "JumpDistance": "Add {distance} ft to your next jump.",
+      "MagicSchool": "{name}. School of magic: {school}.",
+      "MagicNearby": "Magic near {name}.",
+      "MagicAbsent": "No detectable magic within 60 feet.",
+      "Slot": "Level {level} slot",
+      "Environment": {
+        "desert": "Desert",
+        "sea": "Sea",
+        "tundra": "Tundra"
+      },
+      "Adaptation": {
+        "climb": "Climb",
+        "swim": "Swim",
+        "jump": "Jump"
+      },
+      "Form": {
+        "bite": "Bite",
+        "claws": "Claws",
+        "tail": "Tail"
+      },
+      "GiantSize": {
+        "keep": "Keep current size",
+        "lg": "Large",
+        "huge": "Huge"
+      },
+      "Cantrip": {
+        "druidcraft": "Druidcraft",
+        "thaumaturgy": "Thaumaturgy"
+      },
+      "Bolster": {
+        "bonus": "Add 1d3 to attacks and checks",
+        "slot": "Restore a spell slot"
+      },
+      "StormSoul": {
+        "desert": "Choose an unattended flammable object within 5 feet to ignite.",
+        "sea": "You can breathe underwater.",
+        "tundra": "Choose a 5-foot cube of water within 5 feet to freeze."
+      },
+      "Surge": {
+        "1": "Necrotic burst and temporary hit points",
+        "2": "Teleport up to 30 feet",
+        "3": "Explosive spirit",
+        "4": "Force-infused returning weapon",
+        "5": "Force backlash on hit",
+        "6": "Protective lights",
+        "7": "Flowers and vines hinder opponents",
+        "8": "Radiant bolt can blind"
+      },
+      "Decisions": {
+        "barbarian-hunt-consent": {
+          "title": "Call the Hunt",
+          "prompt": "Join {caster}’s hunt, {target}?"
+        },
+        "barbarian-hunt-damage": {
+          "title": "Hunt damage",
+          "prompt": "Add 1d6 damage to the hit on {target}?"
+        },
+        "barbarian-impel-consent": {
+          "title": "Mighty Impel",
+          "prompt": "Let {caster} throw you, {target}?"
+        },
+        "barbarian-crushing-throw": {
+          "title": "Crushing Throw",
+          "prompt": "Add your Rage Damage ({amount}) to this throw?"
+        },
+        "barbarian-infectious-fury": {
+          "title": "Infectious Fury",
+          "prompt": "Use Infectious Fury on {target}?"
+        },
+        "barbarian-forced-attack": {
+          "title": "Forced attack",
+          "prompt": "Use your reaction for a melee attack against {target}."
+        },
+        "barbarian-tail-defense": {
+          "title": "Tail Defense",
+          "prompt": "Use your reaction for +1d8 AC against this hit?"
+        },
+        "barbarian-spirit-shield": {
+          "title": "Spirit Shield",
+          "prompt": "Use your reaction to protect {target} against {amount} damage?"
+        },
+        "barbarian-retaliation": {
+          "title": "Retaliation",
+          "prompt": "Use your reaction to attack {target}?"
+        },
+        "barbarian-unstable-backlash": {
+          "title": "Unstable Backlash",
+          "prompt": "Use your reaction to replace your Wild Surge?"
+        },
+        "barbarian-desert-retort": {
+          "title": "Raging Storm, Desert",
+          "prompt": "Use your reaction to scorch {target}?"
+        },
+        "barbarian-sea-retort": {
+          "title": "Raging Storm, Sea",
+          "prompt": "Use your reaction to knock {target} prone?"
+        },
+        "barbarian-grapple-defense": {
+          "title": "Grapple contest",
+          "prompt": "Choose Athletics or Acrobatics for {target}."
+        }
+      },
+      "Grapple": "Grapple",
+      "EscapeGrapple": "Escape grapple",
+      "GrappleEscaped": "The grapple has ended.",
+      "BattleragerAncestry": "Battlerager ancestry requirement",
+      "BattleragerAncestryHint": "Restrict Battleragers to dwarves unless the table overrides the rule.",
+      "BattleragerDwarf": "In the 2014 rules, the Path of the Battlerager is restricted to dwarves."
     }
   }
 }

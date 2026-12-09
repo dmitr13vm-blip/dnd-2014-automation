@@ -1,0 +1,61 @@
+{
+  "_id": "DlaB338a129c3fd4",
+  "name": "Bolstering Magic",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/wild-magic.webp",
+  "effects": [],
+  "system": {
+    "identifier": "bolstering-magic",
+    "source": {
+      "rules": "2014",
+      "book": "TCE"
+    },
+    "description": {
+      "value": "<p>Touch a creature and either grant 1d3 to attack rolls and ability checks for 10 minutes or restore a spent slot whose level does not exceed a d3. A creature can receive slot restoration only once per long rest. Your uses equal proficiency per long rest.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 6",
+    "advancement": [],
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "activities": {
+      "DlaB74eb348c73db": {
+        "_id": "DlaB74eb348c73db",
+        "name": "Bolster",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "bolstering-magic",
+      "contentLocale": {
+        "name": "Поддерживающая магия",
+        "description": "<p>Коснись существа и дай ему +1к3 к атакам и проверкам на 10 минут либо восстанови потраченную ячейку уровнем не выше результата к3. Цель может восстановить ячейку так один раз за продолжительный отдых. Твои применения равны бонусу мастерства за продолжительный отдых.</p>",
+        "activities": {
+          "DlaB74eb348c73db": "Поддержать"
+        }
+      },
+      "barbarianActions": {
+        "DlaB74eb348c73db": "bolstering-magic"
+      }
+    }
+  },
+  "_key": "!items!DlaB338a129c3fd4"
+}

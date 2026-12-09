@@ -1,0 +1,33 @@
+{
+  "_id": "DlaB27ac54a41a39",
+  "name": "Unarmored Defense",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/berserker.webp",
+  "effects": [],
+  "system": {
+    "identifier": "barbarian-unarmored-defense",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>While wearing no armor, your base AC is 10 + Dexterity modifier + Constitution modifier. You can use a shield.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 1",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "barbarian-unarmored-defense",
+      "contentLocale": {
+        "name": "Защита без доспехов",
+        "description": "<p>Без доспеха базовый КД равен 10 + модификатор Ловкости + модификатор Телосложения. Щит можно использовать.</p>"
+      }
+    }
+  },
+  "_key": "!items!DlaB27ac54a41a39"
+}

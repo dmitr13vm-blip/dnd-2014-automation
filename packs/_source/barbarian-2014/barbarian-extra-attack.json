@@ -1,0 +1,51 @@
+{
+  "_id": "DlaB95c375baaa1b",
+  "name": "Extra Attack",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/berserker.webp",
+  "effects": [],
+  "system": {
+    "identifier": "barbarian-extra-attack",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>When you take the Attack action on your turn, you can make two attacks.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 5",
+    "advancement": [],
+    "activities": {
+      "DlaB094612fd472f": {
+        "_id": "DlaB094612fd472f",
+        "name": "Attack Twice",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "barbarian-extra-attack",
+      "contentLocale": {
+        "name": "Дополнительная атака",
+        "description": "<p>Действием «Атака» в свой ход можешь совершить две атаки.</p>",
+        "activities": {
+          "DlaB094612fd472f": "Атаковать дважды"
+        }
+      },
+      "barbarianActions": {
+        "DlaB094612fd472f": "barbarian-extra-attack"
+      }
+    }
+  },
+  "_key": "!items!DlaB95c375baaa1b"
+}

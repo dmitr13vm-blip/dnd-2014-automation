@@ -1,0 +1,51 @@
+{
+  "_id": "DlaB2c7451a3c5b2",
+  "name": "Wild Surge",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/wild-magic.webp",
+  "effects": [],
+  "system": {
+    "identifier": "wild-surge",
+    "source": {
+      "rules": "2014",
+      "book": "TCE"
+    },
+    "description": {
+      "value": "<p>On entering rage, roll d8 on the Wild Surge table. Repeat a surge as a bonus action only if its result allows it. The save DC is 8 + proficiency + Constitution modifier.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 3",
+    "advancement": [],
+    "activities": {
+      "DlaBe46fcf709d19": {
+        "_id": "DlaBe46fcf709d19",
+        "name": "Repeat Surge",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "wild-surge",
+      "contentLocale": {
+        "name": "Всплеск дикой магии",
+        "description": "<p>При входе в ярость брось к8 по таблице всплесков. Повторить всплеск бонусным действием можно, если это разрешает выпавший эффект. Сл равна 8 + бонус мастерства + модификатор Телосложения.</p>",
+        "activities": {
+          "DlaBe46fcf709d19": "Повторить всплеск"
+        }
+      },
+      "barbarianActions": {
+        "DlaBe46fcf709d19": "wild-surge-repeat"
+      }
+    }
+  },
+  "_key": "!items!DlaB2c7451a3c5b2"
+}

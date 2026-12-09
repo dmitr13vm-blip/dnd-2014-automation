@@ -1,0 +1,51 @@
+{
+  "_id": "DlaB32edf35d8cd1",
+  "name": "Battlerager Charge",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/battlerager.webp",
+  "effects": [],
+  "system": {
+    "identifier": "battlerager-charge",
+    "source": {
+      "rules": "2014",
+      "book": "SCAG"
+    },
+    "description": {
+      "value": "<p>While raging, use Dash as a bonus action.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 10",
+    "advancement": [],
+    "activities": {
+      "DlaB531cf97f215a": {
+        "_id": "DlaB531cf97f215a",
+        "name": "Dash",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "battlerager-charge",
+      "contentLocale": {
+        "name": "Рывок бушующего в бою",
+        "description": "<p>В ярости можешь совершить Рывок бонусным действием.</p>",
+        "activities": {
+          "DlaB531cf97f215a": "Рывок"
+        }
+      },
+      "barbarianActions": {
+        "DlaB531cf97f215a": "battlerager-charge"
+      }
+    }
+  },
+  "_key": "!items!DlaB32edf35d8cd1"
+}

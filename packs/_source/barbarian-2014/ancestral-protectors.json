@@ -1,0 +1,33 @@
+{
+  "_id": "DlaB6f42f0aa6fb2",
+  "name": "Ancestral Protectors",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/ancestral-guardian.webp",
+  "effects": [],
+  "system": {
+    "identifier": "ancestral-protectors",
+    "source": {
+      "rules": "2014",
+      "book": "XGE"
+    },
+    "description": {
+      "value": "<p>Your first hit on each of your turns while raging marks that creature until the start of your next turn. It has disadvantage on attacks against others, and other creatures resist damage from its attacks.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 3",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "ancestral-protectors",
+      "contentLocale": {
+        "name": "Защитники предков",
+        "description": "<p>Первое попадание в каждый твой ход в ярости помечает цель до начала твоего следующего хода. Она атакует других с помехой, а другие существа получают сопротивление урону от её атак.</p>"
+      }
+    }
+  },
+  "_key": "!items!DlaB6f42f0aa6fb2"
+}

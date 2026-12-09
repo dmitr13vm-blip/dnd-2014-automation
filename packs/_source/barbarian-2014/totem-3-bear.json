@@ -1,0 +1,34 @@
+{
+  "_id": "DlaB10a6febccffe",
+  "name": "Totem Spirit: Bear",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/totem-warrior.webp",
+  "effects": [],
+  "system": {
+    "identifier": "totem-3-bear",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>While raging, resist all damage except psychic.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 3",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "totem-3-bear",
+      "contentLocale": {
+        "name": "Дух тотема — Медведь",
+        "description": "<p>В ярости получаешь сопротивление всему урону, кроме психического.</p>"
+      },
+      "barbarianPath": "totem-warrior"
+    }
+  },
+  "_key": "!items!DlaB10a6febccffe"
+}

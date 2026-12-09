@@ -62,3 +62,9 @@ From the source repository, run `npm ci --ignore-scripts`, `npm run build:packs`
 The vampire spawn offers a damage-or-grapple choice on a claw hit. Each bite heals the spawn and reduces the target’s maximum HP by the necrotic damage taken after resistance and immunity. The reduction stacks, lasts until a long rest, and kills a target whose maximum HP drops to 0. Regeneration runs at turn start, with suppression from radiant damage, holy water, and marked scene regions. Name scene regions with `[sunlight]`, `[running-water]`, `[residence]`, or `[resting-place]` to enable the matching weakness. The GM confirms invitations and staking in the spawn's sheet.
 
 Weapon damage opens the standard D&D 5e dialog after a hit. It accepts a situational bonus and the player's normal or critical selection. The Paladin class and all nine 2014-era oaths include progression through level 20, with optional choices for reactions and limited features. Subclass spells unlock through fifth level.
+
+## Barbarian (2014)
+
+Import **Barbarian (2014)** from the module compendium. The native advancement manager handles class features and the level 3 path. All nine official paths have their own documents and artwork. On the sheet, use the Rage feature to enter or end rage, and use each path feature for its optional or repeatable actions. Tasha's optional features and the Battlerager ancestry requirement have world settings.
+
+See the [changelog](CHANGELOG.md) for all releases and remaining tabletop adjudication.

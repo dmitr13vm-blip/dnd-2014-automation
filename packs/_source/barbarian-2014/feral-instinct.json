@@ -1,0 +1,33 @@
+{
+  "_id": "DlaBbf8d7513f295",
+  "name": "Feral Instinct",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/berserker.webp",
+  "effects": [],
+  "system": {
+    "identifier": "feral-instinct",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>You roll initiative with advantage. If surprised and not incapacitated, you can act on your first turn if entering rage is the first thing you do.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 7",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "feral-instinct",
+      "contentLocale": {
+        "name": "Дикий инстинкт",
+        "description": "<p>Совершай бросок инициативы с преимуществом. Если ты застигнут врасплох и дееспособен, в первый ход можешь действовать, начав его с ярости.</p>"
+      }
+    }
+  },
+  "_key": "!items!DlaBbf8d7513f295"
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "DlaBfab96d98e671",
+  "name": "Storm Soul",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/storm-herald.webp",
+  "effects": [],
+  "system": {
+    "identifier": "storm-soul",
+    "source": {
+      "rules": "2014",
+      "book": "XGE"
+    },
+    "description": {
+      "value": "<p>Desert grants fire resistance, heat adaptation and the ability to ignite an unattended flammable object. Sea grants lightning resistance, underwater breathing and a 30-foot swim speed. Tundra grants cold resistance, cold adaptation and the ability to freeze a 5-foot cube of water.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 6",
+    "advancement": [],
+    "activities": {
+      "DlaB563cc3185d5d": {
+        "_id": "DlaB563cc3185d5d",
+        "name": "Use Environment",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "storm-soul",
+      "contentLocale": {
+        "name": "Душа бури",
+        "description": "<p>Пустыня даёт сопротивление огню, защиту от экстремальной жары и возможность поджечь горючий предмет. Море даёт сопротивление электричеству, дыхание под водой и скорость плавания 30 футов. Тундра даёт сопротивление холоду, защиту от экстремального холода и возможность заморозить 5-футовый куб воды.</p>",
+        "activities": {
+          "DlaB563cc3185d5d": "Применить стихию"
+        }
+      },
+      "barbarianActions": {
+        "DlaB563cc3185d5d": "storm-soul"
+      }
+    }
+  },
+  "_key": "!items!DlaBfab96d98e671"
+}

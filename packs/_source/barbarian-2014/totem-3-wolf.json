@@ -1,0 +1,34 @@
+{
+  "_id": "DlaB2ac6280ad0e4",
+  "name": "Totem Spirit: Wolf",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/totem-warrior.webp",
+  "effects": [],
+  "system": {
+    "identifier": "totem-3-wolf",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>While raging, your allies gain advantage on melee attack rolls against hostile creatures within 5 feet of you.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 3",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "totem-3-wolf",
+      "contentLocale": {
+        "name": "Дух тотема — Волк",
+        "description": "<p>В ярости твои союзники совершают с преимуществом рукопашные атаки по врагам в 5 футах от тебя.</p>"
+      },
+      "barbarianPath": "totem-warrior"
+    }
+  },
+  "_key": "!items!DlaB2ac6280ad0e4"
+}

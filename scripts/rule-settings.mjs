@@ -7,6 +7,8 @@ import { AUTOMATION_SECTIONS, CHECK_MODES, CHECK_SETTING, MODULE, RULE_FLAG, RUL
 const label = (key, data) => moduleText(`Rules.${key}`, data);
 const fieldLabel = (group, field) => moduleText(`RuleFields.${group}.${field}`);
 const modes = () => Object.fromEntries(CHECK_MODES.map(mode => [mode, label(`Modes.${mode}`)]));
+const rageRules = new Set(["rage", "relentless-rage", "totem-3-elk"]);
+const pathRules = new Set(["storm-aura", "raging-storm", "spiked-retribution", "call-the-hunt", "spirit-shield"]);
 const isModuleItem = document => {
   const flags = document.flags?.[MODULE];
   const uuid = document._stats?.compendiumSource;
@@ -20,6 +22,10 @@ function groupsFor(document) {
   if (document.type === "background") return ["background"];
   if (document.type === "race" && document.system.identifier?.startsWith("half-elf")) return ["half-elf"];
   const key = document.system.identifier;
+  if (document.getFlag(MODULE, "barbarianFeature")) {
+    if (rageRules.has(key)) return ["barbarian-rage"];
+    if (pathRules.has(key)) return ["barbarian-paths"];
+  }
   if (Object.hasOwn(AUTOMATION_RULES, key)) return [key];
   if (document.actor && isVampireSpawn(document.actor)) return ["vampire"];
   return [];

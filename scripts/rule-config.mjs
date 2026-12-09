@@ -5,7 +5,7 @@ export const RULE_SETTING = "automationRules";
 export const CHECK_SETTING = "requirementMode";
 export const RULE_FLAG = "automationRules";
 export const CHECK_MODES = ["strict", "warn", "effects"];
-export const AUTOMATION_SECTIONS = ["paladin", "spells", "weapons", "vampire", "origins", "auras"];
+export const AUTOMATION_SECTIONS = ["paladin", "barbarian", "spells", "weapons", "vampire", "origins", "auras"];
 
 function flag(document) {
   return document?.getFlag?.(MODULE, RULE_FLAG) ?? document?.flags?.[MODULE]?.[RULE_FLAG];

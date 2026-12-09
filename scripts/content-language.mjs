@@ -4,6 +4,7 @@ import { MODULE } from "./paladin/rules.mjs";
 const SETTING = "contentLanguage";
 const packNames = {
   "paladin-2014": { en: "Paladin (2014)", ru: "Паладин (2014)" },
+  "barbarian-2014": { en: "Barbarian (2014)", ru: "Варвар (2014)" },
   "paladin-spells-2014": { en: "Paladin Spells (2014)", ru: "Заклинания паладина (2014)" },
   "paladin-steeds-2014": { en: "Paladin Summons (2014)", ru: "Призываемые существа паладина (2014)" },
   "equipment-2014": { en: "Weapons & Equipment (2014)", ru: "Оружие и снаряжение (2014)" },
@@ -86,7 +87,7 @@ function entryFor(doc) {
   const identifier = `${doc.type}:${doc.system?.identifier}`;
   if (flags?.originSpell) return originByIdentifier.get(identifier);
   if (flags && ["contentLocale", "paladinFeature", "paladinOath", "paladinSpell", "paladinStyle",
-    "paladinChannel", "paladinLate", "legacyWeapon", "gearKey"].some(key => key in flags)) {
+    "paladinChannel", "paladinLate", "legacyWeapon", "gearKey", "barbarianFeature"].some(key => key in flags)) {
     return byIdentifier.get(identifier);
   }
 }
@@ -147,6 +148,8 @@ export function localizeDocument(doc, language=contentLanguage()) {
       if (name) advancement.name = name;
     }
     for (const effect of doc.effects ?? []) {
+      const barbarianName = effect.getFlag?.(MODULE, "barbarianEffectName");
+      if (barbarianName && effect._source?.name === doc._source.name) effect.name = barbarianName;
       const original = effect._source?.name;
       const name = effectNames[original] ?? featureNames.get(original)
         ?? (original === entry.names.en ? entry.names.ru : null);

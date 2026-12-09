@@ -1,0 +1,33 @@
+{
+  "_id": "DlaBd90ffe42dd37",
+  "name": "Giant’s Havoc",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/giant.webp",
+  "effects": [],
+  "system": {
+    "identifier": "giant-havoc",
+    "source": {
+      "rules": "2014",
+      "book": "BPGG"
+    },
+    "description": {
+      "value": "<p>In rage your reach increases by 5 feet, and you grow to Large if smaller and there is room. Also add Rage Damage to ranged attacks with a thrown weapon using Strength.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 3",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "giant-havoc",
+      "contentLocale": {
+        "name": "Великанье разрушение",
+        "description": "<p>В ярости досягаемость увеличивается на 5 футов, а при наличии места и меньшем размере ты становишься Большим. Добавляй бонус ярости к дальнобойным атакам метательным оружием от Силы.</p>"
+      }
+    }
+  },
+  "_key": "!items!DlaBd90ffe42dd37"
+}

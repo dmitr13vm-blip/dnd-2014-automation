@@ -1,0 +1,169 @@
+{
+  "_id": "DlaBb228a4f2b594",
+  "name": "Path of the Totem Warrior",
+  "type": "subclass",
+  "img": "modules/dnd-2014-automation/assets/barbarian/totem-warrior.webp",
+  "effects": [],
+  "system": {
+    "identifier": "totem-warrior",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>Choose animal spirits as guides at levels 3, 6 and 14. Your choices can differ at each tier.</p>"
+    },
+    "classIdentifier": "barbarian",
+    "advancement": [
+      {
+        "_id": "DlaB64d86607d5ea",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB9953dae38a26",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 3
+      },
+      {
+        "_id": "DlaB9bb08a7c4c8c",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaBf55b71ceff72",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 10
+      },
+      {
+        "_id": "DlaB3e3d9bbb3b40",
+        "type": "ItemChoice",
+        "configuration": {
+          "pool": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB10a6febccffe"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB3a206a9ccd67"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB2ac6280ad0e4"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaBee66d4970daa"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB0af9fcea1590"
+            }
+          ],
+          "allowDrops": false,
+          "type": "feat",
+          "restriction": {
+            "type": "class"
+          },
+          "choices": {
+            "3": {
+              "count": 1,
+              "replacement": false
+            }
+          }
+        },
+        "value": {},
+        "title": "Totem Spirit"
+      },
+      {
+        "_id": "DlaBece8540093da",
+        "type": "ItemChoice",
+        "configuration": {
+          "pool": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB849f964faaef"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB01e9b01b8708"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB8d716a5cbff0"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaBb5684f33fbbf"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB937a9f551e42"
+            }
+          ],
+          "allowDrops": false,
+          "type": "feat",
+          "restriction": {
+            "type": "class"
+          },
+          "choices": {
+            "6": {
+              "count": 1,
+              "replacement": false
+            }
+          }
+        },
+        "value": {},
+        "title": "Aspect of the Beast"
+      },
+      {
+        "_id": "DlaBe87bfa797de2",
+        "type": "ItemChoice",
+        "configuration": {
+          "pool": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB7fa2609a9e76"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaBc4c8e959139f"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB2e2264e87699"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaBc046530bebd5"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.barbarian-2014.Item.DlaB35896aca0f14"
+            }
+          ],
+          "allowDrops": false,
+          "type": "feat",
+          "restriction": {
+            "type": "class"
+          },
+          "choices": {
+            "14": {
+              "count": 1,
+              "replacement": false
+            }
+          }
+        },
+        "value": {},
+        "title": "Totemic Attunement"
+      }
+    ]
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "totem-warrior",
+      "contentLocale": {
+        "name": "Путь тотемного воина",
+        "description": "<p>Выбирай духов-покровителей на 3-м, 6-м и 14-м уровнях. На каждом этапе можно выбрать другого духа.</p>"
+      },
+      "barbarianPath": "totem-warrior"
+    }
+  },
+  "_key": "!items!DlaBb228a4f2b594"
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "DlaBac3a9d841d7d",
+  "name": "Mindless Rage",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/berserker.webp",
+  "effects": [],
+  "system": {
+    "identifier": "mindless-rage",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>While raging, you cannot be charmed or frightened. Those conditions are suspended if you were already affected when rage began.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 6",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "mindless-rage",
+      "contentLocale": {
+        "name": "Бездумная ярость",
+        "description": "<p>В ярости не можешь быть очарован или испуган. Действующие очарование и испуг приостанавливаются до окончания ярости.</p>"
+      }
+    }
+  },
+  "_key": "!items!DlaBac3a9d841d7d"
+}

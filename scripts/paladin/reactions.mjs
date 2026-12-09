@@ -1,4 +1,5 @@
 import { inheritedRollMode } from "../chat-mode.mjs";
+import { tryBeastTail } from "../barbarian/path-combat.mjs";
 import { measureWithin, toSceneDistance } from "../geometry.mjs";
 import { reactionAvailable, reserveReaction } from "./combat.mjs";
 import { chooseFor } from "./decisions.mjs";
@@ -134,6 +135,10 @@ export async function adjustAttack(attack, activity) {
     const target = readDocument(record.token);
     if (!target?.actor || target.parent !== source.parent || !noTotalCover(source, target)) continue;
     if (!critical && !hits.includes(record.token)) {
+      if (await tryBeastTail(attack, target, source, record)) {
+        misses.push(record.token);
+        continue;
+      }
       const defenders = sourcesInRange(target, owner => lateRule(owner, "glorious-defense", "radius"),
         token => lateFeature(token.actor, "glorious-defense")
         && canAct(token.actor) && canSee(token, target) && reactionAvailable(token)

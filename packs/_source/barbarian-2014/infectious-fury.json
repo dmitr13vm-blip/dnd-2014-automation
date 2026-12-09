@@ -1,0 +1,61 @@
+{
+  "_id": "DlaB47e9cbe51f2f",
+  "name": "Infectious Fury",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/beast.webp",
+  "effects": [],
+  "system": {
+    "identifier": "infectious-fury",
+    "source": {
+      "rules": "2014",
+      "book": "TCE"
+    },
+    "description": {
+      "value": "<p>When a beast weapon hits while raging, you can force a Wisdom save. On failure, choose 2d12 psychic damage or have the victim use its reaction for one melee attack against another creature you can see. Uses equal proficiency, restored on a long rest.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 10",
+    "advancement": [],
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "activities": {
+      "DlaB1f5275678d56": {
+        "_id": "DlaB1f5275678d56",
+        "name": "Trigger Fury",
+        "type": "utility",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "infectious-fury",
+      "contentLocale": {
+        "name": "Заразительная ярость",
+        "description": "<p>Попав природным оружием облика в ярости, можешь потребовать спасбросок Мудрости. При провале выбери 2к12 психического урона или заставь цель реакцией совершить рукопашную атаку по другому видимому тебе существу. Применения равны бонусу мастерства и восстанавливаются продолжительным отдыхом.</p>",
+        "activities": {
+          "DlaB1f5275678d56": "Направить ярость"
+        }
+      },
+      "barbarianActions": {
+        "DlaB1f5275678d56": "infectious-fury"
+      }
+    }
+  },
+  "_key": "!items!DlaB47e9cbe51f2f"
+}

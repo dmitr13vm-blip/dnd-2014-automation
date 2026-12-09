@@ -4,6 +4,7 @@ import { escape, local, readDocument, runOnce } from "./foundry.mjs";
 import { MODULE } from "./rules.mjs";
 
 const pending = new Map();
+const tests = (kind) => kind === "skill" ? CONFIG.DND5E.skills : CONFIG.DND5E.abilities;
 
 function controller(actor) {
   const players = [...game.users].filter(user => user.active && !user.isGM && actor.testUserPermission(user, "OWNER"));
@@ -26,14 +27,17 @@ function verifyRequest(message, request) {
   const author = message.author;
   const validAuthor = author && (author.isGM || source?.testUserPermission(author, "OWNER") && author.id === origin.author?.id);
   if (!validAuthor || !canRoll(request, token?.actor, game.user)
-    || !CONFIG.DND5E.abilities[request.ability] || !Number.isFinite(request.dc)
+    || !tests(request.kind)[request.ability] || !Number.isFinite(request.dc)
     || token?.actor?.uuid !== request.actor) return;
   return { token, origin };
 }
 
-function rollFor(token, ability, dc, origin, context, receipt, advantage=false) {
+function rollFor(token, ability, dc, origin, context, receipt, advantage=false, kind) {
   const mode = origin ? inheritedRollMode(origin) : CONFIG.Dice.BasicRoll.getMessageMode();
-  return token.actor.rollSavingThrow({ ability, target: dc, ...(advantage ? { rolls: [{ options: { advantage } }] } : {}) },
+  const skill = kind === "skill";
+  const roll = skill ? token.actor.rollSkill : token.actor.rollSavingThrow;
+  const config = skill ? { skill: ability } : { ability, target: dc };
+  return roll.call(token.actor, { ...config, ...(advantage ? { rolls: [{ options: { advantage } }] } : {}) },
     { configure: true }, {
     rollMode: receipt && mode === "self" ? "gm" : mode,
     data: {
@@ -45,26 +49,36 @@ function rollFor(token, ability, dc, origin, context, receipt, advantage=false) 
 }
 
 function matchedRoll(message, request, token) {
-  if (message.type !== "save" || message.getFlag(MODULE, "spellSaveReceipt") !== request.key
-    || message.system?.ability && message.system.ability !== request.ability
+  const skill = request.kind === "skill";
+  const used = skill ? message.system?.skill : message.system?.ability;
+  if (message.type !== (skill ? "check" : "save") || message.getFlag(MODULE, "spellSaveReceipt") !== request.key
+    || used && used !== request.ability
     || message.getAssociatedActor()?.uuid !== token.actor.uuid || !canRoll(request, token.actor, message.author)) return;
   const roll = message.rolls[0];
   return roll && Number.isFinite(roll.total) ? roll : undefined;
 }
 
-export async function rollSpellSave(token, { ability, dc, origin, activity, ruleDocument, phase="cast", advantage=false }) {
+export function rollSpellSave(token, options) {
+  return requestRoll(token, options);
+}
+
+export function rollSkillCheck(token, { skill, origin, phase, advantage=false }) {
+  return requestRoll(token, { ability: skill, dc: 0, origin, phase, advantage, kind: "skill" });
+}
+
+async function requestRoll(token, { ability, dc, origin, activity, ruleDocument, phase="cast", advantage=false, kind }) {
   if (!token?.actor || !ability || !Number.isFinite(dc)) return;
   const document = ruleDocument ?? activity?.item;
   if (document && requirementMode(document) === "effects") return { total: dc - 1 };
   const recipient = controller(token.actor);
   const context = activity?.messageSources ?? {};
   if (recipient.id === game.user.id) {
-    const [roll] = await rollFor(token, ability, dc, origin, context, undefined, advantage) ?? [];
+    const [roll] = await rollFor(token, ability, dc, origin, context, undefined, advantage, kind) ?? [];
     return roll;
   }
   const key = requestKey(origin, token, ability, phase);
   const request = { key, token: token.uuid, actor: token.actor.uuid, recipient: recipient.id, origin: origin?.id,
-    ability, dc, activity: activity?.uuid, advantage };
+    ability, dc, activity: activity?.uuid, advantage, kind };
   for (const message of game.messages) {
     const previous = matchedRoll(message, request, token);
     if (previous) return previous;
@@ -77,7 +91,8 @@ export async function rollSpellSave(token, { ability, dc, origin, activity, rule
   try {
     if (!game.messages.some(message => message.getFlag(MODULE, "spellSaveRequest")?.key === key)) {
       await ChatMessage.create({
-        whisper: [recipient.id], content: `<p>${escape(local("SpellSaveRequest", { target: token.name, spell: title }))}</p>`,
+        whisper: [recipient.id], content: `<p>${escape(local(kind === "skill" ? "ContestedSkillRequest" : "SpellSaveRequest",
+          { target: token.name, spell: title, skill: tests(kind)[ability]?.label }))}</p>`,
         flags: { [MODULE]: { spellSaveRequest: request } }
       });
     }
@@ -97,7 +112,7 @@ async function performRequest(message, request, button) {
     const activity = origin?.getAssociatedActivity?.() ?? readDocument(request.activity);
     if (button) button.disabled = true;
     try {
-      await rollFor(token, request.ability, request.dc, origin, activity?.messageSources ?? {}, request.key, request.advantage);
+      await rollFor(token, request.ability, request.dc, origin, activity?.messageSources ?? {}, request.key, request.advantage, request.kind);
     } finally {
       if (button) button.disabled = game.messages.some(card => matchedRoll(card, request, token));
     }
@@ -111,8 +126,8 @@ function addButton(message, html, request) {
   const button = document.createElement("button");
   button.type = "button";
   button.dataset.dlaSavingThrow = request.key;
-  const ability = CONFIG.DND5E.abilities[request.ability].label;
-  button.textContent = local("SpellSaveButton", { ability, dc: request.dc });
+  const ability = tests(request.kind)[request.ability].label;
+  button.textContent = local(request.kind === "skill" ? "ContestedSkillButton" : "SpellSaveButton", { ability, dc: request.dc });
   button.addEventListener("click", () => void performRequest(message, request, button));
   (html.querySelector(".message-content") ?? html).append(button);
 }

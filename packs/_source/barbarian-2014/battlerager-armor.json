@@ -1,0 +1,63 @@
+{
+  "_id": "DlaBc3674eef8a6c",
+  "name": "Battlerager Armor",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/battlerager.webp",
+  "effects": [],
+  "system": {
+    "identifier": "battlerager-armor",
+    "source": {
+      "rules": "2014",
+      "book": "SCAG"
+    },
+    "description": {
+      "value": "<p>While raging in spiked armor, make one spike attack as a bonus action. A hit deals 1d4 piercing, using Strength for both rolls. Successfully grappling a creature with the Attack action also deals 3 piercing damage.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 3",
+    "advancement": [],
+    "activities": {
+      "DlaB598da23d6d0d": {
+        "_id": "DlaB598da23d6d0d",
+        "name": "Attack with Spikes",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      },
+      "DlaSpikeGrapple1": {
+        "_id": "DlaSpikeGrapple1",
+        "type": "utility",
+        "name": "Grapple with Spiked Armor",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "battlerager-armor",
+      "contentLocale": {
+        "name": "Доспех бушующего в бою",
+        "description": "<p>В ярости и в шипованном доспехе бонусным действием можешь атаковать шипами. Урон при попадании — 1к4 колющего плюс модификатор Силы. Успешный захват в рамках действия «Атака» также наносит 3 колющего урона.</p>",
+        "activities": {
+          "DlaB598da23d6d0d": "Атака шипами",
+          "DlaSpikeGrapple1": "Захват в шипованном доспехе"
+        }
+      },
+      "barbarianActions": {
+        "DlaB598da23d6d0d": "battlerager-spikes",
+        "DlaSpikeGrapple1": "battlerager-grapple"
+      }
+    }
+  },
+  "_key": "!items!DlaBc3674eef8a6c"
+}

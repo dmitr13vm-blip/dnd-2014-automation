@@ -1,0 +1,81 @@
+{
+  "_id": "DlaB57f4aca5cd93",
+  "name": "Clairvoyance",
+  "type": "spell",
+  "system": {
+    "description": {
+      "value": "<p>Place an invisible sensor in a familiar or obvious location within one mile. Choose sight or hearing through the sensor. You can switch which sense it relays as an action.</p>"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "activation": {
+      "value": 10,
+      "type": "minute"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "affects": {
+        "type": "self"
+      }
+    },
+    "range": {
+      "units": "self"
+    },
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "level": 3,
+    "school": "div",
+    "materials": {
+      "value": "A focus worth 100 gp",
+      "cost": 100,
+      "consumed": false,
+      "supply": 0
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "activities": {
+      "DlaBarSpiritCast": {
+        "_id": "DlaBarSpiritCast",
+        "name": "Cast",
+        "type": "utility",
+        "consumption": {
+          "spellSlot": false,
+          "targets": []
+        }
+      }
+    },
+    "identifier": "clairvoyance",
+    "method": "spell",
+    "prepared": 0,
+    "ability": "cha"
+  },
+  "sort": 0,
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "clairvoyance",
+      "paladinSpell": false,
+      "contentLocale": {
+        "name": "Подсматривание",
+        "description": "<p>Помести невидимый сенсор в знакомое или очевидное место в пределах мили. Выбери зрение или слух через сенсор. Переключение между ними требует действия.</p>",
+        "activities": {
+          "DlaBarSpiritCast": "Сотворить"
+        }
+      }
+    }
+  },
+  "img": "modules/dnd-2014-automation/assets/barbarian/ancestral-guardian.webp",
+  "effects": [],
+  "_key": "!items!DlaB57f4aca5cd93"
+}

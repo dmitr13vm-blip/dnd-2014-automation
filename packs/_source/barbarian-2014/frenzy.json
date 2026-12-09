@@ -1,0 +1,51 @@
+{
+  "_id": "DlaBf44faea484e7",
+  "name": "Frenzy",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/berserker.webp",
+  "effects": [],
+  "system": {
+    "identifier": "frenzy",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>When you enter rage you can frenzy. On each later turn of that rage you can make one melee weapon attack as a bonus action. Gain a level of exhaustion when it ends.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 3",
+    "advancement": [],
+    "activities": {
+      "DlaB08899f5234bd": {
+        "_id": "DlaB08899f5234bd",
+        "name": "Frenzy Attack",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "frenzy",
+      "contentLocale": {
+        "name": "Бешенство",
+        "description": "<p>В начале ярости можешь выбрать бешенство. На каждом своём следующем ходу этой ярости можешь бонусным действием совершить одну рукопашную атаку оружием. После окончания ярости получаешь одну степень истощения.</p>",
+        "activities": {
+          "DlaB08899f5234bd": "Атака бешенства"
+        }
+      },
+      "barbarianActions": {
+        "DlaB08899f5234bd": "frenzy"
+      }
+    }
+  },
+  "_key": "!items!DlaBf44faea484e7"
+}

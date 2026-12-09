@@ -1,0 +1,51 @@
+{
+  "_id": "DlaB7c7a9f8096b7",
+  "name": "Elemental Cleaver",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/giant.webp",
+  "effects": [],
+  "system": {
+    "identifier": "elemental-cleaver",
+    "source": {
+      "rules": "2014",
+      "book": "BPGG"
+    },
+    "description": {
+      "value": "<p>On entering rage you may infuse a held weapon with acid, cold, fire, lightning or thunder. Its attacks use the chosen type and deal an extra 1d6. It is thrown (20/60 feet) and returns after the attack. As a bonus action, change the type.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 6",
+    "advancement": [],
+    "activities": {
+      "DlaBcc62d4d75a87": {
+        "_id": "DlaBcc62d4d75a87",
+        "name": "Change Element",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "elemental-cleaver",
+      "contentLocale": {
+        "name": "Стихийный тесак",
+        "description": "<p>При входе в ярость можешь наполнить оружие в руке кислотой, холодом, огнём, электричеством или звуком. Оружие наносит выбранный тип и дополнительно 1к6. Оно становится метательным на 20/60 футов и возвращается после атаки. Бонусным действием можешь сменить тип.</p>",
+        "activities": {
+          "DlaBcc62d4d75a87": "Сменить стихию"
+        }
+      },
+      "barbarianActions": {
+        "DlaBcc62d4d75a87": "elemental-cleaver"
+      }
+    }
+  },
+  "_key": "!items!DlaB7c7a9f8096b7"
+}

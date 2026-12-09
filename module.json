@@ -2,7 +2,7 @@
   "id": "dnd-2014-automation",
   "title": "D&D 2014 Automation",
   "description": "Independent 2014 rules compendiums and automation for paladins, spells, Half-Elf, backgrounds, and encounters.",
-  "version": "0.0.21",
+  "version": "0.0.22",
   "compatibility": {
     "minimum": "14.369"
   },
@@ -50,6 +50,25 @@
             "class",
             "feat",
             "subclass"
+          ]
+        }
+      }
+    },
+    {
+      "name": "barbarian-2014",
+      "label": "Barbarian (2014)",
+      "path": "packs/barbarian-2014",
+      "type": "Item",
+      "system": "dnd5e",
+      "flags": {
+        "dnd5e": {
+          "rulesVersion": "legacy",
+          "types": [
+            "class",
+            "feat",
+            "subclass",
+            "spell",
+            "weapon"
           ]
         }
       }

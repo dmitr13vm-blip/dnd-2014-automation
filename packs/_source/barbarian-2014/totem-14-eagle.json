@@ -1,0 +1,34 @@
+{
+  "_id": "DlaBc4c8e959139f",
+  "name": "Totemic Attunement: Eagle",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/totem-warrior.webp",
+  "effects": [],
+  "system": {
+    "identifier": "totem-14-eagle",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>While raging, your flying speed equals walking speed. Fall if you end a turn in the air with nothing holding you up.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 14",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "totem-14-eagle",
+      "contentLocale": {
+        "name": "Настройка на тотем — Орёл",
+        "description": "<p>В ярости скорость полёта равна скорости ходьбы. Если в конце хода ничто не поддерживает тебя в воздухе, ты падаешь.</p>"
+      },
+      "barbarianPath": "totem-warrior"
+    }
+  },
+  "_key": "!items!DlaBc4c8e959139f"
+}

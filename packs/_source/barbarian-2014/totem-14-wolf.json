@@ -1,0 +1,52 @@
+{
+  "_id": "DlaB2e2264e87699",
+  "name": "Totemic Attunement: Wolf",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/totem-warrior.webp",
+  "effects": [],
+  "system": {
+    "identifier": "totem-14-wolf",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>After hitting a Large or smaller creature with a melee weapon attack while raging, you can knock it prone as a bonus action.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 14",
+    "advancement": [],
+    "activities": {
+      "DlaBfe8763bb2901": {
+        "_id": "DlaBfe8763bb2901",
+        "name": "Totemic Attunement",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "totem-14-wolf",
+      "contentLocale": {
+        "name": "Настройка на тотем — Волк",
+        "description": "<p>Попав рукопашной атакой оружием в ярости по существу не больше Большого, можешь бонусным действием сбить его с ног.</p>",
+        "activities": {
+          "DlaBfe8763bb2901": "Настройка на тотем"
+        }
+      },
+      "barbarianActions": {
+        "DlaBfe8763bb2901": "totem-14-wolf"
+      },
+      "barbarianPath": "totem-warrior"
+    }
+  },
+  "_key": "!items!DlaB2e2264e87699"
+}

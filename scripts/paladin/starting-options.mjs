@@ -100,24 +100,33 @@ export async function offerStartingOptions(actor, closing) {
 }
 
 export async function openNativeOath(flow, html) {
+  return openNativeSubclass(flow, html, OATH_ADVANCEMENT, local("SacredOath"), oathDocuments);
+}
+
+export async function openNativeSubclass(flow, html, advancementId, label, loadChoices, canChoose=()=>true) {
   const actor = flow.manager?.actor;
   const advancement = flow.advancement;
   const placeholder = html?.querySelector('[data-action="browse"]');
-  if (!actor?.isOwner || advancement?.id !== OATH_ADVANCEMENT || advancement.value?.uuid || !placeholder) return;
-  const oaths = await oathDocuments();
-  if (!oaths.length || advancement.value?.uuid || !placeholder.isConnected) return;
+  if (!actor?.isOwner || advancement?.id !== advancementId || advancement.value?.uuid || !placeholder) return;
+  const choices = await loadChoices();
+  if (!choices.length || advancement.value?.uuid || !placeholder.isConnected) return;
 
   const field = placeholder.ownerDocument.createElement("select");
   field.className = "full-width";
-  field.setAttribute("aria-label", local("SacredOath"));
+  field.setAttribute("aria-label", label);
   field.add(new Option(placeholder.textContent.trim(), "", true, true));
   field.options[0].disabled = true;
-  for (const oath of oaths) field.add(new Option(oath.name, oath.uuid));
+  for (const item of choices) field.add(new Option(item.name, item.uuid));
   placeholder.replaceWith(field);
   field.addEventListener("change", async () => {
-    if (!oaths.some(oath => oath.uuid === field.value) || !flow.rendered) return;
+    const item = choices.find(item => item.uuid === field.value);
+    if (!item || !flow.rendered) return;
     field.disabled = true;
     try {
+      if (!await canChoose(item, flow.manager.clone ?? actor)) {
+        field.value = "";
+        return;
+      }
       await advancement.apply(flow.level, { uuid: field.value });
       if (flow.rendered) await flow.render();
     } finally {

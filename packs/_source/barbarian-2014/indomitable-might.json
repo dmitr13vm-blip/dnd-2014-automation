@@ -1,0 +1,33 @@
+{
+  "_id": "DlaBb701dce90161",
+  "name": "Indomitable Might",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/berserker.webp",
+  "effects": [],
+  "system": {
+    "identifier": "indomitable-might",
+    "source": {
+      "rules": "2014",
+      "book": "PHB"
+    },
+    "description": {
+      "value": "<p>If a Strength check totals less than your Strength score, use your score as the result.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 18",
+    "advancement": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "indomitable-might",
+      "contentLocale": {
+        "name": "Неукротимая мощь",
+        "description": "<p>Если итог проверки Силы меньше значения твоей Силы, итогом становится значение Силы.</p>"
+      }
+    }
+  },
+  "_key": "!items!DlaBb701dce90161"
+}

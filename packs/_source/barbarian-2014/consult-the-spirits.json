@@ -1,0 +1,70 @@
+{
+  "_id": "DlaB575d0aff14d7",
+  "name": "Consult the Spirits",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/ancestral-guardian.webp",
+  "effects": [],
+  "system": {
+    "identifier": "consult-the-spirits",
+    "source": {
+      "rules": "2014",
+      "book": "XGE"
+    },
+    "description": {
+      "value": "<p>Cast Augury or Clairvoyance without a slot or components. Wisdom is your spellcasting ability. You can do so once between short or long rests.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 10",
+    "advancement": [],
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "activities": {
+      "DlaB4d70582e0d55": {
+        "_id": "DlaB4d70582e0d55",
+        "name": "Consult",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "consult-the-spirits",
+      "contentLocale": {
+        "name": "Совет духов",
+        "description": "<p>Можешь наложить «Гадание» или «Подсматривание» без ячейки и компонентов. Базовая характеристика — Мудрость. Одно применение восстанавливается после короткого или продолжительного отдыха.</p>",
+        "activities": {
+          "DlaB4d70582e0d55": "Обратиться к духам"
+        }
+      },
+      "barbarianActions": {
+        "DlaB4d70582e0d55": "consult-the-spirits"
+      }
+    }
+  },
+  "_key": "!items!DlaB575d0aff14d7"
+}

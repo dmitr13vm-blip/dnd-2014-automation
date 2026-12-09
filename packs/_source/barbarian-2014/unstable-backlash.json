@@ -1,0 +1,51 @@
+{
+  "_id": "DlaB8fda6ec56527",
+  "name": "Unstable Backlash",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/wild-magic.webp",
+  "effects": [],
+  "system": {
+    "identifier": "unstable-backlash",
+    "source": {
+      "rules": "2014",
+      "book": "TCE"
+    },
+    "description": {
+      "value": "<p>When damaged or after failing a save while raging, you can spend your reaction to roll a new surge, replacing your current result.</p>"
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Barbarian 10",
+    "advancement": [],
+    "activities": {
+      "DlaB24fcc8339711": {
+        "_id": "DlaB24fcc8339711",
+        "name": "Trigger Backlash",
+        "type": "utility",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "barbarianFeature": "unstable-backlash",
+      "contentLocale": {
+        "name": "Нестабильная отдача",
+        "description": "<p>Когда получаешь урон или проваливаешь спасбросок в ярости, можешь реакцией перебросить всплеск. Новый эффект заменяет прежний.</p>",
+        "activities": {
+          "DlaB24fcc8339711": "Вызвать отдачу"
+        }
+      },
+      "barbarianActions": {
+        "DlaB24fcc8339711": "unstable-backlash"
+      }
+    }
+  },
+  "_key": "!items!DlaB8fda6ec56527"
+}
