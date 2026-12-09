@@ -92,7 +92,7 @@ export function applyLateSave(config, _dialog, message) {
   const target = activeToken(actor);
   const origin = rollOrigin(config, message);
   const item = origin.item;
-  const statuses = item?.effects?.flatMap(effect => [...effect.statuses]) ?? [];
+  const statuses = [...(item?.effects ?? [])].flatMap(effect => [...effect.statuses]);
   const wouldDisable = statuses.some(status => status === "stunned" || status === "paralyzed")
     || /(?:stunn|paraly)/i.test(item?.system.identifier ?? "");
   const exalted = power(actor, "exalted-champion")

@@ -38,7 +38,7 @@ function wardSaves(config, _dialog, message) {
   const spell = originatingSpell(config, message);
   if (!spell) return;
   const circle = spell.type === "spell" && receives(actor, "circle-of-power");
-  const conditions = spell.effects?.flatMap(effect => [...effect.statuses]) ?? [];
+  const conditions = [...(spell.effects ?? [])].flatMap(effect => [...effect.statuses]);
   const purity = conditions.some(status => PURITY.includes(status)) && receives(actor, "aura-of-purity");
   if (circle || purity) for (const roll of config.rolls) (roll.options ??= {}).advantage = true;
 }

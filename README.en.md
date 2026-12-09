@@ -1,4 +1,4 @@
-# D&D 2014 Automation 0.0.12
+# D&D 2014 Automation 0.0.13
 
 This first prototype targets Foundry VTT 14.369 and D&D 5e 6.1.2 with the 2014 (Legacy) rules. It ships its own 2014 Paladin class and shows Aura of Protection in the standard saving throw workflow and character sheet. English and Russian UI translations are provided.
 
