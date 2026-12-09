@@ -1,3 +1,4 @@
+import { requirementMode } from "../rule-config.mjs";
 import { measureWithin } from "../geometry.mjs";
 import { moduleText } from "../content-language.mjs";
 import { resolveRollToken } from "../saving-throws.mjs";
@@ -29,6 +30,39 @@ export async function form(title, content, { cancelLabel=local("Cancel"), modal=
         callback: (_event, button) => new FormData(button.form) },
       { action: "cancel", label: cancelLabel, callback: () => null }
     ]
+  });
+}
+
+export async function confirmRule(condition, key, data, document) {
+  const mode = requirementMode(document);
+  if (condition || mode === "effects") return true;
+  if (mode === "strict") return warn(key, data);
+  return foundry.applications.api.DialogV2.confirm({
+    window: { title: moduleText("Rules.BypassTitle") },
+    content: `<p>${escape(local(key, data))}</p>`,
+    modal: true, rejectClose: false, yes: { label: moduleText("Rules.Proceed") }, no: { label: local("Cancel") }
+  });
+}
+
+const movementRules = [];
+
+export function registerMovementRule(supported, check) {
+  movementRules.push({ supported, check });
+  if (movementRules.length !== 1) return;
+  Hooks.once?.("setup", () => {
+    const Token = CONFIG.Token?.documentClass;
+    const original = Token?.prototype._preUpdateMovement;
+    if (!original) return;
+    Token.prototype._preUpdateMovement = async function (move, options) {
+      const result = await original.call(this, move, options);
+      if (result === false || options?.noHook) return result;
+      for (const rule of movementRules) {
+        if (!rule.supported()) continue;
+        const issue = rule.check(this, move);
+        if (issue && !await confirmRule(false, issue.key, issue.data, issue.document)) return false;
+      }
+      return result;
+    };
   });
 }
 
@@ -121,10 +155,12 @@ export function availableUses(item) {
 }
 
 export async function spendUses(item, amount) {
-  if (!item.isOwner || !Number.isSafeInteger(amount) || amount < 1 || availableUses(item) < amount) {
-    return warn("NoUses");
-  }
-  await item.update({ "system.uses.spent": (item.system.uses.spent ?? 0) + amount });
+  if (!item?.isOwner || !Number.isSafeInteger(amount) || amount < 0) return warn("NoUses");
+  if (amount === 0) return true;
+  const uses = availableUses(item);
+  if (uses < amount && !await confirmRule(false, "NoUses", undefined, item)) return false;
+  const cost = Math.min(uses, amount);
+  if (cost) await item.update({ "system.uses.spent": (item.system.uses.spent ?? 0) + cost });
   return true;
 }
 

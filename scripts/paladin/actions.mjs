@@ -1,10 +1,11 @@
-import { activePower } from "./progression.mjs";
+import { passesRule, requirementMode, ruleValue } from "../rule-config.mjs";
+import { activePower, lateRule } from "./progression.mjs";
 import { waitForAttack } from "../weapon-combat.mjs";
 import {
   MODULE, STYLES, healingCost, isHolySenseKind, isLayOnHandsTarget, paladinLevel
 } from "./rules.mjs";
 import {
-  activeToken, availableUses, escape, form, local, noTotalCover, paladinDocuments,
+  activeToken, confirmRule, availableUses, escape, form, local, noTotalCover, paladinDocuments,
   readDocument, runOnce, select, sendNotice, spendUses, targetDescriptor, targetTokens, warn
 } from "./foundry.mjs";
 
@@ -26,39 +27,60 @@ function knowsTarget(token) {
   return game.user.isGM || token.object?.isVisible || token.actor?.isOwner;
 }
 
-function treatment(source, target, request) {
-  if (!target || !isLayOnHandsTarget(target.actor) || !targetTokens(source, 5).includes(target)
-    || !noTotalCover(source, target)) return null;
+function rangeFor(item, group, fallback) {
+  const values = [...(item.system.activities ?? [])];
+  const activity = values.find(candidate => candidate.range?.units === "ft" || candidate.range?.units === "touch");
+  const native = activity?.range.units === "touch" ? 5 : Number(activity?.range.value);
+  return ruleValue(group, "distance", item, native || fallback);
+}
+
+function layOnHandsEligible(item, source, target) {
+  const creature = target?.actor;
+  return !!creature?.system.attributes?.hp
+    && (isLayOnHandsTarget(creature) || ruleValue("lay-on-hands", "healUndead", item))
+    && targetTokens(source, rangeFor(item, "lay-on-hands", 5)).includes(target) && noTotalCover(source, target);
+}
+
+function treatment(target, request) {
+  const hp = target?.actor.system.attributes?.hp;
+  if (!hp) return null;
   const effects = statusEffects(target.actor).filter(effect => request.effectIds.includes(effect.id));
-  const hp = target.actor.system.attributes.hp;
-  return { healing: Math.min(request.healing, Math.max(0, hp.max - hp.value)), effects };
+  return { healing: Math.min(request.healing, Math.max(0, (hp.effectiveMax ?? hp.max) - hp.value)), effects };
 }
 
 async function applyTreatment(item, source, target, request) {
-  const values = treatment(source, target, request);
+  if (!target || source?.parent !== target.parent) return warn("InvalidTarget");
+  if (!(request.override && requirementMode(item) === "warn")
+    && !await confirmRule(layOnHandsEligible(item, source, target), "InvalidTarget", undefined, item)) return;
+  const values = treatment(target, request);
   if (!values || values.effects.length !== request.effectIds.length) return warn("InvalidTarget");
   const { healing, effects } = values;
-  const cost = healingCost(healing, effects.length, availableUses(item));
-  if (!cost) return warn("InvalidHealing");
+  const remedy = Math.trunc(ruleValue("lay-on-hands", "remedyCost", item));
+  const cost = healingCost(healing, effects.length, Infinity, remedy);
+  if (cost === null) return warn("InvalidHealing");
+  const consumed = Math.min(cost, availableUses(item));
   if (!(await spendUses(item, cost))) return;
   try {
     if (healing) await target.actor.applyDamage([{ type: "healing", value: healing }], { only: "healing" });
     if (effects.length) await target.actor.deleteEmbeddedDocuments("ActiveEffect", effects.map(effect => effect.id));
   } catch (error) {
-    await item.update({ "system.uses.spent": Math.max(0, item.system.uses.spent - cost) });
+    if (consumed) await item.update({ "system.uses.spent": Math.max(0, item.system.uses.spent - consumed) });
     throw error;
   }
 
-  const summary = local("HealingApplied", { target: target.name, healing, remedies: effects.length, cost });
+  const summary = local("HealingApplied", { target: target.name, healing, remedies: effects.length, cost: consumed });
   await sendNotice(item.actor, `<p>${escape(summary)}</p>`);
   return true;
 }
 
 export async function layOnHands(item) {
-  if (!availableUses(item)) return warn("NoUses");
+  const mode = requirementMode(item);
+  const remaining = availableUses(item);
+  const remedy = Math.trunc(ruleValue("lay-on-hands", "remedyCost", item));
+  if (!remaining && remedy > 0 && mode === "strict") return warn("NoUses");
   const source = activeToken(item.actor);
-  const candidates = targetTokens(source, 5, token => isLayOnHandsTarget(token.actor) && knowsTarget(token))
-    .filter(token => noTotalCover(source, token));
+  const candidates = [...(source?.parent.tokens ?? [])].filter(token => token.actor?.system.attributes?.hp && knowsTarget(token)
+    && (mode !== "strict" || layOnHandsEligible(item, source, token)));
   if (!candidates.length) return warn("InvalidTarget");
   const targets = [...game.user.targets];
   let target = candidates.find(token => token === targets[0]?.document && targets.length === 1);
@@ -69,19 +91,22 @@ export async function layOnHands(item) {
     target = candidates.find(token => token.id === choice.get("token"));
   }
   if (!target) return warn("InvalidTarget");
+  const eligible = layOnHandsEligible(item, source, target);
+  if (!await confirmRule(eligible, "InvalidTarget", undefined, item)) return;
 
   const effects = statusEffects(target.actor);
-  const remaining = availableUses(item);
   const hp = target.actor.system.attributes.hp;
-  const max = Math.min(remaining, Math.max(0, hp.max - hp.value));
+  const max = Math.min(mode === "strict" ? remaining : Infinity, Math.max(0, (hp.effectiveMax ?? hp.max) - hp.value));
   const input = effects.map(effect => `<label class="form-group"><input type="checkbox" name="effect"
-    value="${escape(effect.id)}"> ${escape(effect.name)} · 5</label>`).join("");
+    value="${escape(effect.id)}"> ${escape(effect.name)} · ${remedy}</label>`).join("");
   const choice = await form(local("LayOnHands"), `<p>${escape(local("HealingPool", { remaining }))}</p>
     ${field(local("Healing"), effects.length ? 0 : max, max)}${input}`);
   if (!choice) return;
-  const request = { healing: Number(choice.get("healing")), effectIds: [...new Set(choice.getAll("effect"))] };
-  if (!healingCost(request.healing, request.effectIds.length, remaining)) return warn("InvalidHealing");
-
+  const request = { healing: Number(choice.get("healing")), effectIds: [...new Set(choice.getAll("effect"))],
+    override: !eligible && mode === "warn" };
+  if (healingCost(request.healing, request.effectIds.length, mode === "strict" ? remaining : Infinity, remedy) === null) {
+    return warn("InvalidHealing");
+  }
   if (target.actor.isOwner) return applyTreatment(item, source, target, request);
   const message = await ChatMessage.create({
     speaker: ChatMessage.getSpeaker({ actor: item.actor }),
@@ -115,11 +140,11 @@ function relativePosition(source, target) {
   });
 }
 
-function collectSense(source) {
-  return targetTokens(source, 60, target => target !== source).flatMap(target => {
+function collectSense(source, item) {
+  return targetTokens(source, rangeFor(item, "divine-sense", 60), target => target !== source).flatMap(target => {
     const kind = target.actor.system.details?.type?.value;
     const site = target.getFlag(MODULE, "divinePresence");
-    if ((!isHolySenseKind(kind) && !["consecrated", "desecrated"].includes(site)) || !noTotalCover(source, target)) return [];
+    if ((!isHolySenseKind(kind) && !["consecrated", "desecrated"].includes(site)) || (ruleValue("divine-sense", "blockCover", item) && !passesRule(noTotalCover(source, target), item))) return [];
     return [{
       id: target.id,
       text: `${local(`Presence.${isHolySenseKind(kind) ? kind : site}`)} · ${relativePosition(source, target)}`
@@ -130,7 +155,7 @@ function collectSense(source) {
 async function reportSense(actor, source, force=false) {
   const info = senseReports.get(actor.uuid);
   if (!info) return;
-  const presences = collectSense(source);
+  const presences = collectSense(source, info.item);
   const fingerprint = JSON.stringify(presences);
   if (!force && fingerprint === info.fingerprint) return;
   info.fingerprint = fingerprint;
@@ -149,8 +174,8 @@ export async function divineSense(item) {
   const combat = game.combats.active;
   const combatant = combat?.started ? combat.combatants.find(entry => entry.tokenId === source.id) : null;
   senseReports.set(actor.uuid, {
-    source, combatId: combatant ? combat.id : null, combatantId: combatant?.id,
-    beganRound: combat?.round, nextTurn: false, expires: game.time.worldTime + 12
+    source, item, combatId: combatant ? combat.id : null, combatantId: combatant?.id,
+    beganRound: combat?.round, nextTurn: false, expires: game.time.worldTime + ruleValue("divine-sense", "duration", item)
   });
   await reportSense(actor, source, true);
 }
@@ -254,7 +279,9 @@ export async function extraAttack(actor) {
   });
   if (!activities.length) return warn("NoWeapon");
 
-  const count = activePower(actor, "invincible-conqueror") ? 3 : 2;
+  const item = actor.itemTypes.feat.find(feature => feature.system.identifier === "extra-attack") ?? actor;
+  const bonus = activePower(actor, "invincible-conqueror") ? lateRule(actor, "invincible-conqueror", "attacks") : 0;
+  const count = Math.trunc(ruleValue("extra-attack", "attacks", item) + bonus);
   for (let index = 1; index <= count; index++) {
     const choice = await form(local("AttackNumber", { index, count }), select("activity", local("Weapon"),
       activities.map((attack, i) => [i, `${attack.item.name} · ${attack.name}`])));

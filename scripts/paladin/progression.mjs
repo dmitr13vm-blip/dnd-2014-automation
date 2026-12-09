@@ -1,19 +1,12 @@
+import { automationEnabled, ruleValue } from "../rule-config.mjs";
 import { toSceneDistance } from "../geometry.mjs";
 import { activeToken, availableUses, escape, form, local, noTotalCover, paladinDocuments,
   readDocument, select, spendUses, targetTokens, warn } from "./foundry.mjs";
 import { MODULE, PALADIN_PACK, paladinLevel, spellSlots } from "./rules.mjs";
 
 const PREFIX = `Compendium.${PALADIN_PACK}.Item.`;
-const TRANSFORMS = {
-  "holy-nimbus": { duration: 60, light: [30, 60] },
-  "elder-champion": { duration: 60 },
-  "avenging-angel": { duration: 3600, movement: ["fly", 60] },
-  "exalted-champion": { duration: 3600 },
-  "invincible-conqueror": { duration: 60 },
-  "living-legend": { duration: 60, recharged: true },
-  "mortal-bulwark": { duration: 60, sight: 120, recharged: true },
-  "dread-lord": { duration: 60, light: [0, 30], shadows: true }
-};
+const TRANSFORMS = new Set(["holy-nimbus", "elder-champion", "avenging-angel", "exalted-champion",
+  "invincible-conqueror", "living-legend", "mortal-bulwark", "dread-lord"]);
 const incapacitating = ["incapacitated", "unconscious", "dead", "stunned", "paralyzed", "petrified"];
 let catalogue;
 
@@ -28,11 +21,15 @@ export function canAct(actor) {
 export function lateFeature(actor, key) {
   const item = actor?.itemTypes?.feat?.find(feat => feat.system.identifier === key
     && feat.getFlag(MODULE, "paladinLate"));
-  const rules = item?.getFlag(MODULE, "paladinLate");
+  const rules = automationEnabled("paladin", item) && item?.getFlag(MODULE, "paladinLate");
   if (!rules || paladinLevel(actor) < rules.level) return;
   if (rules.oath && !actor.itemTypes.subclass.some(sub => sub.system.classIdentifier === "paladin"
     && sub.system.identifier === rules.oath)) return;
   return item;
+}
+
+export function lateRule(actor, key, field) {
+  return ruleValue(key, field, lateFeature(actor, key) ?? actor);
 }
 
 export function activePower(actor, key) {
@@ -155,14 +152,18 @@ async function sentinelSelection(item) {
 async function transform(item, key) {
   const actor = item.actor;
   const source = activeToken(actor);
-  const config = TRANSFORMS[key];
+  const rules = field => ruleValue(key, field, item);
+  const duration = rules("duration");
+  const shadowsEnabled = key === "dread-lord";
+  const light = key === "holy-nimbus" ? [rules("bright"), rules("dim")] : shadowsEnabled ? [0, rules("radius")] : null;
+  const slotLevel = rules("slotLevel");
   if (activePower(actor, key)) return warn("PowerActive");
-  if ((config.light || config.shadows) && !source) return warn("SelectPaladin");
-  const slots = config.recharged ? spellSlots(actor).filter(slot => slot.level === 5) : [];
+  if (light && !source) return warn("SelectPaladin");
+  const slots = slotLevel ? spellSlots(actor).filter(slot => slot.level === Math.trunc(slotLevel)) : [];
   const resources = [...(availableUses(item) ? [["use", local("FeatureUse")]] : []),
     ...slots.map(slot => [slot.key, `${local("Slot")} ${slot.level}`])];
   if (!resources.length) return warn("NoUses");
-  const shadows = config.shadows ? targetTokens(source, 30, token => token !== source && noTotalCover(source, token)) : [];
+  const shadows = shadowsEnabled ? targetTokens(source, rules("radius"), token => token !== source && noTotalCover(source, token)) : [];
   const choice = await form(item.name, select("payment", local("Payment"), resources)
     + shadows.map(token => `<label class="form-group"><input type="checkbox" name="shadow"
       value="${escape(token.uuid)}">${escape(token.name)}</label>`).join(""));
@@ -171,22 +172,21 @@ async function transform(item, key) {
   if (payment === "use") {
     if (!(await spendUses(item, 1))) return;
   } else {
-    const current = spellSlots(actor).find(slot => slot.key === payment && slot.level === 5);
+    const current = spellSlots(actor).find(slot => slot.key === payment && slot.level === Math.trunc(slotLevel));
     if (!current) return warn("NoUses");
     await actor.update({ [`system.spells.${current.key}.value`]: current.value - 1 });
   }
   const changes = [];
-  const power = { key, expires: game.time.worldTime + config.duration,
-    ...(config.shadows ? { shadows: choice.getAll("shadow").filter(uuid => shadows.some(token => token.uuid === uuid)) } : {}) };
-  if (config.movement) {
-    const [mode, speed] = config.movement;
-    changes.push({ key: `system.attributes.movement.speeds.${mode}`, type: "upgrade", value: String(speed) });
-  }
-  if (config.sight) changes.push({
-    key: "system.attributes.senses.ranges.truesight", type: "upgrade", value: String(config.sight)
+  const power = { key, expires: game.time.worldTime + duration,
+    ...(shadowsEnabled ? { shadows: choice.getAll("shadow").filter(uuid => shadows.some(token => token.uuid === uuid)) } : {}) };
+  if (key === "avenging-angel") changes.push({
+    key: "system.attributes.movement.speeds.fly", type: "upgrade", value: String(rules("flight"))
   });
-  if (config.light) {
-    const [bright, dim] = config.light.map(feet => toSceneDistance(source.parent.grid, feet));
+  if (key === "mortal-bulwark") changes.push({
+    key: "system.attributes.senses.ranges.truesight", type: "upgrade", value: String(rules("sight"))
+  });
+  if (light) {
+    const [bright, dim] = light.map(feet => toSceneDistance(source.parent.grid, feet));
     const previous = { bright: source.light.bright, dim: source.light.dim };
     const next = key === "holy-nimbus" ? {
       bright: Math.max(previous.bright, bright), dim: Math.max(previous.dim, dim)
@@ -196,7 +196,7 @@ async function transform(item, key) {
   try {
     await actor.createEmbeddedDocuments("ActiveEffect", [{
       name: item.name, img: item.img, origin: item.uuid, type: "base",
-      duration: { value: config.duration, units: "seconds" }, system: { changes },
+      duration: { value: duration, units: "seconds" }, system: { changes },
       flags: { [MODULE]: { paladinPower: power } }
     }]);
   } catch (error) {
@@ -232,5 +232,5 @@ export function lateActivation(activity) {
   if (key === "cleansing-touch") return () => cleansingTouch(item);
   if (key === "aura-of-the-sentinel") return () => sentinelSelection(item);
   if (key === "relentless-avenger") return;
-  if (TRANSFORMS[key]) return () => transform(item, key);
+  if (TRANSFORMS.has(key)) return () => transform(item, key);
 }

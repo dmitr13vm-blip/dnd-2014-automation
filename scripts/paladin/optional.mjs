@@ -1,7 +1,8 @@
-import { MODULE, equipped, legacyFeature, paladinLevel } from "./rules.mjs";
+import { requirementMode, ruleValue } from "../rule-config.mjs";
+import { styleItem, MODULE, equipped, legacyFeature, paladinLevel } from "./rules.mjs";
 import { reserveReaction } from "./combat.mjs";
 import {
-  activeToken, availableUses, escape, form, local, noTotalCover,
+  activeToken, confirmRule, availableUses, escape, form, local, noTotalCover,
   paladinDocuments, readDocument, select, targetTokens, warn
 } from "./foundry.mjs";
 
@@ -81,7 +82,7 @@ function interceptionEquipped(actor) {
     item.system.equipped && !["natural", "unarmed"].includes(item.system.type?.value));
 }
 
-function selectableDamage(message, source) {
+function selectableDamage(message, source, style) {
   if (message.type !== "damage" || !message.isContentVisible) return [];
   const activity = message.getAssociatedActivity();
   if (activity?.type !== "attack") return [];
@@ -89,23 +90,28 @@ function selectableDamage(message, source) {
   if (!attacker || attacker === source || attacker.parent !== source.parent || attacker.actor.statuses.has("invisible")
     || !noTotalCover(source, attacker) || source.actor.statuses.has("blinded")) return [];
   const uuidSet = new Set(message.system.targets.map(target => target.token));
-  return targetTokens(source, 5, token => token !== source && uuidSet.has(token.uuid));
+  return targetTokens(source, requirementMode(style) === "strict" ? ruleValue("interception", "range", style, 5) : Infinity,
+    token => token !== source && uuidSet.has(token.uuid));
 }
 
 export async function interception(actor) {
   const source = activeToken(actor);
-  if (!source || !interceptionEquipped(actor)) return warn("InterceptionGear");
+  const style = styleItem(actor, "interception");
+  if (!source || !style) return warn("InterceptionGear");
+  if (!await confirmRule(interceptionEquipped(actor), "InterceptionGear", undefined, style)) return;
   const choices = game.messages.contents.slice(-25).flatMap(message =>
-    selectableDamage(message, source).map(token => ({ message, token })));
+    selectableDamage(message, source, style).map(token => ({ message, token })));
   if (!choices.length) return warn("InterceptionDamage");
   const result = await form(local("Style.interception"), select("hit", local("InterceptionDamage"),
     choices.map(({ message, token }, index) => [index, `${token.name} · ${message.flavor}`])));
   if (!result) return;
   const choice = choices[Number(result.get("hit"))];
-  if (!choice || !(await reserveReaction(source))) return;
-  const roll = await new Roll(`1d10 + ${actor.system.attributes.prof}`).evaluate();
+  if (!choice) return;
+  const inRange = targetTokens(source, ruleValue("interception", "range", style, 5)).includes(choice.token);
+  if (!await confirmRule(inRange, "InvalidTarget", undefined, style) || !await reserveReaction(source, style)) return;
+  const roll = await new Roll(ruleValue("interception", "reduction", style), { ...actor.getRollData() }).evaluate();
   await actor.setFlag(MODULE, "interception", {
-    id: foundry.utils.randomID(), damage: choice.message.id, target: choice.token.actor.uuid, amount: roll.total
+    id: foundry.utils.randomID(), damage: choice.message.id, target: choice.token.actor.uuid, amount: roll.total, override: !inRange
   });
   await roll.toMessage({ flavor: local("Style.interception"), speaker: ChatMessage.getSpeaker({ actor }) });
 }
@@ -116,10 +122,14 @@ export function reduceInterceptedDamage(actor, damages, options) {
   const token = readDocument(message.system.targets?.find(target => target.actor === actor.uuid)?.token);
   if (!token) return;
 
-  for (const protector of targetTokens(token, 5, source => source !== token)) {
+  for (const protector of token.parent.tokens) {
+    if (protector === token || !protector.actor) continue;
+    const style = styleItem(protector.actor, "interception");
     const marker = protector.actor.getFlag(MODULE, "interception");
-    if (marker?.damage !== message.id || marker.target !== actor.uuid || !Number.isSafeInteger(marker.amount)
+    if (!style || marker?.damage !== message.id || marker.target !== actor.uuid || !Number.isSafeInteger(marker.amount)
       || actor.getFlag(MODULE, "interceptionsUsed")?.[marker.id]) continue;
+    if (requirementMode(style) !== "effects" && !(marker.override && requirementMode(style) === "warn")
+      && !targetTokens(token, ruleValue("interception", "range", style, 5)).includes(protector)) continue;
     let remaining = marker.amount;
     for (const damage of damages) {
       if (!(damage.type in CONFIG.DND5E.damageTypes)) continue;

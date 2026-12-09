@@ -1,5 +1,6 @@
+import { automationEnabled } from "../rule-config.mjs";
 import { MODULE, paladinLevel, preparationLimit } from "./rules.mjs";
-import { enqueue, escape, form, local, warn } from "./foundry.mjs";
+import { confirmRule, enqueue, escape, form, local, warn } from "./foundry.mjs";
 
 export const OATH_SPELLS = {
   "oath-of-devotion": [
@@ -117,12 +118,13 @@ async function updateSpellbook(actor) {
 }
 
 export async function syncOathSpells(actor) {
+  if (!automationEnabled("spells", actor?.classes?.paladin ?? actor)) return;
   if (actor?.isOwner) return enqueue(spellbooks, actor.uuid, () => updateSpellbook(actor));
 }
 
 export async function preparePaladinSpells(actor) {
-  const level = paladinLevel(actor);
-  if (level < 2) return;
+  const document = actor.classes?.paladin ?? actor;
+  if (!automationEnabled("spells", document) || paladinLevel(actor) < 2) return;
   await syncOathSpells(actor);
   const limit = preparationLimit(actor);
   const existing = actor.itemTypes.spell.filter(isPaladinSpell);
@@ -140,7 +142,8 @@ export async function preparePaladinSpells(actor) {
 
   const selected = new Set(choice.getAll("spell"));
   const validKeys = new Set(candidates.map(spell => spell.system.identifier));
-  if (selected.size > limit || [...selected].some(key => !validKeys.has(key))) return warn("PrepLimit", { limit });
+  if ([...selected].some(key => !validKeys.has(key))) return warn("InvalidTarget");
+  if (!await confirmRule(selected.size <= limit, "PrepLimit", { limit }, document)) return;
   const updates = existing.flatMap(spell => {
     if (spell.system.prepared === 2) return [];
     const desired = selected.has(spell.system.identifier) ? 1 : 0;

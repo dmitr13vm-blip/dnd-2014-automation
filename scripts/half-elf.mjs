@@ -1,4 +1,5 @@
-import { escape, form, local, runOnce, select } from "./paladin/foundry.mjs";
+import { automationEnabled, ruleValue } from "./rule-config.mjs";
+import { escape, form, local, runOnce, select, warn } from "./paladin/foundry.mjs";
 import { MODULE } from "./paladin/rules.mjs";
 
 const races = {
@@ -32,8 +33,8 @@ const PACK = `${MODULE}.origins-2014`;
 const RACE = "DlaHalfElf000001";
 const lineage = item => item?.type === "race" && (item.system.identifier === "half-elf"
   || item.system.identifier?.startsWith("half-elf-"));
-const catalogue = item => lineage(item) && item.getFlag(MODULE, "halfElfHeritages");
-const ownsLineage = item => lineage(item) && (item.getFlag(MODULE, "contentLocale")
+const catalogue = item => automationEnabled("origins", item) && lineage(item) && item.getFlag(MODULE, "halfElfHeritages");
+const ownsLineage = item => automationEnabled("origins", item) && lineage(item) && (item.getFlag(MODULE, "contentLocale")
   || item._stats?.compendiumSource?.startsWith(`Compendium.${PACK}.`));
 
 export function heritageManager(actor, data, existing) {
@@ -52,10 +53,12 @@ export function heritageManager(actor, data, existing) {
 async function chooseHalfElf(actor, item, existing) {
   item = catalogue(item) ? item : await game.packs.get(PACK)?.getDocument(RACE);
   if (!item || (existing ? !actor.items.has(existing.id) : actor.itemTypes.race.length)) return;
-  const choices = Object.keys(races).map(key => [key, local(`Heritage.${key}`)]);
+  const choices = Object.keys(races).filter(key => ruleValue("half-elf", key, existing ?? item))
+    .map(key => [key, local(`Heritage.${key}`)]);
+  if (!choices.length) return warn("NoHeritages");
   const response = await form(item.name, select("heritage", local("ChooseHeritage"), choices), { modal: true });
   const heritage = response?.get("heritage");
-  if (!Object.hasOwn(races, heritage)) return;
+  if (!choices.some(([key]) => key === heritage)) return;
   let trait = heritage;
   if (races[heritage].length) {
     const features = races[heritage].map(key => [key, local(`HeritageTrait.${key}`)]);
@@ -66,6 +69,17 @@ async function chooseHalfElf(actor, item, existing) {
   }
   if (existing ? !actor.items.has(existing.id) : actor.itemTypes.race.length) return;
   const data = halfElfData(item, heritage, trait);
+  if (existing) {
+    const current = existing.toObject();
+    const previous = current.flags[MODULE];
+    const variant = data.flags[MODULE].halfElfHeritage;
+    const saved = current.system.description;
+    data.flags = { ...data.flags, ...current.flags, [MODULE]: { ...previous, halfElfHeritage: variant } };
+    delete data.flags[MODULE].halfElfHeritages;
+    data.system.description = saved;
+    data.img = current.img;
+    if (!current.system.identifier.startsWith("half-elf-")) data.name = current.name;
+  }
   data._stats = { compendiumSource: item.uuid };
   heritageManager(actor, data, existing).render(true);
 }
@@ -85,7 +99,7 @@ function showChoiceButton(html, race, actor) {
 }
 
 export function registerHalfElf(supported) {
-  const eligible = actor => supported() && actor?.type === "character" && actor.isOwner;
+  const eligible = actor => supported() && actor?.type === "character" && actor.isOwner && automationEnabled("origins", actor);
   const open = (actor, item, existing) => void runOnce(`${actor.uuid}.half-elf`,
     () => chooseHalfElf(actor, item, existing));
   Hooks.on("dnd5e.dropCreateItems", (sheet, items, options) => {

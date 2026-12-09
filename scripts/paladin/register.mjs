@@ -1,14 +1,15 @@
+import { automationEnabled } from "../rule-config.mjs";
 import { registerHigherSpellHooks } from "./higher-spells.mjs";
 import { registerSpellAutomation } from "./spell-automation.mjs";
 import { registerSpellSummons } from "./spell-summons.mjs";
 import { registerDefense } from "./defense.mjs";
 import { registerDecisions } from "./decisions.mjs";
 import { permanentAlacrity, registerHighLevelHooks } from "./high-level.mjs";
-import { activePower, isPaladinSpell, lateActivation, lateFeature, restorePowerLight, syncLateProgression } from "./progression.mjs";
+import { activePower, isPaladinSpell, lateActivation, lateFeature, lateRule, restorePowerLight, syncLateProgression } from "./progression.mjs";
 import { opportunityAttack, registerLateReactions } from "./reactions.mjs";
 import { addEquipmentButton, offerStartingOptions, openNativeOath } from "./starting-options.mjs";
 import { MODULE, PALADIN_PACK, paladinLevel } from "./rules.mjs";
-import { activeToken, form, local, noTotalCover, runOnce, select, targetTokens, warn } from "./foundry.mjs";
+import { activeToken, confirmRule, form, local, noTotalCover, runOnce, select, targetTokens, warn } from "./foundry.mjs";
 import { approveHealing, chooseOath, chooseStyle, divineSense, extraAttack, layOnHands, updateSenses } from "./actions.mjs";
 import {
   activateProtection, addSacredWeaponAttack, configureAttack, updateWeaponDamage
@@ -88,19 +89,22 @@ function button(html, label, key, callback) {
   root.append(control);
 }
 
-export function registerPaladinHooks(supported) {
+export function registerPaladinHooks(legacy) {
+  const supported = () => legacy() && automationEnabled("paladin");
+  const spells = () => game.system.id === "dnd5e" && automationEnabled("spells");
+  const lateSpells = () => legacy() && spells();
   registerDecisions(supported);
   registerDefense(supported);
   registerHighLevelHooks(supported);
-  registerHigherSpellHooks(supported);
-  registerSpellAutomation(() => game.system.id === "dnd5e");
-  registerSpellSummons(supported);
+  registerHigherSpellHooks(lateSpells);
+  registerSpellAutomation(spells);
+  registerSpellSummons(lateSpells);
   registerLateReactions(supported);
 
   Hooks.on("dnd5e.preUseActivity", (activity, usage, dialog, message) => {
-    if (!activity.actor) return;
+    if (!activity.actor || !automationEnabled(null, activity.item)) return;
     if (!supported()) {
-      if (activity.id === "DlaPalSpellPrep1" && activity.actor.isOwner && paladinLevel(activity.actor) > 1) {
+      if (spells() && activity.id === "DlaPalSpellPrep1" && activity.actor.isOwner && paladinLevel(activity.actor) > 1) {
         void runOnce(`${activity.actor.uuid}.paladin-preparation`, () => preparePaladinSpells(activity.actor));
         return false;
       }
@@ -113,7 +117,7 @@ export function registerPaladinHooks(supported) {
       const source = activeToken(activity.actor);
       const target = [...game.user.targets][0]?.document;
       if (!activePower(activity.actor, late) || !source || !target || !noTotalCover(source, target)
-        || !targetTokens(source, 30).includes(target)) return warn("DreadShadowUnavailable");
+        || !targetTokens(source, lateRule(activity.actor, "dread-lord", "radius")).includes(target)) return warn("DreadShadowUnavailable");
       return;
     }
     const lateAction = lateActivation(activity) ?? (late === "relentless-avenger" && lateFeature(activity.actor, late)
@@ -141,9 +145,11 @@ export function registerPaladinHooks(supported) {
     const action = actions[activity.id] ?? (channel && [3, () => channelDivinity(activity.item, channel)]);
     if (!action) return;
     const [level, activate] = action;
-    if (!activity.actor.isOwner || paladinLevel(activity.actor) < level) return warn("WrongLevel");
+    if (!activity.actor.isOwner) return false;
     if (activity.item.getFlag(MODULE, "optionalPaladinFeature") && !paladinOptions()) return warn("OptionsDisabled");
-    void runOnce(`${activity.actor.uuid}.paladin-action`, () => activate(activity));
+    void runOnce(`${activity.actor.uuid}.paladin-action`, async () => {
+      if (await confirmRule(paladinLevel(activity.actor) >= level, "WrongLevel", undefined, activity.item)) await activate(activity);
+    });
     return false;
   });
 
@@ -151,12 +157,11 @@ export function registerPaladinHooks(supported) {
   Hooks.on("dnd5e.preRollSkillV2", config => { if (supported()) oathSkillBonus(config); });
   Hooks.on("dnd5e.postBuildSkillRollConfig", (...args) => { if (supported()) addEmissaryBonus(...args); });
   Hooks.on("dnd5e.preRollAttackV2", (...args) => {
-    if (!supported()) return;
-    configureAttack(...args);
-    configureDuelAttack(...args);
+    if (supported()) configureAttack(...args);
+    if (lateSpells()) configureDuelAttack(...args);
   });
   Hooks.on("createChatMessage", (message, _options, userId) => {
-    if (supported() && message.type === "attack") {
+    if (lateSpells() && message.type === "attack") {
       void runOnce(`${message.id}.duel`, () => endDuelOnAttack(message, userId));
     }
   });
@@ -164,14 +169,16 @@ export function registerPaladinHooks(supported) {
   Hooks.on("dnd5e.postBuildDamageRollConfig", (...args) => { if (supported()) updateWeaponDamage(...args); });
 
   Hooks.on("dnd5e.postUseActivity", (activity, usage, results) => {
-    if (supported() && activity.item?.type === "spell") {
+    if (lateSpells() && activity.item?.type === "spell") {
       void runOnce(`${activity.uuid}.spell-activation`, () => registerSpellUse(activity, usage, results));
     }
   });
   Hooks.on("deleteActiveEffect", (effect, _options, userId) => {
+    if (effect.getFlag?.(MODULE, "spellMark") || effect.parent?.documentName === "Actor") {
+      resolveSpellConcentration(effect);
+      void runOnce(`${effect.uuid}.banished-return`, () => restoreBanished(effect, userId));
+    }
     if (!supported()) return;
-    resolveSpellConcentration(effect);
-    void runOnce(`${effect.uuid}.banished-return`, () => restoreBanished(effect, userId));
     void runOnce(`${effect.uuid}.light-restore`, () => restoreSacredLight(effect, userId));
     void runOnce(`${effect.uuid}.power-light-restore`, () => restorePowerLight(effect, userId));
   });
@@ -234,16 +241,16 @@ export function registerPaladinHooks(supported) {
     Hooks.on(hook, () => { if (supported()) updateSenses(); });
   }
   Hooks.on("updateCombat", (combat, changes) => {
-    if (!supported() || (!("turn" in changes) && !("round" in changes))) return;
-    updateSenses();
+    if ((!supported() && !lateSpells()) || (!("turn" in changes) && !("round" in changes))) return;
+    if (supported()) updateSenses();
     const previous = combat.combatants.get(combat.previous?.combatantId)?.actor;
     if (!game.user.isGM || game.users.activeGM?.id !== game.user.id) return;
     if (previous?.isOwner) void runOnce(`${previous.uuid}.repeat-save`, async () => {
-      await onTurnEnd(previous);
-      await endSpellTurn(previous);
+      if (supported()) await onTurnEnd(previous);
+      if (lateSpells()) await endSpellTurn(previous);
     });
     const current = combat.combatant?.actor;
-    if (current?.isOwner) void runOnce(`${current.uuid}.spell-turn`, () => processSpellTurn(current));
+    if (lateSpells() && current?.isOwner) void runOnce(`${current.uuid}.spell-turn`, () => processSpellTurn(current));
   });
   Hooks.on("updateActor", actor => {
     if (supported()) void runOnce(`${actor.uuid}.oath-expiry`, () => maintainOathEffects(actor));
@@ -262,14 +269,13 @@ export function registerPaladinHooks(supported) {
     }
   });
   Hooks.on("dnd5e.applyDamage", (actor, amount, options) => {
-    if (!supported()) return;
-    void runOnce(`${actor.uuid}.oath-damage`, () => onOathDamage(actor, amount));
+    if (supported()) void runOnce(`${actor.uuid}.oath-damage`, () => onOathDamage(actor, amount));
     const message = options.originatingMessage ?? options.origin;
-    if (amount > 0) void runOnce(`${actor.uuid}.spell-smite-effects`, () => resolveSpellHit(message, actor));
+    if (lateSpells() && amount > 0) void runOnce(`${actor.uuid}.spell-smite-effects`, () => resolveSpellHit(message, actor));
   });
   const staggeringDisadvantage = config => {
     const actor = config.subject?.actor ?? config.subject;
-    if (supported() && staggered(actor)) for (const roll of config.rolls ?? []) (roll.options ??= {}).disadvantage = true;
+    if (lateSpells() && staggered(actor)) for (const roll of config.rolls ?? []) (roll.options ??= {}).disadvantage = true;
   };
   Hooks.on("dnd5e.preRollAttackV2", staggeringDisadvantage);
   Hooks.on("dnd5e.preRollAbilityCheckV2", staggeringDisadvantage);

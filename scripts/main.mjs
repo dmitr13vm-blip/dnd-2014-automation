@@ -1,3 +1,5 @@
+import { registerRuleSettings } from "./rule-settings.mjs";
+import { automationEnabled, requirementMode } from "./rule-config.mjs";
 import { registerGearDetails } from "./gear-details.mjs";
 import { registerAppearanceHooks } from "./item-appearance.mjs";
 import { registerVampireHooks } from "./vampire-spawn.mjs";
@@ -16,7 +18,7 @@ const AURAS = [auraOfProtection];
 const tr = moduleText;
 const rulesVersion = () => game.system.id === "dnd5e" ? game.settings.get("dnd5e", "rulesVersion") : null;
 const supported = () => rulesVersion() === "legacy";
-const enabled = () => supported() && game.settings.get(MODULE, "auras");
+const enabled = () => supported() && automationEnabled("auras") && game.settings.get(MODULE, "auras");
 const quality = () => game.settings.get(MODULE, "auraGraphics");
 function sceneForSpeaker(speaker) {
   const sceneId = speaker?.scene;
@@ -154,6 +156,10 @@ Hooks.once("init", () => {
 
   if (game.system.id !== "dnd5e") return;
   registerContentLanguage();
+  registerRuleSettings(() => {
+    refreshGraphics();
+    saveSheets.queue();
+  });
   registerChatModeCompatibility();
   Hooks.on("dnd5e.preRollSavingThrowV2", (config, _dialog, message) => {
     if (!enabled()) return;
@@ -164,8 +170,8 @@ Hooks.once("init", () => {
   saveSheets.register(Hooks);
   registerPaladinHooks(supported);
   registerOrigins(supported);
-  registerWeaponCombat(supported);
-  registerVampireHooks(supported, waitForAttack);
+  registerWeaponCombat(() => supported() && automationEnabled("weapons"));
+  registerVampireHooks(() => supported() && automationEnabled("vampire"), waitForAttack);
   registerAppearanceHooks();
   registerGearDetails();
 });
@@ -185,6 +191,7 @@ Hooks.once("ready", () => {
       system: game.system.id,
       systemVersion: game.system.version,
       aurasEnabled: enabled(),
+      requirementMode: requirementMode(),
       auraGraphics: quality()
     })
   };

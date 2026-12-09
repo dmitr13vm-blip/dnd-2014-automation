@@ -1,6 +1,7 @@
+import { automationEnabled, passesRule, requirementMode, ruleValue } from "./rule-config.mjs";
 import { activePower } from "./paladin/progression.mjs";
 import { measureWithin } from "./geometry.mjs";
-import { activeToken, enqueue, escape, form, local, noTotalCover, readDocument, runOnce, select, warn } from "./paladin/foundry.mjs";
+import { activeToken, confirmRule, enqueue, escape, form, local, noTotalCover, readDocument, registerMovementRule, runOnce, select, warn } from "./paladin/foundry.mjs";
 import { MODULE } from "./paladin/rules.mjs";
 
 const DAMAGE = Symbol("vampireDamage");
@@ -13,7 +14,7 @@ const SUNLIGHT = "3lO6XvaimPKCB5te";
 const RUNNING_WATER = "zTY3HiiTYj5yJ7Io";
 const REGENERATE = "pGwOWm6umxeSdbMO";
 const WEAKNESSES = "vampire-weaknesses";
-const ESCAPE_DC = 13;
+const setting = (field, document) => ruleValue("vampire", field, document);
 const INCAPACITATED = ["incapacitated", "paralyzed", "petrified", "stunned", "unconscious"];
 
 export function isVampireSpawn(actor) {
@@ -21,14 +22,18 @@ export function isVampireSpawn(actor) {
     || actor?._stats?.compendiumSource?.includes(`${MODULE}.enemies-2014.Actor.${NPC_ID}`) === true;
 }
 
+function spawnAutomated(actor) {
+  return isVampireSpawn(actor) && automationEnabled("vampire", actor);
+}
+
 export function vampireAttack(activity) {
-  if (!isVampireSpawn(activity?.actor)) return;
+  if (!spawnAutomated(activity?.actor) || !automationEnabled("vampire", activity)) return;
   if (activity.id === CLAWS) return "claws";
   if (activity.id === BITE) return "bite";
 }
 
 function feature(actor, identifier) {
-  return actor?.itemTypes?.feat?.find(item => item.system.identifier === identifier);
+  return actor?.itemTypes?.feat?.find(item => item.system.identifier === identifier && automationEnabled("vampire", item));
 }
 
 function featureActivity(actor, identifier, id, type) {
@@ -99,7 +104,8 @@ function nativeStatus(id) {
 
 function rollDisadvantage(config) {
   const actor = config.subject?.actor ?? config.subject;
-  if (!isVampireSpawn(actor) || !featureActivity(actor, WEAKNESSES, SUNLIGHT, "damage")
+  const activity = featureActivity(actor, WEAKNESSES, SUNLIGHT, "damage");
+  if (!spawnAutomated(actor) || !activity || !setting("sunlightDisadvantage", activity)
     || !isInSunlight(activeToken(actor))) return;
   for (const roll of config.rolls ?? []) {
     roll.options ??= {};
@@ -107,24 +113,43 @@ function rollDisadvantage(config) {
   }
 }
 
-function configureAttack(config, dialog, message) {
-  const activity = config.subject;
+function attackRequirements(activity, records, flags) {
   const kind = vampireAttack(activity);
-  if (!kind) return;
-  const targets = message.data?.system?.targets ?? [];
-  if (targets.length !== 1) return warn("VampireChooseTarget");
-  const target = readDocument(targets[0].token);
+  if (!kind) return null;
+  if (records.length !== 1) return "VampireChooseTarget";
+  const target = readDocument(records[0].token);
   const source = activeToken(activity.actor);
-  if (source && target && (source.parent !== target.parent || !measureWithin(source, target, 5))) {
-    return warn("InvalidTarget");
+  if (!target?.actor || (source && source.parent !== target.parent)) return "InvalidTarget";
+  const reach = Number(activity.range?.reach) || Number(activity.range?.value) || 5;
+  if (source && !measureWithin(source, target, reach)) return "InvalidTarget";
+  if (source && !noTotalCover(source, target)) return "TargetHasCover";
+  if (kind === "bite" && flags?.willingBite !== target.uuid && !canBite(activity.actor, target)) return "VampireBiteTarget";
+  return null;
+}
+
+function configureAttack(config, _dialog, message) {
+  const activity = config.subject;
+  if (!vampireAttack(activity)) return;
+  const mode = requirementMode(activity);
+  const records = message.data?.system?.targets ?? [];
+  if (records.length !== 1 || !readDocument(records[0].token)?.actor) return warn("VampireChooseTarget");
+  if (mode === "strict") {
+    const issue = attackRequirements(activity, records, message.data?.flags?.[MODULE]);
+    if (issue) return warn(issue);
   }
-  if (source && target && !noTotalCover(source, target)) return warn("TargetHasCover");
-  if (kind === "bite") {
-    const willing = message.data.flags?.[MODULE]?.willingBite === target?.uuid;
-    if (!target?.actor || hasStatus(target.actor, ["dead"]) || (!willing && !canBite(activity.actor, target))) {
-      return warn("VampireBiteTarget");
+}
+
+function installAttackCheck(supported) {
+  const Attack = CONFIG.DND5E.activityTypes.attack.documentClass;
+  const original = Attack.prototype.rollAttack;
+  Attack.prototype.rollAttack = async function (config={}, dialog={}, message={}) {
+    if (supported() && vampireAttack(this) && requirementMode(this) === "warn") {
+      const records = message.data?.system?.targets ?? currentTargets().map(token => ({ token: token.uuid }));
+      const issue = attackRequirements(this, records, message.data?.flags?.[MODULE]);
+      if (issue && !await confirmRule(false, issue, undefined, this)) return [];
     }
-  }
+    return original.call(this, config, dialog, message);
+  };
 }
 
 async function biteWilling(activity, target, event) {
@@ -134,11 +159,14 @@ async function biteWilling(activity, target, event) {
   return activity.rollAttack({ event }, {}, { data: { flags: { [MODULE]: { willingBite: target.uuid } } } });
 }
 
-async function multiattack(actor, waitForAttack) {
+async function multiattack(actor, waitForAttack, item) {
   const attacks = actor.itemTypes.weapon.flatMap(item => [...item.system.activities].filter(vampireAttack));
-  let usedBite = false;
-  for (const step of [1, 2]) {
-    const choices = attacks.filter(activity => !usedBite || vampireAttack(activity) !== "bite");
+  let bites = 0;
+  const maximumBites = setting("bites", item ?? actor);
+  const count = setting("attacks", item ?? actor);
+  for (let step=1; step<=count; step++) {
+    const choices = attacks.filter(activity => bites < maximumBites || vampireAttack(activity) !== "bite"
+      || requirementMode(item ?? actor) !== "strict");
     const selection = await form(local("VampireMultiattack", { step }), select("attack", local("Weapon"),
       choices.map(activity => [activity.id, local(vampireAttack(activity) === "bite" ? "VampireBite" : "VampireClaws")])));
     const activity = choices.find(candidate => candidate.id === selection?.get("attack"));
@@ -146,11 +174,12 @@ async function multiattack(actor, waitForAttack) {
     if (currentTargets().length !== 1) return warn("VampireChooseTarget");
     const target = currentTargets()[0];
     const bite = vampireAttack(activity) === "bite";
-    const rolls = bite && !canBite(actor, target)
+    if (bite && !await confirmRule(bites < maximumBites, "VampireBiteLimit", undefined, item ?? actor)) return;
+    const rolls = bite && !canBite(actor, target) && requirementMode(activity) === "strict"
       ? await biteWilling(activity, target) : await activity.rollAttack();
     if (!rolls?.length) return;
     await waitForAttack(rolls[0].parent);
-    usedBite ||= bite;
+    if (bite) bites++;
   }
 }
 
@@ -160,7 +189,6 @@ export async function offerClaws(attack, activity, target) {
   const source = activity.actor;
   const token = activeToken(source);
   if (!victim?.actor?.system.isCreature || !token || token.parent !== victim.parent
-    || victim.actor.system.traits?.ci?.value?.has?.("grappled")
     || (!game.users.activeGM && !victim.actor.isOwner)) return false;
   const choice = await foundry.applications.api.DialogV2.wait({
     modal: true, rejectClose: false, window: { title: local("VampireClaws") },
@@ -171,7 +199,12 @@ export async function offerClaws(attack, activity, target) {
     ]
   });
   if (choice !== "grapple") return choice !== "damage";
-  await attack.setFlag(MODULE, "vampireGrapple", { token: target.token, sourceToken: token.uuid });
+  const eligible = !victim.actor.system.traits?.ci?.value?.has?.("grappled")
+    && measureWithin(token, victim, setting("grappleReach", activity));
+  if (!await confirmRule(eligible, "InvalidTarget", undefined, activity)) return false;
+  await attack.setFlag(MODULE, "vampireGrapple", {
+    token: target.token, sourceToken: token.uuid, allowed: !eligible && requirementMode(activity) === "warn"
+  });
   return true;
 }
 
@@ -189,7 +222,9 @@ async function applyGrip(message) {
     || (gm ? gm.id !== game.user.id : message.author.id !== game.user.id)
     || (!message.author.isGM && !source.testUserPermission(message.author, "OWNER"))
     || !message.system.evaluatedTargets.some(hit => !hit.isMiss && hit.token === request.token && hit.actor === target.uuid)
-    || token.parent !== sourceToken.parent || !measureWithin(sourceToken, token, 5)
+    || token.parent !== sourceToken.parent
+    || (!request.allowed || requirementMode(activity) !== "warn")
+      && !passesRule(measureWithin(sourceToken, token, setting("grappleReach", activity)), activity)
     || grips(target).some(effect => effect.getFlag(MODULE, "vampireGrip").attack === message.id)) return;
 
   await target.createEmbeddedDocuments("ActiveEffect", [{
@@ -207,8 +242,12 @@ async function escapeGrip(actor) {
     + select("skill", local("VampireEscape"), [["ath", local("VampireAthletics")], ["acr", local("VampireAcrobatics")]]));
   const effect = effects.find(candidate => candidate.id === choice?.get("grip"));
   if (!effect) return;
-  const [roll] = (await actor.rollSkill({ skill: choice.get("skill"), target: ESCAPE_DC })) ?? [];
-  if (roll?.total >= ESCAPE_DC && actor.effects.has(effect.id)) {
+  const grip = effect.getFlag(MODULE, "vampireGrip");
+  const source = readDocument(effect.origin) ?? readDocument(grip.source);
+  const dc = setting("escapeDC", source);
+  const [roll] = requirementMode(source) === "effects" ? [{ total: dc }]
+    : (await actor.rollSkill({ skill: choice.get("skill"), target: dc })) ?? [];
+  if (roll?.total >= dc && actor.effects.has(effect.id)) {
     await actor.deleteEmbeddedDocuments("ActiveEffect", [effect.id]);
   }
 }
@@ -223,7 +262,8 @@ async function cleanGrips(scene) {
       const target = readDocument(grip.targetToken);
       return !source?.actor || !target || source.parent !== target.parent
         || !source.actor.system.attributes.hp.value || hasStatus(source.actor, [...INCAPACITATED, "dead"])
-        || !measureWithin(source, target, 5);
+        || !passesRule(measureWithin(source, target, setting("grappleReach", readDocument(effect.origin) ?? source.actor)),
+          source.actor);
     }).map(effect => effect.id);
     if (released.length) await actor.deleteEmbeddedDocuments("ActiveEffect", released);
   }
@@ -238,16 +278,20 @@ function biteSource(message) {
   if (actor?.uuid === activity.actor.uuid) return actor;
 }
 
-function rememberDamage(_actor, parts, options) {
+function rememberDamage(targetActor, parts, options) {
   const origin = options.originatingMessage ?? options.origin;
   const amount = type => Math.trunc(parts.filter(part => part.type === type && part.value > 0)
     .reduce((sum, part) => sum + part.value, 0));
   const holyWater = ["holy-water", "flask-of-holy-water"].includes(origin?.getAssociatedItem?.()?.system.identifier);
   const necrotic = amount("necrotic");
   const source = necrotic && biteSource(origin);
+  const biteDocument = origin?.getAssociatedActivity?.()?.item ?? source;
   options[DAMAGE] = {
-    suppressRegeneration: amount("radiant") > 0 || (holyWater && parts.some(part => part.value > 0)),
-    bite: source && origin.id ? { id: origin.id, source: source.uuid, amount: necrotic } : null
+    suppressRegeneration: amount("radiant") > 0 && setting("radiantSuppresses", targetActor)
+      || holyWater && setting("holyWaterSuppresses", targetActor) && parts.some(part => part.value > 0),
+    bite: source && origin.id ? { id: origin.id, source: source.uuid, amount: necrotic,
+      drain: Math.trunc(necrotic * setting("biteDrainPercent", biteDocument) / 100),
+      healing: Math.trunc(necrotic * setting("biteHealingPercent", biteDocument) / 100) } : null
   };
 }
 
@@ -260,7 +304,7 @@ function prepareVampireDamage(actor, amount, changes, options) {
     if (turn.phase === "vampireStart") changes[`flags.${MODULE}.regenerationBlocked`] = null;
   }
   if (!data || amount <= 0) return;
-  if (data.suppressRegeneration && isVampireSpawn(actor)) {
+  if (data.suppressRegeneration && spawnAutomated(actor)) {
     changes[`flags.${MODULE}.regenerationBlocked`] = {
       combat: game.combats.active?.id ?? null, time: game.time.worldTime
     };
@@ -272,14 +316,17 @@ function prepareVampireDamage(actor, amount, changes, options) {
   const tempMax = "system.attributes.hp.tempmax";
   const hpValue = "system.attributes.hp.value";
   let killed = false;
-  if (!options.dlaPaladinProtectMaximum) {
-    changes[tempMax] = (changes[tempMax] ?? hp.tempmax ?? 0) - bite.amount;
-    changes[`flags.${MODULE}.biteReduction`] = (actor.getFlag(MODULE, "biteReduction") ?? 0) + bite.amount;
+  const drain = bite.drain;
+  if (drain && !options.dlaPaladinProtectMaximum) {
+    changes[tempMax] = (changes[tempMax] ?? hp.tempmax ?? 0) - drain;
+    changes[`flags.${MODULE}.biteReduction`] = (actor.getFlag(MODULE, "biteReduction") ?? 0) + drain;
     const maximum = Math.max(0, hp.max + changes[tempMax]);
     changes[hpValue] = Math.min(changes[hpValue] ?? hp.value, maximum);
     killed = maximum === 0;
   }
-  changes[`flags.${MODULE}.biteDrains.${bite.id}`] = { source: bite.source, amount: bite.amount, killed };
+  changes[`flags.${MODULE}.biteDrains.${bite.id}`] = {
+    source: bite.source, amount: bite.amount, healing: bite.healing, killed
+  };
 }
 
 async function finishBite(victim, id, source) {
@@ -292,7 +339,7 @@ async function finishBite(victim, id, source) {
   const key = `biteHealing.${id}`;
   if (!source.isOwner || source.getFlag(MODULE, key)) return;
   const hp = source.system.attributes.hp;
-  const healing = Math.max(0, Math.min(receipt.amount, (hp.effectiveMax ?? hp.max) - hp.value));
+  const healing = Math.max(0, Math.min(receipt.healing ?? receipt.amount, (hp.effectiveMax ?? hp.max) - hp.value));
   if (!healing || hp.value <= 0 || source.statuses.has("dead")) return source.setFlag(MODULE, key, true);
   return source.applyDamage([{ type: "healing", value: healing }], { isDelta: true, [HEAL]: id });
 }
@@ -315,6 +362,14 @@ function restoreBiteReduction(actor, result, config) {
 }
 
 async function activityDamage(activity, token) {
+  const field = activity.id === REGENERATE ? "regeneration" : activity.id === SUNLIGHT ? "sunlightDamage" : "waterDamage";
+  const formula = setting(field, activity);
+  if (formula) {
+    const roll = await new Roll(formula, activity.getRollData()).evaluate();
+    const type = activity.healing?.types?.first() ?? activity.damage?.parts?.[0]?.types?.first()
+      ?? (activity.id === REGENERATE ? "healing" : activity.id === SUNLIGHT ? "radiant" : "acid");
+    return [{ type, value: roll.total, properties: new Set() }];
+  }
   const rolls = await activity.rollDamage({}, { configure: false }, { create: false, data: {
     speaker: ChatMessage.getSpeaker({ actor: token?.actor ?? activity.actor, token, scene: token?.parent }),
     system: { targets: [] }
@@ -327,7 +382,7 @@ async function activityDamage(activity, token) {
 async function encounterTurn(combat, state, phase) {
   const combatant = combat.combatants.get(state?.combatantId);
   const actor = combatant?.actor;
-  if (!state?.round || !isVampireSpawn(actor)) return;
+  if (!state?.round || !spawnAutomated(actor)) return;
   const key = turnKey(combat, state, combatant);
   const marker = `vampire${phase}`;
   if (actor.getFlag(MODULE, marker) === key) return;
@@ -338,6 +393,16 @@ async function encounterTurn(combat, state, phase) {
   const hp = actor.system.attributes.hp;
   const dead = actor.statuses.has("dead");
   const activation = `turn${phase}`;
+  const blocked = actor.getFlag(MODULE, "regenerationBlocked");
+  const suppressed = blocked && (blocked.combat === combat.id || game.time.worldTime - blocked.time <= 6);
+  const regeneration = featureActivity(actor, "regeneration", REGENERATE, "heal");
+  const recovery = activation === "turnStart" && regeneration?.activation.type === activation
+    && canRegenerate(hp, { dead, sunlight: sunlight && !setting("regenerationInSunlight", regeneration),
+      water: water && !setting("regenerationInWater", regeneration), suppressed });
+  if (recovery) {
+    const healing = await activityDamage(regeneration, token);
+    if (healing.length) await actor.applyDamage(healing, { isDelta: true, [TURN]: { phase: marker, key } });
+  }
   if (hp.value > 0 && !dead) {
     const hazards = [
       sunlight && featureActivity(actor, WEAKNESSES, SUNLIGHT, "damage"),
@@ -350,14 +415,7 @@ async function encounterTurn(combat, state, phase) {
   }
   if (phase === "End") return actor.setFlag(MODULE, marker, key);
 
-  const blocked = actor.getFlag(MODULE, "regenerationBlocked");
-  const suppressed = blocked
-    && (blocked.combat === combat.id || game.time.worldTime - blocked.time <= 6);
-  const regeneration = featureActivity(actor, "regeneration", REGENERATE, "heal");
-  if (regeneration?.activation.type === activation && canRegenerate(hp, { dead, sunlight, water, suppressed })) {
-    const healing = await activityDamage(regeneration, token);
-    if (healing.length) return actor.applyDamage(healing, { isDelta: true, [TURN]: { phase: marker, key } });
-  }
+  if (recovery && actor.getFlag(MODULE, marker) === key) return;
   await actor.update({
     [`flags.${MODULE}.regenerationBlocked`]: null,
     [`flags.${MODULE}.${marker}`]: key
@@ -365,13 +423,15 @@ async function encounterTurn(combat, state, phase) {
 }
 
 function blockResidence(token, move) {
-  if (!isVampireSpawn(token.actor) || !feature(token.actor, WEAKNESSES) || !token.parent?.regions) return;
+  const item = feature(token.actor, WEAKNESSES);
+  if (!spawnAutomated(token.actor) || !item || !setting("requireInvitation", item)
+    || !token.parent?.regions) return;
   const invitations = token.actor.getFlag(MODULE, "vampireInvitations") ?? [];
   const waypoints = [move.origin, ...move.pending.waypoints, move.destination];
   const canEnter = region => zoneKind(region) !== "residence" || invitations.includes(region.uuid)
     || !token.segmentizeRegionMovementPath(region, waypoints)
       .some(segment => segment.type === CONST.REGION_MOVEMENT_SEGMENTS.ENTER);
-  if (!token.parent.regions.every(canEnter)) return warn("VampireInvitationNeeded");
+  if (!token.parent.regions.every(canEnter)) return { key: "VampireInvitationNeeded", document: item };
 }
 
 async function vampireControls(actor) {
@@ -427,6 +487,7 @@ function sheetButton(html, key, label, action) {
 }
 
 export function registerVampireHooks(supported, waitForAttack) {
+  Hooks.once?.("setup", () => installAttackCheck(supported));
   const turns = new Map();
   const healing = new Map();
   Hooks.on("combatTurnChange", (combat, previous, current) => {
@@ -438,14 +499,14 @@ export function registerVampireHooks(supported, waitForAttack) {
     }));
   });
   Hooks.on("dnd5e.preUseActivity", (activity, usage) => {
-    if (!supported() || !isVampireSpawn(activity.actor)) return;
+    if (!supported() || !spawnAutomated(activity.actor) || !automationEnabled("vampire", activity)) return;
     if (activity.item.system.identifier === "multiattack") {
-      void runOnce(`${activity.actor.uuid}.multiattack`, () => multiattack(activity.actor, waitForAttack));
+      void runOnce(`${activity.actor.uuid}.multiattack`, () => multiattack(activity.actor, waitForAttack, activity.item));
       return false;
     }
     if (vampireAttack(activity) !== "bite") return;
     const targets = currentTargets();
-    if (targets.length === 1 && !canBite(activity.actor, targets[0])) {
+    if (targets.length === 1 && !canBite(activity.actor, targets[0]) && requirementMode(activity) === "strict") {
       void runOnce(`${activity.actor.uuid}.willing-bite`, () => biteWilling(activity, targets[0], usage.event));
       return false;
     }
@@ -466,7 +527,7 @@ export function registerVampireHooks(supported, waitForAttack) {
   Hooks.on("dnd5e.preRestCompleted", (actor, result, config) => {
     if (supported()) restoreBiteReduction(actor, result, config);
   });
-  Hooks.on("preMoveToken", (...args) => { if (supported()) return blockResidence(...args); });
+  registerMovementRule(supported, blockResidence);
   Hooks.on("updateChatMessage", (message, changes) => {
     if (supported() && changes.flags?.[MODULE]?.vampireGrapple) {
       void runOnce(`${message.id}.vampire-grip`, () => applyGrip(message));

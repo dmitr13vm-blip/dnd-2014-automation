@@ -1,7 +1,8 @@
+import { automationEnabled, requirementMode, ruleValue } from "../rule-config.mjs";
 import { measureWithin } from "../geometry.mjs";
 import { areAllies } from "../saving-throws.mjs";
-import { activeToken, enqueue, noTotalCover, paladinSaveDC, readDocument, runOnce, sendNotice, local } from "./foundry.mjs";
-import { activePower, canAct, conscious, isPaladinSpell, lateFeature, maintainPowers, powerData } from "./progression.mjs";
+import { activeToken, enqueue, noTotalCover, paladinSaveDC, readDocument, registerMovementRule, runOnce, sendNotice, local } from "./foundry.mjs";
+import { activePower, canAct, conscious, isPaladinSpell, lateFeature, lateRule, maintainPowers, powerData } from "./progression.mjs";
 import { creatureKind, isMeleeWeapon, MODULE, paladinLevel } from "./rules.mjs";
 
 const FAVORED = new Set(["aberration", "celestial", "elemental", "fey", "fiend"]);
@@ -96,13 +97,14 @@ export function applyLateSave(config, _dialog, message) {
   const wouldDisable = statuses.some(status => status === "stunned" || status === "paralyzed")
     || /(?:stunn|paraly)/i.test(item?.system.identifier ?? "");
   const exalted = power(actor, "exalted-champion")
-    || sourcesInRange(target, 30, source => power(source.actor, "exalted-champion") && sameSide(source, target)).length;
+    || sourcesInRange(target, source => lateRule(source, "exalted-champion", "radius"),
+      source => power(source.actor, "exalted-champion") && sameSide(source, target)).length;
   const spirit = lateFeature(actor, "purity-of-spirit") && HALLOWED.has(creatureKind(origin.actor))
     && statuses.some(status => ["charmed", "frightened", "possessed"].includes(status) && actor.statuses.has(status));
   const nimbus = power(actor, "holy-nimbus") && item?.type === "spell"
     && ["fiend", "undead"].includes(creatureKind(origin.actor));
   const elder = target && origin.token && target.parent === origin.token.parent && !sameSide(origin.token, target)
-    && measureWithin(origin.token, target, 10) && power(origin.actor, "elder-champion")
+    && measureWithin(origin.token, target, lateRule(origin.actor, "elder-champion", "radius")) && power(origin.actor, "elder-champion")
     && (isPaladinSpell(item) || item?.getFlag?.(MODULE, "paladinChannel"));
   if ((lateFeature(actor, "unyielding-saint") && wouldDisable) || (ability === "wis" && exalted) || spirit || nimbus) {
     for (const roll of config.rolls) (roll.options ??= {}).advantage = true;
@@ -112,7 +114,7 @@ export function applyLateSave(config, _dialog, message) {
 
 function applyLateDeathSave(config) {
   const target = activeToken(config.subject);
-  const ally = sourcesInRange(target, 30, source => source !== target && sameSide(source, target)
+  const ally = sourcesInRange(target, source => lateRule(source, "exalted-champion", "radius"), source => source !== target && sameSide(source, target)
     && power(source.actor, "exalted-champion")).length;
   if (ally) for (const roll of config.rolls) (roll.options ??= {}).advantage = true;
 }
@@ -151,9 +153,9 @@ function conquestSources(target) {
 }
 
 function restrictConquest(token, move) {
-  if (!token.actor || !move.pending.distance || move.method === "teleport" || !conquestSources(token).length) return;
-  ui.notifications.warn(local("ConquestStopsMovement"));
-  return false;
+  if (!token.actor || !move.pending.distance || move.method === "teleport") return;
+  const source = conquestSources(token).find(source => requirementMode(lateFeature(source.actor, "aura-of-conquest")) !== "effects");
+  if (source) return { key: "ConquestStopsMovement", document: lateFeature(source.actor, "aura-of-conquest") };
 }
 
 function applyLateAttack(config, _dialog, message) {
@@ -167,7 +169,7 @@ function applyLateAttack(config, _dialog, message) {
     if (HALLOWED.has(creatureKind(actor)) && lateFeature(target.actor, "purity-of-spirit")) {
       for (const roll of config.rolls) (roll.options ??= {}).disadvantage = true;
     }
-    const shrouds = sourcesInRange(target, 30, emitter => {
+    const shrouds = sourcesInRange(target, source => lateRule(source, "dread-lord", "radius"), emitter => {
       const flags = powerData(emitter.actor, "dread-lord");
       return flags && (emitter === target || flags.shadows.includes(target.uuid));
     });
@@ -187,7 +189,7 @@ function attackBuild(config, roll) {
   const activity = config.subject;
   if (activity?.getActionType?.(config.attackMode) !== "mwak" || !power(activity.actor, "invincible-conqueror")) return;
   const threshold = roll.options.criticalSuccess ?? 20;
-  roll.options.criticalSuccess = Math.min(19, threshold);
+  roll.options.criticalSuccess = Math.min(Math.trunc(lateRule(activity.actor, "invincible-conqueror", "critical")), threshold);
 }
 
 function weaponBonus(config, roll) {
@@ -211,9 +213,13 @@ function radiantDie(config, _dialog, message) {
   const activity = config.subject;
   if (!activity?.actor || paladinLevel(activity.actor) < 11 || activity.type !== "attack"
     || !isMeleeWeapon(activity.item) || config.rolls.some(roll => roll.options?.dlaImprovedSmite)) return;
+  const feature = activity.actor.itemTypes?.feat?.find(item => item.system.identifier === "improved-divine-smite");
+  if (!automationEnabled("paladin", feature ?? activity.actor)) return;
+  const type = ruleValue("improved-divine-smite", "damageType", feature ?? activity.actor);
   config.rolls.push({
-    parts: ["1d8"], data: {},
-    options: { type: "radiant", types: ["radiant"], properties: ["mgc"], dlaImprovedSmite: true }
+    parts: [ruleValue("improved-divine-smite", "damage", feature ?? activity.actor)],
+    data: activity.actor.getRollData?.() ?? {},
+    options: { type, types: [type], properties: ["mgc"], dlaImprovedSmite: true }
   });
 }
 
@@ -274,9 +280,11 @@ async function reflectRedemption(actor, amount, options) {
   const source = options[CIRCUMSTANCE];
   const attacker = source?.actor;
   if (!attacker?.isOwner || !source.activity || source.activity.type !== "attack" || attacker === actor
-    || !lateFeature(actor, "emissary-of-redemption") || previousWrong(actor, attacker) || amount < 2
+    || !lateFeature(actor, "emissary-of-redemption") || previousWrong(actor, attacker) || amount <= 0
     || options.dlaRedemptionReturn) return;
-  await attacker.applyDamage([{ value: Math.floor(amount / 2), type: "radiant" }],
+  const reflected = Math.floor(amount * lateRule(actor, "emissary-of-redemption", "reflection") / 100);
+  if (!reflected) return;
+  await attacker.applyDamage([{ value: reflected, type: "radiant" }],
     { isDelta: true, dlaRedemptionReturn: true });
 }
 
@@ -288,12 +296,12 @@ async function heal(actor, value) {
   await actor.applyDamage([{ type: "healing", value }], { isDelta: true });
 }
 
-function turnBonus(actor, key, seconds) {
+function turnBonus(actor, key, seconds, speed) {
   const expired = game.time.worldTime + seconds;
   return actor.createEmbeddedDocuments("ActiveEffect", [{
     name: local("AlacritySpeed"), img: "systems/dnd5e/icons/svg/movement/walk.svg",
     type: "base", duration: { value: seconds, units: "seconds" },
-    system: { changes: [{ key: "system.attributes.movement.speeds.walk", type: "add", value: "10" }] },
+    system: { changes: [{ key: "system.attributes.movement.speeds.walk", type: "add", value: String(speed) }] },
     flags: { [MODULE]: { paladinPower: { key, expires: expired } } }
   }]);
 }
@@ -306,15 +314,15 @@ export async function permanentAlacrity(actor) {
   if (!item || old) return;
   await actor.createEmbeddedDocuments("ActiveEffect", [{
     name: item.name, img: item.img, origin: item.uuid, type: "base",
-    system: { changes: [{ key: "system.attributes.movement.speeds.walk", type: "add", value: "10" }] },
+    system: { changes: [{ key: "system.attributes.movement.speeds.walk", type: "add", value: String(ruleValue("aura-of-alacrity", "speed", item)) }] },
     flags: { [MODULE]: { permanentAlacrity: true } }
   }]);
 }
 
 async function angelFear(target, combat) {
   const actor = target.actor;
-  const sources = sourcesInRange(target, 30, source => !sameSide(source, target) && source !== target
-    && noTotalCover(source, target) && power(source.actor, "avenging-angel"));
+  const sources = sourcesInRange(target, source => lateRule(source, "avenging-angel", "radius"),
+    source => !sameSide(source, target) && source !== target && noTotalCover(source, target) && power(source.actor, "avenging-angel"));
   for (const source of sources) {
     const effect = activePower(source.actor, "avenging-angel");
     const id = `${combat.id}_${effect.id}`;
@@ -326,7 +334,7 @@ async function angelFear(target, combat) {
     if (roll.total >= dc || immuneTo(actor, "frightened")) continue;
     await actor.createEmbeddedDocuments("ActiveEffect", [{
       name: effect.name, img: effect.img, origin: effect.origin, type: "base", statuses: ["frightened"],
-      duration: { units: "seconds", value: 60 },
+      duration: { units: "seconds", value: lateRule(source.actor, "avenging-angel", "fearDuration") },
       flags: { [MODULE]: { avengingFear: { source: source.uuid } } }
     }]);
   }
@@ -337,21 +345,31 @@ async function turnStart(combat, combatant, phase) {
   const target = combatant?.token;
   if (!actor?.system.attributes?.hp || phaseReceipt(actor, "start", phase)) return;
   await actor.setFlag(MODULE, "paladinPhase.start", phase);
-  if (power(actor, "elder-champion")) await heal(actor, 10);
+  if (power(actor, "elder-champion")) {
+    const roll = await new Roll(lateRule(actor, "elder-champion", "healing"), actor.getRollData()).evaluate();
+    if (roll.total > 0) await heal(actor, roll.total);
+  }
   if (!target) return;
-  const swift = sourcesInRange(target, sourceActor => paladinLevel(sourceActor) >= 18 ? 10 : 5,
+  const swift = sourcesInRange(target, source => lateRule(source, "aura-of-alacrity", paladinLevel(source) >= 18 ? "greaterRadius" : "radius"),
     source => source !== target && canAct(source.actor) && lateFeature(source.actor, "aura-of-alacrity")
       && sameSide(source, target));
-  if (swift.length && !lateFeature(actor, "aura-of-alacrity")) await turnBonus(actor, "borrowedAlacrity", 6);
+  if (swift.length && !lateFeature(actor, "aura-of-alacrity")) {
+    const speed = Math.max(...swift.map(source => lateRule(source.actor, "aura-of-alacrity", "speed")));
+    await turnBonus(actor, "borrowedAlacrity", 6, speed);
+  }
   const amount = Math.max(0, ...conquestSources(target).map(source => Math.floor(paladinLevel(source.actor) / 2)));
   if (amount) await actor.applyDamage([{ type: "psychic", value: amount }], { isDelta: true });
-  const shining = sourcesInRange(target, 30, source => source !== target && !sameSide(source, target)
+  const shining = sourcesInRange(target, source => lateRule(source, "holy-nimbus", "radius"), source => source !== target && !sameSide(source, target)
     && power(source.actor, "holy-nimbus") && noTotalCover(source, target));
-  for (const source of shining) await actor.applyDamage([{ type: "radiant", value: 10 }], { isDelta: true });
-  const dread = sourcesInRange(target, 30, source => source !== target && !sameSide(source, target)
+  for (const { actor: caster } of shining) {
+    const type = lateRule(caster, "holy-nimbus", "damageType");
+    const roll = await new Roll(lateRule(caster, "holy-nimbus", "damage"), caster.getRollData()).evaluate();
+    if (roll.total > 0) await actor.applyDamage([{ type, value: roll.total }], { isDelta: true });
+  }
+  const dread = sourcesInRange(target, source => lateRule(source, "dread-lord", "radius"), source => source !== target && !sameSide(source, target)
     && power(source.actor, "dread-lord") && fearOf(target, source));
   for (const source of dread) {
-    const roll = await new Roll("4d10").evaluate();
+    const roll = await new Roll(lateRule(source.actor, "dread-lord", "damage"), source.actor.getRollData()).evaluate();
     await actor.applyDamage([{ type: "psychic", value: roll.total }], { isDelta: true });
   }
   await angelFear(target, combat);
@@ -364,9 +382,13 @@ async function turnEnd(combatant, phase) {
   const moved = actor.effects.filter(effect => effect.getFlag(MODULE, "paladinPower")?.key === "borrowedAlacrity");
   if (moved.length) await actor.deleteEmbeddedDocuments("ActiveEffect", moved.map(effect => effect.id));
   const hp = actor.system.attributes.hp;
-  if (lateFeature(actor, "protective-spirit") && hp.value < (hp.effectiveMax ?? hp.max) / 2 && canAct(actor)) {
-    const roll = await new Roll(`1d6 + ${Math.floor(paladinLevel(actor) / 2)}`).evaluate();
-    await heal(actor, roll.total);
+  const spirit = lateFeature(actor, "protective-spirit");
+  const threshold = spirit && ruleValue("protective-spirit", "threshold", spirit) / 100;
+  if (spirit && hp.value < (hp.effectiveMax ?? hp.max) * threshold && canAct(actor)) {
+    const roll = await new Roll(ruleValue("protective-spirit", "healing", spirit), {
+      ...actor.getRollData(), paladinLevel: paladinLevel(actor)
+    }).evaluate();
+    if (roll.total > 0) await heal(actor, roll.total);
   }
 }
 
@@ -398,7 +420,7 @@ export function registerHighLevelHooks(supported) {
     if (faded.length) void runOnce(`${actor.uuid}.angel-fear-damage`, () =>
       actor.deleteEmbeddedDocuments("ActiveEffect", faded.map(effect => effect.id)));
   });
-  Hooks.on("preMoveToken", (...args) => { if (supported()) return restrictConquest(...args); });
+  registerMovementRule(supported, restrictConquest);
   Hooks.on("createChatMessage", (message, _options, userId) => {
     if (!supported() || userId !== game.user.id || !["attack", "usage"].includes(message.type)) return;
     const source = payloadSource(message);

@@ -1,3 +1,4 @@
+import { requirementMode } from "../rule-config.mjs";
 import { inheritedRollMode } from "../chat-mode.mjs";
 import { escape, local, readDocument, runOnce } from "./foundry.mjs";
 import { MODULE } from "./rules.mjs";
@@ -51,8 +52,10 @@ function matchedRoll(message, request, token) {
   return roll && Number.isFinite(roll.total) ? roll : undefined;
 }
 
-export async function rollSpellSave(token, { ability, dc, origin, activity, phase="cast", advantage=false }) {
+export async function rollSpellSave(token, { ability, dc, origin, activity, ruleDocument, phase="cast", advantage=false }) {
   if (!token?.actor || !ability || !Number.isFinite(dc)) return;
+  const document = ruleDocument ?? activity?.item;
+  if (document && requirementMode(document) === "effects") return { total: dc - 1 };
   const recipient = controller(token.actor);
   const context = activity?.messageSources ?? {};
   if (recipient.id === game.user.id) {

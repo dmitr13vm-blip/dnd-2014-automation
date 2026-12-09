@@ -1,3 +1,4 @@
+import { automationEnabled, passesRule, requirementMode } from "./rule-config.mjs";
 import { backgroundAttackRiders, finishBackgroundRiders } from "./background-combat.mjs";
 import { isPaladinSpell } from "./paladin/progression.mjs";
 import { prepareSpellRider } from "./paladin/spell-effects.mjs";
@@ -6,7 +7,7 @@ import { offerClaws } from "./vampire-spawn.mjs";
 import { offerDivineSmite } from "./paladin/smite.mjs";
 import { inheritedRollMode } from "./chat-mode.mjs";
 import { measureWithin } from "./geometry.mjs";
-import { enqueue, local, noTotalCover, readDocument, runOnce, warn } from "./paladin/foundry.mjs";
+import { activeToken, confirmRule, enqueue, local, noTotalCover, readDocument, runOnce, warn } from "./paladin/foundry.mjs";
 import { MODULE } from "./paladin/rules.mjs";
 
 const DAMAGE_RECEIPT = Symbol("automaticDamageReceipt");
@@ -25,19 +26,21 @@ function sourceToken(speaker) {
 export function attackHits(message) {
   const source = sourceToken(message.speaker);
   const resolution = message.getFlag?.(MODULE, "paladinAttackResolution");
+  const mode = requirementMode(message.getAssociatedItem?.());
+  const ignoreCover = mode === "effects" || mode === "warn" && message.getFlag?.(MODULE, "weaponCoverOverride");
   return (message.system.evaluatedTargets ?? []).filter(target => {
     if (resolution?.misses.includes(target.token) || (target.isMiss && !resolution?.hits.includes(target.token))) return false;
     const token = source && readDocument(target.token);
-    return !token || noTotalCover(source, token);
+    return ignoreCover || !token || noTotalCover(source, token);
   });
 }
 
 function netAttack(activity) {
-  return activity?.item?.getFlag(MODULE, "legacyWeapon") === "net";
+  return activity?.item?.getFlag(MODULE, "legacyWeapon") === "net" && automationEnabled("weapons", activity.item);
 }
 
 function weaponAttack(activity) {
-  return activity?.type === "attack" && (activity.item?.type === "weapon"
+  return activity?.type === "attack" && automationEnabled("weapons", activity.item) && (activity.item?.type === "weapon"
     || isPaladinSpell(activity.item)
     || activity.item?.getFlag?.(MODULE, "originSpell") || activity.item?.getFlag?.(MODULE, "backgroundSpell")
     || activity.actor?.getFlag?.(MODULE, "spellSummon") === "spiritual-weapon"
@@ -52,19 +55,43 @@ function targetsForWeapon(attack, activity) {
 export function configureLegacyWeapon(process, _dialog, message) {
   const item = process.subject?.item;
   const weapon = item?.getFlag(MODULE, "legacyWeapon");
-  if (!weapon) return;
-  if (item.system.quantity < 1) return warn("NoWeaponQuantity");
+  if (!weapon || !automationEnabled("weapons", item)) return;
+  if (!passesRule(item.system.quantity >= 1, item) && requirementMode(item) === "strict") return warn("NoWeaponQuantity");
   const targets = message.data?.system?.targets ?? [];
-  if (targets.length > 1) return warn("OneWeaponTarget");
-  if (item.system.ammunition?.type && !item.system.ammunitionOptions?.some(ammo => !ammo.disabled)) return warn("NeedAmmunition");
+  if (!passesRule(targets.length <= 1, item) && requirementMode(item) === "strict") return warn("OneWeaponTarget");
+  if (item.system.ammunition?.type && !item.system.ammunitionOptions?.some(ammo => !ammo.disabled)
+    && requirementMode(item) === "strict") return warn("NeedAmmunition");
 
   const source = sourceToken(message.data?.speaker);
   const target = targets.length && readDocument(targets[0].token);
   if (!source || !target || source.parent !== target.parent) return;
-  if (!noTotalCover(source, target)) return warn("TargetHasCover");
+  if (!noTotalCover(source, target) && requirementMode(item) === "strict") return warn("TargetHasCover");
   if (weapon === "lance" && measureWithin(source, target, 5)) {
     for (const roll of process.rolls) roll.options.disadvantage = true;
   }
+}
+
+function installWeaponChecks(supported) {
+  const Attack = CONFIG.DND5E.activityTypes.attack.documentClass;
+  const original = Attack.prototype.rollAttack;
+  Attack.prototype.rollAttack = async function (config={}, dialog={}, message={}) {
+    const item = this.item;
+    if (supported() && item?.getFlag(MODULE, "legacyWeapon") && automationEnabled("weapons", item)
+      && requirementMode(item) === "warn") {
+      const targets = message.data?.system?.targets?.map(target => readDocument(target.token))
+        ?? [...game.user.targets].map(target => target.document ?? target);
+      const source = sourceToken(message.data?.speaker) ?? activeToken(this.actor);
+      const covered = source && targets[0]?.parent === source.parent && !noTotalCover(source, targets[0]);
+      const noAmmo = item.system.ammunition?.type && !item.system.ammunitionOptions?.some(ammo => !ammo.disabled);
+      const issue = item.system.quantity < 1 ? "NoWeaponQuantity" : targets.length > 1 ? "OneWeaponTarget"
+        : noAmmo ? "NeedAmmunition" : covered ? "TargetHasCover" : null;
+      if (issue && !await confirmRule(false, issue, undefined, item)) return [];
+      if (covered) {
+        message = foundry.utils.mergeObject(message, { data: { flags: { [MODULE]: { weaponCoverOverride: true } } } });
+      }
+    }
+    return original.call(this, config, dialog, message);
+  };
 }
 
 function rolledDamage(attack) {
@@ -98,7 +125,7 @@ export async function rollWeaponDamage(attack, activity) {
   if (smite) {
     (damage.rolls ??= []).push(smite.roll);
     flags.smiteReceipt = smite.receipt;
-    await smite.actor.update({ [`system.spells.${smite.slot.key}.value`]: smite.slot.value - 1 });
+    if (smite.slot) await smite.actor.update({ [`system.spells.${smite.slot.key}.value`]: smite.slot.value - 1 });
   }
   if (originRiders.length) (damage.rolls ??= []).push(...originRiders.map(rider => rider.roll));
   try {
@@ -115,7 +142,7 @@ export async function rollWeaponDamage(attack, activity) {
     }
     if (smite) {
       if (rolledDamage(attack)) await attack.setFlag(MODULE, "smiteUsed", true);
-      else {
+      else if (smite.slot) {
         const { key } = smite.slot;
         const current = smite.actor.system.spells[key].value;
         await smite.actor.update({ [`system.spells.${key}.value`]: current + 1 });
@@ -205,6 +232,7 @@ function annotateDamage(message, html) {
 }
 
 export function registerWeaponCombat(supported) {
+  Hooks.once?.("setup", () => installWeaponChecks(supported));
   Hooks.on("dnd5e.preRollAttackV2", (...args) => {
     if (supported()) return configureLegacyWeapon(...args);
   });

@@ -1,4 +1,4 @@
-# D&D 2014 Automation 0.0.15
+# D&D 2014 Automation 0.0.16
 
 This first prototype targets Foundry VTT 14.369 and D&D 5e 6.1.2 with the 2014 (Legacy) rules. It ships its own 2014 Paladin class and shows Aura of Protection in the standard saving throw workflow and character sheet. English and Russian UI translations are provided.
 
@@ -9,6 +9,17 @@ Published releases can be installed from the stable manifest and updated in Foun
 Back up the installed module folder outside `Data/modules/` and shut down the test world. Replace `Data/modules/dnd-2014-automation/` with the folder from the ZIP. Restart Foundry, verify that D&D 2014 Automation is active, and reload each connected client.
 
 Inspect runtime diagnostics in the browser console with `game.modules.get("dnd-2014-automation").api.diagnostics()`.
+
+## Editing automation in Foundry
+
+Open **Game Settings → Configure Settings → D&D 2014 Automation → Automation rules** for world defaults. Use **Configure automation** on a module item, a paladin, or a Vampire Spawn to override the defaults for that document. A blank field inherits the actor or world setting, the native activity, or the default rule.
+
+- Set **Warding Bond → Transferred damage** to `50` to copy half the damage the target actually takes. A hit for 18 reduced to 9 by the target’s resistance transfers 4 damage. Set it to `0` to disable the transfer.
+- Edit the vampire’s claw and bite damage in their native activities. Sunlight, running water and regeneration also use native activity formulas unless a formula is entered in the automation settings.
+- Edit item properties, activity effects and advancements in their native sheets. To use your own background equipment, disable automatic equipment for that background and add an Item Grant advancement.
+- The Half-Elf is a single race with a heritage choice, followed by any required trait choices and native advancement. Enabled heritages can be changed in the module's settings.
+
+**Requirement checks** offers **Strict RAW**, **Warn and ask**, and **Effects only** for supported requirements. Foundry permissions and native roll resolution still apply. Optional abilities still require a player decision. Trigger sequences and some special-case conditions are defined in the module code.
 
 ## Content language
 

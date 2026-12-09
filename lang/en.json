@@ -169,7 +169,7 @@
       "NetRestrained": "Restrained by a net",
       "SmitePrompt": "You hit {target}. Spend a spell slot to add radiant damage?",
       "SkipSmite": "Continue without smite",
-      "SmiteDice": "{dice}d8 radiant",
+      "SmiteDice": "{dice}d{sides} {type}",
       "VampireBite": "Bite",
       "VampireClaws": "Claws",
       "VampireClawsHit": "Claws hit {target}",
@@ -386,7 +386,322 @@
       "GearContainerFull": "This item exceeds the capacity of {container}.",
       "TruthSaved": "{actor} succeeded on the Zone of Truth saving throw.",
       "TruthFailed": "{actor} failed the save and cannot speak a deliberate lie while within the Zone of Truth.",
-      "WardingBondDamage": "Warding Bond shares {amount} damage taken by {target} with {caster}."
+      "WardingBondDamage": "Warding Bond shares {amount} damage taken by {target} with {caster}.",
+      "VampireBiteLimit": "This exceeds the number of bites in this Multiattack.",
+      "SmiteWithoutSlot": "Without a spell slot",
+      "SmiteWeaponRequirement": "Divine Smite requires an eligible weapon hit.",
+      "WardingBondRange": "Warding Bond is beyond {distance} feet.",
+      "WardingBondZero": "{caster} has reached 0 HP.",
+      "NoHeritages": "This world has no enabled Half-Elf heritages."
+    },
+    "RuleFields": {
+      "vampire": {
+        "Title": "Vampire Spawn",
+        "escapeDC": "DC to escape the grapple",
+        "attacks": "Attacks in Multiattack",
+        "bites": "Maximum bites in Multiattack",
+        "grappleReach": "Maximum grapple distance, feet",
+        "biteHealingPercent": "Bite healing, percent of necrotic damage",
+        "biteDrainPercent": "Bite reduction of maximum HP, percent",
+        "sunlightDamage": "Sunlight damage override",
+        "waterDamage": "Running water damage override",
+        "regeneration": "Regeneration override",
+        "radiantSuppresses": "Radiant damage suppresses regeneration",
+        "holyWaterSuppresses": "Holy water suppresses regeneration",
+        "sunlightDisadvantage": "Sunlight disadvantages attacks and checks",
+        "requireInvitation": "Entering a home requires an invitation",
+        "regenerationInSunlight": "Allow regeneration in sunlight",
+        "regenerationInWater": "Allow regeneration in running water"
+      },
+      "warding-bond": {
+        "Title": "Warding Bond",
+        "transfer": "Transferred damage, percent",
+        "distance": "Maximum bond distance, feet",
+        "breakAtZero": "End when caster reaches 0 HP",
+        "shareManualHP": "Share direct HP decreases"
+      },
+      "divine-smite": {
+        "Title": "Divine Smite",
+        "offset": "Dice added to the slot level",
+        "maximum": "Maximum dice before creature bonus",
+        "favorite": "Extra dice against fiends and undead",
+        "die": "Die size",
+        "damageType": "Damage type",
+        "allowUnarmed": "Allow unarmed and natural strikes",
+        "allowRanged": "Allow ranged attacks",
+        "minimumLevel": "Minimum paladin level",
+        "freeSlotLevel": "Effective slot level when bypassing missing slots"
+      },
+      "aura-of-protection": {
+        "Title": "Aura of Protection",
+        "radius": "Radius override, feet",
+        "greaterRadius": "Expanded radius override, feet",
+        "minimumBonus": "Minimum saving throw bonus",
+        "additionalBonus": "Extra saving throw bonus",
+        "greaterLevel": "Level at which the aura expands",
+        "minimumLevel": "Minimum paladin level"
+      },
+      "lay-on-hands": {
+        "Title": "Lay on Hands",
+        "distance": "Range override, feet",
+        "remedyCost": "Healing pool cost per cure",
+        "healUndead": "Allow healing undead and constructs"
+      },
+      "divine-sense": {
+        "Title": "Divine Sense",
+        "distance": "Range override, feet",
+        "blockCover": "Total cover blocks detection",
+        "duration": "Duration outside combat, seconds"
+      },
+      "defense": {
+        "Title": "Defense",
+        "bonus": "Default AC bonus installed with the style"
+      },
+      "dueling": {
+        "Title": "Dueling",
+        "bonus": "Weapon damage bonus"
+      },
+      "great-weapon-fighting": {
+        "Title": "Great Weapon Fighting",
+        "threshold": "Reroll dice showing at most this number"
+      },
+      "protection": {
+        "Title": "Protection",
+        "range": "Protected ally distance override, feet",
+        "requireShield": "Require a shield"
+      },
+      "interception": {
+        "Title": "Interception",
+        "range": "Protected ally distance override, feet",
+        "reduction": "Damage reduction formula"
+      },
+      "improved-divine-smite": {
+        "Title": "Improved Divine Smite",
+        "damage": "Additional hit damage",
+        "damageType": "Damage type"
+      },
+      "paladin": {
+        "Title": "Paladin spell preparation",
+        "preparationDivisor": "Divide paladin levels by this number",
+        "preparationExtra": "Extra prepared spell capacity",
+        "minimumPrepared": "Minimum prepared spell capacity"
+      },
+      "crusaders-mantle": {
+        "Title": "Crusader’s Mantle",
+        "bonus": "Extra weapon damage",
+        "radius": "Aura radius override, feet"
+      },
+      "aura-of-life": {
+        "Title": "Aura of Life",
+        "radius": "Aura radius override, feet",
+        "reviveHP": "HP restored at the start of a turn"
+      },
+      "aura-of-purity": {
+        "Title": "Aura of Purity",
+        "radius": "Aura radius override, feet"
+      },
+      "circle-of-power": {
+        "Title": "Circle of Power",
+        "radius": "Aura radius override, feet"
+      },
+      "aura-of-vitality": {
+        "Title": "Aura of Vitality",
+        "radius": "Aura radius override, feet"
+      },
+      "holy-weapon": {
+        "Title": "Holy Weapon",
+        "damage": "Additional weapon damage",
+        "light": "Bright light radius, feet"
+      },
+      "elemental-weapon": {
+        "Title": "Elemental Weapon",
+        "bonusOffset": "Adjustment to attack and damage scaling tiers"
+      },
+      "guardian-of-faith": {
+        "Title": "Guardian of Faith",
+        "radius": "Trigger distance override, feet",
+        "damage": "Damage on a failed save override",
+        "damagePool": "Total damage before disappearing"
+      },
+      "spirit-guardians": {
+        "Title": "Spirit Guardians",
+        "radius": "Aura radius override, feet",
+        "speedPercent": "Speed while in the aura, percent"
+      },
+      "spirit-shroud": {
+        "Title": "Spirit Shroud",
+        "radius": "Distance for riders, feet",
+        "slow": "Speed reduction, feet"
+      },
+      "searing-smite": {
+        "Title": "Searing Smite",
+        "burn": "Damage from ongoing flames"
+      },
+      "banishing-smite": {
+        "Title": "Banishing Smite",
+        "threshold": "Maximum remaining HP for banishment"
+      },
+      "compelled-duel": {
+        "Title": "Compelled Duel",
+        "radius": "Duel distance override, feet"
+      },
+      "ceremony": {
+        "Title": "Ceremony",
+        "comingOfAge": "Coming-of-age bonus to checks",
+        "dedication": "Dedication bonus to saves",
+        "weddingAC": "Wedding AC bonus",
+        "weddingDistance": "Maximum wedding benefit distance, feet"
+      },
+      "command": {
+        "Title": "Command",
+        "blockActions": "Block activity use for Halt and Grovel",
+        "blockMove": "Stop movement for Halt and Grovel"
+      },
+      "divine-favor": {
+        "Title": "Divine Favor",
+        "damage": "Additional weapon damage",
+        "damageType": "Damage type"
+      },
+      "hunters-mark": {
+        "Title": "Hunter’s Mark",
+        "damage": "Additional weapon damage"
+      },
+      "extra-attack": {
+        "Title": "Extra Attack",
+        "attacks": "Attacks in the Attack action"
+      },
+      "holy-nimbus": {
+        "Title": "Holy Nimbus",
+        "duration": "Duration, seconds",
+        "radius": "Damage radius, feet",
+        "damage": "Start-of-turn damage",
+        "damageType": "Damage type",
+        "bright": "Bright light, feet",
+        "dim": "Dim light, feet"
+      },
+      "elder-champion": {
+        "Title": "Elder Champion",
+        "duration": "Duration, seconds",
+        "healing": "Start-of-turn healing",
+        "radius": "Radius of save disadvantage, feet"
+      },
+      "avenging-angel": {
+        "Title": "Avenging Angel",
+        "duration": "Duration, seconds",
+        "flight": "Flying speed, feet",
+        "radius": "Fear radius, feet",
+        "fearDuration": "Fear duration, seconds"
+      },
+      "exalted-champion": {
+        "Title": "Exalted Champion",
+        "duration": "Duration, seconds",
+        "radius": "Aura radius, feet"
+      },
+      "invincible-conqueror": {
+        "Title": "Invincible Conqueror",
+        "duration": "Duration, seconds",
+        "critical": "Critical hit threshold",
+        "attacks": "Additional attacks"
+      },
+      "living-legend": {
+        "Title": "Living Legend",
+        "duration": "Duration, seconds",
+        "slotLevel": "Spell slot required for an extra use"
+      },
+      "mortal-bulwark": {
+        "Title": "Mortal Bulwark",
+        "duration": "Duration, seconds",
+        "sight": "Truesight, feet",
+        "slotLevel": "Spell slot required for an extra use"
+      },
+      "dread-lord": {
+        "Title": "Dread Lord",
+        "duration": "Duration, seconds",
+        "radius": "Shadow and fear damage radius, feet",
+        "damage": "Damage against frightened creatures"
+      },
+      "protective-spirit": {
+        "Title": "Protective Spirit",
+        "healing": "End-of-turn healing",
+        "threshold": "HP percentage below which healing triggers"
+      },
+      "aura-of-alacrity": {
+        "Title": "Aura of Alacrity",
+        "radius": "Aura radius, feet",
+        "greaterRadius": "Expanded radius, feet",
+        "speed": "Movement speed bonus, feet"
+      },
+      "divine-allegiance": {
+        "Title": "Divine Allegiance",
+        "radius": "Ally distance, feet"
+      },
+      "glorious-defense": {
+        "Title": "Glorious Defense",
+        "radius": "Ally distance, feet"
+      },
+      "vigilant-rebuke": {
+        "Title": "Vigilant Rebuke",
+        "radius": "Ally distance, feet",
+        "damage": "Retaliation damage"
+      },
+      "aura-of-the-guardian": {
+        "Title": "Aura of the Guardian",
+        "radius": "Ally distance, feet",
+        "greaterRadius": "Expanded radius, feet"
+      },
+      "emissary-of-redemption": {
+        "Title": "Emissary of Redemption",
+        "reflection": "Returned damage, percent"
+      },
+      "half-elf": {
+        "Title": "Half-Elf heritages",
+        "standard": "Standard half-elf",
+        "high": "High elven heritage",
+        "wood": "Wood elven heritage",
+        "drow": "Drow heritage",
+        "aquatic": "Aquatic elven heritage",
+        "detection": "Mark of Detection",
+        "storm": "Mark of Storm"
+      },
+      "background": {
+        "Title": "Background starting equipment",
+        "autoEquipment": "Automatically grant the starting equipment",
+        "gold": "Starting gold override"
+      }
+    },
+    "Rules": {
+      "Title": "Automation rules",
+      "Button": "Configure automation",
+      "Hint": "Edit the module’s rules. Blank fields inherit the native value or a default.",
+      "Intro": "These settings apply throughout this world. Empty fields use the activity, item, or default rule.",
+      "ItemIntro": "Overrides apply to this document. Clear a value to inherit from the world. Edit native activity damage, duration, and effects on the document itself.",
+      "ModeTitle": "Check rule requirements",
+      "ModeHint": "Controls how the module handles an action that fails a rule requirement.",
+      "Inherit": "Inherit",
+      "InheritValue": "Inherit ({value})",
+      "Native": "Use Foundry document",
+      "Yes": "Yes",
+      "No": "No",
+      "Enabled": "Module automation for this document",
+      "Invalid": "Enter a valid value for {field}.",
+      "Saved": "Automation rules saved.",
+      "Save": "Save changes",
+      "Sections": "Active automation",
+      "BypassTitle": "Rule requirement",
+      "Proceed": "Continue anyway",
+      "Modes": {
+        "strict": "Strict RAW",
+        "warn": "Warn and ask",
+        "effects": "Effects only"
+      },
+      "SectionsById": {
+        "paladin": "Paladin features",
+        "spells": "Spell automation",
+        "weapons": "Weapon attacks and damage",
+        "vampire": "Vampire Spawn",
+        "origins": "Ancestry and background automation",
+        "auras": "Aura of Protection"
+      }
     }
   }
 }

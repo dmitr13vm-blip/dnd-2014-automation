@@ -4,15 +4,14 @@ import { reactionAvailable, reserveReaction } from "./combat.mjs";
 import { chooseFor } from "./decisions.mjs";
 import { activeToken, availableUses, escape, form, local, noTotalCover, paladinSaveDC, readDocument,
   runOnce, select, sendNotice, targetDescriptor, warn } from "./foundry.mjs";
-import { auraRange, payloadSource, sourcesInRange } from "./high-level.mjs";
-import { activePower, canAct, lateFeature } from "./progression.mjs";
+import { payloadSource, sourcesInRange } from "./high-level.mjs";
+import { activePower, canAct, lateFeature, lateRule } from "./progression.mjs";
 import { isMeleeWeapon, legacyFeature, MODULE, paladinLevel } from "./rules.mjs";
 
 const HANDLED = Symbol("paladinDamageHandled");
 const SENTINEL = Symbol("undyingSentinel");
 const RAW_DAMAGE = Symbol("paladinRawDamage");
 const OFFERING = Symbol("paladinDamageOffer");
-const guardians = ["divine-allegiance", "aura-of-the-guardian"];
 
 function hpOf(actor) {
   return actor.system.attributes?.hp;
@@ -135,7 +134,8 @@ export async function adjustAttack(attack, activity) {
     const target = readDocument(record.token);
     if (!target?.actor || target.parent !== source.parent || !noTotalCover(source, target)) continue;
     if (!critical && !hits.includes(record.token)) {
-      const defenders = sourcesInRange(target, 10, token => lateFeature(token.actor, "glorious-defense")
+      const defenders = sourcesInRange(target, owner => lateRule(owner, "glorious-defense", "radius"),
+        token => lateFeature(token.actor, "glorious-defense")
         && canAct(token.actor) && canSee(token, target) && reactionAvailable(token)
         && availableUses(lateFeature(token.actor, "glorious-defense")));
       for (const defender of defenders) {
@@ -167,11 +167,23 @@ export async function adjustAttack(attack, activity) {
   }
 }
 
+function offeredProtection(source, target) {
+  const actor = source.actor;
+  const divine = "divine-allegiance";
+  if (lateFeature(actor, divine) && measureWithin(source, target, lateRule(actor, divine, "radius"))) return divine;
+  const guardian = "aura-of-the-guardian";
+  const size = paladinLevel(actor) >= 18 ? "greaterRadius" : "radius";
+  if (lateFeature(actor, guardian) && measureWithin(source, target, lateRule(actor, guardian, size))) return guardian;
+}
+
 function coveringPaladins(actor) {
   const token = activeToken(actor);
-  return sourcesInRange(token, auraRange, source => source !== token && canAct(source.actor) && reactionAvailable(source)
-    && guardians.some(key => lateFeature(source.actor, key)
-      && (key !== "divine-allegiance" || measureWithin(source, token, 5))));
+  if (!token?.parent) return [];
+  return [...token.parent.tokens].flatMap(source => {
+    if (source === token || !canAct(source.actor) || !reactionAvailable(source)) return [];
+    const feature = offeredProtection(source, token);
+    return feature ? [{ source, feature }] : [];
+  });
 }
 
 function couldStayStanding(actor, amount) {
@@ -188,9 +200,7 @@ export async function applyDamageWithChoices(actor, damages, options={}) {
   if (!guards.length && !sentinel) return actor.applyDamage(damages, { ...options, [HANDLED]: true });
   const amount = actor.calculateDamage(damages, { ...options, [HANDLED]: true })?.amount ?? 0;
   if (amount > 0) {
-    for (const guard of guards) {
-      const feature = lateFeature(guard.actor, "divine-allegiance") && measureWithin(guard, activeToken(actor), 5)
-        ? "divine-allegiance" : "aura-of-the-guardian";
+    for (const { source: guard, feature } of guards) {
       const chosen = await chooseFor(guard.actor, feature, { target: actor.name, amount }, { reaction: true });
       if (!chosen) continue;
       await guard.actor.applyDamage(amount, { ignore: true, isDelta: true, [HANDLED]: true });
@@ -239,11 +249,12 @@ async function savingChoices(message) {
   if (roll.total < dc || !["int", "wis", "cha"].includes(ability) || !game.user.isActiveGM || !actorToken) return;
   const from = payloadSource(game.messages.get(message.system.origin));
   if (!from.actor?.isOwner || from.actor === actor) return;
-  for (const watcher of sourcesInRange(actorToken, 30, token => lateFeature(token.actor, "vigilant-rebuke")
+  for (const watcher of sourcesInRange(actorToken, owner => lateRule(owner, "vigilant-rebuke", "radius"),
+    token => lateFeature(token.actor, "vigilant-rebuke")
     && canSee(token, actorToken) && reactionAvailable(token))) {
     if (!await chooseFor(watcher.actor, "vigilant-rebuke", { target: from.actor.name }, { reaction: true })) continue;
     const mod = watcher.actor.system.abilities.cha.mod;
-    const damage = await new Roll("2d8 + @mod", { mod }).evaluate();
+    const damage = await new Roll(lateRule(watcher.actor, "vigilant-rebuke", "damage"), { ...watcher.actor.getRollData(), mod }).evaluate();
     await from.actor.applyDamage([{ type: "force", value: Math.max(0, damage.total) }], { isDelta: true });
   }
 }

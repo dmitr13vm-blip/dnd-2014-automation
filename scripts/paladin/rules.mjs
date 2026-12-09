@@ -1,4 +1,6 @@
-export const MODULE = "dnd-2014-automation";
+import { automationEnabled, MODULE, ruleValue } from "../rule-config.mjs";
+
+export { MODULE };
 export const PALADIN_PACK = `${MODULE}.paladin-2014`;
 export const STYLES = ["defense", "dueling", "great-weapon-fighting", "protection"];
 
@@ -9,7 +11,7 @@ export function paladinLevel(actor) {
 
 export function legacyFeature(actor, id) {
   return actor?.itemTypes?.feat?.find(item =>
-    item.system.identifier === id && item.system.source?.rules === "2014"
+    item.system.identifier === id && item.system.source?.rules === "2014" && automationEnabled("paladin", item)
   );
 }
 
@@ -25,11 +27,11 @@ export function isLayOnHandsTarget(actor) {
   return Boolean(actor?.system.attributes?.hp) && !["undead", "construct"].includes(creatureKind(actor));
 }
 
-export function healingCost(healing, remedies, remaining) {
+export function healingCost(healing, remedies, remaining, remedyCost=5) {
   if (!Number.isSafeInteger(healing) || healing < 0 || !Number.isSafeInteger(remedies) || remedies < 0) return null;
   if (healing && remedies) return null;
-  const cost = healing + 5 * remedies;
-  return cost > 0 && cost <= remaining ? cost : null;
+  const cost = healing + remedyCost * remedies;
+  return (healing > 0 || remedies > 0) && cost <= remaining ? cost : null;
 }
 
 export function spellSlots(actor) {
@@ -39,9 +41,10 @@ export function spellSlots(actor) {
   }).sort((a, b) => a.level - b.level);
 }
 
-export function smiteDice(level, targetKind) {
-  const extra = Number(targetKind === "fiend" || targetKind === "undead");
-  return Math.min(5, level + 1) + extra;
+export function smiteDice(level, targetKind, document) {
+  const rule = field => ruleValue("divine-smite", field, document);
+  const extra = ["fiend", "undead"].includes(targetKind) ? rule("favorite") : 0;
+  return Math.max(0, Math.trunc(Math.min(rule("maximum"), level + rule("offset")) + extra));
 }
 
 export function isMeleeWeapon(item) {
@@ -55,7 +58,7 @@ export function equipped(actor, kinds) {
 }
 
 export function styleItem(actor, style) {
-  return actor.itemTypes.feat?.find(item => item.flags?.[MODULE]?.paladinStyle === style);
+  return actor.itemTypes.feat?.find(item => item.flags?.[MODULE]?.paladinStyle === style && automationEnabled("paladin", item));
 }
 
 export function duelingApplies(actor, item, mode) {
@@ -69,11 +72,13 @@ export function greatWeaponApplies(item, mode, actionType) {
     && (item.system.properties?.has("two") || item.system.properties?.has("ver"));
 }
 
-export function rerollWeaponDice(formula) {
+export function rerollWeaponDice(formula, threshold=2) {
   // Native weapon dice are the leading term. Leave damage riders and any existing reroll rule in place.
-  return formula.replace(/^(\s*\d*d\d+)(?![a-z\d])/i, "$1ro<=2");
+  return threshold > 0 ? formula.replace(/^(\s*\d*d\d+)(?![a-z\d])/i, "$1ro<=" + Math.trunc(threshold)) : formula;
 }
 
 export function preparationLimit(actor) {
-  return Math.max(1, (actor.system.abilities?.cha?.mod ?? 0) + Math.floor(paladinLevel(actor) / 2));
+  const rule = field => ruleValue("paladin", field, actor.classes?.paladin ?? actor);
+  return Math.max(Math.trunc(rule("minimumPrepared")), (actor.system.abilities?.cha?.mod ?? 0)
+    + Math.floor(paladinLevel(actor) / rule("preparationDivisor")) + Math.trunc(rule("preparationExtra")));
 }

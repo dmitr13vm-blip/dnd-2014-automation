@@ -1,5 +1,6 @@
+import { automationEnabled, passesRule, ruleValue } from "../rule-config.mjs";
 import { measureWithin } from "../geometry.mjs";
-import { activeToken, escape, form, local, noTotalCover, runOnce, select, sendNotice, warn } from "./foundry.mjs";
+import { activeToken, escape, form, local, noTotalCover, readDocument, runOnce, select, sendNotice, warn } from "./foundry.mjs";
 import { reactionAvailable, reserveReaction } from "./combat.mjs";
 import { chooseFor } from "./decisions.mjs";
 import { canAct } from "./progression.mjs";
@@ -102,11 +103,11 @@ export async function offerCounterspell(message) {
   return false;
 }
 
-function riteEffect(rite, source, partner) {
+function riteEffect(rite, source, partner, item) {
   const changes = {
-    "coming-of-age": [{ key: "system.rolls.ability.check.bonus", type: "add", value: "1d4" }],
-    dedication: [{ key: "system.rolls.ability.save.bonus", type: "add", value: "1d4" }],
-    wedding: [{ key: "system.attributes.ac.bonus", type: "add", value: 2 }]
+    "coming-of-age": [{ key: "system.rolls.ability.check.bonus", type: "add", value: ruleValue("ceremony", "comingOfAge", item) }],
+    dedication: [{ key: "system.rolls.ability.save.bonus", type: "add", value: ruleValue("ceremony", "dedication", item) }],
+    wedding: [{ key: "system.attributes.ac.bonus", type: "add", value: ruleValue("ceremony", "weddingAC", item) }]
   }[rite] ?? [];
   return {
     name: local(`Rite.${rite}`), img: "icons/svg/aura.svg", type: "base",
@@ -141,7 +142,7 @@ export async function resolveCeremony(activity, message, choice, rows) {
   for (const [index, row] of rows.entries()) {
     if (row.actor.getFlag(MODULE, `rites.${choice}`)) continue;
     const partner = choice === "wedding" ? rows[1 - index].token?.uuid : undefined;
-    await row.actor.createEmbeddedDocuments("ActiveEffect", [{ ...riteEffect(choice, actor, partner), origin: activity.item.uuid }]);
+    await row.actor.createEmbeddedDocuments("ActiveEffect", [{ ...riteEffect(choice, actor, partner, activity.item), origin: activity.item.uuid }]);
     if (["coming-of-age", "dedication", "wedding"].includes(choice)) await row.actor.setFlag(MODULE, `rites.${choice}`, true);
   }
 }
@@ -154,7 +155,10 @@ export function registerRites(supported) {
       if (rite?.type !== "wedding") continue;
       const partner = fromUuidSync(rite.partner);
       if (!partner?.actor?.isOwner) continue;
-      const disabled = token.parent !== partner.parent || !measureWithin(token, partner, 30);
+      const item = readDocument(effect.origin);
+      if (!automationEnabled("spells", item)) continue;
+      const distance = ruleValue("ceremony", "weddingDistance", item);
+      const disabled = token.parent !== partner.parent || !passesRule(measureWithin(token, partner, distance), item);
       const other = partner.actor.effects.find(entry => entry.getFlag(MODULE, "rite")?.partner === token.uuid);
       for (const entry of [effect, other]) if (entry && entry.disabled !== disabled) {
         void runOnce(`${entry.uuid}.rite-range`, () => entry.update({ disabled }));

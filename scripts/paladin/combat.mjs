@@ -1,7 +1,8 @@
+import { passesRule, requirementMode, ruleValue } from "../rule-config.mjs";
 import {
-  MODULE, duelingApplies, equipped, greatWeaponApplies, paladinLevel, rerollWeaponDice, styleItem
+  MODULE, duelingApplies, equipped, greatWeaponApplies, isMeleeWeapon, paladinLevel, rerollWeaponDice, styleItem
 } from "./rules.mjs";
-import { activeToken, form, local, noTotalCover, readDocument, select, targetTokens, warn } from "./foundry.mjs";
+import { activeToken, confirmRule, form, local, noTotalCover, readDocument, select, targetTokens, warn } from "./foundry.mjs";
 
 function actorEffects(actor, key) {
   return actor.effects?.filter(effect => !effect.disabled && !effect.isSuppressed
@@ -19,12 +20,14 @@ export function updateWeaponDamage(process, roll) {
   const { actor, item } = process.subject ?? {};
   if (!actor || !roll.base || !item || paladinLevel(actor) < 2) return;
   const mode = process.attackMode ?? item.system.attackModes?.[0]?.value;
-  if (styleItem(actor, "dueling") && duelingApplies(actor, item, mode)) {
-    roll.data.dlaDueling = 2;
+  const dueling = styleItem(actor, "dueling");
+  if (dueling && passesRule(duelingApplies(actor, item, mode), dueling) && isMeleeWeapon(item)) {
+    roll.data.dlaDueling = ruleValue("dueling", "bonus", dueling);
     roll.parts.push("@dlaDueling");
   }
-  if (styleItem(actor, "great-weapon-fighting") && greatWeaponApplies(item, mode, process.subject.getActionType(mode))) {
-    roll.parts[0] = rerollWeaponDice(roll.parts[0]);
+  const great = styleItem(actor, "great-weapon-fighting");
+  if (great && isMeleeWeapon(item) && passesRule(greatWeaponApplies(item, mode, process.subject.getActionType(mode)), great)) {
+    roll.parts[0] = rerollWeaponDice(roll.parts[0], ruleValue("great-weapon-fighting", "threshold", great));
   }
   if (isSacredWeapon(actor, item)) {
     const properties = new Set(roll.options?.properties ?? []);
@@ -51,7 +54,8 @@ function reactionCycle(token) {
 
 function canProtect(token) {
   const actor = token.actor;
-  return actor && paladinLevel(actor) >= 2 && styleItem(actor, "protection") && equipped(actor, ["shield"])
+  const style = actor && styleItem(actor, "protection");
+  return actor && paladinLevel(actor) >= 2 && style && (!ruleValue("protection", "requireShield", style) || equipped(actor, ["shield"]))
     && !["incapacitated", "unconscious", "dead", "stunned", "paralyzed", "petrified", "blinded"]
       .some(status => actor.statuses.has(status))
     && !actorEffects(actor, "turned").length;
@@ -66,8 +70,8 @@ export function reactionAvailable(source) {
     && !(mark?.cycle === cycle && reactionSpent(mark.id));
 }
 
-export async function reserveReaction(source) {
-  if (!reactionAvailable(source)) return warn("ReactionSpent");
+export async function reserveReaction(source, document=source?.actor) {
+  if (!source?.actor || !await confirmRule(reactionAvailable(source), "ReactionSpent", undefined, document)) return false;
   await source.actor.setFlag(MODULE, "reactionCycle", reactionCycle(source));
   return true;
 }
@@ -78,12 +82,16 @@ function reactionSpent(id) {
 
 export async function activateProtection(actor) {
   const source = activeToken(actor);
-  if (!source || !canProtect(source)) return warn("NeedShield");
+  const style = styleItem(actor, "protection");
+  if (!source || !style) return warn("NeedShield");
+  if (!await confirmRule(canProtect(source), "NeedShield", undefined, style)) return;
   const cycle = reactionCycle(source);
   const old = actor.getFlag(MODULE, "protection");
-  if (actor.getFlag(MODULE, "reactionCycle") === cycle
-    || (old?.cycle === cycle && reactionSpent(old.id))) return warn("ReactionSpent");
-  const defenders = targetTokens(source, 5, token => token !== source);
+  const canReact = actor.getFlag(MODULE, "reactionCycle") !== cycle && !(old?.cycle === cycle && reactionSpent(old.id));
+  if (!await confirmRule(canReact, "ReactionSpent", undefined, style)) return;
+  const range = ruleValue("protection", "range", style, 5);
+  const candidates = [...source.parent.tokens].filter(token => token !== source && token.actor && (!token.hidden || game.user.isGM));
+  const defenders = requirementMode(style) === "strict" ? targetTokens(source, range, token => candidates.includes(token)) : candidates;
   const attackers = [...source.parent.tokens].filter(token => token !== source && token.actor
     && (token.object?.isVisible || game.user.isGM)
     && !token.actor.statuses.has("invisible") && noTotalCover(source, token));
@@ -95,11 +103,13 @@ export async function activateProtection(actor) {
   if (!choice) return;
   const target = defenders.find(token => token.id === choice.get("protected"));
   const attacker = attackers.find(token => token.id === choice.get("attacker"));
-  if (!target || !attacker || target === attacker || !canProtect(source)) return warn("InvalidTarget");
+  if (!target || !attacker || target === attacker) return warn("InvalidTarget");
+  const inRange = targetTokens(source, range).includes(target);
+  if (!await confirmRule(inRange, "InvalidTarget", undefined, style)) return;
 
   await actor.setFlag(MODULE, "protection", {
     id: foundry.utils.randomID(), cycle: reactionCycle(source), source: source.uuid,
-    target: target.uuid, attacker: attacker.uuid
+    target: target.uuid, attacker: attacker.uuid, override: !inRange || !canReact || !canProtect(source)
   });
   ui.notifications.info(local("ProtectionReady", { target: target.name, attacker: attacker.name }));
 }
@@ -117,12 +127,15 @@ export function configureAttack(config, _dialog, message) {
   const victim = readDocument(target.token);
   if (!source || !victim || victim.parent !== source.parent || source.actor.statuses.has("invisible")) return;
 
-  for (const protector of targetTokens(victim, 5, token => token !== victim && token !== source)) {
+  for (const protector of victim.parent.tokens) {
+    if (protector === victim || protector === source || !protector.actor) continue;
     const mark = protector.actor.getFlag(MODULE, "protection");
-    if (mark?.source !== protector.uuid || mark.attacker !== source.uuid || mark.target !== victim.uuid
-      || mark.cycle !== reactionCycle(protector) || reactionSpent(mark.id) || !canProtect(protector)
-      || protector.actor.getFlag(MODULE, "reactionCycle") === mark.cycle
-      || !noTotalCover(protector, source)) continue;
+    const style = styleItem(protector.actor, "protection");
+    if (!style || mark?.source !== protector.uuid || mark.attacker !== source.uuid || mark.target !== victim.uuid
+      || mark.cycle !== reactionCycle(protector) || reactionSpent(mark.id)) continue;
+    const valid = canProtect(protector) && targetTokens(victim, ruleValue("protection", "range", style, 5)).includes(protector)
+      && protector.actor.getFlag(MODULE, "reactionCycle") !== mark.cycle && noTotalCover(protector, source);
+    if (!passesRule(valid, style) && !(mark.override && requirementMode(style) === "warn")) continue;
     for (const roll of config.rolls) roll.options.disadvantage = true;
     foundry.utils.setProperty(message.data, `flags.${MODULE}.protectionUsed`, mark.id);
     break;

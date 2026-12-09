@@ -1,3 +1,4 @@
+import { automationEnabled, ruleValue } from "./rule-config.mjs";
 import { escape, form, local, runOnce, select, warn } from "./paladin/foundry.mjs";
 import { MODULE } from "./paladin/rules.mjs";
 
@@ -22,7 +23,9 @@ function catalog() {
 }
 
 function sourceBackground(actor) {
-  return actor.itemTypes.background?.find(item => item.getFlag(MODULE, "backgroundGear") || item.getFlag(MODULE, "rewarded"));
+  return actor.itemTypes.background?.find(item => automationEnabled("origins", item)
+    && ruleValue("background", "autoEquipment", item)
+    && (item.getFlag(MODULE, "backgroundGear") || item.getFlag(MODULE, "rewarded")));
 }
 
 export function chosenTools(background) {
@@ -104,6 +107,8 @@ async function loadout(background, recipe, documents, origins) {
     : group.find(({ item }) => item.id === formData.get(`gear-${i}`)));
   if (picked.some(item => !item)) return;
   const currency = { ...recipe.currency };
+  const gold = ruleValue("background", "gold", background);
+  if (gold != null) currency.gp = Math.trunc(gold);
   for (const [denomination, amount] of Object.entries(bonus?.currency ?? {})) {
     currency[denomination] = (currency[denomination] ?? 0) + amount;
   }
@@ -202,7 +207,8 @@ export function registerBackgrounds(supported) {
   };
   Hooks.on("dnd5e.dropCreateItems", (sheet, items, options) => {
     if (!supported() || !sheet.actor?.isOwner || sheet.actor.itemTypes.background?.length) return;
-    const background = items.find(item => item.type === "background" && item.getFlag(MODULE, "backgroundHouse"));
+    const background = items.find(item => item.type === "background"
+      && automationEnabled("origins", item) && item.getFlag(MODULE, "backgroundHouse"));
     if (!background) return;
     void runOnce(`${sheet.actor.uuid}.background-house`, () => selectHouse(sheet, background, items, options));
     return false;

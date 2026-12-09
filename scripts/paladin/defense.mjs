@@ -1,19 +1,23 @@
+import { ruleValue } from "../rule-config.mjs";
 import { enqueue, local, runOnce } from "./foundry.mjs";
 import { MODULE, styleItem } from "./rules.mjs";
 
 const FORMULAS = "system.attributes.ac.formulas";
 const TRACKING = "defenseFormula";
 const FLAG = `flags.${MODULE}.${TRACKING}`;
-const DEFAULT_FORMULA = "@attributes.ac.armor + @attributes.ac.clamped.dex + 1";
+const formulaFor = item => {
+  const bonus = ruleValue("defense", "bonus", item);
+  return `@attributes.ac.armor + @attributes.ac.clamped.dex ${bonus < 0 ? "-" : "+"} ${Math.abs(bonus)}`;
+};
 const queues = new Map();
 
 function sourceFormulas(actor) {
   return actor.system._source.attributes.ac.formulas ?? [];
 }
 
-function nativeMatch(formula) {
+function nativeMatch(formula, item) {
   return formula.armored === true && formula.shielded == null
-    && formula.formula?.replace(/\s/g, "") === DEFAULT_FORMULA.replace(/\s/g, "");
+    && formula.formula?.replace(/\s/g, "") === formulaFor(item).replace(/\s/g, "");
 }
 
 function oldBonus(item) {
@@ -44,8 +48,8 @@ export async function syncDefense(actor) {
     // Older copies whose bonus was removed stay manually configured.
     if (!legacy && !item.getFlag(MODULE, "nativeDefense")) return;
     // An equivalent formula already added by the GM belongs to that actor independently of the feat.
-    const manual = existing.some(nativeMatch);
-    const entry = { label: local("DefenseFormula"), formula: DEFAULT_FORMULA, armored: true, shielded: null };
+    const manual = existing.some(formula => nativeMatch(formula, item));
+    const entry = { label: local("DefenseFormula"), formula: formulaFor(item), armored: true, shielded: null };
     await actor.update({
       ...(manual ? {} : { [FORMULAS]: [...existing, entry] }),
       [FLAG]: { index: manual ? null : existing.length }

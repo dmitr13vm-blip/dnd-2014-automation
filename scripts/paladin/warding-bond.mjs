@@ -1,5 +1,6 @@
 import { measureWithin } from "../geometry.mjs";
-import { activeToken, enqueue, escape, local, readDocument, runOnce } from "./foundry.mjs";
+import { activeToken, confirmRule, enqueue, escape, local, readDocument, runOnce } from "./foundry.mjs";
+import { automationEnabled, passesRule, requirementMode, ruleValue } from "../rule-config.mjs";
 import { MODULE } from "./rules.mjs";
 
 const KEY = "warding-bond";
@@ -18,8 +19,16 @@ function link(actor) {
   return actor?.effects?.find(effect => active(effect) && effect.getFlag(MODULE, "bondSource"));
 }
 
-function inRange(source, target) {
-  return !source || !target || source.parent === target.parent && measureWithin(source, target, 60);
+function optionsFor(caster, effect) {
+  const data = effect?.getFlag?.(MODULE, "spellEffect");
+  const document = readDocument(data?.item ?? effect?.origin) ?? caster?.itemTypes?.spell?.find(item => item.system.identifier === KEY)
+    ?? caster;
+  return { document, value: field => ruleValue(KEY, field, document) };
+}
+
+function inRange(source, target, { value, document }) {
+  if (!source || !target) return true;
+  return source.parent === target.parent && passesRule(measureWithin(source, target, value("distance")), document);
 }
 
 async function clear(actor) {
@@ -28,15 +37,17 @@ async function clear(actor) {
   }
 }
 
-export async function attachWardingBond(caster, target, sourceToken, apply) {
-  if (!target || !caster.isOwner || !inRange(sourceToken, target)) return;
+export async function attachWardingBond(caster, target, sourceToken, apply, spell) {
+  if (!target || !caster.isOwner || (sourceToken && sourceToken.parent !== target.parent)) return;
+  if (!automationEnabled("spells", spell ?? caster)) return;
   await clear(caster);
   await clear(target.actor);
   const effect = await apply();
   if (!effect) return;
+  const duration = effect.toObject().duration;
   await caster.createEmbeddedDocuments("ActiveEffect", [{
     name: effect.name, img: effect.img, type: "base", origin: effect.origin,
-    duration: { value: 3600, units: "seconds" }, system: { changes: [] },
+    duration, system: { changes: [] },
     flags: { [MODULE]: { bondSource: effect.uuid, bondTokens: { source: sourceToken?.uuid, target: target.uuid } } }
   }]);
 }
@@ -60,11 +71,17 @@ function recordWardDamage(actor, amount, changes) {
   if (!effect) return;
   const data = effect.getFlag(MODULE, "spellEffect");
   const caster = readDocument(data.source);
-  const tokens = link(caster)?.getFlag(MODULE, "bondTokens");
-  if (!caster || caster.system.attributes.hp.value <= 0
-    || !inRange(readDocument(tokens?.source) ?? activeToken(caster), readDocument(tokens?.target) ?? activeToken(actor))) return;
+  const sourceEffect = link(caster);
+  const tokens = sourceEffect?.getFlag(MODULE, "bondTokens");
+  if (!caster) return;
+  const settings = optionsFor(caster, effect);
+  if (!automationEnabled("spells", settings.document) || settings.value("breakAtZero") && caster.system.attributes.hp.value <= 0 && requirementMode(settings.document) === "strict") return;
+  if (!inRange(readDocument(tokens?.source) ?? activeToken(caster), readDocument(tokens?.target) ?? activeToken(actor), settings)
+    && !(requirementMode(settings.document) === "warn" && sourceEffect?.getFlag(MODULE, "bondRangeOverride"))) return;
+  const share = Math.trunc(amount * settings.value("transfer") / 100);
+  if (share <= 0) return;
   const id = foundry.utils.randomID();
-  changes[`${PREFIX}.${id}`] = { ward: effect.id, caster: caster.uuid, amount: Math.trunc(amount) };
+  changes[`${PREFIX}.${id}`] = { ward: effect.id, caster: caster.uuid, amount: share };
 }
 
 function damageReceipt(actor, amount, changes, options) {
@@ -75,7 +92,8 @@ function damageReceipt(actor, amount, changes, options) {
 }
 
 function directHPDamage(actor, changes) {
-  if (!ward(actor)) return;
+  const effect = ward(actor);
+  if (!effect || !optionsFor(readDocument(effect.getFlag(MODULE, "spellEffect").source), effect).value("shareManualHP")) return;
   const hp = actor.system.attributes.hp;
   const updates = foundry.utils.flattenObject(changes);
   const hpFields = Object.keys(updates).filter(key => key !== "_id");
@@ -103,7 +121,38 @@ async function transfer(target, id, receipt) {
         whisper: cast?.whisper, blind: cast?.blind });
     }
   }
-  if (caster.system.attributes.hp.value === 0) await clear(caster);
+  if (caster.system.attributes.hp.value === 0) {
+    await runOnce(`${caster.uuid}.bond-break`, () => checkZero(caster, effect));
+  }
+}
+
+async function checkZero(caster, wardEffect) {
+  const settings = optionsFor(caster, wardEffect);
+  if (!settings.value("breakAtZero") || !automationEnabled("spells", settings.document)) return;
+  if (requirementMode(settings.document) === "effects") return;
+  const effect = link(caster);
+  if (!effect || effect.getFlag(MODULE, "bondZeroOverride")) return;
+  if (await confirmRule(false, "WardingBondZero", { caster: caster.name }, settings.document)) {
+    if (caster.effects.has(effect.id)) await effect.setFlag(MODULE, "bondZeroOverride", true);
+  } else await clear(caster);
+}
+
+async function checkDistance(caster, effect, tokens, settings) {
+  const source = readDocument(tokens.source) ?? activeToken(caster);
+  const target = readDocument(tokens.target);
+  const override = effect.getFlag(MODULE, "bondRangeOverride");
+  if (inRange(source, target, settings)) {
+    if (override) await effect.unsetFlag(MODULE, "bondRangeOverride");
+    return;
+  }
+  if (requirementMode(settings.document) === "warn" && source?.parent === target?.parent) {
+    if (override) return;
+    if (await confirmRule(false, "WardingBondRange", { distance: settings.value("distance") }, settings.document)) {
+      if (caster.effects.has(effect.id)) await effect.setFlag(MODULE, "bondRangeOverride", true);
+      return;
+    }
+  }
+  await clear(caster);
 }
 
 function authority(userId) {
@@ -119,9 +168,14 @@ export function registerWardingBond(supported) {
       if (data?.caster) void enqueue(queues, data.caster,
         () => runOnce(`${actor.uuid}.${id}.bond-transfer`, () => transfer(actor, id, data)));
     }
-    if (actor.isOwner && link(actor) && actor.system.attributes.hp.value === 0
-      && !Object.keys(receipts(changes)).length) {
-      void runOnce(`${actor.uuid}.bond-break`, () => clear(actor));
+    const source = link(actor);
+    const linked = readDocument(source?.getFlag(MODULE, "bondSource"));
+    if (actor.isOwner && source && actor.system.attributes.hp.value > 0 && source.getFlag(MODULE, "bondZeroOverride")) {
+      void runOnce(`${source.uuid}.bond-reset-zero`, () => source.unsetFlag(MODULE, "bondZeroOverride"));
+    }
+    if (actor.isOwner && source && actor.system.attributes.hp.value === 0
+      && optionsFor(actor, linked).value("breakAtZero") && !Object.keys(receipts(changes)).length) {
+      void runOnce(`${actor.uuid}.bond-break`, () => checkZero(actor, linked));
     }
   });
   const partner = effect => {
@@ -149,8 +203,9 @@ export function registerWardingBond(supported) {
     const caster = recipient ? readDocument(recipient.getFlag(MODULE, "spellEffect").source) : token.actor;
     const effect = link(caster);
     const tokens = effect?.getFlag(MODULE, "bondTokens");
-    if (tokens && !inRange(readDocument(tokens.source) ?? activeToken(caster), readDocument(tokens.target))) {
-      void runOnce(`${effect.uuid}.bond-range`, () => clear(caster));
+    const settings = optionsFor(caster, recipient ?? readDocument(effect?.getFlag(MODULE, "bondSource")));
+    if (tokens && automationEnabled("spells", settings.document)) {
+      void runOnce(`${effect.uuid}.bond-range`, () => checkDistance(caster, effect, tokens, settings));
     }
   });
 }

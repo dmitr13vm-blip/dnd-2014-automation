@@ -1,3 +1,4 @@
+import { automationEnabled } from "./rule-config.mjs";
 import { availableUses, escape, form, local, readDocument, select, spendUses } from "./paladin/foundry.mjs";
 import { MODULE } from "./paladin/rules.mjs";
 import { registerTough } from "./tough.mjs";
@@ -12,7 +13,8 @@ const ANTE = "three-dragon-ante";
 const rollKinds = ["attack", "skill", "abilityCheck", "savingThrow", "toolCheck"];
 
 function feature(actor, key) {
-  return actor?.itemTypes?.feat?.find(item => item.system.identifier === key && item.getFlag(MODULE, "originFeature"));
+  return actor?.itemTypes?.feat?.find(item => item.system.identifier === key
+    && automationEnabled("origins", item) && item.getFlag(MODULE, "originFeature"));
 }
 
 function sourceItem(config, message) {
@@ -84,7 +86,7 @@ function installLucky(supported) {
 }
 
 export function registerOrigins(supported) {
-  const ownContent = () => game.system.id === "dnd5e";
+  const ownContent = () => game.system.id === "dnd5e" && automationEnabled("origins");
   registerHalfElf(ownContent);
   registerTough(ownContent);
   registerBackgrounds(ownContent);

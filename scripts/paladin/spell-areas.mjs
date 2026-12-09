@@ -1,4 +1,5 @@
-import { measureWithin } from "../geometry.mjs";
+import { automationEnabled, ruleValue } from "../rule-config.mjs";
+import { measureWithin, toSceneDistance } from "../geometry.mjs";
 import { activeToken, enqueue, escape, form, local, noTotalCover, readDocument, runOnce, select,
   targetTokens } from "./foundry.mjs";
 import { MODULE } from "./rules.mjs";
@@ -14,18 +15,21 @@ export function areaSpell(item) {
 
 function information(effect) {
   const area = effect?.getFlag(MODULE, "spellArea");
-  return area && !effect.disabled && !effect.duration?.expired ? area : null;
+  return area && !effect.disabled && !effect.duration?.expired
+    && automationEnabled("spells", readDocument(area.activity)?.item) ? area : null;
 }
 
 function inArea(data, token, position) {
   const source = readDocument(data.source);
   if (!source || source.parent !== token.parent || !noTotalCover(source, token)) return false;
   if (data.spared?.includes(token.uuid) || source === token && data.key === "spirit-guardians") return false;
-  if (data.key === "spirit-guardians" && !position) return measureWithin(source, token, 15);
   if (data.key !== "spirit-guardians") return tokenInTemplate(token, readDocument(data.template), position);
+  const item = readDocument(data.activity)?.item;
+  const radius = ruleValue(data.key, "radius", item, Number(item?.system.target?.template?.size || 15));
+  if (!position) return measureWithin(source, token, radius);
   const point = token.getMovementOrigin(position);
   const origin = source.getCenterPoint();
-  const pixels = 15 * token.parent.grid.size / token.parent.grid.distance;
+  const pixels = toSceneDistance(token.parent.grid, radius) * token.parent.grid.size / token.parent.grid.distance;
   return Math.hypot(point.x - origin.x, point.y - origin.y) <= pixels;
 }
 
@@ -109,13 +113,25 @@ async function damageFromArea(token, area, combat) {
     await actor.setFlag(MODULE, `areaTurns.${area.cast}`, turn);
     return;
   }
-  const base = area.key === "moonbeam" ? [2, 10, "radiant"]
-    : area.key === "cloudkill" ? [5, 8, "poison"] : [3, 8, area.damage];
-  const [dice, sides, type] = base;
-  const roll = await new Roll(`${dice + area.scaling}d${sides}`).evaluate();
-  await roll.toMessage({ flavor: activity.item.name, speaker: cast?.speaker });
-  await actor.applyDamage([{ type, value: roll.total, properties: new Set(["mgc"]) }], {
-    isDelta: true, multiplier: save.total >= dc ? 0.5 : 1, originatingMessage: cast
+  let item = activity.item;
+  if (area.key === "spirit-guardians") {
+    const parts = activity.damage.toObject().parts.map(part => ({
+      ...part, types: part.types.includes(area.damage) ? [area.damage] : part.types
+    }));
+    item = item.clone({
+      "flags.dnd5e.scaling": area.scaling,
+      [`system.activities.${activity.id}.damage.parts`]: parts
+    }, { keepId: true });
+  } else if (area.scaling) item = item.scaledClone(area.scaling);
+  const scaled = item.system.activities.get(activity.id);
+  const rolls = await scaled.rollDamage({}, { configure: false }, { data: { speaker: cast?.speaker } });
+  if (!rolls?.length) return;
+  const parts = dnd5e.dice.aggregateDamageRolls(rolls, { respectProperties: true }).map(roll => ({
+    type: roll.options.type, value: roll.total, properties: new Set(roll.options.properties ?? [])
+  }));
+  const result = save.total >= dc ? scaled.damage.onSave : "full";
+  if (result === "full" || result === "half") await actor.applyDamage(parts, {
+    isDelta: true, multiplier: result === "half" ? 0.5 : 1, originatingMessage: cast
   });
   await actor.setFlag(MODULE, `areaTurns.${area.cast}`, turn);
 }
@@ -125,15 +141,27 @@ async function speed(token, areas) {
   const slowed = actor.effects.find(effect => effect.getFlag(MODULE, "guardianSlow"));
   const guardians = areas.filter(area => area.key === "spirit-guardians" && inArea(area, token));
   if (slowed && !guardians.length) await slowed.delete();
-  if (!slowed && guardians.length) {
-    const owner = readDocument(guardians[0].source)?.actor;
-    const effect = owner?.effects.find(effect => information(effect)?.cast === guardians[0].cast);
+  if (guardians.length) {
+    const modifiers = guardians.map(area => ({
+      area, percent: ruleValue(area.key, "speedPercent", readDocument(area.activity)?.item)
+    }));
+    const { area, percent } = modifiers.reduce((lowest, entry) => entry.percent < lowest.percent ? entry : lowest);
+    const owner = readDocument(area.source)?.actor;
+    const effect = owner?.effects.find(effect => information(effect)?.cast === area.cast);
+    const changes = ["walk", "swim", "climb", "fly", "burrow"].map(mode => ({
+      key: `system.attributes.movement.speeds.${mode}`, type: "multiply", value: percent / 100
+    }));
+    if (slowed) {
+      if (slowed.getFlag("dnd5e", "dependentOn") !== effect?.uuid
+        || Number(slowed.system.changes[0]?.value) !== percent / 100) {
+        await slowed.update({ "flags.dnd5e.dependentOn": effect?.uuid, "system.changes": changes });
+      }
+      return;
+    }
     await actor.createEmbeddedDocuments("ActiveEffect", [{
       name: local("GuardiansSlow"), img: "icons/svg/aura.svg", type: "base",
       flags: { dnd5e: { dependentOn: effect?.uuid }, [MODULE]: { guardianSlow: true } },
-      system: { changes: ["walk", "swim", "climb", "fly", "burrow"].map(mode => ({
-        key: `system.attributes.movement.${mode}`, type: "multiply", value: 0.5
-      })) }
+      system: { changes }
     }]);
   }
 }

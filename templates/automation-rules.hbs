@@ -1,0 +1,56 @@
+<section class="standard-form scrollable dla-rules" aria-label="{{title}}">
+  <p>{{intro}}</p>
+  {{#if itemSettings}}
+    <div class="form-group">
+      <label for="dla-enabled">{{enabledLabel}}</label>
+      <div class="form-fields">
+        <select id="dla-enabled" name="enabled">
+          {{selectOptions enabledChoices selected=enabled}}
+        </select>
+      </div>
+    </div>
+    <div class="form-group">
+      <label for="dla-mode">{{modeLabel}}</label>
+      <div class="form-fields">
+        <select id="dla-mode" name="mode">
+          {{selectOptions modeChoices selected=mode}}
+        </select>
+      </div>
+    </div>
+  {{else}}
+    <details open>
+      <summary>{{sectionsLabel}}</summary>
+      {{#each sections}}
+        <div class="form-group">
+          <label for="{{name}}">{{label}}</label>
+          <div class="form-fields">
+            <input id="{{name}}" type="checkbox" name="{{name}}" {{checked enabled}}>
+          </div>
+        </div>
+      {{/each}}
+    </details>
+  {{/if}}
+  {{#each groups}}
+    <details {{#if ../itemSettings}}open{{/if}}>
+      <summary>{{title}}</summary>
+      {{#each fields}}
+        <div class="form-group">
+          <label for="{{name}}">{{label}}</label>
+          <div class="form-fields">
+            {{#if choices}}
+              <select id="{{name}}" name="{{name}}">
+                {{selectOptions choices selected=value}}
+              </select>
+            {{else}}
+              <input id="{{name}}" type="{{input}}" name="{{name}}" value="{{value}}" placeholder="{{placeholder}}"
+                {{#if number}}min="{{min}}" max="{{max}}" step="any"{{else}}maxlength="200"{{/if}}>
+            {{/if}}
+          </div>
+        </div>
+      {{/each}}
+    </details>
+  {{/each}}
+  <footer class="form-footer">
+    <button type="submit"><i class="fa-solid fa-save" inert></i> {{save}}</button>
+  </footer>
+</section>

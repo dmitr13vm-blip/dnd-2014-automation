@@ -1,3 +1,4 @@
+import { automationEnabled, ruleValue } from "../rule-config.mjs";
 import { toSceneDistance } from "../geometry.mjs";
 import { activeToken, form, local, noTotalCover, readDocument, runOnce, select, targetTokens, warn } from "./foundry.mjs";
 import { isPaladinSpell } from "./progression.mjs";
@@ -12,18 +13,27 @@ const PURITY = ["blinded", "charmed", "deafened", "frightened", "paralyzed", "po
 export function tierSpell(actor, id) {
   return actor?.effects?.find(effect => {
     const data = effect.getFlag(MODULE, "tierSpell");
-    return data?.spell === id && !effect.disabled && !effect.isSuppressed && !effect.system?.expired;
+    return data?.spell === id && automationEnabled("spells", readDocument(data.item) ?? actor) && !effect.disabled && !effect.isSuppressed && !effect.system?.expired;
   });
 }
 
 function auraSources(actor, key) {
   const target = activeToken(actor);
-  return sourcesInRange(target, 30, source => tierSpell(source.actor, key)
+  const radius = source => {
+    const item = effectItem(tierSpell(source, key));
+    const native = item?.system.target?.template?.size ?? item?.system.range?.value;
+    return ruleValue(key, "radius", item ?? source, Number(native) || 30) ?? 30;
+  };
+  return sourcesInRange(target, radius, source => tierSpell(source.actor, key)
     && (source === target || source.disposition === target.disposition));
 }
 
+function effectItem(effect) {
+  return readDocument(effect?.getFlag(MODULE, "tierSpell")?.item);
+}
+
 function receives(actor, key) {
-  return tierSpell(actor, key) || auraSources(actor, key).length > 0;
+  return tierSpell(actor, key) ?? tierSpell(auraSources(actor, key)[0]?.actor, key);
 }
 
 function originatingSpell(config, message) {
@@ -79,7 +89,7 @@ function statusProtection(effect) {
 
 function enchantment(item) {
   const data = item?.getFlag(MODULE, "tierEnchantment");
-  if (!data) return;
+  if (!data || !automationEnabled("spells", readDocument(data.item) ?? item)) return;
   const caster = readDocument(data.caster);
   return caster?.effects.has(data.concentration) ? data : null;
 }
@@ -102,8 +112,11 @@ function addSpellRolls(config) {
   if (data?.dice && !config.rolls.some(roll => roll.options.dlaTierEnchant)) {
     config.rolls.push(extraRoll(data.element, data.dice, "dlaTierEnchant"));
   }
-  if (receives(config.subject.actor, "crusaders-mantle") && !config.rolls.some(roll => roll.options.dlaMantle)) {
-    config.rolls.push(extraRoll("radiant", "1d4", "dlaMantle"));
+  const mantle = receives(config.subject.actor, "crusaders-mantle");
+  if (mantle && !config.rolls.some(roll => roll.options?.dlaMantle)) {
+    const roll = extraRoll("radiant", ruleValue("crusaders-mantle", "bonus", effectItem(mantle)), "dlaMantle");
+    roll.data = mantle.parent?.getRollData?.() ?? {};
+    config.rolls.push(roll);
   }
 }
 
@@ -133,15 +146,18 @@ async function applyEnchantment(actor, item, effect, scaling) {
   if (!weapon?.isOwner || !actor.effects.has(effect.id)) return;
   const element = holy ? "radiant" : chosen.get("element");
   if (!holy && !ELEMENTS.includes(element)) return;
-  const bonus = holy ? 0 : scaling >= 4 ? 3 : scaling >= 2 ? 2 : 1;
+  const tier = scaling >= 4 ? 3 : scaling >= 2 ? 2 : 1;
+  const bonus = holy ? 0 : tier + Math.trunc(ruleValue("elemental-weapon", "bonusOffset", item));
+  const dice = holy ? ruleValue("holy-weapon", "damage", item) : bonus > 0 ? `${bonus}d4` : null;
   await weapon.setFlag(MODULE, "tierEnchantment", {
-    caster: actor.uuid, concentration: effect.id, element, bonus, dice: holy ? "2d8" : `${bonus}d4`
+    caster: actor.uuid, item: item.uuid, concentration: effect.id, element, bonus, dice
   });
   const held = activeToken(weapon.actor);
   if (holy && held?.isOwner) {
     const previous = { bright: held.light.bright, dim: held.light.dim };
-    const next = { bright: Math.max(previous.bright, toSceneDistance(held.parent.grid, 30)),
-      dim: Math.max(previous.dim, toSceneDistance(held.parent.grid, 60)) };
+    const radius = ruleValue("holy-weapon", "light", item);
+    const next = { bright: Math.max(previous.bright, toSceneDistance(held.parent.grid, radius)),
+      dim: Math.max(previous.dim, toSceneDistance(held.parent.grid, radius * 2)) };
     await effect.setFlag(MODULE, "tierEnchantedLight", { token: held.uuid, previous, next });
     await held.update({ "light.bright": next.bright, "light.dim": next.dim });
   }
@@ -155,7 +171,7 @@ async function spellPostUse(activity, usage, results) {
     if (effect) await actor.endConcentration(effect.id);
     return;
   }
-  if (!isPaladinSpell(item) || !actor.isOwner || (!AURAS.has(key) && !ENCHANTS.has(key))) return;
+  if (!isPaladinSpell(item) || !automationEnabled("spells", item) || !actor.isOwner || (!AURAS.has(key) && !ENCHANTS.has(key))) return;
   const concentration = CONFIG.specialStatusEffects.CONCENTRATING;
   const effect = results.effects?.find(entry => entry.statuses.has(concentration));
   if (!effect) return;
@@ -177,7 +193,7 @@ export function registerHigherSpellHooks(supported) {
     if (supported() && activity.item?.type === "spell") void runOnce(`${activity.uuid}.tier-spell`, () => spellPostUse(activity, ...args));
   });
   Hooks.on("dnd5e.preUseActivity", activity => {
-    if (!supported()) return;
+    if (!supported() || !automationEnabled("spells", activity.item)) return;
     if (activity.id === "DlaTierAuraHeal1" && !tierSpell(activity.actor, "aura-of-vitality")) return warn("NeedSpellAura");
     if (activity.id === "DlaTierHolyBurst" && !tierSpell(activity.actor, "holy-weapon")) return warn("NeedSpellAura");
   });
@@ -196,7 +212,10 @@ export function registerHigherSpellHooks(supported) {
       || (previous?.round === current.round && previous?.combatantId === current.combatantId)) return;
     const actor = combat.combatants.get(current.combatantId)?.actor;
     if (!actor || actor.system.attributes.hp?.value !== 0 || actor.statuses.has("dead")
-      || ["construct", "undead"].includes(actor.system.details?.type?.value) || !receives(actor, "aura-of-life")) return;
-    void runOnce(`${actor.uuid}.life-aura`, () => actor.applyDamage([{ type: "healing", value: 1 }], { isDelta: true }));
+      || ["construct", "undead"].includes(actor.system.details?.type?.value)) return;
+    const aura = receives(actor, "aura-of-life");
+    const value = aura && ruleValue("aura-of-life", "reviveHP", effectItem(aura));
+    if (value > 0) void runOnce(`${actor.uuid}.life-aura`,
+      () => actor.applyDamage([{ type: "healing", value }], { isDelta: true }));
   });
 }
