@@ -47,6 +47,12 @@ function weaponAttack(activity) {
     || activity.item?.getFlag?.(MODULE, "paladinLate")?.key === "dread-lord");
 }
 
+export function untargetedHit(attack) {
+  const die = attack.rolls?.[0]?.d20;
+  return !!die && Number.isFinite(die.total) && die.total !== 1
+    && !(attack.system.targets?.length || attack.system.evaluatedTargets?.length);
+}
+
 function targetsForWeapon(attack, activity) {
   const hits = attackHits(attack);
   return activity.item.getFlag(MODULE, "legacyWeapon") ? hits.slice(0, 1) : hits;
@@ -102,24 +108,26 @@ function rolledDamage(attack) {
 }
 
 export async function rollWeaponDamage(attack, activity) {
-  if (!weaponAttack(activity) || netAttack(activity) || attack.author?.id !== game.user.id) return;
+  const untargeted = untargetedHit(attack);
+  const attackType = activity?.type === "attack" && automationEnabled("weapons", activity.item);
+  if ((!weaponAttack(activity) && !(untargeted && attackType)) || netAttack(activity) || attack.author?.id !== game.user.id) return;
   if (rolledDamage(attack)) return;
   await adjustAttack(attack, activity);
   let targets = targetsForWeapon(attack, activity);
-  if (!targets.length) return;
+  if (!targets.length && !untargeted) return;
 
-  if (await offerClaws(attack, activity, targets[0])) return;
-  const smite = await offerDivineSmite(attack, activity, targets);
-  if (smite) targets = [smite.target];
-  const spell = prepareSpellRider(attack, targets);
+  if (targets.length && await offerClaws(attack, activity, targets[0])) return;
+  const smite = await offerDivineSmite(attack, activity, targets, { untargeted });
+  if (smite?.target) targets = [smite.target];
+  const spell = prepareSpellRider(attack, targets, { untargeted });
   const originRiders = await backgroundAttackRiders(attack, activity, targets);
-  if (!smite && !spell && !originRiders.length && !autoWeaponDamage()) return;
+  if (!untargeted && !smite && !spell && !originRiders.length && !autoWeaponDamage()) return;
   const { ability, ammunitionItem: ammunition, mode: attackMode } = attack.system;
   const flags = { automaticDamage: { attack: attack.id, kind: "weapon" } };
   const damage = { ability, ammunition, attackMode, isCritical: Boolean(attack.rolls[0]?.isCritical) };
 
   if (spell) {
-    flags.spellSmiteReceipt = { actor: spell.actor.uuid, token: spell.target.token, pending: spell.pending };
+    flags.spellSmiteReceipt = { actor: spell.actor.uuid, token: spell.target?.token ?? null, pending: spell.pending };
     if (spell.roll) damage.rolls = [spell.roll];
   }
   if (smite) {
@@ -241,7 +249,7 @@ export function registerWeaponCombat(supported) {
     if (!supported() || attack?.type !== "attack" || !subject?.actor || attack.author?.id !== game.user.id
       || pendingAttacks.has(attack.id)) return;
     const pending = enqueue(attackQueues, subject.actor.uuid,
-      () => runOnce(`${attack.id}.weapon-damage`, () => weaponAttack(subject)
+      () => runOnce(`${attack.id}.weapon-damage`, () => weaponAttack(subject) || untargetedHit(attack)
         ? rollWeaponDamage(attack, subject) : adjustAttack(attack, subject)));
     pendingAttacks.set(attack.id, pending);
     void pending.finally(() => pendingAttacks.delete(attack.id));

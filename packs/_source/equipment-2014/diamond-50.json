@@ -1,0 +1,43 @@
+{
+  "_id": "DlaCmp7cdf617e46",
+  "_key": "!items!DlaCmp7cdf617e46",
+  "type": "loot",
+  "name": "Diamond (50 gp)",
+  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
+  "effects": [],
+  "system": {
+    "identifier": "diamond-50",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>A diamond that can serve as the reusable component for Chromatic Orb.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.01,
+      "units": "lb"
+    },
+    "price": {
+      "value": 50,
+      "denomination": "gp"
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Алмаз (50 зм)",
+        "description": "<p>Алмаз для заклинания «Хроматическая сфера». Не расходуется.</p>"
+      },
+      "gearDetails": true,
+      "spellComponent": {
+        "spells": [
+          "chromatic-orb"
+        ],
+        "value": 50,
+        "label": "Алмаз (50 зм)"
+      }
+    }
+  }
+}

@@ -1,3 +1,6 @@
+import { registerActivityVisuals } from "./activity-visuals.mjs";
+import { registerTurnActions } from "./paladin/turn-actions.mjs";
+import { registerCastingRequirements } from "./paladin/casting-components.mjs";
 import { registerRuleSettings } from "./rule-settings.mjs";
 import { automationEnabled, requirementMode } from "./rule-config.mjs";
 import { registerGearDetails } from "./gear-details.mjs";
@@ -142,7 +145,7 @@ Hooks.once("init", () => {
     scope: "world",
     config: true,
     type: Boolean,
-    default: false
+    default: true
   });
 
   game.settings.register(MODULE, "autoWeaponDamage", {
@@ -167,8 +170,11 @@ Hooks.once("init", () => {
     applySavingThrowAuras(AURAS, config, message, scene, CONST.TOKEN_DISPOSITIONS);
   });
   registerVisualHooks();
+  registerActivityVisuals();
   saveSheets.register(Hooks);
   registerPaladinHooks(supported);
+  registerCastingRequirements();
+  registerTurnActions();
   registerOrigins(supported);
   registerWeaponCombat(() => supported() && automationEnabled("weapons"));
   registerVampireHooks(() => supported() && automationEnabled("vampire"), waitForAttack);

@@ -75,7 +75,8 @@ export function availablePaladinSpells(documents, actor) {
   return new Map(documents.flatMap(spell => {
     const key = spell.system.identifier;
     if (oathKeys.has(key)) return [[key, { spell, always: true }]];
-    if (spell.getFlag(MODULE, "paladinSpell") && spell.system.level > 0 && spell.system.level <= maxLevel) {
+    if (spell.getFlag(MODULE, "paladinSpell") && spell.system.level > 0 && spell.system.level <= maxLevel
+      && !(spell.getFlag(MODULE, "paladinTceSpell") && actor.getFlag?.(MODULE, "tashaExpandedSpells") === false)) {
       return [[key, { spell, always: false }]];
     }
     return [];

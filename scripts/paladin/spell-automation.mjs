@@ -1,3 +1,5 @@
+import { registerUtilityCantrips, resolveUtilityCantrip } from "./cantrips.mjs";
+import { beginDetection, registerDetection } from "./detect-alignment.mjs";
 import { automationEnabled, passesRule, requirementMode, ruleValue } from "../rule-config.mjs";
 import { inheritedRollMode } from "../chat-mode.mjs";
 import { measureWithin, toSceneDistance } from "../geometry.mjs";
@@ -21,7 +23,8 @@ const targetTypes = new Set(["ally", "creature", "enemy", "monster"]);
 const askTarget = new Set(["bless", "shield-of-faith", "sanctuary", "command", "warding-bond", "cure-wounds",
   "compelled-duel", "healing-word", "aid", "heroism", "beacon-of-hope", "prayer-of-healing", "death-ward",
   "haste", "protection-from-energy", "lesser-restoration", "greater-restoration", "remove-curse",
-  "protection-from-poison", "protection-from-evil-and-good", "revivify", "raise-dead", "healing-touch"]);
+  "protection-from-poison", "protection-from-evil-and-good", "revivify", "raise-dead", "healing-touch",
+  "ceremony", "guidance", "resistance", "spare-the-dying"]);
 const effectChoices = new Set(["bestow-curse", "blindness-deafness", "calm-emotions", "enhance-ability",
   "protection-from-energy"]);
 const repeatSaves = new Map([
@@ -134,8 +137,8 @@ function layoutTargets(message, ready) {
   }
   const rawCount = message.system.target?.affects?.count;
   const activity = message.getAssociatedActivity?.({ scaled: true });
-  const cap = rawCount?.includes?.("@") && activity
-    ? new Roll(rawCount, activity.getRollData()).evaluateSync().total : Number(rawCount);
+  const cap = activity?.item?.system.identifier === "ceremony" && message.getFlag(MODULE, "spellChoice") === "wedding" ? 2
+    : rawCount?.includes?.("@") && activity ? new Roll(rawCount, activity.getRollData()).evaluateSync().total : Number(rawCount);
   const bypass = alternativeTargets(message) || requirementMode(activity?.item) === "effects";
   return [...byActor.values()].slice(0, !bypass && cap > 0 ? cap : undefined);
 }
@@ -287,6 +290,10 @@ async function resolveUsage(message) {
     && (alternativeTargets(message) || passesRule(validSpellTarget(key, token.actor), activity.item))
     && (key !== "healing-touch" || token.actor !== source));
   const targets = await canCastOn(activity, source, candidates, message);
+  if (await resolveUtilityCantrip(activity, message, targets)) {
+    await message.setFlag(MODULE, "spellResolved", true);
+    return;
+  }
   const templates = await nativeEffects(activity, message);
   const duration = activity.duration;
   const timed = Boolean(toSeconds[duration?.units] && Number(duration.value));
@@ -297,6 +304,11 @@ async function resolveUsage(message) {
   const parts = damageParts(roll);
   let rows = targets.map(token => ({ token, actor: token.actor }));
   if (isSelf) rows = [{ token: message.getAssociatedToken?.(), actor: source }];
+  if (key === "detect-evil-and-good") {
+    await beginDetection(activity, message, ready.concentration);
+    await message.setFlag(MODULE, "spellResolved", true);
+    return;
+  }
   if (key === "compelled-duel") {
     const [target] = targets;
     if (targets.length === 1) await resolveCompelledDuel(activity, message, target, ready.concentration);
@@ -393,7 +405,8 @@ function targetPrompt(activity, usage, dialog, message) {
     && (key !== "lesser-restoration" || validSpellTarget(key, target.actor)) && (!target.hidden || game.user.isGM);
   const inRange = target => targetInRange(source, target, range, false) && validSpellTarget(key, target.actor);
   const mode = requirementMode(activity.item);
-  const cap = Number(affects.count) || (key === "beacon-of-hope" || String(affects.count).includes("@") ? Infinity : 1);
+  const cap = key === "ceremony" && usage.dlaSpellChoice === "wedding" ? 2
+    : Number(affects.count) || (["beacon-of-hope", "word-of-radiance"].includes(key) || String(affects.count).includes("@") ? Infinity : 1);
   const records = message.data?.system?.targets ?? [];
   const issue = key === "warding-bond" ? "WardingBondTarget"
     : key === "lesser-restoration" ? "RestorationNoTarget" : "InvalidTarget";
@@ -415,7 +428,7 @@ function targetPrompt(activity, usage, dialog, message) {
     });
     return false;
   }
-  if (!source || usage.dlaSelectedSpellTargets) return;
+  if (activity.type === "attack" || !source || usage.dlaSelectedSpellTargets) return;
   const targets = [...source.parent.tokens].filter(target => target.actor && visible(target)
     && (mode !== "strict" || inRange(target)));
   if (!targets.length) return warn(issue);
@@ -447,14 +460,14 @@ async function markReady(activity, results) {
   const area = areaTargets(results.templates ?? []);
   const chosen = key === "spirit-shroud" ? [...message.system.targets].map(target => target.token) : undefined;
   const candidates = layoutTargets(message, { area, placedTemplate });
-  if (activity.target.template?.type && !placedTemplate && !candidates.length) {
+  if (key !== "detect-evil-and-good" && activity.target.template?.type && !placedTemplate && !candidates.length) {
     await message.setFlag(MODULE, "spellNeedsTemplate", true);
     return;
   }
   const concentration = message.system.concentration
     ?? results.effects?.find(effect => effect.statuses.has(CONFIG.specialStatusEffects.CONCENTRATING))?.id;
   const ready = { area, placedTemplate, chosen, concentration };
-  if (handlesDamage && (candidates.length || affects === "self") && !["heroism", "aid"].includes(key)) {
+  if (handlesDamage && (candidates.length || affects === "self") && !["heroism", "aid", "spare-the-dying"].includes(key)) {
     await message.setFlag(MODULE, "spellDamagePending", ready);
     const targets = candidates.map(targetDescriptor);
     const rolls = await activity.rollDamage({}, { configure: true }, {
@@ -848,6 +861,8 @@ export function registerSpellAutomation(supported) {
   registerBeaconOfHope(supported, actor => spellEffects(actor, "beacon-of-hope").length > 0);
   registerAreaSpells(supported);
   registerRites(supported);
+  registerDetection(supported);
+  registerUtilityCantrips(supported);
   Hooks.once("setup", () => {
     installSanctuary(supported);
     addTemporaryBonusRolls(supported);
@@ -866,11 +881,14 @@ export function registerSpellAutomation(supported) {
     }
     if (!supported() || !moduleSpell(activity.item) || !activity.actor) return;
     const key = activity.item.system.identifier;
+    if (key === "detect-evil-and-good") (usage.create ??= {}).measuredTemplate = false;
     if (mistyStep(activity) && !mistyCaster(activity)) {
       return warn("MistyStepNoToken");
     }
-    if (targetPrompt(activity, usage, dialog, message) === false) return false;
-    if (assignSpellChoice(activity, usage, dialog, message) === false) return false;
+    if (key === "ceremony" && assignSpellChoice(activity, usage, dialog, message) === false) return false;
+    if ((key !== "ceremony" || usage.dlaSpellChoice !== "bless-water")
+      && targetPrompt(activity, usage, dialog, message) === false) return false;
+    if (key !== "ceremony" && assignSpellChoice(activity, usage, dialog, message) === false) return false;
     if (key === "spirit-guardians" && activity.type === "utility" && !usage.dlaAreaChoice) {
       void runOnce(`${activity.uuid}.area-choice`, () => chooseAreaOptions(activity, usage, dialog, message));
       return false;

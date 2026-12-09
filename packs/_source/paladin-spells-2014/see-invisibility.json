@@ -44,15 +44,15 @@
     "level": 2,
     "school": "div",
     "materials": {
-      "value": "A pinch of talc and a small sprinkling of silver powder",
+      "value": "a pinch of talc and silver powder",
       "consumed": false,
       "cost": 0,
       "supply": 0
     },
     "properties": [
-      "vocal",
+      "material",
       "somatic",
-      "material"
+      "vocal"
     ],
     "activities": {
       "dnd5eactivity000": {

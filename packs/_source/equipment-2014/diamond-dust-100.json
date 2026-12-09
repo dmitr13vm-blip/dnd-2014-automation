@@ -1,0 +1,44 @@
+{
+  "_id": "DlaCmp1b9e2db147",
+  "_key": "!items!DlaCmp1b9e2db147",
+  "type": "loot",
+  "name": "Diamond Dust (100 gp)",
+  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
+  "effects": [],
+  "system": {
+    "identifier": "diamond-dust-100",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Diamond dust for Stoneskin.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.03,
+      "units": "lb"
+    },
+    "price": {
+      "value": 100,
+      "denomination": "gp"
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Алмазная пыль (100 зм)",
+        "description": "<p>Порция алмазной пыли для заклинания «Каменная кожа».</p>"
+      },
+      "gearDetails": true,
+      "spellComponent": {
+        "spells": [
+          "stoneskin",
+          "nondetection"
+        ],
+        "value": 100,
+        "label": "Алмазная пыль (100 зм)"
+      }
+    }
+  }
+}

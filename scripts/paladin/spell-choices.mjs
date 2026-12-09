@@ -139,6 +139,16 @@ export async function resolveCeremony(activity, message, choice, rows) {
     return;
   }
   if (rows.length !== (choice === "wedding" ? 2 : 1)) return warn("InvalidTarget");
+  if (["coming-of-age", "dedication", "wedding"].includes(choice)) {
+    if (new Set(rows.map(row => row.actor.uuid)).size !== rows.length
+      || rows.some(row => row.actor.getFlag(MODULE, `rites.${choice}`))) return warn("InvalidTarget");
+    for (const row of rows) {
+      if (!await chooseFor(row.actor, "ceremony-consent", { caster: actor.name, target: row.actor.name, rite: choice })) {
+        await sendNotice(actor, `<p>${escape(local("CeremonyDeclined", { target: row.actor.name }))}</p>`, message.whisper);
+        return;
+      }
+    }
+  }
   for (const [index, row] of rows.entries()) {
     if (row.actor.getFlag(MODULE, `rites.${choice}`)) continue;
     const partner = choice === "wedding" ? rows[1 - index].token?.uuid : undefined;

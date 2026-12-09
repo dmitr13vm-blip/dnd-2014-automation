@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOath000002",
   "name": "Oath of the Ancients",
   "type": "subclass",
-  "img": "modules/dnd-2014-automation/assets/abilities/healing-gauntlet.webp",
+  "img": "modules/dnd-2014-automation/assets/oaths/oath-of-the-ancients.webp",
   "system": {
     "identifier": "oath-of-the-ancients",
     "classIdentifier": "paladin",
@@ -93,7 +93,11 @@
         "description": "<p>Паладины Клятвы древних поддерживают надежду, защищают жизнь и красоту, радуются миру и вдохновляют окружающих. Варианты Божественного канала — «Гнев природы» и «Изгнание неверных». На 7-м, 15-м и 20-м уровнях они получают «Ауру оберега», «Бессмертного стража» и «Древнего защитника».</p>",
         "oldDescription": "811c9dc5",
         "oldBook": "Player's Handbook (2014)",
-        "previousImage": "systems/dnd5e/icons/svg/subclass.svg"
+        "previousImage": "modules/dnd-2014-automation/assets/abilities/healing-gauntlet.webp",
+        "previousImageAliases": [
+          "systems/dnd5e/icons/svg/subclass.svg",
+          "modules/dnd-2014-automation/assets/abilities/healing-gauntlet.webp"
+        ]
       }
     }
   }

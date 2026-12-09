@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOath000007",
   "name": "Oath of Redemption",
   "type": "subclass",
-  "img": "modules/dnd-2014-automation/assets/abilities/healing-gauntlet.webp",
+  "img": "modules/dnd-2014-automation/assets/oaths/oath-of-redemption.webp",
   "system": {
     "identifier": "oath-of-redemption",
     "classIdentifier": "paladin",
@@ -93,7 +93,11 @@
         "description": "<p>Паладины Клятвы искупления сначала ищут мирное решение. Они дают другим шанс измениться и проявляют терпение и рассудительность, решая, когда необходимо применить силу. Варианты Божественного канала — «Посланник мира» и «Упрёк жестокому». На 7-м, 15-м и 20-м уровнях они получают «Ауру стража», «Духа-защитника» и «Посланника искупления».</p>",
         "oldDescription": "811c9dc5",
         "oldBook": "Xanathar’s Guide to Everything",
-        "previousImage": "systems/dnd5e/icons/svg/subclass.svg"
+        "previousImage": "modules/dnd-2014-automation/assets/abilities/healing-gauntlet.webp",
+        "previousImageAliases": [
+          "systems/dnd5e/icons/svg/subclass.svg",
+          "modules/dnd-2014-automation/assets/abilities/healing-gauntlet.webp"
+        ]
       }
     }
   }

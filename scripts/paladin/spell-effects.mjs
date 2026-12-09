@@ -1,3 +1,4 @@
+import { noteSpent } from "./turn-actions.mjs";
 import { automationEnabled, passesRule, ruleValue } from "../rule-config.mjs";
 import { MODULE, isMeleeWeapon } from "./rules.mjs";
 import { activeToken, form, local, readDocument, select, sendNotice, targetTokens, warn } from "./foundry.mjs";
@@ -16,13 +17,15 @@ const SMITES = {
 
 function isOurSpell(item) {
   return automationEnabled("spells", item) && item?.type === "spell"
-    && item._stats.compendiumSource?.startsWith(`Compendium.${MODULE}.paladin-spells-2014.Item.`);
+    && (item.getFlag(MODULE, "contentLocale") || item.pack === `${MODULE}.paladin-spells-2014`
+      || item._stats?.compendiumSource?.startsWith(`Compendium.${MODULE}.paladin-spells-2014.Item.`));
 }
 
 function concentrationEffect(actor, results) {
   const concentration = CONFIG.specialStatusEffects.CONCENTRATING;
-  const effect = results.effects?.find(row => row.statuses.has(concentration));
-  if (effect && actor.effects.has(effect.id)) return effect;
+  const id = results.message?.system?.concentration;
+  const effect = actor.effects.get(id) ?? results.effects?.find(row => actor.effects.has(row.id) && row.statuses.has(concentration));
+  if (effect?.statuses.has(concentration)) return effect;
   return null;
 }
 
@@ -30,10 +33,9 @@ export async function registerSpellUse(activity, usage, results) {
   const { item, actor } = activity;
   if (!actor?.isOwner || !isOurSpell(item)) return;
   const spell = item.system.identifier;
-  const active = concentrationEffect(actor, results);
-  if (!active) return;
-
-  if (spell in SMITES) {
+  if (Object.hasOwn(SMITES, spell)) {
+    const active = concentrationEffect(actor, results);
+    if (!active) return;
     await actor.setFlag(MODULE, "pendingSmite", {
       spell, effect: active.id, expires: game.time.worldTime + (Number(active.duration.remaining) || 60),
       scaling: Math.max(0, Number(results.message?.system?.scaling ?? usage.scaling) || 0),
@@ -61,11 +63,10 @@ export async function resolveCompelledDuel(activity, message, target, concentrat
   });
 }
 
-function pendingSmite(message) {
+function pendingSmite(message, untargeted) {
   if (message.type !== "attack" || !message.isContentVisible || !(game.user.isGM || message.author?.id === game.user.id)) {
     return null;
   }
-  if (!game.user.isGM && message.system.displayResult === false) return null;
   const actor = message.getAssociatedActor();
   const activity = message.getAssociatedActivity();
   if (!actor?.isOwner || activity?.item?.type !== "weapon") return null;
@@ -75,9 +76,9 @@ function pendingSmite(message) {
     || !automationEnabled("spells", readDocument(pending.item) ?? actor)) return null;
   if (!rule.ranged && (!isMeleeWeapon(activity.item) || activity.getActionType(message.system.mode) !== "mwak")) return null;
   const resolution = message.getFlag(MODULE, "paladinAttackResolution");
-  const targets = message.system.evaluatedTargets.filter(target => !resolution?.misses.includes(target.token)
+  const targets = (message.system.evaluatedTargets ?? []).filter(target => !resolution?.misses.includes(target.token)
     && (!target.isMiss || resolution?.hits.includes(target.token)));
-  return targets.length ? { actor, pending, rule, targets } : null;
+  return targets.length || untargeted ? { actor, pending, rule } : null;
 }
 
 async function targetEffect(target, actor, pending, status) {
@@ -103,9 +104,9 @@ function spellRider(pending, rule) {
     options: { type: rule.type, types: [rule.type], properties: ["mgc"] } };
 }
 
-export function prepareSpellRider(attack, targets) {
-  const data = pendingSmite(attack);
-  if (!data || targets.length !== 1) return;
+export function prepareSpellRider(attack, targets, { untargeted=false }={}) {
+  const data = pendingSmite(attack, untargeted);
+  if (!data || (targets.length !== 1 && !untargeted)) return;
   const target = targets[0];
   return { ...data, target, roll: spellRider(data.pending, data.rule) };
 }
@@ -113,11 +114,13 @@ export function prepareSpellRider(attack, targets) {
 export async function resolveSpellHit(message, victim) {
   const receipt = message?.getFlag?.(MODULE, "spellSmiteReceipt");
   if (!receipt || !victim.isOwner || victim.getFlag(MODULE, `spellSmiteEffects.${message.id}`)) return;
-  const target = readDocument(receipt.token);
+  const attack = message.getOriginatingMessage?.();
+  const target = receipt.token ? readDocument(receipt.token) : activeToken(victim);
   const actor = readDocument(receipt.actor);
+  if (attack && attack.getAssociatedActor()?.uuid !== actor?.uuid) return;
   const pending = receipt.pending;
   const rule = SMITES[pending.spell];
-  if (!rule || !actor?.effects.has(pending.effect) || target?.actor.uuid !== victim.uuid) return;
+  if (!rule || !actor?.effects.has(pending.effect) || target?.actor?.uuid !== victim.uuid) return;
   await victim.setFlag(MODULE, `spellSmiteEffects.${message.id}`, true);
   if (["searing-smite", "branding-smite"].includes(pending.spell)) {
     await targetEffect(target, actor, pending);
@@ -151,6 +154,21 @@ function spellMarks(actor) {
     const mark = effect.getFlag(MODULE, "spellMark");
     return !effect.disabled && mark && automationEnabled("spells", readDocument(mark.item));
   });
+}
+
+export function burningSmite(actor) {
+  return spellMarks(actor).find(effect => effect.getFlag(MODULE, "spellMark")?.spell === "searing-smite");
+}
+
+export async function extinguishSmite(actor) {
+  const effect = burningSmite(actor);
+  if (!effect?.isOwner) return;
+  const mark = effect.getFlag(MODULE, "spellMark");
+  if (!await form(effect.name, `<p>${local("ExtinguishSmitePrompt")}</p>`)) return;
+  await effect.delete();
+  const caster = readDocument(mark.actor);
+  if (caster?.isOwner && caster.effects.has(mark.effect)) await caster.endConcentration(mark.effect);
+  await noteSpent(actor, "action", activeToken(actor));
 }
 
 export async function processSpellTurn(actor) {

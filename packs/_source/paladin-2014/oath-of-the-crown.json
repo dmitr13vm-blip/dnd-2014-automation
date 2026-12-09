@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOath000005",
   "name": "Oath of the Crown",
   "type": "subclass",
-  "img": "modules/dnd-2014-automation/assets/abilities/radiant-shield.webp",
+  "img": "modules/dnd-2014-automation/assets/oaths/oath-of-the-crown.webp",
   "system": {
     "identifier": "oath-of-the-crown",
     "classIdentifier": "paladin",
@@ -93,7 +93,11 @@
         "description": "<p>Паладины Клятвы короны защищают цивилизацию, чтят закон, верность, храбрость и личную ответственность. Варианты Божественного канала — «Вызов защитника» и «Перелом хода битвы». На 7-м, 15-м и 20-м уровнях они получают «Божественную верность», «Несгибаемого святого» и «Возвышенного защитника».</p>",
         "oldDescription": "811c9dc5",
         "oldBook": "Sword Coast Adventurer's Guide",
-        "previousImage": "systems/dnd5e/icons/svg/subclass.svg"
+        "previousImage": "modules/dnd-2014-automation/assets/abilities/radiant-shield.webp",
+        "previousImageAliases": [
+          "systems/dnd5e/icons/svg/subclass.svg",
+          "modules/dnd-2014-automation/assets/abilities/radiant-shield.webp"
+        ]
       }
     }
   }

@@ -1,0 +1,43 @@
+{
+  "_id": "DlaCmp5efd7d52b2",
+  "_key": "!items!DlaCmp5efd7d52b2",
+  "type": "loot",
+  "name": "Powdered Silver (25 gp)",
+  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
+  "effects": [],
+  "system": {
+    "identifier": "powdered-silver",
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>One dose of powdered silver, consumed by Ceremony.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.1,
+      "units": "lb"
+    },
+    "price": {
+      "value": 25,
+      "denomination": "gp"
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Толчёное серебро (25 зм)",
+        "description": "<p>Одна порция толчёного серебра для заклинания «Церемония». Расходуется при сотворении.</p>"
+      },
+      "gearDetails": true,
+      "spellComponent": {
+        "spells": [
+          "ceremony"
+        ],
+        "value": 25,
+        "label": "Толчёное серебро (25 зм)"
+      }
+    }
+  }
+}

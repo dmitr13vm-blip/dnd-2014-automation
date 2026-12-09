@@ -7,7 +7,7 @@ const pending = new Map();
 const promptActions = new Set([
   "undying-sentinel", "divine-allegiance", "aura-of-the-guardian", "glorious-defense", "glorious-counter",
   "soul-of-vengeance", "relentless-avenger", "living-legend", "living-legend-save", "vigilant-rebuke",
-  "mortal-bulwark", "mortal-plane", "elder-champion", "rebuke-the-violent", "counterspell"
+  "mortal-bulwark", "mortal-plane", "elder-champion", "rebuke-the-violent", "counterspell", "ceremony-consent"
 ]);
 let clientDecisions = Promise.resolve();
 
@@ -43,8 +43,10 @@ function show(actor, request) {
     if (!actor.isOwner || !promptActions.has(action) || (request.expires && Date.now() >= request.expires)) return;
     if (request.spend && !availableUses(resource(actor, request.spend))) return;
     if (request.reaction && !reactionAvailable(activeToken(actor))) return;
-    const label = local(`Late.${action}`);
-    const content = `<p>${escape(local(`Prompt.${action}`, details))}</p>`
+    const consent = action === "ceremony-consent";
+    const label = consent ? local("CeremonyConsent") : local(`Late.${action}`);
+    const content = `<p>${escape(consent ? local("CeremonyConsentPrompt", { ...details, rite: local(`Rite.${details.rite}`) })
+      : local(`Prompt.${action}`, details))}</p>`
       + (choices.length > 1 ? select("option", label, choices.map(({ id, name }) => [id, name])) : "");
     const response = await form(label, content, { modal: true, cancelLabel: local("SkipChoice") });
     if (!response || (request.expires && Date.now() >= request.expires)) return;
@@ -82,7 +84,7 @@ export async function chooseFor(actor, action, details={}, {
   });
   try {
     await ChatMessage.create({
-      whisper: [recipient.id], content: `<p>${escape(local(`Late.${action}`))}</p>`,
+      whisper: [recipient.id], content: `<p>${escape(local(action === "ceremony-consent" ? "CeremonyConsent" : `Late.${action}`))}</p>`,
       flags: { [MODULE]: { optionalPaladinRequest: request } }
     });
   } catch (error) {

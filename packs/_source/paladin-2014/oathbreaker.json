@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOath000004",
   "name": "Oathbreaker",
   "type": "subclass",
-  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
+  "img": "modules/dnd-2014-automation/assets/oaths/oathbreaker.webp",
   "system": {
     "identifier": "oathbreaker",
     "classIdentifier": "paladin",
@@ -93,7 +93,11 @@
         "description": "<p>Клятвопреступник — злой паладин как минимум 3-го уровня, оставивший священную клятву ради тёмных замыслов или злой силы. Доступность варианта решает ведущий. Варианты Божественного канала — «Подчинение нежити» и «Ужасающий облик». На следующих уровнях он получает «Ауру ненависти», «Сверхъестественное сопротивление» и «Владыку ужаса».</p>",
         "oldDescription": "811c9dc5",
         "oldBook": "Dungeon Master's Guide (2014)",
-        "previousImage": "systems/dnd5e/icons/svg/subclass.svg"
+        "previousImage": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
+        "previousImageAliases": [
+          "systems/dnd5e/icons/svg/subclass.svg",
+          "modules/dnd-2014-automation/assets/abilities/oath-blade.webp"
+        ]
       }
     }
   }

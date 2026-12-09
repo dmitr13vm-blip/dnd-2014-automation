@@ -1,0 +1,44 @@
+{
+  "_id": "DlaCmpb3ccbee2a2",
+  "_key": "!items!DlaCmpb3ccbee2a2",
+  "type": "loot",
+  "name": "Diamonds (300 gp)",
+  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
+  "effects": [],
+  "system": {
+    "identifier": "diamonds-300",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>A parcel of diamonds worth 300 gp, consumed by Revivify.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.03,
+      "units": "lb"
+    },
+    "price": {
+      "value": 300,
+      "denomination": "gp"
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Алмазы (300 зм)",
+        "description": "<p>Набор алмазов стоимостью 300 зм для заклинания «Возрождение».</p>"
+      },
+      "gearDetails": true,
+      "spellComponent": {
+        "spells": [
+          "revivify",
+          "chromatic-orb"
+        ],
+        "value": 300,
+        "label": "Алмазы (300 зм)"
+      }
+    }
+  }
+}

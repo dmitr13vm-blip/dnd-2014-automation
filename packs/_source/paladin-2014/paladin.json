@@ -380,6 +380,15 @@
             },
             {
               "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPalStyle00004"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPalStyle00005"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPalStyle00006"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-2014.Item.DlaPalStyle00007"
             }
           ],
           "type": "feat",

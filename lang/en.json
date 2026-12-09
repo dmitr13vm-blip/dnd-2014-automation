@@ -26,6 +26,18 @@
       "ContentLanguage": {
         "Name": "Module content language",
         "Hint": "Sets the language of module names, descriptions, and prompts for this client. Foundry reloads after a change."
+      },
+      "TrackTurnActions": {
+        "Name": "Track actions in combat",
+        "Hint": "Show spent action, bonus action and reaction as conditions. Refresh them at the start of the creature’s turn."
+      },
+      "CastingRequirements": {
+        "Name": "Check spellcasting components",
+        "Hint": "Check silence, free hands, a focus or pouch and specific material components before casting."
+      },
+      "ActivityVisuals": {
+        "Name": "Spell and feature animations",
+        "Hint": "Show procedural effects for spells, smites, Lay on Hands and paladin features on the scene."
       }
     },
     "Paladin": {
@@ -398,7 +410,58 @@
       "MistyStepNoToken": "Select the spellcaster’s token before teleporting.",
       "MistyStepOccupied": "Choose an unoccupied destination you can see.",
       "RestorationNoTarget": "Choose a creature with a disease or a condition Lesser Restoration can end.",
-      "RestorationDisease": "Disease: {name}"
+      "RestorationDisease": "Disease: {name}",
+      "SmiteNoTarget": "No token was targeted. Use Divine Smite with its regular damage?",
+      "DetectionTitle": "Detect Evil and Good",
+      "DetectionNone": "There are no detectable creatures, alignments, or sites within range.",
+      "DetectionKind": {
+        "aberration": "Aberration",
+        "celestial": "Celestial",
+        "elemental": "Elemental",
+        "fey": "Fey",
+        "fiend": "Fiend",
+        "undead": "Undead"
+      },
+      "DetectionSide": {
+        "good": "Good alignment",
+        "evil": "Evil alignment"
+      },
+      "CastSilenced": "You cannot provide the verbal component while silenced.",
+      "CastIncapacitated": "You cannot cast a spell while incapacitated.",
+      "CastMissingMaterial": "Required material component missing: {component}.",
+      "CastFocus": "component pouch or equipped spellcasting focus",
+      "CastHands": "You need a free hand for this spell’s components.",
+      "CeremonySilver": "powdered silver worth 25 gp",
+      "CeremonyConsent": "Consent to Ceremony",
+      "CeremonyConsentPrompt": "{caster} invites {target} to take part in {rite}. Do you consent?",
+      "CeremonyDeclined": "{target} did not consent. The rite has no effect.",
+      "ActionSpent": "Action spent",
+      "BonusSpent": "Bonus action spent",
+      "ReactionSpentStatus": "Reaction spent",
+      "TashaExpanded": "Additional Paladin Spells",
+      "TashaExpandedPrompt": "Add the optional paladin spell list from Tasha’s Cauldron of Everything to your preparation choices?",
+      "HarnessChoice": "Take the optional Harness Divine Power feature? It lets you use Channel Divinity to recover a spell slot.",
+      "MartialVersatility": "Martial Versatility",
+      "MartialVersatilityPrompt": "Would you like to replace your fighting style at this level?",
+      "OneCantripReplacement": "You can replace only one Blessed Warrior cantrip at this level.",
+      "CantripsAlreadySelected": "Blessed Warrior cantrips were already chosen at this level.",
+      "CantripLightColor": "Light color",
+      "CantripWarmLight": "Warm",
+      "CantripWhiteLight": "White",
+      "CantripBlueLight": "Blue",
+      "CantripMendingManual": "Mending can repair one break or tear. Choose the damage to repair manually if the item is not marked damaged.",
+      "CantripRepairItem": "Item to repair",
+      "CantripRepaired": "{item} was repaired.",
+      "Thaumaturgy": {
+        "voice": "Amplify your voice",
+        "flames": "Make flames flicker",
+        "tremor": "Create harmless tremors",
+        "sound": "Create a brief sound",
+        "door": "Open or close an unlocked door",
+        "eyes": "Change the appearance of your eyes"
+      },
+      "ExtinguishSmite": "Put out the flames",
+      "ExtinguishSmitePrompt": "Use your action to extinguish the flames from Searing Smite?"
     },
     "RuleFields": {
       "vampire": {

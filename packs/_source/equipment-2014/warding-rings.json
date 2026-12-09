@@ -1,0 +1,43 @@
+{
+  "_id": "DlaCmp9f97d3dae6",
+  "_key": "!items!DlaCmp9f97d3dae6",
+  "type": "loot",
+  "name": "Pair of Platinum Rings",
+  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
+  "effects": [],
+  "system": {
+    "identifier": "warding-rings",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Two platinum rings worth 50 gp apiece. The caster and target each wear one during Warding Bond.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.04,
+      "units": "lb"
+    },
+    "price": {
+      "value": 100,
+      "denomination": "gp"
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Пара платиновых колец",
+        "description": "<p>Два платиновых кольца по 50 зм. Для «Охранной связи» заклинатель и цель надевают по одному.</p>"
+      },
+      "gearDetails": true,
+      "spellComponent": {
+        "spells": [
+          "warding-bond"
+        ],
+        "value": 100,
+        "label": "Пара платиновых колец"
+      }
+    }
+  }
+}

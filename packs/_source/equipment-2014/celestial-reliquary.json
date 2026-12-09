@@ -1,0 +1,43 @@
+{
+  "_id": "DlaCmpcf6388f2e9",
+  "_key": "!items!DlaCmpcf6388f2e9",
+  "type": "loot",
+  "name": "Golden Celestial Reliquary",
+  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
+  "effects": [],
+  "system": {
+    "identifier": "celestial-reliquary",
+    "source": {
+      "book": "TCE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>A reusable golden reliquary for Summon Celestial.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 1,
+      "units": "lb"
+    },
+    "price": {
+      "value": 500,
+      "denomination": "gp"
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Золотой реликварий небожителя",
+        "description": "<p>Золотой реликварий для «Призыва небожителя».</p>"
+      },
+      "gearDetails": true,
+      "spellComponent": {
+        "spells": [
+          "summon-celestial"
+        ],
+        "value": 500,
+        "label": "Золотой реликварий небожителя"
+      }
+    }
+  }
+}

@@ -6,16 +6,16 @@ const manifest = await read("module.json");
 
 function describe(doc) {
   const { name, description, oldName, oldDescription, oldBook, activities, oldActivities, languages, retiredActivities, previousDescriptions,
-    previousImage, previousTokenImage } =
+    previousNames, previousImage, previousImageAliases, previousTokenImage } =
     doc.flags[manifest.id].contentLocale;
   const system = doc.system;
   return {
     key: `${doc.type}:${system.identifier}`,
     names: { en: doc.name, ru: name },
     descriptions: { en: (system.description ?? system.details.biography).value, ru: description },
-    previous: { name: oldName, description: oldDescription, descriptions: previousDescriptions, book: oldBook },
+    previous: { name: oldName, names: previousNames, description: oldDescription, descriptions: previousDescriptions, book: oldBook },
     appearance: previousImage !== undefined || previousTokenImage !== undefined ? {
-      img: doc.img, oldImg: previousImage, tokenImg: doc.prototypeToken?.texture?.src, oldTokenImg: previousTokenImage
+      img: doc.img, oldImg: previousImage, oldImgs: previousImageAliases, tokenImg: doc.prototypeToken?.texture?.src, oldTokenImg: previousTokenImage
     } : undefined,
     source: system.source,
     languages,

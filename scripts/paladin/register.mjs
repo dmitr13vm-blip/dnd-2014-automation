@@ -20,11 +20,11 @@ import {
 } from "./oaths.mjs";
 import { preparePaladinSpells, syncOathSpells } from "./spellbook.mjs";
 import {
-  configureDuelAttack, endDuelOnAttack, endSpellTurn, processSpellTurn, registerSpellUse,
+  burningSmite, configureDuelAttack, endDuelOnAttack, endSpellTurn, extinguishSmite, processSpellTurn, registerSpellUse,
   restoreBanished, resolveSpellConcentration, resolveSpellHit, staggered
 } from "./spell-effects.mjs";
 
-import { blessedWarrior, ensureHarness, harnessDivinePower, interception, paladinOptions, reduceInterceptedDamage } from "./optional.mjs";
+import { blessedWarrior, offerTashaOptions, harnessDivinePower, interception, paladinOptions, reduceInterceptedDamage } from "./optional.mjs";
 
 const actions = {
   "DlaDivineSense01": [1, activity => divineSense(activity.item)],
@@ -66,7 +66,6 @@ async function hydrateFeatures(actor) {
   if (updates.length) await actor.updateEmbeddedDocuments("Item", updates);
   await syncLateProgression(actor);
   await permanentAlacrity(actor);
-  await ensureHarness(actor);
   syncedActors.add(actor.uuid);
 }
 
@@ -93,7 +92,7 @@ export function registerPaladinHooks(legacy) {
   const supported = () => legacy() && automationEnabled("paladin");
   const spells = () => game.system.id === "dnd5e" && automationEnabled("spells");
   const lateSpells = () => legacy() && spells();
-  registerDecisions(supported);
+  registerDecisions(() => supported() || spells());
   registerDefense(supported);
   registerHighLevelHooks(supported);
   registerHigherSpellHooks(lateSpells);
@@ -169,7 +168,7 @@ export function registerPaladinHooks(legacy) {
   Hooks.on("dnd5e.postBuildDamageRollConfig", (...args) => { if (supported()) updateWeaponDamage(...args); });
 
   Hooks.on("dnd5e.postUseActivity", (activity, usage, results) => {
-    if (lateSpells() && activity.item?.type === "spell") {
+    if (spells() && activity.item?.type === "spell") {
       void runOnce(`${activity.uuid}.spell-activation`, () => registerSpellUse(activity, usage, results));
     }
   });
@@ -201,7 +200,26 @@ export function registerPaladinHooks(legacy) {
     void runOnce(`${actor.uuid}.paladin-options`, () => offerStartingOptions(actor));
   });
 
+  for (const hook of ["renderCharacterActorSheet", "renderNPCActorSheet"]) {
+    Hooks.on(hook, (sheet, html) => {
+      const actor = sheet.actor;
+      const root = html.querySelector?.(".sheet-header") ?? html;
+      if (spells() && actor?.isOwner && burningSmite(actor)) {
+        button(root, "ExtinguishSmite", "extinguish-smite", () => extinguishSmite(actor));
+      }
+    });
+  }
+
   Hooks.on("renderSubclassFlow", (flow, html) => { if (supported()) void openNativeOath(flow, html); });
+  Hooks.on("dnd5e.preAdvancementManagerRender", manager => {
+    const item = manager.clone?.classes?.paladin;
+    const style = item?.advancement?.byType?.ItemChoice?.find(entry => entry.id === "DlaPalStyleAdv02");
+    if (!supported() || !style) return;
+    const extra = ["DlaPalStyle00005", "DlaPalStyle00006", "DlaPalStyle00007"];
+    const pool = style.configuration.pool.filter(entry => !extra.includes(entry.uuid.split(".").at(-1)));
+    if (paladinOptions()) pool.push(...extra.map(id => ({ uuid: `Compendium.${PALADIN_PACK}.Item.${id}` })));
+    style.configuration.updateSource({ pool });
+  });
 
   Hooks.on("closeAdvancementManager", manager => {
     const actor = manager.actor;
@@ -212,7 +230,10 @@ export function registerPaladinHooks(legacy) {
 
   Hooks.on("dnd5e.advancementManagerComplete", ({ actor }) => {
     if (actor?.isOwner && paladinLevel(actor)) {
-      void runOnce(`${actor.uuid}.paladin-spellbook`, () => syncOathSpells(actor));
+      void runOnce(`${actor.uuid}.paladin-level-options`, async () => {
+        if (supported()) await offerTashaOptions(actor, chooseStyle);
+        await syncOathSpells(actor);
+      });
     }
   });
 
@@ -250,7 +271,7 @@ export function registerPaladinHooks(legacy) {
       if (lateSpells()) await endSpellTurn(previous);
     });
     const current = combat.combatant?.actor;
-    if (lateSpells() && current?.isOwner) void runOnce(`${current.uuid}.spell-turn`, () => processSpellTurn(current));
+    if (spells() && current?.isOwner) void runOnce(`${current.uuid}.spell-turn`, () => processSpellTurn(current));
   });
   Hooks.on("updateActor", actor => {
     if (supported()) void runOnce(`${actor.uuid}.oath-expiry`, () => maintainOathEffects(actor));
@@ -271,7 +292,7 @@ export function registerPaladinHooks(legacy) {
   Hooks.on("dnd5e.applyDamage", (actor, amount, options) => {
     if (supported()) void runOnce(`${actor.uuid}.oath-damage`, () => onOathDamage(actor, amount));
     const message = options.originatingMessage ?? options.origin;
-    if (lateSpells() && amount > 0) void runOnce(`${actor.uuid}.spell-smite-effects`, () => resolveSpellHit(message, actor));
+    if (spells() && (amount > 0 || message?.getFlag?.(MODULE, "spellSmiteReceipt"))) void runOnce(`${actor.uuid}.spell-smite-effects`, () => resolveSpellHit(message, actor));
   });
   const staggeringDisadvantage = config => {
     const actor = config.subject?.actor ?? config.subject;

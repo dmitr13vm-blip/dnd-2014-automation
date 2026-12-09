@@ -1,3 +1,4 @@
+import { noteSpent } from "./turn-actions.mjs";
 import { passesRule, requirementMode, ruleValue } from "../rule-config.mjs";
 import { activePower, lateRule } from "./progression.mjs";
 import { waitForAttack } from "../weapon-combat.mjs";
@@ -69,7 +70,11 @@ async function applyTreatment(item, source, target, request) {
   }
 
   const summary = local("HealingApplied", { target: target.name, healing, remedies: effects.length, cost: consumed });
-  await sendNotice(item.actor, `<p>${escape(summary)}</p>`);
+  await ChatMessage.create({
+    speaker: ChatMessage.getSpeaker({ actor: item.actor, token: source }),
+    content: `<p>${escape(summary)}</p>`,
+    flags: { [MODULE]: { activityVisual: { kind: "healing", target: target.uuid } } }
+  });
   return true;
 }
 
@@ -107,7 +112,10 @@ export async function layOnHands(item) {
   if (healingCost(request.healing, request.effectIds.length, mode === "strict" ? remaining : Infinity, remedy) === null) {
     return warn("InvalidHealing");
   }
-  if (target.actor.isOwner) return applyTreatment(item, source, target, request);
+  if (target.actor.isOwner) {
+    if (await applyTreatment(item, source, target, request)) await noteSpent(item.actor, "action", source);
+    return;
+  }
   const message = await ChatMessage.create({
     speaker: ChatMessage.getSpeaker({ actor: item.actor }),
     content: `<p>${escape(local("HealingRequested", { target: target.name }))}</p>`,
@@ -125,10 +133,13 @@ export async function approveHealing(message) {
   const target = readDocument(request?.target);
   if (item?.system.identifier !== "lay-on-hands" || source?.actor !== item.actor || paladinLevel(item.actor) < 1
     || !item.actor.testUserPermission(message.author, CONST.DOCUMENT_OWNERSHIP_LEVELS.OWNER)) return warn("InvalidTarget");
-  if (await applyTreatment(item, source, target, request)) await message.setFlag(MODULE, "healingApplied", true);
+  if (await applyTreatment(item, source, target, request)) {
+    await message.setFlag(MODULE, "healingApplied", true);
+    await noteSpent(item.actor, "action", source);
+  }
 }
 
-function relativePosition(source, target) {
+export function relativePosition(source, target) {
   const a = source.getCenterPoint();
   const b = target.getCenterPoint();
   const grid = source.parent.grid;
@@ -171,6 +182,7 @@ export async function divineSense(item) {
   const source = activeToken(actor);
   if (!source) return warn("SelectPaladin");
   if (!(await spendUses(item, 1))) return;
+  await noteSpent(actor, "action", source);
   const combat = game.combats.active;
   const combatant = combat?.started ? combat.combatants.find(entry => entry.tokenId === source.id) : null;
   senseReports.set(actor.uuid, {

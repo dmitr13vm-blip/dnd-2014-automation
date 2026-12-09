@@ -1,0 +1,44 @@
+{
+  "_id": "DlaCmp8b0225a3a2",
+  "_key": "!items!DlaCmp8b0225a3a2",
+  "type": "loot",
+  "name": "Silver and Iron Powder (100 gp)",
+  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
+  "effects": [],
+  "system": {
+    "identifier": "magic-circle-salts",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>A packet of powdered metal for a Magic Circle or a protection spell.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.2,
+      "units": "lb"
+    },
+    "price": {
+      "value": 100,
+      "denomination": "gp"
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Порошок серебра и железа (100 зм)",
+        "description": "<p>Пакет металлического порошка для «Магического круга» или защитного заклинания.</p>"
+      },
+      "gearDetails": true,
+      "spellComponent": {
+        "spells": [
+          "magic-circle",
+          "protection-from-evil-and-good"
+        ],
+        "value": 100,
+        "label": "Порошок серебра и железа (100 зм)"
+      }
+    }
+  }
+}

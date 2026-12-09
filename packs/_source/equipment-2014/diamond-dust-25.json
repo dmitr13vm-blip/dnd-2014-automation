@@ -1,0 +1,43 @@
+{
+  "_id": "DlaCmp6424e91843",
+  "_key": "!items!DlaCmp6424e91843",
+  "type": "loot",
+  "name": "Diamond Dust (25 gp)",
+  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
+  "effects": [],
+  "system": {
+    "identifier": "diamond-dust-25",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>One dose of diamond dust for Nondetection.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.01,
+      "units": "lb"
+    },
+    "price": {
+      "value": 25,
+      "denomination": "gp"
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Алмазная пыль (25 зм)",
+        "description": "<p>Одна порция алмазной пыли для «Необнаружимости».</p>"
+      },
+      "gearDetails": true,
+      "spellComponent": {
+        "spells": [
+          "nondetection"
+        ],
+        "value": 25,
+        "label": "Алмазная пыль (25 зм)"
+      }
+    }
+  }
+}

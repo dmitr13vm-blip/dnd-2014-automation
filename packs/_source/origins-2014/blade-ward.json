@@ -11,7 +11,8 @@
       "value": ""
     },
     "properties": [
-      "somatic"
+      "somatic",
+      "vocal"
     ],
     "duration": {
       "units": "round",

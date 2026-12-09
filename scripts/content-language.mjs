@@ -96,7 +96,7 @@ export function updatedAppearance(doc) {
 }
 
 function nameFor(name, entry, language) {
-  return [entry.names.en, entry.names.ru, entry.previous.name].includes(name) ? entry.names[language] : name;
+  return [entry.names.en, entry.names.ru, entry.previous.name, ...(entry.previous.names ?? [])].includes(name) ? entry.names[language] : name;
 }
 
 export function localizeDocument(doc, language=contentLanguage()) {
@@ -195,6 +195,18 @@ export function registerContentLanguage() {
   });
 
   Hooks.once("setup", () => {
+    const Sheet = globalThis.dnd5e?.applications?.item?.ItemSheet5e;
+    if (Sheet?.prototype._prepareHeaderContext) {
+      const prepare = Sheet.prototype._prepareHeaderContext;
+      Sheet.prototype._prepareHeaderContext = async function (...args) {
+        const context = await prepare.apply(this, args);
+        const entry = entryFor(this.item);
+        if (entry && context.name?.value === this.item.name) {
+          context.name.editable = nameFor(this.item._source.name, entry, contentLanguage());
+        }
+        return context;
+      };
+    }
     for (const [id, names] of Object.entries(packNames)) {
       const pack = game.packs.get(`${MODULE}.${id}`);
       if (!pack) continue;

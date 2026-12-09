@@ -1,0 +1,43 @@
+{
+  "_id": "DlaCmp70f72e4677",
+  "_key": "!items!DlaCmp70f72e4677",
+  "type": "loot",
+  "name": "Charcoal, Incense and Herbs",
+  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
+  "effects": [],
+  "system": {
+    "identifier": "familiar-incense",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>One dose of materials to burn in a brass brazier for Find Familiar.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.5,
+      "units": "lb"
+    },
+    "price": {
+      "value": 10,
+      "denomination": "gp"
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Уголь, благовония и травы",
+        "description": "<p>Набор для «Поиска фамильяра». Компоненты сжигаются в медной жаровне.</p>"
+      },
+      "gearDetails": true,
+      "spellComponent": {
+        "spells": [
+          "find-familiar"
+        ],
+        "value": 10,
+        "label": "Уголь, благовония и травы"
+      }
+    }
+  }
+}

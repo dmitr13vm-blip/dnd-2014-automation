@@ -47,7 +47,7 @@
     "materials": {
       "value": "Diamonds worth 300gp, which the spell consumes.",
       "consumed": true,
-      "cost": 100,
+      "cost": 300,
       "supply": 0
     },
     "properties": [

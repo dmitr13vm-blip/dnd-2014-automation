@@ -28,8 +28,9 @@
       }
     },
     "properties": [
-      "vocal",
-      "concentration"
+      "concentration",
+      "somatic",
+      "vocal"
     ],
     "activities": {
       "DlaTierSpellCast": {

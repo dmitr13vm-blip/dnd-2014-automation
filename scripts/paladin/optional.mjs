@@ -1,3 +1,4 @@
+import { noteSpent } from "./turn-actions.mjs";
 import { requirementMode, ruleValue } from "../rule-config.mjs";
 import { styleItem, MODULE, equipped, legacyFeature, paladinLevel } from "./rules.mjs";
 import { reserveReaction } from "./combat.mjs";
@@ -16,6 +17,8 @@ export async function blessedWarrior(actor) {
   const documents = (await spellPack()?.getDocuments() ?? []).filter(spell => spell.getFlag(MODULE, "blessedWarriorSpell"));
   const old = actor.itemTypes.spell.filter(spell => spell.getFlag(MODULE, "blessedWarriorPrepared"));
   const existing = new Set(old.map(spell => spell.system.identifier));
+  const level = paladinLevel(actor);
+  if (existing.size === 2 && actor.getFlag(MODULE, "blessedWarriorLevel") === level) return warn("CantripsAlreadySelected");
   const switches = documents.map(spell => `<label class="form-group">
     <input type="checkbox" name="spell" value="${escape(spell.id)}" ${existing.has(spell.system.identifier) ? "checked" : ""}>
     ${escape(spell.name)}</label>`).join("");
@@ -33,9 +36,11 @@ export async function blessedWarrior(actor) {
     data.flags[MODULE].blessedWarriorPrepared = true;
     return data;
   });
+  if (existing.size === 2 && added.length > 1) return warn("OneCantripReplacement");
   const removed = old.filter(spell => !keep.has(spell.system.identifier));
   if (added.length) await actor.createEmbeddedDocuments("Item", added);
   if (removed.length) await actor.deleteEmbeddedDocuments("Item", removed.map(spell => spell.id));
+  if (added.length || removed.length) await actor.setFlag(MODULE, "blessedWarriorLevel", level);
 }
 
 export async function ensureHarness(actor) {
@@ -47,6 +52,34 @@ export async function ensureHarness(actor) {
   delete data._id;
   data._stats = { compendiumSource: feature.uuid };
   await actor.createEmbeddedDocuments("Item", [data]);
+}
+
+export async function offerTashaOptions(actor, replaceStyle) {
+  if (!paladinOptions() || !actor.isOwner) return;
+  const level = paladinLevel(actor);
+  if (level >= 2 && actor.getFlag(MODULE, "tashaExpandedSpells") === undefined) {
+    const accepted = await form(local("TashaExpanded"), `<p>${escape(local("TashaExpandedPrompt"))}</p>`,
+      { modal: true, cancelLabel: local("SkipChoice") });
+    await actor.setFlag(MODULE, "tashaExpandedSpells", !!accepted);
+  }
+
+  if (level >= 3 && !legacyFeature(actor, "harness-divine-power") && actor.getFlag(MODULE, "tashaHarness") === undefined) {
+    const accepted = await form(local("HarnessDivinePower"), `<p>${escape(local("HarnessChoice"))}</p>`,
+      { modal: true, cancelLabel: local("SkipChoice") });
+    if (accepted) await ensureHarness(actor);
+    await actor.setFlag(MODULE, "tashaHarness", !!accepted);
+  }
+
+  if (actor.itemTypes.feat.some(item => item.getFlag(MODULE, "paladinStyle") === "blessed-warrior")
+    && actor.getFlag(MODULE, "blessedWarriorLevel") !== level) await blessedWarrior(actor);
+
+  const styles = actor.itemTypes.feat.some(item => item.getFlag(MODULE, "paladinStyle"));
+  if (![4, 8, 12, 16, 19].includes(level) || !styles
+    || (actor.getFlag(MODULE, "tashaVersatilityOffered") ?? []).includes(level)) return;
+  await actor.setFlag(MODULE, "tashaVersatilityOffered", [...(actor.getFlag(MODULE, "tashaVersatilityOffered") ?? []), level]);
+  const decision = await form(local("MartialVersatility"), `<p>${escape(local("MartialVersatilityPrompt"))}</p>`,
+    { modal: true, cancelLabel: local("SkipChoice") });
+  if (decision) await replaceStyle(actor);
 }
 
 function spentSlots(actor) {
@@ -74,6 +107,7 @@ export async function harnessDivinePower(item) {
     _id: entry.id, "system.uses.spent": (entry.system.uses.spent ?? 0) + 1
   })));
   await actor.update({ [`system.spells.${selected.key}.value`]: selected.value + 1 });
+  await noteSpent(actor, "bonus");
   ui.notifications.info(local("SlotRestored", { level: selected.level }));
 }
 

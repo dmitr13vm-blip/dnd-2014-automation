@@ -3,7 +3,7 @@
   "_key": "!items!DlaPalOath000008",
   "name": "Oath of Glory",
   "type": "subclass",
-  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
+  "img": "modules/dnd-2014-automation/assets/oaths/oath-of-glory.webp",
   "system": {
     "identifier": "oath-of-glory",
     "classIdentifier": "paladin",
@@ -93,7 +93,11 @@
         "description": "<p>Паладины Клятвы славы стремятся к подвигам, принимают испытания и воспитывают тело и дух, чтобы раскрыть свой потенциал и помочь союзникам раскрыть их собственный. Варианты Божественного канала — «Непревзойдённый атлет» и «Вдохновляющая кара». На 7-м, 15-м и 20-м уровнях они получают «Ауру стремительности», «Славную защиту» и «Живую легенду».</p>",
         "oldDescription": "811c9dc5",
         "oldBook": "Tasha’s Cauldron of Everything",
-        "previousImage": "systems/dnd5e/icons/svg/subclass.svg"
+        "previousImage": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
+        "previousImageAliases": [
+          "systems/dnd5e/icons/svg/subclass.svg",
+          "modules/dnd-2014-automation/assets/abilities/dawnburst.webp"
+        ]
       }
     }
   }

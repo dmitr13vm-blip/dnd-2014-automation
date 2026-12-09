@@ -2,12 +2,12 @@ import { automationEnabled, requirementMode, ruleValue } from "../rule-config.mj
 import { confirmRule, escape, form, local, readDocument, select, warn } from "./foundry.mjs";
 import { creatureKind, isMeleeWeapon, MODULE, paladinLevel, smiteDice, spellSlots } from "./rules.mjs";
 
-export async function offerDivineSmite(attack, activity, targets) {
+export async function offerDivineSmite(attack, activity, targets, { untargeted=false }={}) {
   const actor = activity.actor ?? attack.getAssociatedActor?.();
   const feature = actor?.itemTypes?.feat?.find(item => item.system.identifier === "divine-smite");
   const document = feature ?? actor;
   if (!actor?.isOwner || !automationEnabled("paladin", document) || !paladinLevel(actor) || !attack.isContentVisible
-    || !targets.length || attack.getFlag(MODULE, "smiteUsed")) return;
+    || (!targets.length && !untargeted) || attack.getFlag(MODULE, "smiteUsed")) return;
   const rule = field => ruleValue("divine-smite", field, document);
   const mode = requirementMode(document);
   const unarmed = activity.item?.type === "weapon" && (activity.item.system.identifier === "unarmed-strike"
@@ -27,14 +27,14 @@ export async function offerDivineSmite(attack, activity, targets) {
   const targetKinds = new Map(targets.map(target => [target.token, creatureKind(
     readDocument(target.token)?.actor ?? readDocument(target.actor))]));
   const [first] = targets;
-  const detail = `<p>${escape(local("SmitePrompt", { target: first.name }))}</p>`;
+  const detail = `<p>${escape(first ? local("SmitePrompt", { target: first.name }) : local("SmiteNoTarget"))}</p>`;
   const targetField = targets.length > 1
     ? select("target", local("Target"), targets.map(target => [target.token, target.name])) : "";
   const choice = await form(local("DivineSmite"), detail + targetField + select("slot", local("Slot"),
     choices.map(slot => {
       const label = slot.key === "pact" ? local("PactSlot") : slot.key ? local("Slot") : local("SmiteWithoutSlot");
-      const dice = smiteDice(slot.level, targetKinds.get(first.token), document) * (critical ? 2 : 1);
-      const preview = targets.length === 1 ? ` · ${local("SmiteDice", { dice, sides, type: damageLabel })}` : "";
+      const dice = smiteDice(slot.level, targetKinds.get(first?.token), document) * (critical ? 2 : 1);
+      const preview = targets.length < 2 ? ` · ${local("SmiteDice", { dice, sides, type: damageLabel })}` : "";
       return [slot.key, `${label} ${slot.level}${slot.key ? ` · ${slot.value}` : ""}${preview}`];
     })), { cancelLabel: local("SkipSmite"), modal: true });
   if (!choice) return;
@@ -44,13 +44,13 @@ export async function offerDivineSmite(attack, activity, targets) {
   const target = targets.length === 1 ? first : targets.find(candidate => candidate.token === choice.get("target"));
   const selection = choices.find(candidate => candidate.key === choice.get("slot"));
   const slot = spellSlots(actor).find(value => value.key === selection?.key);
-  if (!selection || !target || attack.getFlag(MODULE, "smiteUsed")) {
+  if (!selection || (!target && !untargeted) || attack.getFlag(MODULE, "smiteUsed")) {
     warn("SmiteUnavailable");
     return;
   }
   if (!await confirmRule(!!slot, "SmiteUnavailable", undefined, document)) return;
 
-  const dice = smiteDice(selection.level, targetKinds.get(target.token), document);
+  const dice = smiteDice(selection.level, targetKinds.get(target?.token), document);
   if (!dice) return;
   const combat = game.combats.active;
   return {

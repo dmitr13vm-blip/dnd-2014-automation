@@ -11,8 +11,9 @@
       "value": ""
     },
     "properties": [
-      "somatic",
-      "concentration"
+      "concentration",
+      "material",
+      "somatic"
     ],
     "duration": {
       "units": "minute",
@@ -42,6 +43,12 @@
     "source": {
       "book": "PHB",
       "rules": "2014"
+    },
+    "materials": {
+      "value": "a small amount of makeup applied to the face",
+      "cost": 0,
+      "consumed": false,
+      "supply": 0
     }
   },
   "img": "icons/magic/air/wind-swirl-gray-blue.webp",

@@ -1,0 +1,43 @@
+{
+  "_id": "DlaCmpdb6ddfaa00",
+  "_key": "!items!DlaCmpdb6ddfaa00",
+  "type": "loot",
+  "name": "Lead-based Ink",
+  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
+  "effects": [],
+  "system": {
+    "identifier": "lead-based-ink",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>One dose of lead-based ink for Illusory Script.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.1,
+      "units": "lb"
+    },
+    "price": {
+      "value": 10,
+      "denomination": "gp"
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Свинцовые чернила",
+        "description": "<p>Порция свинцовых чернил для «Иллюзорного письма».</p>"
+      },
+      "gearDetails": true,
+      "spellComponent": {
+        "spells": [
+          "illusory-script"
+        ],
+        "value": 10,
+        "label": "Свинцовые чернила"
+      }
+    }
+  }
+}

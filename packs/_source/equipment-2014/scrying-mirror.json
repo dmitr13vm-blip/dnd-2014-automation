@@ -1,0 +1,43 @@
+{
+  "_id": "DlaCmp4af28ad809",
+  "_key": "!items!DlaCmp4af28ad809",
+  "type": "loot",
+  "name": "Silver Scrying Mirror",
+  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
+  "effects": [],
+  "system": {
+    "identifier": "scrying-mirror",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>A reusable silver mirror for Scrying.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 3,
+      "units": "lb"
+    },
+    "price": {
+      "value": 1000,
+      "denomination": "gp"
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Серебряное зеркало для наблюдения",
+        "description": "<p>Многоразовое серебряное зеркало для заклинания «Наблюдение».</p>"
+      },
+      "gearDetails": true,
+      "spellComponent": {
+        "spells": [
+          "scrying"
+        ],
+        "value": 1000,
+        "label": "Серебряное зеркало для наблюдения"
+      }
+    }
+  }
+}

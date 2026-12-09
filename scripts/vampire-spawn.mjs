@@ -116,6 +116,7 @@ function rollDisadvantage(config) {
 function attackRequirements(activity, records, flags) {
   const kind = vampireAttack(activity);
   if (!kind) return null;
+  if (!records.length) return null;
   if (records.length !== 1) return "VampireChooseTarget";
   const target = readDocument(records[0].token);
   const source = activeToken(activity.actor);
@@ -132,7 +133,7 @@ function configureAttack(config, _dialog, message) {
   if (!vampireAttack(activity)) return;
   const mode = requirementMode(activity);
   const records = message.data?.system?.targets ?? [];
-  if (records.length !== 1 || !readDocument(records[0].token)?.actor) return warn("VampireChooseTarget");
+  if (records.length > 1 || (records.length === 1 && !readDocument(records[0].token)?.actor)) return warn("VampireChooseTarget");
   if (mode === "strict") {
     const issue = attackRequirements(activity, records, message.data?.flags?.[MODULE]);
     if (issue) return warn(issue);
@@ -162,20 +163,19 @@ async function biteWilling(activity, target, event) {
 async function multiattack(actor, waitForAttack, item) {
   const attacks = actor.itemTypes.weapon.flatMap(item => [...item.system.activities].filter(vampireAttack));
   let bites = 0;
-  const maximumBites = setting("bites", item ?? actor);
+  const maximumBites = Math.min(1, Math.trunc(setting("bites", item ?? actor)));
   const count = setting("attacks", item ?? actor);
   for (let step=1; step<=count; step++) {
-    const choices = attacks.filter(activity => bites < maximumBites || vampireAttack(activity) !== "bite"
-      || requirementMode(item ?? actor) !== "strict");
+    const choices = attacks.filter(activity => bites < maximumBites || vampireAttack(activity) !== "bite");
+    if (!choices.length) return;
     const selection = await form(local("VampireMultiattack", { step }), select("attack", local("Weapon"),
       choices.map(activity => [activity.id, local(vampireAttack(activity) === "bite" ? "VampireBite" : "VampireClaws")])));
     const activity = choices.find(candidate => candidate.id === selection?.get("attack"));
     if (!activity) return;
-    if (currentTargets().length !== 1) return warn("VampireChooseTarget");
+    if (currentTargets().length > 1) return warn("VampireChooseTarget");
     const target = currentTargets()[0];
     const bite = vampireAttack(activity) === "bite";
-    if (bite && !await confirmRule(bites < maximumBites, "VampireBiteLimit", undefined, item ?? actor)) return;
-    const rolls = bite && !canBite(actor, target) && requirementMode(activity) === "strict"
+    const rolls = bite && target && !canBite(actor, target) && requirementMode(activity) === "strict"
       ? await biteWilling(activity, target) : await activity.rollAttack();
     if (!rolls?.length) return;
     await waitForAttack(rolls[0].parent);

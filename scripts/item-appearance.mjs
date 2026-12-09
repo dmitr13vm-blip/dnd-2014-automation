@@ -48,7 +48,11 @@ async function updateAppearance(actor) {
   for (const item of actor.items) {
     const data = updatedAppearance(item);
     const change = updates.get(item.id) ?? { _id: item.id };
-    if (data?.img && sameImage(item._source.img, data.oldImg)) change.img = data.img;
+    if (data?.img && [data.oldImg, ...(data.oldImgs ?? [])].some(previous => sameImage(item._source.img, previous))) change.img = data.img;
+    if (item.system.identifier === "revivify" && item.getFlag(MODULE, "contentLocale")
+      && item.system.materials.cost === 100 && item.system.materials.value.includes("300")) {
+      change["system.materials.cost"] = 300;
+    }
     const spell = item.system.identifier === "misty-step" && item.getFlag(MODULE, "contentLocale");
     const teleport = spell && item.system.activities.get(MISTY_ACTIVITY);
     if (teleport?.type === "teleport" && !teleport._source.teleport?.override

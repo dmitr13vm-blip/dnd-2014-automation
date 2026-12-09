@@ -1,0 +1,43 @@
+{
+  "_id": "DlaCmp18d653c9f6",
+  "_key": "!items!DlaCmp18d653c9f6",
+  "type": "loot",
+  "name": "Pearl and Owl Feather",
+  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
+  "effects": [],
+  "system": {
+    "identifier": "ritual-pearl",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>A reusable pearl and feather for Identify.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.02,
+      "units": "lb"
+    },
+    "price": {
+      "value": 100,
+      "denomination": "gp"
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Жемчужина и совиное перо",
+        "description": "<p>Жемчужина и совиное перо для заклинания «Опознание».</p>"
+      },
+      "gearDetails": true,
+      "spellComponent": {
+        "spells": [
+          "identify"
+        ],
+        "value": 100,
+        "label": "Жемчужина и совиное перо"
+      }
+    }
+  }
+}

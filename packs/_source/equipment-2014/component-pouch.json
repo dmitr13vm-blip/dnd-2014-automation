@@ -1,0 +1,36 @@
+{
+  "_id": "DlaCmp65381d6806",
+  "_key": "!items!DlaCmp65381d6806",
+  "type": "loot",
+  "name": "Component Pouch",
+  "img": "icons/containers/bags/pouch-leather-brown.webp",
+  "effects": [],
+  "system": {
+    "identifier": "component-pouch",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>A pouch with ordinary material components that have no listed price and are not consumed.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 2,
+      "units": "lb"
+    },
+    "price": {
+      "value": 25,
+      "denomination": "gp"
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Мешочек с компонентами",
+        "description": "<p>Мешочек с обычными материальными компонентами без указанной стоимости, которые не расходуются.</p>"
+      },
+      "gearDetails": true
+    }
+  }
+}

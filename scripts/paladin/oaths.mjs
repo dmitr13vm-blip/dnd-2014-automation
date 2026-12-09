@@ -1,3 +1,4 @@
+import { noteSpent } from "./turn-actions.mjs";
 import { activePower } from "./progression.mjs";
 import { MODULE, creatureKind, legacyFeature, paladinLevel } from "./rules.mjs";
 import { measureWithin, toSceneDistance } from "../geometry.mjs";
@@ -85,6 +86,14 @@ function movementChange(type, value) {
   };
 }
 
+async function spendChannel(pool, item) {
+  if (!await spendUses(pool, 1)) return false;
+  const type = item.system.activities.find(activity => ["action", "bonus", "reaction"].includes(activity.activation.type))
+    ?.activation.type;
+  await noteSpent(item.actor, type, activeToken(item.actor));
+  return true;
+}
+
 function effectImmune(actor, status) {
   return actor.system.traits?.ci?.value?.has(status) ?? false;
 }
@@ -96,7 +105,7 @@ async function sacredWeapon(item, pool, source) {
     weapons.map(weapon => [weapon.id, weapon.name])));
   const weapon = weapons.find(value => value.id === choice?.get("weapon"));
   if (!weapon) return;
-  if (!(await spendUses(pool, 1))) return;
+  if (!(await spendChannel(pool, item))) return;
   const before = { bright: source.light.bright, dim: source.light.dim };
   const raised = {
     bright: Math.max(before.bright, toSceneDistance(source.parent.grid, 20)),
@@ -124,7 +133,7 @@ export async function restoreSacredLight(effect, userId) {
 async function vowOfEnmity(item, pool, source) {
   const selected = await targetsFromForm(source, 10, target => target !== source && canSee(source, target));
   if (!selected) return;
-  if (await spendUses(pool, 1)) await oathEffect(item, item.actor, "vow-of-enmity", {
+  if (await spendChannel(pool, item)) await oathEffect(item, item.actor, "vow-of-enmity", {
     data: { target: selected.targets[0].uuid }
   });
 }
@@ -133,7 +142,7 @@ async function turnCreatures(item, pool, source, key) {
   // The participant confirms whether a creature can see or hear the invocation.
   const selected = await targetsFromForm(source, 30, target => target !== source
     && turns[key].includes(creatureKind(target.actor)), { multiple: true });
-  if (!selected || !checkWrites(selected.targets) || !(await spendUses(pool, 1))) return;
+  if (!selected || !checkWrites(selected.targets) || !(await spendChannel(pool, item))) return;
   const dc = paladinSaveDC(item.actor);
   for (const token of selected.targets) {
     if (await save(token.actor, "wis", dc) === false) await oathEffect(item, token, "turned", {
@@ -146,7 +155,7 @@ async function naturesWrath(item, pool, source) {
   const selected = await targetsFromForm(source, 10, target => target !== source && canSee(source, target),
     { extra: select("ability", local("ChosenSave"), [["str", game.i18n.localize("DND5E.AbilityStr")],
       ["dex", game.i18n.localize("DND5E.AbilityDex")]]) });
-  if (!selected || !checkWrites(selected.targets) || !(await spendUses(pool, 1))) return;
+  if (!selected || !checkWrites(selected.targets) || !(await spendChannel(pool, item))) return;
   const [token] = selected.targets;
   const ability = selected.choice.get("ability");
   const dc = paladinSaveDC(item.actor);
@@ -158,7 +167,7 @@ async function naturesWrath(item, pool, source) {
 
 async function abjureEnemy(item, pool, source) {
   const selected = await targetsFromForm(source, 60, target => target !== source && canSee(source, target));
-  if (!selected || !checkWrites(selected.targets) || !(await spendUses(pool, 1))) return;
+  if (!selected || !checkWrites(selected.targets) || !(await spendChannel(pool, item))) return;
   const [token] = selected.targets;
   if (effectImmune(token.actor, "frightened")) return;
   const disadvantage = ["fiend", "undead"].includes(creatureKind(token.actor));
@@ -192,10 +201,10 @@ export async function channelDivinity(item, key) {
     case "watchers-will": return watchersWill(item, pool, source);
     case "inspiring-smite": return inspiringSmite(item, pool, source);
     case "emissary-of-peace":
-      if (await spendUses(pool, 1)) return oathEffect(item, item.actor, key, { seconds: 600 });
+      if (await spendChannel(pool, item)) return oathEffect(item, item.actor, key, { seconds: 600 });
       break;
     case "peerless-athlete":
-      if (await spendUses(pool, 1)) return oathEffect(item, item.actor, key, {
+      if (await spendChannel(pool, item)) return oathEffect(item, item.actor, key, {
         seconds: 600, changes: [{ key: "flags.dnd5e.powerfulBuild", type: "override", value: "true" }]
       });
       break;
@@ -235,7 +244,7 @@ export async function onOathDamage(actor, amount) {
 async function saveAgainstFear(item, pool, source, key) {
   const selected = await targetsFromForm(source, 30, target => target !== source
     && (key !== "dreadful-aspect" || canSee(target, source)), { multiple: true });
-  if (!selected || !checkWrites(selected.targets) || !(await spendUses(pool, 1))) return;
+  if (!selected || !checkWrites(selected.targets) || !(await spendChannel(pool, item))) return;
   const dc = paladinSaveDC(item.actor);
   for (const token of selected.targets) {
     if (!effectImmune(token.actor, "frightened") && await save(token.actor, "wis", dc) === false) {
@@ -252,7 +261,7 @@ async function controlUndead(item, pool, source) {
   const selected = await targetsFromForm(source, 30, target => target !== source && canSee(source, target)
     && creatureKind(target.actor) === "undead" && Number.isFinite(target.actor.system.details.cr)
     && target.actor.system.details.cr < paladinLevel(item.actor));
-  if (!selected || !checkWrites(selected.targets) || !(await spendUses(pool, 1))) return;
+  if (!selected || !checkWrites(selected.targets) || !(await spendChannel(pool, item))) return;
   const [token] = selected.targets;
   if (await save(token.actor, "wis", paladinSaveDC(item.actor), { source, target: token }) !== false) return;
   const existing = readDocument(item.actor.getFlag(MODULE, "controlledUndead"));
@@ -267,7 +276,7 @@ async function controlUndead(item, pool, source) {
 
 async function championChallenge(item, pool, source) {
   const selected = await targetsFromForm(source, 30, target => target !== source && canSee(source, target), {multiple: true});
-  if (!selected || !checkWrites(selected.targets) || !(await spendUses(pool, 1))) return;
+  if (!selected || !checkWrites(selected.targets) || !(await spendChannel(pool, item))) return;
   const dc = paladinSaveDC(item.actor);
   for (const token of selected.targets) {
     if (await save(token.actor, "wis", dc) === false) await oathEffect(item, token, "champion-challenge", {
@@ -284,7 +293,7 @@ function belowHalfHP(token) {
 async function turnTide(item, pool, source) {
   const selected = await targetsFromForm(source, 30, target => belowHalfHP(target)
     && !target.actor.statuses.has("deafened"), { multiple: true });
-  if (!selected || !checkWrites(selected.targets) || !(await spendUses(pool, 1))) return;
+  if (!selected || !checkWrites(selected.targets) || !(await spendChannel(pool, item))) return;
   const modifier = item.actor.system.abilities.cha.mod;
   const roll = await new Roll(`1d6 + ${modifier}`).evaluate();
   const amount = Math.max(1, roll.total);
@@ -301,7 +310,7 @@ async function watchersWill(item, pool, source) {
   });
   if (!selected) return;
   if (selected.targets.length > limit) return warn("UpToTargets", { limit });
-  if (!checkWrites(selected.targets) || !(await spendUses(pool, 1))) return;
+  if (!checkWrites(selected.targets) || !(await spendChannel(pool, item))) return;
   for (const token of selected.targets) await oathEffect(item, token, "watchers-will");
 }
 
@@ -313,7 +322,7 @@ async function rebukeViolent(item, pool, source) {
   const [token] = selected.targets;
   const damage = Number(selected.choice.get("damage"));
   if (!Number.isSafeInteger(damage) || damage <= 0) return warn("InvalidTarget");
-  if (!checkWrites([token]) || !(await reserveReaction(source)) || !(await spendUses(pool, 1))) return;
+  if (!checkWrites([token]) || !(await reserveReaction(source)) || !(await spendChannel(pool, item))) return;
   const result = await save(token.actor, "wis", paladinSaveDC(item.actor), { source, target: token });
   if (result === null) return;
   const amount = result ? Math.floor(damage / 2) : damage;
@@ -336,7 +345,7 @@ async function inspiringSmite(item, pool, source) {
   const total = assigned.reduce((sum, entry) => sum + entry.amount, 0);
   if (assigned.some(entry => !Number.isSafeInteger(entry.amount) || entry.amount < 0)
     || total > roll.total || total < 1 || receipt.getFlag(MODULE, "inspiringUsed")) return warn("InvalidHealing");
-  if (!(await spendUses(pool, 1))) return;
+  if (!(await spendChannel(pool, item))) return;
   await receipt.setFlag(MODULE, "inspiringUsed", true);
   for (const { token, amount } of assigned) {
     if (amount) await token.actor.applyDamage([{ type: "temphp", value: amount }], { only: "healing" });
@@ -366,7 +375,7 @@ async function guidedStrike(item, pool) {
   await Promise.all([bonus.evaluate(), plus.evaluate()]);
   const amended = roll.constructor.fromTerms([...roll.terms, plus, bonus], roll.options);
   if (amended.total !== roll.total + 10) return warn("GuidedStrikeNoAttack");
-  if (!(await spendUses(pool, 1))) return;
+  if (!(await spendChannel(pool, item))) return;
   try {
     await message.update({
       rolls: [amended.toJSON(), ...message.rolls.slice(1).map(entry => entry.toJSON())],
