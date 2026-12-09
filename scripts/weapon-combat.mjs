@@ -1,3 +1,5 @@
+import { offerGreatWeapon } from "./feats/bonus-attacks.mjs";
+import { sentinelHit } from "./feats/advanced-combat.mjs";
 import { featDamageRiders } from "./feats/hits.mjs";
 import { automationEnabled, passesRule, requirementMode } from "./rule-config.mjs";
 import { barbarianDamageRiders, handleBarbarianHit } from "./barbarian/path-combat.mjs";
@@ -126,6 +128,7 @@ export async function rollWeaponDamage(attack, activity) {
   if (targets.length && await offerClaws(attack, activity, targets[0])) return;
   await handleBarbarianHit(attack, activity, targets, untargeted);
   await handleMonkHit(attack, activity, targets);
+  if (targets.length) await sentinelHit(attack, activity, targets);
   if (targets.length) void runOnce(`${attack.id}.monk-after-hit`, () => monkAfterAttack(attack, activity, targets));
   const barbarian = await barbarianDamageRiders(attack, activity, targets, untargeted);
   const monk = await monkRiders(attack, activity, targets, untargeted);
@@ -166,6 +169,7 @@ export async function rollWeaponDamage(attack, activity) {
     }
     if (rolls?.length) await barbarian.commit?.();
     if (rolls?.length) await monk.commit?.();
+    if (rolls?.length && attack.rolls[0]?.isCritical) void offerGreatWeapon(attack, activity, "critical");
   } finally {
     if (spell && rolledDamage(attack) && spell.actor.getFlag(MODULE, "pendingSmite")?.effect === spell.pending.effect) {
       await spell.actor.unsetFlag(MODULE, "pendingSmite");

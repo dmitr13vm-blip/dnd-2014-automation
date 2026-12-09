@@ -96,6 +96,8 @@ async function choose(activity, usage, dialog, message, options, item) {
 function configure(activity, mark, message) {
   const { item } = activity;
   const { key } = mark;
+  foundry.utils.setProperty(message.data, itemFlag, mark);
+  if (item.getFlag(MODULE, "metamagic")?.key === key) return;
   const itemPatch = { [itemFlag]: mark };
   const property = (name, value) => {
     const source = activity._source[name];
@@ -114,7 +116,6 @@ function configure(activity, mark, message) {
   if (key === "quickened") property("activation", { type: "bonus", value: 1 });
   if (key === "twinned") property("target", { ...activity.target, affects: { ...activity.target.affects, count: "2" } });
   item.updateSource(itemPatch);
-  foundry.utils.setProperty(message.data, itemFlag, mark);
 }
 
 function registerCast(supported) {

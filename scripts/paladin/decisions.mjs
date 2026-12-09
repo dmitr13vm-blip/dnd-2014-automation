@@ -13,7 +13,7 @@ const promptActions = new Set([
   "barbarian-infectious-fury", "barbarian-forced-attack", "barbarian-tail-defense", "barbarian-spirit-shield",
   "barbarian-retaliation", "barbarian-unstable-backlash", "barbarian-desert-retort", "barbarian-sea-retort",
   "barbarian-grapple-defense", "monk-defend", "monk-mastery", "monk-return-missile", "monk-redirect", "monk-sun-shield",
-  "monk-opportunist", "feat-telekinesis", "feat-defensive-duelist", "feat-metallic", "feat-second-chance"
+  "monk-opportunist", "feat-telekinesis", "feat-defensive-duelist", "feat-metallic", "feat-second-chance", "feat-sentinel", "feat-polearm", "feat-mage-slayer"
 ]);
 let clientDecisions = Promise.resolve();
 
@@ -24,6 +24,12 @@ function owner(actor) {
 }
 
 function takingAttack(actor, request, choice) {
+  if (["feat-sentinel", "feat-polearm", "feat-mage-slayer"].includes(request.action)) {
+    void import("../feats/advanced-combat.mjs").then(({ rollFeatCounter }) =>
+      rollFeatCounter(actor, choice, request.details.token, request.action))
+      .catch(error => Hooks.onError(MODULE, error, { log: "error", notify: "error" }));
+    return;
+  }
   if (["monk-opportunist", "monk-return-missile"].includes(request.action)) {
     void import("../monk/reactions.mjs").then(({ rollMonkCounter }) =>
       rollMonkCounter(actor, choice, request.details.token, request.action === "monk-return-missile"))

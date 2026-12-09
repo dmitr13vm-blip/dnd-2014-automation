@@ -59,3 +59,16 @@ test("Metamagic Adept exposes both the original and the two Tasha options", () =
   assert.equal(metamagic.seeking[2], 2);
   assert.equal(metamagic.transmuted[2], 1);
 });
+
+test("Piercer adds one native critical bonus die and preserves the original weapon formula", async () => {
+  const { damageRerolls } = await import("../scripts/feats/advanced-combat.mjs");
+  const piercer = { system: { identifier: "piercer" }, getFlag: (_scope, key) => key === "featRules" ? {} : undefined };
+  const actor = { itemTypes: { feat: [piercer] } };
+  const item = { id: "spear", type: "weapon" };
+  const base = { base: true, parts: ["1d8", "@mod"], options: { type: "piercing", critical: { bonusDice: 1 } } };
+  const radiant = { base: false, parts: ["2d8"], options: { type: "radiant" } };
+  damageRerolls({ subject: { actor, item }, rolls: [base, radiant] });
+  assert.deepEqual(base.parts, ["1d8", "@mod"]);
+  assert.equal(base.options.critical.bonusDice, 2);
+  assert.equal(radiant.options.critical, undefined);
+});

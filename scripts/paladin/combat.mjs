@@ -67,7 +67,7 @@ export function reactionAvailable(source) {
   const actor = source.actor;
   const cycle = reactionCycle(source);
   const mark = actor.getFlag(MODULE, "protection");
-  return !reactionRecorded(source) && actor.getFlag(MODULE, "reactionCycle") !== cycle
+  return !actor.statuses?.has("noReactions") && !reactionRecorded(source) && actor.getFlag(MODULE, "reactionCycle") !== cycle
     && !(mark?.cycle === cycle && reactionSpent(mark.id));
 }
 

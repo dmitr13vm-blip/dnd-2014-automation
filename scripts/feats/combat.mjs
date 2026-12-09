@@ -58,10 +58,6 @@ function modifyDamage(process, _dialog, message) {
   if (base && style === "unarmed" && identifier(item) === "unarmed-strike" && !actor.classes?.monk) {
     base.parts[0] = !held(actor).length && !equippedAt(actor, "shield") ? "1d8" : "1d6";
   }
-  if (base && has(actor, "piercer") && process.isCritical && damageTypes(base).has("piercing")) {
-    const die = base.parts[0]?.match(/\d*d(\d+)/i);
-    if (die) base.parts.push(`1d${die[1]}`);
-  }
   if (item.type !== "spell") return;
   const selection = elementalAdept(actor);
   for (const roll of rollsOf(process)) {

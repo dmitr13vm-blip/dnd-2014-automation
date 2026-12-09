@@ -25,7 +25,7 @@
 JSON.stringify(game.modules.get("dnd-2014-automation").api.diagnostics(), null, 2)
 ```
 
-Ожидаемые значения включают `module: "0.0.24"`, `foundry: "14.369"`, `systemVersion: "6.1.2"`, `rulesVersion: "legacy"` и `aurasEnabled: true`.
+Ожидаемые значения включают `module: "0.0.25"`, `foundry: "14.369"`, `systemVersion: "6.1.2"`, `rulesVersion: "legacy"` и `aurasEnabled: true`.
 
 Чтобы вернуться к прежней сборке, восстановите папку из резервной копии и перезапустите Foundry. При отключении модуля и перезагрузке клиента бонус перестаёт добавляться к новым броскам. Формулы уже сделанных бросков остаются в истории чата.
 

@@ -1046,6 +1046,18 @@
         "feat-second-chance": {
           "title": "Second Chance",
           "prompt": "Spend a reaction and a use to make the attacker reroll?"
+        },
+        "feat-sentinel": {
+          "title": "Sentinel",
+          "prompt": "Make a melee weapon attack against {target}?"
+        },
+        "feat-polearm": {
+          "title": "Polearm Master",
+          "prompt": "Make an opportunity attack against {target}?"
+        },
+        "feat-mage-slayer": {
+          "title": "Mage Slayer",
+          "prompt": "React to the spell cast by {target}?"
         }
       }
     }

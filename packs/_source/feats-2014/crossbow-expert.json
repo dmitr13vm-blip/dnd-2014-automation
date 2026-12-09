@@ -16,13 +16,26 @@
     "description": {
       "value": "<p>Ignore loading on crossbows you are proficient with. Adjacent enemies do not impose disadvantage on your ranged attacks. After an Attack action with a one-handed weapon, you can attack with a held hand crossbow as a bonus action.</p>"
     },
-    "activities": {}
+    "activities": {
+      "DlaFHandCross000": {
+        "_id": "DlaFHandCross000",
+        "name": "Hand Crossbow: Bonus Attack",
+        "type": "utility",
+        "activation": {
+          "type": "special",
+          "value": 1
+        }
+      }
+    }
   },
   "flags": {
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Эксперт в арбалетах",
-        "description": "<p>Игнорируйте «перезарядку» арбалетов с владением. Соседние враги не дают помеху дальнобойным атакам. После действия «Атака» одноручным оружием можно бонусным действием выстрелить из ручного арбалета в руке.</p>"
+        "description": "<p>Игнорируйте «перезарядку» арбалетов с владением. Соседние враги не дают помеху дальнобойным атакам. После действия «Атака» одноручным оружием можно бонусным действием выстрелить из ручного арбалета в руке.</p>",
+        "activities": {
+          "DlaFHandCross000": "Ручной арбалет: бонусная атака"
+        }
       },
       "featRules": {
         "source": "https://dnd.su/feats/141-crossbow-expert/",
