@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgFab3868f73d",
+  "_key": "!items!DlaBgFab3868f73d",
+  "type": "feat",
+  "name": "Mercenary Life",
+  "img": "icons/equipment/shield/heater-steel-boss-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "mercenary-veteran-feature",
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>You can identify mercenary outfits by their marks and find work or lodging through mercenary contacts.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgActc41923cb": {
+        "_id": "DlaBgActc41923cb",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Жизнь наемника",
+        "description": "<p>Ты узнаёшь наёмные отряды по знакам и находишь работу или приют через их контакты.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

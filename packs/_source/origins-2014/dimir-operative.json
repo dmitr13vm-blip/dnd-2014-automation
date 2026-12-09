@@ -1,0 +1,134 @@
+{
+  "_id": "DlaBg092706cfffb",
+  "_key": "!items!DlaBg092706cfffb",
+  "type": "background",
+  "name": "Dimir Operative",
+  "img": "icons/sundries/documents/document-sealed-signatures-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "dimir-operative",
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Establish a cover in another Ravnica guild. You receive that guild’s starting equipment in addition to your Dimir gear.</p>"
+    },
+    "advancement": {
+      "DlaBgAdv63943732": {
+        "_id": "DlaBgAdv63943732",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:dec",
+            "skills:ste"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv6a0fd714": {
+        "_id": "DlaBgAdv6a0fd714",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdva533abea": {
+        "_id": "DlaBgAdva533abea",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "tool:disg"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv9d36a5e6": {
+        "_id": "DlaBgAdv9d36a5e6",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgF9d36a5e6c4",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Оперативник Димиров",
+        "description": "<p>Заведи прикрытие в другой гильдии Равники и получи её стартовое снаряжение вместе с димирским.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaBgGcd8f823633",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG419bdcea0e",
+                "quantity": 3
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG2391e905c7",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "tool": "cover-guild"
+          }
+        ],
+        "currency": {}
+      },
+      "backgroundReference": "/backgrounds/801-dimir-operative/"
+    }
+  }
+}

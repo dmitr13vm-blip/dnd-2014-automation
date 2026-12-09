@@ -1,3 +1,4 @@
+import { backgroundAttackRiders, finishBackgroundRiders } from "./background-combat.mjs";
 import { isPaladinSpell } from "./paladin/progression.mjs";
 import { prepareSpellRider } from "./paladin/spell-effects.mjs";
 import { adjustAttack, applyDamageWithChoices } from "./paladin/reactions.mjs";
@@ -38,6 +39,7 @@ function netAttack(activity) {
 function weaponAttack(activity) {
   return activity?.type === "attack" && (activity.item?.type === "weapon"
     || isPaladinSpell(activity.item)
+    || activity.item?.getFlag?.(MODULE, "originSpell") || activity.item?.getFlag?.(MODULE, "backgroundSpell")
     || activity.actor?.getFlag?.(MODULE, "spellSummon") === "spiritual-weapon"
     || activity.item?.getFlag?.(MODULE, "paladinLate")?.key === "dread-lord");
 }
@@ -83,7 +85,8 @@ export async function rollWeaponDamage(attack, activity) {
   const smite = await offerDivineSmite(attack, activity, targets);
   if (smite) targets = [smite.target];
   const spell = prepareSpellRider(attack, targets);
-  if (!smite && !spell && !autoWeaponDamage()) return;
+  const originRiders = await backgroundAttackRiders(attack, activity, targets);
+  if (!smite && !spell && !originRiders.length && !autoWeaponDamage()) return;
   const { ability, ammunitionItem: ammunition, mode: attackMode } = attack.system;
   const flags = { automaticDamage: { attack: attack.id, kind: "weapon" } };
   const damage = { ability, ammunition, attackMode, isCritical: Boolean(attack.rolls[0]?.isCritical) };
@@ -97,13 +100,15 @@ export async function rollWeaponDamage(attack, activity) {
     flags.smiteReceipt = smite.receipt;
     await smite.actor.update({ [`system.spells.${smite.slot.key}.value`]: smite.slot.value - 1 });
   }
+  if (originRiders.length) (damage.rolls ??= []).push(...originRiders.map(rider => rider.roll));
   try {
-    await activity.rollDamage(damage, {
+    const rolls = await activity.rollDamage(damage, {
       configure: true, options: { defaultButton: damage.isCritical ? "critical" : "normal" }
     }, { rollMode: inheritedRollMode(attack), data: {
       ...(smite ? { flavor: `${activity.item.name} · ${local("DivineSmite")}` } : {}),
       system: { origin: attack.id, targets }, flags: { [MODULE]: flags }
     } });
+    if (rolls?.length && originRiders.length) await finishBackgroundRiders(originRiders, rolls[0].parent);
   } finally {
     if (spell && rolledDamage(attack) && spell.actor.getFlag(MODULE, "pendingSmite")?.effect === spell.pending.effect) {
       await spell.actor.unsetFlag(MODULE, "pendingSmite");

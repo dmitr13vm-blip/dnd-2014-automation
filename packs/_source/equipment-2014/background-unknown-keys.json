@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgGaa5de3a89d",
+  "_key": "!items!DlaBgGaa5de3a89d",
+  "type": "loot",
+  "name": "Keys to Unknown Locks",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "unknown-keys",
+    "source": {
+      "book": "PAM",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Keys to Unknown Locks. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Ключи от неизвестных замков",
+        "description": "<p>Ключи от неизвестных замков. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "_id": "DlaBgb8d228c1dd0",
+  "_key": "!items!DlaBgb8d228c1dd0",
+  "type": "background",
+  "name": "Baldur’s Gate Acolyte",
+  "img": "icons/magic/fire/flame-burning-chain.webp",
+  "effects": [],
+  "system": {
+    "identifier": "baldurs-gate-acolyte",
+    "source": {
+      "book": "BGDA",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your ties in Baldur’s Gate’s temples help you find support and hear news about other congregations.</p>"
+    },
+    "advancement": {
+      "DlaBgAdv7115560c": {
+        "_id": "DlaBgAdv7115560c",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:ins",
+            "skills:rel"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdvf995811e": {
+        "_id": "DlaBgAdvf995811e",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv077c3e82": {
+        "_id": "DlaBgAdv077c3e82",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgF077c3e8226",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Прислужник Врат Балдура",
+        "description": "<p>Связи при храмах Врат Балдура помогают получить поддержку и узнавать новости других общин.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaGearKit000003",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG845a0694ac",
+                "quantity": 1
+              },
+              {
+                "id": "DlaBgGa605f0a968",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG19f77c0e94",
+                "quantity": 5
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBag0100000008",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGc997d5fa19",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 15
+        }
+      },
+      "backgroundReference": "/backgrounds/840-baldurs-gate-acolyte/"
+    }
+  }
+}

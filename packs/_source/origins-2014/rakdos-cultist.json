@@ -1,0 +1,190 @@
+{
+  "_id": "DlaBgf58880dc989",
+  "_key": "!items!DlaBgf58880dc989",
+  "type": "background",
+  "name": "Rakdos Cultist",
+  "img": "icons/sundries/documents/document-sealed-signatures-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "rakdos-cultist",
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your standing among the Rakdos makes many bystanders unwilling to oppose minor abuses or disturbances.</p>"
+    },
+    "advancement": {
+      "DlaBgAdv98cbd004": {
+        "_id": "DlaBgAdv98cbd004",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:acr",
+            "skills:prf"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdvc880bb2d": {
+        "_id": "DlaBgAdvc880bb2d",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:standard:giant",
+                "languages:exotic:abyssal"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdvbd9e1915": {
+        "_id": "DlaBgAdvbd9e1915",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:music:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdvcc3594b0": {
+        "_id": "DlaBgAdvcc3594b0",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgFcc3594b0f9",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Культист Ракдоса",
+        "description": "<p>Репутация у Ракдосов заставляет многих свидетелей терпеть мелкие бесчинства и нарушения.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaBgG72f81de4d9",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "tool": "music"
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG241562d91d",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGa4a8b93ac2",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG974daca2c5",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBag0100000007",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBag0200000007",
+                "quantity": 10
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGc997d5fa19",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGcd093f8e14",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 10
+        }
+      },
+      "backgroundReference": "/backgrounds/806-rakdos-cultist/"
+    }
+  }
+}

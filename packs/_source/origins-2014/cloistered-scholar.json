@@ -1,0 +1,156 @@
+{
+  "_id": "DlaBg9fbac601984",
+  "_key": "!items!DlaBg9fbac601984",
+  "type": "background",
+  "name": "Cloistered Scholar",
+  "img": "icons/equipment/shield/heater-steel-boss-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "cloistered-scholar",
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your training and affiliations grant access to much of your own library and help you gain entry to others.</p>"
+    },
+    "advancement": {
+      "DlaBgAdvf466ae89": {
+        "_id": "DlaBgAdvf466ae89",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:his"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "skills:arc",
+                "skills:nat",
+                "skills:rel"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv3ee8bc66": {
+        "_id": "DlaBgAdv3ee8bc66",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv534e35fc": {
+        "_id": "DlaBgAdv534e35fc",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgF534e35fc5e",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Учёный-затворник",
+        "description": "<p>Связи и обучение открывают значительную часть собственной библиотеки и помогают получить доступ к другим.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaBgG02ecb3924d",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear002",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear001",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG5a0956fce6",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG419bdcea0e",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGc5c3eff408",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 10
+        }
+      },
+      "backgroundReference": "/backgrounds/774-cloistered-scholar/"
+    }
+  }
+}

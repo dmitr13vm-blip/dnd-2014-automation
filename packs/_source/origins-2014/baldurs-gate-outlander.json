@@ -1,0 +1,154 @@
+{
+  "_id": "DlaBg216dbda9b3f",
+  "_key": "!items!DlaBg216dbda9b3f",
+  "type": "background",
+  "name": "Baldur’s Gate Outlander",
+  "img": "icons/magic/fire/flame-burning-chain.webp",
+  "effects": [],
+  "system": {
+    "identifier": "baldurs-gate-outlander",
+    "source": {
+      "book": "BGDA",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your familiarity with immigrant communities can help you find people who share your homeland or circumstances.</p>"
+    },
+    "advancement": {
+      "DlaBgAdvb93f6dc7": {
+        "_id": "DlaBgAdvb93f6dc7",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:ath",
+            "skills:sur"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv7923ffb2": {
+        "_id": "DlaBgAdv7923ffb2",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv2f3e979e": {
+        "_id": "DlaBgAdv2f3e979e",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:music:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv8235ba43": {
+        "_id": "DlaBgAdv8235ba43",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgF8235ba4323",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Чужеземец Врат Балдура",
+        "description": "<p>Знание приезжих общин помогает найти земляков или людей с похожим опытом.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaGearWpn000008",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG35c4051397",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG13270c7e1a",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG4da4c0c7a6",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 10
+        }
+      },
+      "backgroundReference": "/backgrounds/844-baldurs-gate-outlander/"
+    }
+  }
+}

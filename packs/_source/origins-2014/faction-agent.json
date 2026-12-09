@@ -1,0 +1,146 @@
+{
+  "_id": "DlaBga8fcf691741",
+  "_key": "!items!DlaBga8fcf691741",
+  "type": "background",
+  "name": "Faction Agent",
+  "img": "icons/equipment/shield/heater-steel-boss-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "faction-agent",
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your faction’s safe houses and contacts can provide modest aid and help you learn relevant information.</p>"
+    },
+    "advancement": {
+      "DlaBgAdv4284758e": {
+        "_id": "DlaBgAdv4284758e",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:ins"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "skills:arc",
+                "skills:his",
+                "skills:inv",
+                "skills:nat",
+                "skills:rel",
+                "skills:med",
+                "skills:prc",
+                "skills:sur",
+                "skills:ani",
+                "skills:dec",
+                "skills:itm",
+                "skills:per",
+                "skills:prf"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv8c7d8f8a": {
+        "_id": "DlaBgAdv8c7d8f8a",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdvc74cf582": {
+        "_id": "DlaBgAdvc74cf582",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgFc74cf582ed",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Представитель фракции",
+        "description": "<p>Убежища и контакты фракции дают скромную помощь и помогают собирать нужные сведения.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaBgGd14948ef9c",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG79af664bff",
+                "quantity": 1
+              },
+              {
+                "id": "DlaBgG72f8f38457",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGc997d5fa19",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 15
+        }
+      },
+      "backgroundReference": "/backgrounds/776-faction-agent/"
+    }
+  }
+}

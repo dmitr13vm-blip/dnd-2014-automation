@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF2613069c00",
+  "_key": "!items!DlaBgF2613069c00",
+  "type": "feat",
+  "name": "Name Dropping",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "celebrity-adventurers-scion-feature",
+    "source": {
+      "book": "AI",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>When your family name matters, people may grant you access, social standing, or a favorable first impression.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgActbda0da09": {
+        "_id": "DlaBgActbda0da09",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "ИЗВЕСтное имя",
+        "description": "<p>Если собеседникам известно имя твоей семьи, оно может открыть доступ, поднять статус или улучшить первое впечатление.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgGd0e3b5c685",
+  "_key": "!items!DlaBgGd0e3b5c685",
+  "type": "loot",
+  "name": "Boar Skull",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "boar-skull",
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Boar Skull. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Череп кабана",
+        "description": "<p>Череп кабана. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

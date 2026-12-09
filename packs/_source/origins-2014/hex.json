@@ -1,0 +1,79 @@
+{
+  "_id": "DlaBgS128df13c1e",
+  "name": "Hex",
+  "type": "spell",
+  "system": {
+    "description": {
+      "value": "<p>Choose an ability. The cursed target makes checks of that ability with disadvantage and takes an extra 1d6 necrotic damage each time you hit it with an attack.</p>"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "activation": {
+      "type": "bonus",
+      "value": 1
+    },
+    "duration": {
+      "units": "hour",
+      "value": "1"
+    },
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      }
+    },
+    "range": {
+      "units": "ft",
+      "value": "90"
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "level": 1,
+    "school": "enc",
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "preparation": {
+      "mode": "prepared",
+      "prepared": false
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "utility",
+        "name": "Cast"
+      }
+    },
+    "identifier": "hex",
+    "ability": "int",
+    "method": "innate",
+    "prepared": 2
+  },
+  "sort": 0,
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Сглаз",
+        "description": "<p>Выбери характеристику. Проклятая цель совершает её проверки с помехой, а каждое твоё попадание атакой по цели наносит дополнительно 1к6 урона некротической энергией.</p>"
+      },
+      "originSpell": true
+    }
+  },
+  "img": "icons/magic/fire/projectile-fireball-orange-yellow.webp",
+  "effects": [],
+  "_key": "!items!DlaBgS128df13c1e"
+}

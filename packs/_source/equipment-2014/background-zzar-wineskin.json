@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgG90b6987a8f",
+  "_key": "!items!DlaBgG90b6987a8f",
+  "type": "loot",
+  "name": "Wineskin of Zzar",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "zzar-wineskin",
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Wineskin of Zzar. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Бурдюк с ззаром",
+        "description": "<p>Бурдюк с ззаром. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

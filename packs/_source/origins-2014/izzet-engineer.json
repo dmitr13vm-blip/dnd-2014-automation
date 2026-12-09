@@ -1,0 +1,167 @@
+{
+  "_id": "DlaBg193a1bdbdb8",
+  "_key": "!items!DlaBg193a1bdbdb8",
+  "type": "background",
+  "name": "Izzet Engineer",
+  "img": "icons/sundries/documents/document-sealed-signatures-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "izzet-engineer",
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>You know the city’s systems and can find or identify infrastructure and contacts who maintain it.</p>"
+    },
+    "advancement": {
+      "DlaBgAdvf8fa441c": {
+        "_id": "DlaBgAdvf8fa441c",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:arc",
+            "skills:inv"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv976e3f62": {
+        "_id": "DlaBgAdv976e3f62",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:exotic:vedalken",
+                "languages:standard:goblin",
+                "languages:standard:draconic"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdvce723622": {
+        "_id": "DlaBgAdvce723622",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:art:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdvf6b7a917": {
+        "_id": "DlaBgAdvf6b7a917",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgFf6b7a917b6",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Инженер Иззетов",
+        "description": "<p>Ты знаешь городские коммуникации и находишь нужные узлы и людей, которые их обслуживают.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaBgGaf09527a3e",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "tool": "art"
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGb6d1cd76bf",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG3ef81cb18b",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG198f6de912",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGc997d5fa19",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 5
+        }
+      },
+      "backgroundReference": "/backgrounds/804-izzet-engineer/"
+    }
+  }
+}

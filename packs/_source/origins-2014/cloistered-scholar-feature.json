@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF534e35fc5e",
+  "_key": "!items!DlaBgF534e35fc5e",
+  "type": "feat",
+  "name": "Library Access",
+  "img": "icons/equipment/shield/heater-steel-boss-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "cloistered-scholar-feature",
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your training and affiliations grant access to much of your own library and help you gain entry to others.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct9fbac601": {
+        "_id": "DlaBgAct9fbac601",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Доступ к библиотеке",
+        "description": "<p>Связи и обучение открывают значительную часть собственной библиотеки и помогают получить доступ к другим.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

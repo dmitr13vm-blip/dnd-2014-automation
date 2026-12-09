@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgFd15e24228a",
+  "_key": "!items!DlaBgFd15e24228a",
+  "type": "feat",
+  "name": "Conviction",
+  "img": "icons/magic/symbols/triangle-glow-green.webp",
+  "effects": [],
+  "system": {
+    "identifier": "planar-philosopher-feature",
+    "source": {
+      "book": "PAM",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>You gain Scion of the Outer Planes. Your faction’s members can provide modest hospitality.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct3d0e0542": {
+        "_id": "DlaBgAct3d0e0542",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Утверждение",
+        "description": "<p>Получаешь «Наследника Внешних Планов». Члены твоей фракции могут дать скромный стол и кров.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

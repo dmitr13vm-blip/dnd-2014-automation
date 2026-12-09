@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgFe6b4278f72",
+  "_key": "!items!DlaBgFe6b4278f72",
+  "type": "feat",
+  "name": "Legalese",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "plaintiff-feature",
+    "source": {
+      "book": "AI",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>You can interpret legal documents and find access to legal help or channels that would usually be out of reach.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgActa63587b6": {
+        "_id": "DlaBgActa63587b6",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Юридическая подкованность",
+        "description": "<p>Ты разбираешься в правовых документах и умеешь находить помощь или способы обращения, недоступные большинству.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

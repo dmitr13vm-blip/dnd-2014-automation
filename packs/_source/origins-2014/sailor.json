@@ -1,0 +1,136 @@
+{
+  "_id": "DlaBg80974e50413",
+  "_key": "!items!DlaBg80974e50413",
+  "type": "background",
+  "name": "Sailor",
+  "img": "icons/sundries/books/book-red-exclamation.webp",
+  "effects": [],
+  "system": {
+    "identifier": "sailor",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>You can obtain free passage for your group on a ship if terms and route can be agreed. Expect to contribute to the crew’s work.</p>"
+    },
+    "advancement": {
+      "DlaBgAdvd535e9de": {
+        "_id": "DlaBgAdvd535e9de",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:ath",
+            "skills:prc"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdvfa859c30": {
+        "_id": "DlaBgAdvfa859c30",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "tool:navg",
+            "tool:vehicle:water"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv17ad1146": {
+        "_id": "DlaBgAdv17ad1146",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgF17ad11464a",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Моряк",
+        "description": "<p>Можешь договориться о бесплатном проезде группы на судне по подходящему маршруту. В пути от тебя ждут помощи команде.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaBgGf0c341761c",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG52bdb652f8",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGbfff652d25",
+                "quantity": 1
+              },
+              {
+                "id": "DlaBgGdd06146777",
+                "quantity": 1
+              },
+              {
+                "id": "DlaBgG95c98698cd",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGc997d5fa19",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 10
+        }
+      },
+      "backgroundReference": "/backgrounds/761-sailor/"
+    }
+  }
+}

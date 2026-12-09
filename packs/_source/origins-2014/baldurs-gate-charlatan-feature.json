@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF582ba65e07",
+  "_key": "!items!DlaBgF582ba65e07",
+  "type": "feat",
+  "name": "Missing Heir",
+  "img": "icons/magic/fire/flame-burning-chain.webp",
+  "effects": [],
+  "system": {
+    "identifier": "baldurs-gate-charlatan-feature",
+    "source": {
+      "book": "BGDA",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Use your fabricated claim and the contacts that know it to seek access and recognition where it is plausible.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct5b0548ab": {
+        "_id": "DlaBgAct5b0548ab",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Пропавший наследник",
+        "description": "<p>Используй выдуманные права на наследство и знающих о них людей, чтобы добиться доступа там, где легенда правдоподобна.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

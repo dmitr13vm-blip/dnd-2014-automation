@@ -1,0 +1,45 @@
+{
+  "_id": "DlaBgG845a0694ac",
+  "_key": "!items!DlaBgG845a0694ac",
+  "type": "loot",
+  "name": "Prayer Book",
+  "img": "icons/sundries/books/book-purple-cross.webp",
+  "effects": [],
+  "system": {
+    "identifier": "prayer-book",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Prayer Book. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 5,
+      "units": "lb"
+    },
+    "price": {
+      "value": 25,
+      "denomination": "gp"
+    },
+    "rarity": "",
+    "identified": true,
+    "type": {
+      "value": "",
+      "subtype": ""
+    },
+    "unidentified": {
+      "description": ""
+    },
+    "properties": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Молитвенник",
+        "description": "<p>Молитвенник. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

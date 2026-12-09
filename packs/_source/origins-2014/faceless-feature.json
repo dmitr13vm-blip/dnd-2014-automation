@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgFb6dc107af4",
+  "_key": "!items!DlaBgFb6dc107af4",
+  "type": "feat",
+  "name": "Dual Personalities",
+  "img": "icons/magic/fire/flame-burning-chain.webp",
+  "effects": [],
+  "system": {
+    "identifier": "faceless-feature",
+    "source": {
+      "book": "BGDA",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your disguise and manner preserve a second public identity as long as you can keep the connection secret.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgActff6360fc": {
+        "_id": "DlaBgActff6360fc",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Две личности",
+        "description": "<p>Облик и поведение поддерживают вторую публичную личность, пока удаётся скрывать связь между ними.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

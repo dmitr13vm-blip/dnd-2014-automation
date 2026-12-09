@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF6585d5d3a4",
+  "_key": "!items!DlaBgF6585d5d3a4",
+  "type": "feat",
+  "name": "Feywild Connection",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "feylost-feature",
+    "source": {
+      "book": "WBW",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Fey who recognize your connection may help you in the Feywild. Choose a mark and a Fey visitor for your character.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct5b035213": {
+        "_id": "DlaBgAct5b035213",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Связь с царством фей",
+        "description": "<p>Узнавшие твою связь феи могут помочь в Стране Фей. Выбери метку и гостя из Страны Фей для персонажа.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

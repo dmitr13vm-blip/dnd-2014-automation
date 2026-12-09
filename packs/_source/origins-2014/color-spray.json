@@ -1,0 +1,204 @@
+{
+  "_id": "DlaBgSd19846b030",
+  "name": "Color Spray",
+  "type": "spell",
+  "img": "icons/magic/light/projectile-beams-salvo-yellow.webp",
+  "system": {
+    "description": {
+      "value": "<p>Roll 6d10 and blind creatures from lowest current hit points up to the total until the end of your next turn. Creatures unable to see and unconscious creatures are exempt.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "PHB",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2014"
+    },
+    "activation": {
+      "type": "action",
+      "condition": "",
+      "value": 1
+    },
+    "duration": {
+      "value": "1",
+      "units": "round"
+    },
+    "target": {
+      "affects": {
+        "choice": false,
+        "type": ""
+      },
+      "template": {
+        "units": "ft",
+        "type": "cone",
+        "size": "15",
+        "contiguous": false,
+        "count": ""
+      }
+    },
+    "range": {
+      "units": "self",
+      "special": ""
+    },
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "level": 1,
+    "school": "ill",
+    "materials": {
+      "value": "A pinch of powder or sand that is colored red, yellow, and blue.",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "preparation": {
+      "mode": "prepared",
+      "prepared": false
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material"
+    ],
+    "activities": {
+      "xX5MvhvLpIkLVxdX": {
+        "type": "utility",
+        "name": "Cast",
+        "_id": "xX5MvhvLpIkLVxdX",
+        "img": "",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [
+          {
+            "_id": "eDXjhC3F3I0x2fUd",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          }
+        ],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft",
+            "type": "cone",
+            "size": "15",
+            "count": ""
+          },
+          "affects": {
+            "choice": false,
+            "type": "creature"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          },
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false,
+          "name": "",
+          "formula": "6d10 + (@scaling.increase * 2)d10"
+        }
+      }
+    },
+    "identifier": "color-spray"
+  },
+  "effects": [
+    {
+      "name": "Color Spray",
+      "img": "icons/magic/light/projectile-beams-salvo-yellow.webp",
+      "origin": null,
+      "transfer": false,
+      "_id": "eDXjhC3F3I0x2fUd",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "disabled": false,
+      "duration": {
+        "value": 6,
+        "units": "seconds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "description": "<p>You are &amp;reference[blinded apply=false] until the spell ends.</p>",
+      "tint": "#ffffff",
+      "statuses": [
+        "blinded"
+      ],
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.367",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": 1772825813074,
+        "modifiedTime": 1772825848818,
+        "lastModifiedBy": "dnd5ebuilder0000"
+      },
+      "showIcon": 2,
+      "start": null,
+      "folder": null,
+      "_key": "!items.effects!DlaBgSd19846b030.eDXjhC3F3I0x2fUd"
+    }
+  ],
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Цветные брызги",
+        "description": "<p>Брось 6к10. Начиная с меньших текущих хитов, ослепи цели в пределах суммы до конца своего следующего хода. Невидящие и бессознательные существа не учитываются.</p>"
+      },
+      "originSpell": true
+    }
+  },
+  "_key": "!items!DlaBgSd19846b030"
+}

@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF9d36a5e6c4",
+  "_key": "!items!DlaBgF9d36a5e6c4",
+  "type": "feat",
+  "name": "False Identity",
+  "img": "icons/sundries/documents/document-sealed-signatures-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "dimir-operative-feature",
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Establish a cover in another Ravnica guild. You receive that guild’s starting equipment in addition to your Dimir gear.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct092706cf": {
+        "_id": "DlaBgAct092706cf",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Поддельная личность",
+        "description": "<p>Заведи прикрытие в другой гильдии Равники и получи её стартовое снаряжение вместе с димирским.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

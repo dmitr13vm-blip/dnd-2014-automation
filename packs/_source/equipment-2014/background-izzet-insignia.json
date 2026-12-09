@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgGaf09527a3e",
+  "_key": "!items!DlaBgGaf09527a3e",
+  "type": "loot",
+  "name": "Izzet Insignia",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "izzet-insignia",
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Izzet Insignia. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Инсигния Иззетов",
+        "description": "<p>Инсигния Иззетов. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

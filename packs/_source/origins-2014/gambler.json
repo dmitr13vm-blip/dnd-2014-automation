@@ -1,0 +1,141 @@
+{
+  "_id": "DlaBg0de4e1d834c",
+  "_key": "!items!DlaBg0de4e1d834c",
+  "type": "background",
+  "name": "Gambler",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "gambler",
+    "source": {
+      "book": "AI",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>The GM can assess the danger or likely payoff of a proposed risk when your experience as a gambler would help.</p>"
+    },
+    "advancement": {
+      "DlaBgAdva5cdd6c9": {
+        "_id": "DlaBgAdva5cdd6c9",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:dec",
+            "skills:ins"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv7e60f3d3": {
+        "_id": "DlaBgAdv7e60f3d3",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv404dabed": {
+        "_id": "DlaBgAdv404dabed",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:game:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv390eb8e9": {
+        "_id": "DlaBgAdv390eb8e9",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgF390eb8e967",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Азартный игрок",
+        "description": "<p>Когда пригодится опыт игрока, ведущий оценит для тебя опасность и возможную выгоду задуманного риска.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "tool": "game"
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGb952769726",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear005",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 15
+        }
+      },
+      "backgroundReference": "/backgrounds/811-gambler/"
+    }
+  }
+}

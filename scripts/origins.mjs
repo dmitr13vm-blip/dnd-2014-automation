@@ -1,9 +1,13 @@
-import { availableUses, escape, form, local, readDocument, runOnce, select, spendUses } from "./paladin/foundry.mjs";
+import { availableUses, escape, form, local, readDocument, select, spendUses } from "./paladin/foundry.mjs";
 import { MODULE } from "./paladin/rules.mjs";
+import { registerHalfElf } from "./half-elf.mjs";
+import { registerBackgrounds } from "./backgrounds.mjs";
+
+import { registerBackgroundCombat } from "./background-combat.mjs";
+import { registerBackgroundMagic } from "./background-magic.mjs";
 
 const EQUIPMENT = `${MODULE}.equipment-2014`;
 const ANTE = "three-dragon-ante";
-const OTHER_EQUIPMENT = ["ink-bottle", "ink-pen", "paper", "signet-ring", "fine-clothes", "pouch"];
 const rollKinds = ["attack", "skill", "abilityCheck", "savingThrow", "toolCheck"];
 
 function feature(actor, key) {
@@ -40,60 +44,6 @@ function racialTool(process, roll) {
   if (["navg", "navigator", "navigators-tools"].includes(tool) && feature(actor, "windwrights-intuition")) {
     roll.parts.push("1d4");
   }
-}
-
-function rewarded(actor) {
-  return actor?.itemTypes?.background?.find(item => item.getFlag(MODULE, "rewarded"));
-}
-
-async function giftedEquipment(actor) {
-  const background = rewarded(actor);
-  const pack = game.packs.get(EQUIPMENT);
-  if (!background || !pack || actor.getFlag(MODULE, "rewardedEquipment")) return;
-  const equipment = await pack.getDocuments();
-  const matching = equipment.filter(item => {
-    const key = item.getFlag(MODULE, "rewardedGamingSet");
-    return key && actor.system.tools[key]?.value > 0;
-  });
-  const a = background.system.advancement.find(entry => entry.type === "Trait"
-    && entry.configuration.choices?.some(choice => [...choice.pool].includes("tool:game:*")));
-  const awarded = [...(a?.value?.chosen ?? [])][0]?.split(":").at(-1);
-  let gameSet = matching.find(item => item.getFlag(MODULE, "rewardedGamingSet") === awarded);
-  if (!gameSet) {
-    const options = matching.map(item => [item.id, item.name]);
-    if (!options.length) return warn("RewardedChooseGame");
-    const option = matching.length === 1 ? matching[0].id : (await form(background.name,
-      select("game", local("RewardedChooseGame"), options)))?.get("game");
-    gameSet = matching.find(item => item.id === option);
-    if (!gameSet) return;
-  }
-  const sources = [...OTHER_EQUIPMENT.map(key => equipment.find(item => item.id.startsWith("DlaRewardGear")
-    && item.system.identifier === key)), gameSet];
-  if (sources.some(item => !item)) return warn("GearUnavailable");
-  const existing = new Set(actor.items.map(item => item.getFlag(MODULE, "rewardedGift")));
-  const entries = sources.filter(item => !existing.has(item.id)).map(item => {
-    const data = item.toObject();
-    delete data._id;
-    data._stats = { compendiumSource: item.uuid };
-    data.flags[MODULE].rewardedGift = item.id;
-    if (item.system.identifier === "paper") data.system.quantity = 5;
-    if (item.system.identifier === "pouch") data.system.currency.gp = 18;
-    return data;
-  });
-  if (entries.length) await actor.createEmbeddedDocuments("Item", entries);
-  await actor.setFlag(MODULE, "rewardedEquipment", true);
-}
-
-function rewardedButton(app, html) {
-  const actor = app.actor;
-  if (!actor?.isOwner || !rewarded(actor) || actor.getFlag(MODULE, "rewardedEquipment")
-    || !html?.querySelector || html.querySelector("[data-dla-rewarded]")) return;
-  const button = document.createElement("button");
-  button.type = "button";
-  button.dataset.dlaRewarded = "true";
-  button.textContent = local("RewardedGear");
-  button.addEventListener("click", () => void runOnce(`${actor.uuid}.rewarded-gear`, () => giftedEquipment(actor)));
-  (html.querySelector(".sheet-header") ?? html).append(button);
 }
 
 async function useLuck(actor, rolls, attackAgainst=false) {
@@ -133,12 +83,21 @@ function installLucky(supported) {
 }
 
 export function registerOrigins(supported) {
+  registerHalfElf(supported);
+  registerBackgrounds(supported);
+  registerBackgroundMagic(supported);
+  registerBackgroundCombat(supported);
   Hooks.once("setup", () => {
     CONFIG.DND5E.tools[ANTE] = { ability: "wis", id: `Compendium.${EQUIPMENT}.Item.DlaRewardGear010` };
+    const custom = game.i18n.lang === "ru" ? ["Краульский", "Ведалкенский", "Локсодонский", "Минотаврский"]
+      : ["Kraul", "Vedalken", "Loxodon", "Minotaur"];
+    for (const [i, key] of ["kraul", "vedalken", "loxodon", "minotaur"].entries()) {
+      CONFIG.DND5E.languages.exotic.children[key] ??= custom[i];
+    }
+    CONFIG.DND5E.vehicleTypes.air ??= "Aircraft";
     installLucky(supported);
   });
   Hooks.on("dnd5e.preRollSavingThrowV2", (...args) => { if (supported()) feySave(...args); });
   Hooks.on("dnd5e.postBuildSkillRollConfig", (...args) => { if (supported()) racialSkill(...args); });
   Hooks.on("dnd5e.postBuildToolCheckRollConfig", (...args) => { if (supported()) racialTool(...args); });
-  Hooks.on("renderCharacterActorSheet", (...args) => { if (supported()) rewardedButton(...args); });
 }

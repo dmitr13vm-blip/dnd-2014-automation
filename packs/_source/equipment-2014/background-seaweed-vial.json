@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgG8ea3ed6659",
+  "_key": "!items!DlaBgG8ea3ed6659",
+  "type": "loot",
+  "name": "Bottled Seaweed",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "seaweed-vial",
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Bottled Seaweed. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Склянка водорослей",
+        "description": "<p>Склянка водорослей. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "_id": "DlaBgFa941806aff",
+  "_key": "!items!DlaBgFa941806aff",
+  "type": "feat",
+  "name": "Wildemount background adaptations",
+  "img": "icons/sundries/books/book-worn-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "adaptaciia-predystorii-egw",
+    "source": {
+      "book": "EGW",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Choose a suitable existing background and align its contacts and feature with a Wildemount faction.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Адаптации предысторий Дикогорья",
+        "description": "<p>Выбери подходящую существующую предысторию и согласуй её связи и умение с фракцией Дикогорья.</p>"
+      },
+      "backgroundReference": "/backgrounds/848-adaptaciia-predystorii-egw/"
+    }
+  }
+}

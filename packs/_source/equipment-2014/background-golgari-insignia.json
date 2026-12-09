@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgG5ae9c6fd1b",
+  "_key": "!items!DlaBgG5ae9c6fd1b",
+  "type": "loot",
+  "name": "Golgari Insignia",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "golgari-insignia",
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Golgari Insignia. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Инсигния Голгари",
+        "description": "<p>Инсигния Голгари. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

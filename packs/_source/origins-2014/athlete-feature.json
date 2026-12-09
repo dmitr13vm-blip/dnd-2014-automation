@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgFbc2e0a702b",
+  "_key": "!items!DlaBgFbc2e0a702b",
+  "type": "feat",
+  "name": "Echoes of Victory",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "athlete-feature",
+    "source": {
+      "book": "MOT",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>You can find fans, earn hospitality, and gain a warmer reception where your athletic reputation is known.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct23a1f74b": {
+        "_id": "DlaBgAct23a1f74b",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Отголоски победы",
+        "description": "<p>Там, где знают твои спортивные успехи, можно найти поклонников, ночлег и более тёплый приём.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

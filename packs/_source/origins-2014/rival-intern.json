@@ -1,0 +1,141 @@
+{
+  "_id": "DlaBg03678dfd9c7",
+  "_key": "!items!DlaBg03678dfd9c7",
+  "type": "background",
+  "name": "Rival Intern",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "rival-intern",
+    "source": {
+      "book": "AI",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>An old colleague can discreetly share information about your former organization when doing so is feasible.</p>"
+    },
+    "advancement": {
+      "DlaBgAdv00c2d29b": {
+        "_id": "DlaBgAdv00c2d29b",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:his",
+            "skills:inv"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv5542e71a": {
+        "_id": "DlaBgAdv5542e71a",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdvc7028955": {
+        "_id": "DlaBgAdvc7028955",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:art:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv17d14060": {
+        "_id": "DlaBgAdv17d14060",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgF17d1406071",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Стажёр конкурента",
+        "description": "<p>Бывший коллега может тайком поделиться сведениями о прежней организации, когда это возможно.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "tool": "art"
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGda733827b9",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear005",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 10
+        }
+      },
+      "backgroundReference": "/backgrounds/813-rival-intern/"
+    }
+  }
+}

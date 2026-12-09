@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgFe1c3c8c939",
+  "_key": "!items!DlaBgFe1c3c8c939",
+  "type": "feat",
+  "name": "Backstage Pass",
+  "img": "icons/magic/fire/flame-burning-chain.webp",
+  "effects": [],
+  "system": {
+    "identifier": "baldurs-gate-entertainer-feature",
+    "source": {
+      "book": "BGDA",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Other performers can help you get into performances and learn entertainment gossip in Baldur’s Gate.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct0bfcd2fa": {
+        "_id": "DlaBgAct0bfcd2fa",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Пропуск за кулисы",
+        "description": "<p>Коллеги помогают попасть на выступления и узнать слухи артистов Врат Балдура.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

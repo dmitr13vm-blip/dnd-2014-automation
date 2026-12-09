@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF9a62c765a3",
+  "_key": "!items!DlaBgF9a62c765a3",
+  "type": "feat",
+  "name": "Rubblebelt Refuge",
+  "img": "icons/sundries/documents/document-sealed-signatures-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "gruul-anarch-feature",
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your knowledge of Gruul territory gives the party shelter and guides safe travel through much of the Rubblebelt.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct466e578c": {
+        "_id": "DlaBgAct466e578c",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Убежище среди руин",
+        "description": "<p>Знание владений Груулов помогает найти укрытие и провести группу по многим местам Пояса руин.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "_id": "DlaBg01145728c23",
+  "_key": "!items!DlaBg01145728c23",
+  "type": "background",
+  "name": "Baldur’s Gate Criminal",
+  "img": "icons/magic/fire/flame-burning-chain.webp",
+  "effects": [],
+  "system": {
+    "identifier": "baldurs-gate-criminal",
+    "source": {
+      "book": "BGDA",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your Baldur’s Gate underworld contacts can relay messages or point you toward someone who can help.</p>"
+    },
+    "advancement": {
+      "DlaBgAdv78d10a63": {
+        "_id": "DlaBgAdv78d10a63",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:dec",
+            "skills:ste"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdva104b5d4": {
+        "_id": "DlaBgAdva104b5d4",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "tool:thief"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:game:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv3f47ebb4": {
+        "_id": "DlaBgAdv3f47ebb4",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgF3f47ebb41a",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Преступник Врат Балдура",
+        "description": "<p>Связи в преступном мире Врат Балдура позволяют передавать сообщения и находить нужных людей.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaBgGbe0c96b17d",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG2391e905c7",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 15
+        }
+      },
+      "backgroundReference": "/backgrounds/841-baldurs-gate-criminal/"
+    }
+  }
+}

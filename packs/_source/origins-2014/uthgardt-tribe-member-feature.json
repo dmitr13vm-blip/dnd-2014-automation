@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF48316a876b",
+  "_key": "!items!DlaBgF48316a876b",
+  "type": "feat",
+  "name": "Uthgardt Heritage",
+  "img": "icons/equipment/shield/heater-steel-boss-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "uthgardt-tribe-member-feature",
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your tribal knowledge helps you cross familiar territories and gain hospitality among tribes friendly to yours.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgActf82bc167": {
+        "_id": "DlaBgActf82bc167",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Утгардтское наследие",
+        "description": "<p>Знания твоего племени помогают идти по знакомым землям и искать приют у дружественных племён.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

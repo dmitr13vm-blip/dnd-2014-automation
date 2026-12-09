@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgFf54d012f66",
+  "_key": "!items!DlaBgFf54d012f66",
+  "type": "feat",
+  "name": "Ballad of the Grinning Fool",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "grinner-feature",
+    "source": {
+      "book": "EGW",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Perform a coded version of the ballad to make contact with nearby members of your network.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct0c07614f": {
+        "_id": "DlaBgAct0c07614f",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Баллада об ухмыляющемся дураке",
+        "description": "<p>Исполняй закодированный вариант баллады, чтобы выйти на связь с местными участниками сети.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

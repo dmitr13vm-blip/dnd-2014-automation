@@ -1,0 +1,31 @@
+{
+  "_id": "DlaBgF97c66ac4bc",
+  "_key": "!items!DlaBgF97c66ac4bc",
+  "type": "feat",
+  "name": "Underdark background adaptations",
+  "img": "icons/sundries/books/book-worn-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "adaptaciia-predystorii-ota",
+    "source": {
+      "book": "OTA",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Alternate background features cover navigation, subsistence and contacts in the Underdark. Choose one as your background feature with the GM.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Адаптации предысторий Подземья",
+        "description": "<p>Заменяющие умения предыстории относятся к ориентированию, пропитанию и связям в Подземье. Выбери одно с ведущим.</p>"
+      },
+      "backgroundReference": "/backgrounds/846-adaptaciia-predystorii-ota/"
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "_id": "DlaBgf798e6f1dcd",
+  "_key": "!items!DlaBgf798e6f1dcd",
+  "type": "background",
+  "name": "Witherbloom Student",
+  "img": "icons/sundries/books/book-worn-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "witherbloom-student",
+    "source": {
+      "book": "SCC",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Gain Strixhaven Initiate with Witherbloom’s cantrips and spell lists.</p>"
+    },
+    "advancement": {
+      "DlaBgAdvefaa5eb8": {
+        "_id": "DlaBgAdvefaa5eb8",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:nat",
+            "skills:sur"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdve9f59cb9": {
+        "_id": "DlaBgAdve9f59cb9",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdvab768703": {
+        "_id": "DlaBgAdvab768703",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "tool:herb"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdvb92b3c16": {
+        "_id": "DlaBgAdvb92b3c16",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgFc56b18e600",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Студент Визерблума",
+        "description": "<p>Получаешь «Поступившего в Стриксхейвен» с заговорами и списками Визерблума.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear001",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear002",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG6300b63623",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG64c3000eb6",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGfc92440a95",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG53ac6e37a1",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 15
+        }
+      },
+      "backgroundReference": "/backgrounds/798-witherbloom-student/"
+    }
+  }
+}

@@ -118,7 +118,7 @@
           "ac": "",
           "hd": "",
           "hp": "",
-          "attackDamage": "@mod + floor((@item.level - 2) / 2)d8",
+          "attackDamage": "",
           "saveDamage": "",
           "healing": ""
         },

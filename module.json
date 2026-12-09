@@ -1,8 +1,8 @@
 {
   "id": "dnd-2014-automation",
   "title": "D&D 2014 Automation",
-  "description": "Independent 2014 compendiums and automation for the paladin, spells, half-elf, and Rewarded background.",
-  "version": "0.0.11",
+  "description": "Independent 2014 rules compendiums and automation for paladins, spells, Half-Elf, backgrounds, and encounters.",
+  "version": "0.0.12",
   "compatibility": {
     "minimum": "14.369"
   },
@@ -117,14 +117,31 @@
   "flags": {
     "dnd5e": {
       "sourceBooks": {
-        "PHB": "Player's Handbook (2014)",
+        "PHB": "Player's Handbook",
         "DMG": "Dungeon Master's Guide (2014)",
         "MM": "Monster Manual (2014)",
         "SCAG": "Sword Coast Adventurer's Guide",
         "XGE": "Xanathar's Guide to Everything",
         "TCE": "Tasha's Cauldron of Everything",
         "ERLW": "Eberron: Rising from the Last War",
-        "BMT": "The Book of Many Things"
+        "BMT": "The Book of Many Things",
+        "AI": "Acquisition Incorporated",
+        "BPGG": "Bigby Presents: Glory of the Giants",
+        "EGW": "Explorer's Guide to Wildemount",
+        "GGR": "Guildmasters' guide to Ravnica",
+        "MOT": "Mythic Odysseys of Theros",
+        "PAM": "Planescape: Adventures in the Multiverse",
+        "SAS": "Spelljammer: Adventures in Space",
+        "VRGR": "Van Richten's Guide to Ravenloft",
+        "BGDA": "Baldur's Gate: Descent Into Avernus",
+        "COS": "Curse of Strahd",
+        "SDQ": "Dragonlance: Shadow of the Dragon Queen",
+        "GOS": "Ghosts of Saltmarsh",
+        "HDQ": "Hoard of the Dragon Queen",
+        "OTA": "Out of the Abyss",
+        "SCC": "Strixhaven: A Curriculum of Chaos",
+        "TOA": "Tomb of Annihilation",
+        "WBW": "The Wild Beyond The Witchlight: A Feywild Adventure"
       }
     }
   }

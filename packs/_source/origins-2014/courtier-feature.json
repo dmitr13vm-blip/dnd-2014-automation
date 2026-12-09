@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF57ae185405",
+  "_key": "!items!DlaBgF57ae185405",
+  "type": "feat",
+  "name": "Court Functionary",
+  "img": "icons/equipment/shield/heater-steel-boss-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "courtier-feature",
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>You know how to navigate courts and bureaucracies and which people normally have influence there.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgActb6fb731f": {
+        "_id": "DlaBgActb6fb731f",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Придворный функционер",
+        "description": "<p>Ты разбираешься в порядке двора и канцелярий и обычно знаешь, у кого там есть влияние.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgG0bae95e4dd",
+  "_key": "!items!DlaBgG0bae95e4dd",
+  "type": "loot",
+  "name": "Azorius Insignia",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "azorius-insignia",
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Azorius Insignia. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Инсигния Азориусов",
+        "description": "<p>Инсигния Азориусов. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

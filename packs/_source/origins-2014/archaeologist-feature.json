@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF6a803dd151",
+  "_key": "!items!DlaBgF6a803dd151",
+  "type": "feat",
+  "name": "Historical Knowledge",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "archaeologist-feature",
+    "source": {
+      "book": "TOA",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>You can usually identify who built a ruin and judge the origin and approximate value of the antiquities you study.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct4140d5ef": {
+        "_id": "DlaBgAct4140d5ef",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Исторические знания",
+        "description": "<p>По руинам ты обычно определяешь их строителей, а по древностям — происхождение и примерную стоимость.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

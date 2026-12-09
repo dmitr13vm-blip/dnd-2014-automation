@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgG4597bfb9a4",
+  "_key": "!items!DlaBgG4597bfb9a4",
+  "type": "loot",
+  "name": "Watch Uniform with Insignia",
+  "img": "icons/equipment/chest/robe-collared-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "watch-uniform",
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Watch Uniform with Insignia. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Форма стражи со знаками отличия",
+        "description": "<p>Форма стражи со знаками отличия. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

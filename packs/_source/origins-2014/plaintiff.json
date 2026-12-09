@@ -1,0 +1,125 @@
+{
+  "_id": "DlaBga63587b6dab",
+  "_key": "!items!DlaBga63587b6dab",
+  "type": "background",
+  "name": "Plaintiff",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "plaintiff",
+    "source": {
+      "book": "AI",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>You can interpret legal documents and find access to legal help or channels that would usually be out of reach.</p>"
+    },
+    "advancement": {
+      "DlaBgAdv8476f945": {
+        "_id": "DlaBgAdv8476f945",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:med",
+            "skills:per"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv15ece82e": {
+        "_id": "DlaBgAdv15ece82e",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdvcfb0ffee": {
+        "_id": "DlaBgAdvcfb0ffee",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:art:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdve6b4278f": {
+        "_id": "DlaBgAdve6b4278f",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgFe6b4278f72",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Истец",
+        "description": "<p>Ты разбираешься в правовых документах и умеешь находить помощь или способы обращения, недоступные большинству.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "tool": "art"
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear005",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 20
+        }
+      },
+      "backgroundReference": "/backgrounds/812-plaintiff/"
+    }
+  }
+}

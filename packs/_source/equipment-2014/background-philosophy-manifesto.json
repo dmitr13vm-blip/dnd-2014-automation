@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgGdcfe8762da",
+  "_key": "!items!DlaBgGdcfe8762da",
+  "type": "loot",
+  "name": "Philosophical Manifesto",
+  "img": "icons/sundries/documents/document-official-capital.webp",
+  "effects": [],
+  "system": {
+    "identifier": "philosophy-manifesto",
+    "source": {
+      "book": "PAM",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Philosophical Manifesto. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Философский манифест",
+        "description": "<p>Философский манифест. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

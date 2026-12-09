@@ -1,0 +1,144 @@
+{
+  "_id": "DlaBgGfc92440a95",
+  "_key": "!items!DlaBgGfc92440a95",
+  "type": "tool",
+  "name": "Herbalism Kit",
+  "img": "icons/containers/bags/pouch-leather-green.webp",
+  "effects": [],
+  "system": {
+    "identifier": "herbalism-kit",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Herbalism Kit. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 3,
+      "units": "lb"
+    },
+    "price": {
+      "value": 5,
+      "denomination": "gp"
+    },
+    "attunement": "",
+    "equipped": false,
+    "rarity": "",
+    "identified": true,
+    "ability": "wis",
+    "chatFlavor": "",
+    "proficient": null,
+    "bonus": "",
+    "type": {
+      "value": "",
+      "baseItem": "herb"
+    },
+    "unidentified": {
+      "description": ""
+    },
+    "properties": [],
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "activities": {
+      "XAe0ixGVdi0wcX5W": {
+        "type": "check",
+        "activation": {
+          "type": "",
+          "value": null,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "duration": {
+          "concentration": false,
+          "value": "",
+          "units": "inst",
+          "special": "",
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "prompt": true,
+          "override": false
+        },
+        "check": {
+          "ability": "wis",
+          "dc": {
+            "calculation": "",
+            "formula": ""
+          },
+          "associated": [],
+          "visible": true,
+          "bonus": ""
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "sort": 100000,
+        "img": "",
+        "behaviors": [],
+        "flags": {},
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          },
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false,
+          "identifier": ""
+        },
+        "_id": "XAe0ixGVdi0wcX5W",
+        "name": "Use Tools"
+      }
+    },
+    "attuned": false
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Набор травника",
+        "description": "<p>Набор травника. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

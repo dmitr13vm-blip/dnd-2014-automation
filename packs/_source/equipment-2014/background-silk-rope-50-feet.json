@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgG52bdb652f8",
+  "_key": "!items!DlaBgG52bdb652f8",
+  "type": "loot",
+  "name": "Silk Rope (50 Feet)",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "silk-rope-50-feet",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Silk Rope (50 Feet). This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Шёлковая верёвка (50 фт.)",
+        "description": "<p>Шёлковая верёвка (50 фт.). Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

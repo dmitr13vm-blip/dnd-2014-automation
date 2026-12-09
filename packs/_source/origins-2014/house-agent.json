@@ -1,0 +1,369 @@
+{
+  "_id": "DlaBg20a0b9a580d",
+  "_key": "!items!DlaBg20a0b9a580d",
+  "type": "background",
+  "name": "House Agent",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "house-agent",
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Choose the dragonmarked house you work for. Its contacts can help with shelter, supplies, or access when appropriate to your assignment.</p>"
+    },
+    "advancement": {
+      "DlaBgAdv69c07f09": {
+        "_id": "DlaBgAdv69c07f09",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:inv",
+            "skills:per"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdva5bd0e0c": {
+        "_id": "DlaBgAdva5bd0e0c",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgFa5bd0e0cd7",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Агент Дома",
+        "description": "<p>Выбери драконмеченый Дом. Его люди могут помочь с ночлегом, ресурсами или доступом, если это соответствует поручению.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear005",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG619eb700d4",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG2530cff59b",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 20
+        }
+      },
+      "backgroundReference": "/backgrounds/788-house-agent/",
+      "backgroundHouse": {
+        "cannith": {
+          "_id": "DlaBgAdv28fea617",
+          "type": "Trait",
+          "configuration": {
+            "mode": "default",
+            "allowReplacements": false,
+            "grants": [
+              "tool:alchemist",
+              "tool:tinker"
+            ],
+            "choices": []
+          },
+          "value": {
+            "chosen": []
+          },
+          "level": 0,
+          "title": ""
+        },
+        "deneith": {
+          "_id": "DlaBgAdv28fea617",
+          "type": "Trait",
+          "configuration": {
+            "mode": "default",
+            "allowReplacements": false,
+            "grants": [
+              "tool:vehicle:land"
+            ],
+            "choices": [
+              {
+                "count": true,
+                "pool": [
+                  "tool:game:*"
+                ]
+              }
+            ]
+          },
+          "value": {
+            "chosen": []
+          },
+          "level": 0,
+          "title": ""
+        },
+        "ghallanda": {
+          "_id": "DlaBgAdv28fea617",
+          "type": "Trait",
+          "configuration": {
+            "mode": "default",
+            "allowReplacements": false,
+            "grants": [
+              "tool:brewer",
+              "tool:cook"
+            ],
+            "choices": []
+          },
+          "value": {
+            "chosen": []
+          },
+          "level": 0,
+          "title": ""
+        },
+        "jorasco": {
+          "_id": "DlaBgAdv28fea617",
+          "type": "Trait",
+          "configuration": {
+            "mode": "default",
+            "allowReplacements": false,
+            "grants": [
+              "tool:alchemist",
+              "tool:herb"
+            ],
+            "choices": []
+          },
+          "value": {
+            "chosen": []
+          },
+          "level": 0,
+          "title": ""
+        },
+        "kundarak": {
+          "_id": "DlaBgAdv28fea617",
+          "type": "Trait",
+          "configuration": {
+            "mode": "default",
+            "allowReplacements": false,
+            "grants": [
+              "tool:thief",
+              "tool:tinker"
+            ],
+            "choices": []
+          },
+          "value": {
+            "chosen": []
+          },
+          "level": 0,
+          "title": ""
+        },
+        "lyrandar": {
+          "_id": "DlaBgAdv28fea617",
+          "type": "Trait",
+          "configuration": {
+            "mode": "default",
+            "allowReplacements": false,
+            "grants": [
+              "tool:navg",
+              "tool:vehicle:air",
+              "tool:vehicle:water"
+            ],
+            "choices": []
+          },
+          "value": {
+            "chosen": []
+          },
+          "level": 0,
+          "title": ""
+        },
+        "medani": {
+          "_id": "DlaBgAdv28fea617",
+          "type": "Trait",
+          "configuration": {
+            "mode": "default",
+            "allowReplacements": false,
+            "grants": [
+              "tool:disg",
+              "tool:thief"
+            ],
+            "choices": []
+          },
+          "value": {
+            "chosen": []
+          },
+          "level": 0,
+          "title": ""
+        },
+        "orien": {
+          "_id": "DlaBgAdv28fea617",
+          "type": "Trait",
+          "configuration": {
+            "mode": "default",
+            "allowReplacements": false,
+            "grants": [
+              "tool:vehicle:land"
+            ],
+            "choices": [
+              {
+                "count": true,
+                "pool": [
+                  "tool:game:*"
+                ]
+              }
+            ]
+          },
+          "value": {
+            "chosen": []
+          },
+          "level": 0,
+          "title": ""
+        },
+        "phiarlan": {
+          "_id": "DlaBgAdv28fea617",
+          "type": "Trait",
+          "configuration": {
+            "mode": "default",
+            "allowReplacements": false,
+            "grants": [
+              "tool:disg"
+            ],
+            "choices": [
+              {
+                "count": true,
+                "pool": [
+                  "tool:music:*"
+                ]
+              }
+            ]
+          },
+          "value": {
+            "chosen": []
+          },
+          "level": 0,
+          "title": ""
+        },
+        "sivis": {
+          "_id": "DlaBgAdv28fea617",
+          "type": "Trait",
+          "configuration": {
+            "mode": "default",
+            "allowReplacements": false,
+            "grants": [
+              "tool:calligrapher",
+              "tool:forg"
+            ],
+            "choices": []
+          },
+          "value": {
+            "chosen": []
+          },
+          "level": 0,
+          "title": ""
+        },
+        "tharashk": {
+          "_id": "DlaBgAdv28fea617",
+          "type": "Trait",
+          "configuration": {
+            "mode": "default",
+            "allowReplacements": false,
+            "grants": [
+              "tool:thief"
+            ],
+            "choices": [
+              {
+                "count": true,
+                "pool": [
+                  "tool:game:*"
+                ]
+              }
+            ]
+          },
+          "value": {
+            "chosen": []
+          },
+          "level": 0,
+          "title": ""
+        },
+        "thuranni": {
+          "_id": "DlaBgAdv28fea617",
+          "type": "Trait",
+          "configuration": {
+            "mode": "default",
+            "allowReplacements": false,
+            "grants": [
+              "tool:pois"
+            ],
+            "choices": [
+              {
+                "count": true,
+                "pool": [
+                  "tool:music:*"
+                ]
+              }
+            ]
+          },
+          "value": {
+            "chosen": []
+          },
+          "level": 0,
+          "title": ""
+        },
+        "vadalis": {
+          "_id": "DlaBgAdv28fea617",
+          "type": "Trait",
+          "configuration": {
+            "mode": "default",
+            "allowReplacements": false,
+            "grants": [
+              "tool:herb",
+              "tool:vehicle:land"
+            ],
+            "choices": []
+          },
+          "value": {
+            "chosen": []
+          },
+          "level": 0,
+          "title": ""
+        }
+      }
+    }
+  }
+}

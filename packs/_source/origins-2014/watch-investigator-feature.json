@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF7f52ae5577",
+  "_key": "!items!DlaBgF7f52ae5577",
+  "type": "feat",
+  "name": "Watch Investigator",
+  "img": "icons/equipment/shield/heater-steel-boss-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "watch-investigator-feature",
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>As a watch investigator you are trained in Investigation in place of Athletics. Your contacts know the city’s watch and underworld.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgActea4c0f99": {
+        "_id": "DlaBgActea4c0f99",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Сыщик городской стражи",
+        "description": "<p>Сыщик стражи владеет Расследованием вместо Атлетики. Твои контакты знают городскую стражу и преступный мир.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

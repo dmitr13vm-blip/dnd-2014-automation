@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgFc74cf582ed",
+  "_key": "!items!DlaBgFc74cf582ed",
+  "type": "feat",
+  "name": "Safe Haven",
+  "img": "icons/equipment/shield/heater-steel-boss-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "faction-agent-feature",
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your faction’s safe houses and contacts can provide modest aid and help you learn relevant information.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgActa8fcf691": {
+        "_id": "DlaBgActa8fcf691",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Убежище",
+        "description": "<p>Убежища и контакты фракции дают скромную помощь и помогают собирать нужные сведения.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "_id": "DlaBgGd8f0eaa964",
+  "_key": "!items!DlaBgGd8f0eaa964",
+  "type": "tool",
+  "name": "Smith's Tools",
+  "img": "icons/skills/trades/smithing-tongs-metal-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "smiths-tools",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Smith's Tools. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 8,
+      "units": "lb"
+    },
+    "price": {
+      "value": 20,
+      "denomination": "gp"
+    },
+    "attunement": "",
+    "equipped": false,
+    "rarity": "",
+    "identified": true,
+    "ability": "str",
+    "chatFlavor": "",
+    "proficient": null,
+    "bonus": "",
+    "type": {
+      "value": "art",
+      "baseItem": "smith"
+    },
+    "unidentified": {
+      "description": ""
+    },
+    "properties": [],
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "activities": {
+      "sUFM0XDYznvSxnFL": {
+        "type": "check",
+        "activation": {
+          "type": "",
+          "value": null,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "duration": {
+          "concentration": false,
+          "value": "",
+          "units": "inst",
+          "special": "",
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "prompt": true,
+          "override": false
+        },
+        "check": {
+          "ability": "str",
+          "dc": {
+            "calculation": "",
+            "formula": ""
+          },
+          "associated": [],
+          "visible": true,
+          "bonus": ""
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "sort": 100000,
+        "img": "",
+        "behaviors": [],
+        "flags": {},
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          },
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false,
+          "identifier": ""
+        },
+        "_id": "sUFM0XDYznvSxnFL",
+        "name": "Use Tools"
+      }
+    },
+    "attuned": false
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Инструменты кузнеца",
+        "description": "<p>Инструменты кузнеца. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "_id": "DlaBg0bfcd2fa7b0",
+  "_key": "!items!DlaBg0bfcd2fa7b0",
+  "type": "background",
+  "name": "Baldur’s Gate Entertainer",
+  "img": "icons/magic/fire/flame-burning-chain.webp",
+  "effects": [],
+  "system": {
+    "identifier": "baldurs-gate-entertainer",
+    "source": {
+      "book": "BGDA",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Other performers can help you get into performances and learn entertainment gossip in Baldur’s Gate.</p>"
+    },
+    "advancement": {
+      "DlaBgAdv0dd89dbc": {
+        "_id": "DlaBgAdv0dd89dbc",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:acr",
+            "skills:prf"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdvc7963d60": {
+        "_id": "DlaBgAdvc7963d60",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "tool:disg"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:music:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdve1c3c8c9": {
+        "_id": "DlaBgAdve1c3c8c9",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgFe1c3c8c939",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Артист Врат Балдура",
+        "description": "<p>Коллеги помогают попасть на выступления и узнать слухи артистов Врат Балдура.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "tool": "music"
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG7184e0cda5",
+                "quantity": 1
+              },
+              {
+                "id": "DlaBgG0b8fa2d97d",
+                "quantity": 1
+              },
+              {
+                "id": "DlaBgG95c98698cd",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG241562d91d",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 15
+        }
+      },
+      "backgroundReference": "/backgrounds/832-baldurs-gate-entertainer/"
+    }
+  }
+}

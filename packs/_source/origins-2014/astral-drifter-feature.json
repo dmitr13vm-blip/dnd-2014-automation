@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgFe6fff8bc14",
+  "_key": "!items!DlaBgFe6fff8bc14",
+  "type": "feat",
+  "name": "Divine Contact",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "astral-drifter-feature",
+    "source": {
+      "book": "SAS",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>The divine contact grants Magic Initiate with the Cleric spell list.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct7dc4725c": {
+        "_id": "DlaBgAct7dc4725c",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Божественный контакт",
+        "description": "<p>Встреча с божеством даёт «Посвящённого в магию» со списком жреца.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

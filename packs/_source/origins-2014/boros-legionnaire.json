@@ -1,0 +1,157 @@
+{
+  "_id": "DlaBg88f8a8614b4",
+  "_key": "!items!DlaBg88f8a8614b4",
+  "type": "background",
+  "name": "Boros Legionnaire",
+  "img": "icons/sundries/documents/document-sealed-signatures-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "boros-legionnaire",
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Boros stations offer temporary shelter and ordinary supplies to members in good standing.</p>"
+    },
+    "advancement": {
+      "DlaBgAdvc17fbaae": {
+        "_id": "DlaBgAdvc17fbaae",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:ath",
+            "skills:itm"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv9baf9f43": {
+        "_id": "DlaBgAdv9baf9f43",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:exotic:celestial",
+                "languages:standard:draconic",
+                "languages:standard:goblin",
+                "languages:exotic:minotaur"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv4f6847a6": {
+        "_id": "DlaBgAdv4f6847a6",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:game:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv26dd3a5f": {
+        "_id": "DlaBgAdv26dd3a5f",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgF26dd3a5f25",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Легионер Боросов",
+        "description": "<p>Легионеры в добром положении получают на постах Боросов временный приют и обычное снабжение.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaBgG64e15d042b",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGd286fd5986",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG713caa91bb",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGc997d5fa19",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 2
+        }
+      },
+      "backgroundReference": "/backgrounds/800-boros-legionnaire/"
+    }
+  }
+}

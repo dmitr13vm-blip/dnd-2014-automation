@@ -83,7 +83,7 @@
       "TurnedReaction": "Turned creatures cannot take reactions.",
       "WrongLevel": "This action requires an eligible 2014 paladin.",
       "OptionSetting": "Optional paladin features from Tasha",
-      "OptionHint": "Enables Tasha’s additional Paladin styles, class features, and spells.",
+      "OptionHint": "Enables Tasha’s additional Paladin styles and class features.",
       "OptionsDisabled": "The GM has not enabled the optional paladin features.",
       "TwoCantrips": "Choose two cantrips.",
       "NoRecoverableSlots": "There are no expended spell slots at the permitted levels.",
@@ -297,7 +297,89 @@
       "UseSpellD4": "Use the bonus d4 on this roll?",
       "AttackNumberGeneric": "Make attack {index} of {total}?",
       "GuardianPulse": "The guardian deals {amount} radiant damage to {target}.",
-      "SlotLevel": "Level {level} slot"
+      "SlotLevel": "Level {level} slot",
+      "ChooseHeritage": "Choose half-elf heritage",
+      "ChooseHeritageTrait": "Choose a heritage trait",
+      "Heritage": {
+        "standard": "General",
+        "high": "High elf",
+        "wood": "Wood elf",
+        "drow": "Drow",
+        "aquatic": "Aquatic elf",
+        "detection": "Mark of Detection",
+        "storm": "Mark of Storm"
+      },
+      "HeritageTrait": {
+        "standard": "Skill Versatility",
+        "high-training": "Elf Weapon Training",
+        "high-cantrip": "Wizard cantrip",
+        "wood-training": "Elf Weapon Training",
+        "wood-fleet": "Fleet of Foot",
+        "wood-mask": "Mask of the Wild",
+        "drow": "Drow Magic",
+        "aquatic": "Swimming Speed"
+      },
+      "BackgroundEquipment": "Starting equipment",
+      "BackgroundGearChoices": "Choose your starting equipment from the options this background gives you.",
+      "BackgroundCoverGuild": "Choose your cover guild",
+      "BackgroundHouse": "Choose your dragonmarked house",
+      "SpellSavingThrow": "Spell saving throw",
+      "SpellSaveRequest": "{target} must make a saving throw against {spell}.",
+      "SpellSaveButton": "Roll {ability} save (DC {dc})",
+      "CommandWord": "Enter one word for a custom command",
+      "CommandTurn": "{target} must obey the command «{order}» this turn.",
+      "CommandNoAction": "The command prevents this action during this turn.",
+      "Order": {
+        "approach": "Approach",
+        "drop": "Drop",
+        "flee": "Flee",
+        "grovel": "Grovel",
+        "halt": "Halt",
+        "other": "Custom word"
+      },
+      "BackgroundMagic": {
+        "Ability": "Spellcasting ability",
+        "Source": "Spell list",
+        "Cantrip": "Cantrip",
+        "FirstLevel": "1st-level spell",
+        "Unique": "Choose a different entry in each slot.",
+        "Plane": "Planar influence",
+        "Moon": "Moon of Krynn",
+        "Rune": "Rune known",
+        "NoInscription": "Leave uninscribed",
+        "RuneAbsent": "You must carry the item bearing this rune.",
+        "Class": {
+          "bard": "Bard",
+          "cleric": "Cleric",
+          "druid": "Druid",
+          "sorcerer": "Sorcerer",
+          "warlock": "Warlock",
+          "wizard": "Wizard"
+        },
+        "Planes": {
+          "chaotic": "Chaotic Outer Plane",
+          "evil": "Evil Outer Plane",
+          "good": "Good Outer Plane",
+          "lawful": "Lawful Outer Plane",
+          "outlands": "The Outlands"
+        },
+        "Moons": {
+          "nuitari": "Nuitari",
+          "lunitari": "Lunitari",
+          "solinari": "Solinari"
+        }
+      },
+      "GiantStrike": {
+        "Choose": "Giant heritage",
+        "cloud": "Cloud Strike",
+        "fire": "Fire Strike",
+        "frost": "Frost Strike",
+        "hill": "Hill Strike",
+        "stone": "Stone Strike",
+        "storm": "Storm Strike",
+        "Push": "Push {target} up to 10 feet away in a straight line."
+      },
+      "PreciseStrike": "Use Precise Strike for advantage on this attack?"
     }
   }
 }

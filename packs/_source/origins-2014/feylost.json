@@ -1,0 +1,144 @@
+{
+  "_id": "DlaBg5b035213515",
+  "_key": "!items!DlaBg5b035213515",
+  "type": "background",
+  "name": "Feylost",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "feylost",
+    "source": {
+      "book": "WBW",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Fey who recognize your connection may help you in the Feywild. Choose a mark and a Fey visitor for your character.</p>"
+    },
+    "advancement": {
+      "DlaBgAdvdb351ab6": {
+        "_id": "DlaBgAdvdb351ab6",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:dec",
+            "skills:sur"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv7380dd87": {
+        "_id": "DlaBgAdv7380dd87",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:standard:elvish",
+                "languages:standard:gnomish",
+                "languages:standard:goblin",
+                "languages:exotic:sylvan"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdvfade7692": {
+        "_id": "DlaBgAdvfade7692",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:music:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv6585d5d3": {
+        "_id": "DlaBgAdv6585d5d3",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgF6585d5d3a4",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Потерявшийся в царстве фей",
+        "description": "<p>Узнавшие твою связь феи могут помочь в Стране Фей. Выбери метку и гостя из Страны Фей для персонажа.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "tool": "music"
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG4da4c0c7a6",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGb5f7b4e70b",
+                "quantity": 3
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 8
+        }
+      },
+      "backgroundReference": "/backgrounds/792-feylost/"
+    }
+  }
+}

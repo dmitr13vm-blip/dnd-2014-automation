@@ -1,0 +1,136 @@
+{
+  "_id": "DlaBga9a249a3a37",
+  "_key": "!items!DlaBga9a249a3a37",
+  "type": "background",
+  "name": "Baldur’s Gate Sailor",
+  "img": "icons/magic/fire/flame-burning-chain.webp",
+  "effects": [],
+  "system": {
+    "identifier": "baldurs-gate-sailor",
+    "source": {
+      "book": "BGDA",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your familiarity with the docks helps you recognize likely smuggling routes and contacts.</p>"
+    },
+    "advancement": {
+      "DlaBgAdv1c0135fd": {
+        "_id": "DlaBgAdv1c0135fd",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:ath",
+            "skills:prc"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdvfa859c30": {
+        "_id": "DlaBgAdvfa859c30",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "tool:navg",
+            "tool:vehicle:water"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv8ba1447f": {
+        "_id": "DlaBgAdv8ba1447f",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgF8ba1447f22",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Моряк Врат Балдура",
+        "description": "<p>Знание доков помогает распознавать возможные пути и контакты контрабандистов.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaBgGf0c341761c",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG52bdb652f8",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGbfff652d25",
+                "quantity": 1
+              },
+              {
+                "id": "DlaBgGdd06146777",
+                "quantity": 1
+              },
+              {
+                "id": "DlaBgG95c98698cd",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGc997d5fa19",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 10
+        }
+      },
+      "backgroundReference": "/backgrounds/836-baldurs-gate-sailor/"
+    }
+  }
+}

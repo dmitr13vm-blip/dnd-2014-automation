@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF1377f71136",
+  "_key": "!items!DlaBgF1377f71136",
+  "type": "feat",
+  "name": "Still Standing",
+  "img": "icons/sundries/gaming/playing-cards.webp",
+  "effects": [],
+  "system": {
+    "identifier": "ruined-feature",
+    "source": {
+      "book": "BMT",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Choose Alert, Skilled, or Tough to reflect how you survived your downfall.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct5674dfc7": {
+        "_id": "DlaBgAct5674dfc7",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Я обязательно выживу",
+        "description": "<p>Выбери «Бдительного», «Одарённого» или «Крепкого» в память о том, как пережил крушение прежней жизни.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

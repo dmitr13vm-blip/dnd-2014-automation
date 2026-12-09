@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgFb3bfadeabc",
+  "_key": "!items!DlaBgFb3bfadeabc",
+  "type": "feat",
+  "name": "Shelter of the Faithful",
+  "img": "icons/sundries/books/book-red-exclamation.webp",
+  "effects": [],
+  "system": {
+    "identifier": "acolyte-feature",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>You and your party can request care and shelter from those of your faith. You supply costly spell components yourself.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct79c088c5": {
+        "_id": "DlaBgAct79c088c5",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Приют для верующих",
+        "description": "<p>Ты и спутники можете просить заботы и приюта у единоверцев. Дорогие компоненты заклинаний предоставляешь ты.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

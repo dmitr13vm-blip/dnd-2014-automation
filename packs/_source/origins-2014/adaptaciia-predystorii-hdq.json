@@ -1,0 +1,31 @@
+{
+  "_id": "DlaBgF64ab14173b",
+  "_key": "!items!DlaBgF64ab14173b",
+  "type": "feat",
+  "name": "Dragon Cult background adaptations",
+  "img": "icons/sundries/books/book-worn-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "adaptaciia-predystorii-hdq",
+    "source": {
+      "book": "HDQ",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>The campaign offers alternate background features related to infiltrating the Cult of the Dragon or studying dragons.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Адаптации предысторий Культа Дракона",
+        "description": "<p>В кампании доступны заменяющие умения предыстории для проникновения в Культ Дракона и изучения драконов.</p>"
+      },
+      "backgroundReference": "/backgrounds/847-adaptaciia-predystorii-hdq/"
+    }
+  }
+}

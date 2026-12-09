@@ -1,4 +1,4 @@
-# D&D 2014 Automation 0.0.11
+# D&D 2014 Automation 0.0.12
 
 This first prototype targets Foundry VTT 14.369 and D&D 5e 6.1.2 with the 2014 (Legacy) rules. It ships its own 2014 Paladin class and shows Aura of Protection in the standard saving throw workflow and character sheet. English and Russian UI translations are provided.
 
@@ -16,11 +16,11 @@ Open **Game Settings → Configure Settings → D&D 2014 Automation → Module c
 
 ## Spells and origins
 
-The 2014 Paladin Spells pack has 116 entries covering the PHB list, XGE and TCE additions, all nine oaths, and Blessed Warrior choices. Turn on the optional Tasha Paladin features world setting to see the five TCE additions when preparing spells. Oath spells are prepared by advancement.
+Starting at paladin level 2, the character sheet receives all spells of eligible levels from the 2014 class list and its XGE and TCE additions. Use **Prepare Paladin Spells** to choose the spells to prepare. Oath spells unlock at their class levels and are always prepared.
 
-Select targets before casting. Foundry uses its standard roll dialogs for spell damage and healing. The module resolves supported saves, effects, and concentration links. Place persistent spell templates on the scene. The GM adjudicates spell outcomes that depend on the fiction, such as divination answers or commands.
+Target creatures before casting. If a cast calls for a save, the player who controls the target gets a request and rolls through the native Foundry dialog. The GM rolls for unassigned targets. Damage and healing use the native dialogs. Place persistent spell templates on the scene. Warding Bond copies the ward’s final damage, after its resistance, to the caster. The GM adjudicates the details of orders, divination and choices that depend on the scene.
 
-Drop a half-elf or Rewarded from **Species & Backgrounds (2014)** onto the character sheet and complete its advancement choices. Rewarded’s equipment button appears on the sheet after adding the background. The choices that expand spell lists through a dragonmark or the Magic Initiate feat are handled separately from the Paladin spellbook.
+Drop the single **Half-Elf** entry onto the character sheet, choose a heritage, then choose its optional features and complete advancement. The same compendium offers 89 backgrounds. Complete the background’s choices to receive gear and coins automatically. **Rewarded** prompts for one language, one gaming set and one of three feats. The item you receive matches the gaming set selected for proficiency. Background-granted spells are tracked separately on the sheet. [Background index](https://dnd.su/backgrounds/)
 
 ## Paladin levels 1–6
 

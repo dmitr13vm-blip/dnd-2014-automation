@@ -1,0 +1,177 @@
+{
+  "_id": "DlaBg5674dfc7034",
+  "_key": "!items!DlaBg5674dfc7034",
+  "type": "background",
+  "name": "Ruined",
+  "img": "icons/sundries/gaming/playing-cards.webp",
+  "effects": [],
+  "system": {
+    "identifier": "ruined",
+    "source": {
+      "book": "BMT",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Choose Alert, Skilled, or Tough to reflect how you survived your downfall.</p>"
+    },
+    "advancement": {
+      "DlaBgAdv3abb1202": {
+        "_id": "DlaBgAdv3abb1202",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:sur",
+            "skills:ste"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv4637efb0": {
+        "_id": "DlaBgAdv4637efb0",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv1a59021d": {
+        "_id": "DlaBgAdv1a59021d",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:game:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv88f785db": {
+        "_id": "DlaBgAdv88f785db",
+        "type": "ItemChoice",
+        "configuration": {
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "allowDrops": false,
+          "type": "feat",
+          "pool": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgFdf905058dd"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaRewardFeat003"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgFdede1e0004"
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": "Still Standing"
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Разорённый",
+        "description": "<p>Выбери «Бдительного», «Одарённого» или «Крепкого» в память о том, как пережил крушение прежней жизни.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaBgG47c7bc5a06",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGcfcafc8753",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG7d1b2d28a2",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG35c4051397",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "tool": "game"
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG4da4c0c7a6",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 13
+        }
+      },
+      "backgroundReference": "/backgrounds/859-ruined/"
+    }
+  }
+}

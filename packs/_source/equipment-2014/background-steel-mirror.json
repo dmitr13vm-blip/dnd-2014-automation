@@ -1,0 +1,45 @@
+{
+  "_id": "DlaBgG8654c7226a",
+  "_key": "!items!DlaBgG8654c7226a",
+  "type": "loot",
+  "name": "Steel Mirror",
+  "img": "icons/sundries/survival/mirror-plain.webp",
+  "effects": [],
+  "system": {
+    "identifier": "steel-mirror",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Steel Mirror. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.5,
+      "units": "lb"
+    },
+    "price": {
+      "value": 5,
+      "denomination": "gp"
+    },
+    "rarity": "",
+    "identified": true,
+    "type": {
+      "value": "",
+      "subtype": ""
+    },
+    "unidentified": {
+      "description": ""
+    },
+    "properties": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Стальное зеркало",
+        "description": "<p>Стальное зеркало. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

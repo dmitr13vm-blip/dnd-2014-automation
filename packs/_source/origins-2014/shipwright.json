@@ -1,0 +1,136 @@
+{
+  "_id": "DlaBgb4ed9d3715c",
+  "_key": "!items!DlaBgb4ed9d3715c",
+  "type": "background",
+  "name": "Shipwright",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "shipwright",
+    "source": {
+      "book": "GOS",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>You can make practical emergency ship repairs under the circumstances defined by the ship’s damage and available materials.</p>"
+    },
+    "advancement": {
+      "DlaBgAdvc3b95659": {
+        "_id": "DlaBgAdvc3b95659",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:his",
+            "skills:prc"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv766fd4f5": {
+        "_id": "DlaBgAdv766fd4f5",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "tool:art:carpenter",
+            "tool:vehicle:water"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv77cf0f23": {
+        "_id": "DlaBgAdv77cf0f23",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgF77cf0f239e",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Корабел",
+        "description": "<p>Ты умеешь срочно латать судно, если позволяют повреждения и доступные материалы.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaBgG82a66b4637",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGd8f8d4cc63",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear001",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear002",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG4da4c0c7a6",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 10
+        }
+      },
+      "backgroundReference": "/backgrounds/785-shipwright/"
+    }
+  }
+}

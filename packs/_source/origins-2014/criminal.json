@@ -1,0 +1,118 @@
+{
+  "_id": "DlaBgfab862fc97d",
+  "_key": "!items!DlaBgfab862fc97d",
+  "type": "background",
+  "name": "Criminal",
+  "img": "icons/sundries/books/book-red-exclamation.webp",
+  "effects": [],
+  "system": {
+    "identifier": "criminal",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>A trusted intermediary passes messages between you and the criminal network, including over long distances.</p>"
+    },
+    "advancement": {
+      "DlaBgAdvbf55e42b": {
+        "_id": "DlaBgAdvbf55e42b",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:dec",
+            "skills:ste"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdva104b5d4": {
+        "_id": "DlaBgAdva104b5d4",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "tool:thief"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:game:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv9b4878bb": {
+        "_id": "DlaBgAdv9b4878bb",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgF9b4878bb69",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Преступник",
+        "description": "<p>Надёжный посредник передаёт сообщения между тобой и преступной сетью, в том числе на большие расстояния.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaBgGbe0c96b17d",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG2391e905c7",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 15
+        }
+      },
+      "backgroundReference": "/backgrounds/765-criminal/"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgGbadcb60190",
+  "_key": "!items!DlaBgGbadcb60190",
+  "type": "loot",
+  "name": "Pet Mouse",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "pet-mouse",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Pet Mouse. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Ручная мышь",
+        "description": "<p>Ручная мышь. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

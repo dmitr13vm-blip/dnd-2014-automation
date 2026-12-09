@@ -2,6 +2,7 @@ import { measureWithin } from "../geometry.mjs";
 import { activeToken, enqueue, escape, form, local, noTotalCover, readDocument, runOnce, sendNotice, warn } from "./foundry.mjs";
 import { waitForAttack } from "../weapon-combat.mjs";
 import { MODULE } from "./rules.mjs";
+import { rollSpellSave } from "./spell-saves.mjs";
 
 const guardianQueue = new Map();
 
@@ -27,8 +28,8 @@ async function pulse(guardian, token) {
   const combat = game.combats.active;
   const turn = combat?.started ? `${combat.id}.${combat.round}.${combat.turn}` : `time.${game.time.worldTime}`;
   if (token.actor.getFlag(MODULE, `guardianTouches.${guardian.id}`) === turn) return;
-  const [roll] = await token.actor.rollSavingThrow({ ability: "dex", target: activity.save.dc.value },
-    { configure: false }) ?? [];
+  const roll = await rollSpellSave(token, { ability: "dex", dc: activity.save.dc.value, activity,
+    phase: `${guardian.uuid}.${turn}` });
   if (!roll) return;
   const value = roll.total >= activity.save.dc.value ? 10 : 20;
   const parts = [{ type: "radiant", value, properties: new Set(["mgc"]) }];

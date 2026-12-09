@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgG05855bef29",
+  "_key": "!items!DlaBgG05855bef29",
+  "type": "loot",
+  "name": "Octopus Ink",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "octopus-ink",
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Octopus Ink. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Чернила осьминога",
+        "description": "<p>Чернила осьминога. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

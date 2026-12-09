@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF12764f5a2b",
+  "_key": "!items!DlaBgF12764f5a2b",
+  "type": "feat",
+  "name": "Guild Merchant",
+  "img": "icons/sundries/books/book-red-exclamation.webp",
+  "effects": [],
+  "system": {
+    "identifier": "guild-merchant-feature",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your trade guild gives you contacts and help. Choose navigator tools or one more language. A mule and cart can replace artisan tools.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct7dc32763": {
+        "_id": "DlaBgAct7dc32763",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Гильдейский купец",
+        "description": "<p>Гильдия торговцев даёт контакты и помощь. Выбери инструменты навигатора или ещё один язык. Вместо инструментов ремесленника можно взять мула и телегу.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

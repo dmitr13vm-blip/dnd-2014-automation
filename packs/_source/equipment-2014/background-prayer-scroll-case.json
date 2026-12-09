@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgG6b94b058e0",
+  "_key": "!items!DlaBgG6b94b058e0",
+  "type": "container",
+  "name": "Scroll Case of Prayers and Notes",
+  "img": "icons/sundries/documents/document-official-capital.webp",
+  "effects": [],
+  "system": {
+    "identifier": "prayer-scroll-case",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Scroll Case of Prayers and Notes. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Тубус с молитвами и записями",
+        "description": "<p>Тубус с молитвами и записями. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF783359b1b4",
+  "_key": "!items!DlaBgF783359b1b4",
+  "type": "feat",
+  "name": "Knight",
+  "img": "icons/sundries/books/book-red-exclamation.webp",
+  "effects": [],
+  "system": {
+    "identifier": "knight-feature",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Three retainers can perform ordinary tasks and serve you outside danger. One may be a squire.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgActce1d801d": {
+        "_id": "DlaBgActce1d801d",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Рыцарь",
+        "description": "<p>Трое слуг могут выполнять обычные поручения и служить вне опасности. Один из них может быть оруженосцем.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

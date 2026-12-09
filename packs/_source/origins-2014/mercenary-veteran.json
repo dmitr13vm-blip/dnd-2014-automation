@@ -1,0 +1,121 @@
+{
+  "_id": "DlaBgc41923cb0ff",
+  "_key": "!items!DlaBgc41923cb0ff",
+  "type": "background",
+  "name": "Mercenary Veteran",
+  "img": "icons/equipment/shield/heater-steel-boss-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "mercenary-veteran",
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>You can identify mercenary outfits by their marks and find work or lodging through mercenary contacts.</p>"
+    },
+    "advancement": {
+      "DlaBgAdv53ecbeda": {
+        "_id": "DlaBgAdv53ecbeda",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:ath",
+            "skills:per"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdvda4e24cc": {
+        "_id": "DlaBgAdvda4e24cc",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "tool:vehicle:land"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:game:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdvab3868f7": {
+        "_id": "DlaBgAdvab3868f7",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgFab3868f73d",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Ветеран наёмник",
+        "description": "<p>Ты узнаёшь наёмные отряды по знакам и находишь работу или приют через их контакты.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaBgG68570c1879",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG3e03552a64",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "tool": "game"
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 10
+        }
+      },
+      "backgroundReference": "/backgrounds/780-mercenary-veteran/"
+    }
+  }
+}

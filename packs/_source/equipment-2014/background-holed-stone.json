@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgGdd06146777",
+  "_key": "!items!DlaBgGdd06146777",
+  "type": "loot",
+  "name": "Stone with a Hole",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "holed-stone",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Stone with a Hole. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Камень с дыркой",
+        "description": "<p>Камень с дыркой. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgG619eb700d4",
+  "_key": "!items!DlaBgG619eb700d4",
+  "type": "loot",
+  "name": "Dragonmarked House Signet",
+  "img": "icons/equipment/finger/ring-band-engraved-gold.webp",
+  "effects": [],
+  "system": {
+    "identifier": "house-signet",
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Dragonmarked House Signet. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Перстень-печатка Дома",
+        "description": "<p>Перстень-печатка Дома. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

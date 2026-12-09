@@ -1,0 +1,31 @@
+{
+  "_id": "DlaBgF2abdad60c8",
+  "_key": "!items!DlaBgF2abdad60c8",
+  "type": "feat",
+  "name": "Strixhaven Initiate (Silverquill)",
+  "img": "icons/sundries/books/book-worn-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "strixhaven-silverquill",
+    "source": {
+      "book": "SCC",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Choose two Silverquill cantrips and a first-level spell from the college’s lists. The first-level spell has a free casting per long rest.</p>"
+    },
+    "type": {
+      "value": "feat"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Поступивший в Стриксхейвен (Сильверквилл)",
+        "description": "<p>Выбери два заговора колледжа Сильверквилл и заклинание 1-го круга из его списков. Заклинание 1-го круга можно один раз сотворить без ячейки за продолжительный отдых.</p>"
+      },
+      "originFeature": true
+    }
+  }
+}

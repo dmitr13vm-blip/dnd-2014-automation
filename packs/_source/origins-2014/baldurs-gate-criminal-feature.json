@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF3f47ebb41a",
+  "_key": "!items!DlaBgF3f47ebb41a",
+  "type": "feat",
+  "name": "Criminal Connections",
+  "img": "icons/magic/fire/flame-burning-chain.webp",
+  "effects": [],
+  "system": {
+    "identifier": "baldurs-gate-criminal-feature",
+    "source": {
+      "book": "BGDA",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your Baldur’s Gate underworld contacts can relay messages or point you toward someone who can help.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct01145728": {
+        "_id": "DlaBgAct01145728",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Преступные связи",
+        "description": "<p>Связи в преступном мире Врат Балдура позволяют передавать сообщения и находить нужных людей.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

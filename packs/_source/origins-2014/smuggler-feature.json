@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF74ed79e02c",
+  "_key": "!items!DlaBgF74ed79e02c",
+  "type": "feat",
+  "name": "Down Low",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "smuggler-feature",
+    "source": {
+      "book": "GOS",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your smuggling contacts can locate a safe place to hide your party near settlements where you have worked.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct5b6f6fa1": {
+        "_id": "DlaBgAct5b6f6fa1",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Залечь на дно",
+        "description": "<p>Контакты контрабандистов помогают найти укрытие для группы в поселениях, где ты работал.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

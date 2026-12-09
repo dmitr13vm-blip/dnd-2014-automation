@@ -1,0 +1,31 @@
+{
+  "_id": "DlaBgF1c5149b572",
+  "_key": "!items!DlaBgF1c5149b572",
+  "type": "feat",
+  "name": "Strixhaven Initiate (Prismari)",
+  "img": "icons/sundries/books/book-worn-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "strixhaven-prismari",
+    "source": {
+      "book": "SCC",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Choose two Prismari cantrips and a first-level spell from the college’s lists. The first-level spell has a free casting per long rest.</p>"
+    },
+    "type": {
+      "value": "feat"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Поступивший в Стриксхейвен (Призмари)",
+        "description": "<p>Выбери два заговора колледжа Призмари и заклинание 1-го круга из его списков. Заклинание 1-го круга можно один раз сотворить без ячейки за продолжительный отдых.</p>"
+      },
+      "originFeature": true
+    }
+  }
+}

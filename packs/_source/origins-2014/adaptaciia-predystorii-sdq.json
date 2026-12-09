@@ -1,0 +1,31 @@
+{
+  "_id": "DlaBgFa31e70ad95",
+  "_key": "!items!DlaBgFa31e70ad95",
+  "type": "feat",
+  "name": "Dragonlance bonus feat rules",
+  "img": "icons/sundries/books/book-worn-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "adaptaciia-predystorii-sdq",
+    "source": {
+      "book": "SDQ",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Campaigns using this rule grant Skilled or Tough at first level if the background grants no feat. A separate campaign feat is chosen at fourth level.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Бонусные черты Саги о Копье",
+        "description": "<p>По этому правилу на 1-м уровне выбери «Одарённого» или «Крепкого», если предыстория не даёт черту. На 4-м уровне выбирается отдельная черта кампании.</p>"
+      },
+      "backgroundReference": "/backgrounds/856-adaptaciia-predystorii-sdq/"
+    }
+  }
+}

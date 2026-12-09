@@ -1,0 +1,146 @@
+{
+  "_id": "DlaBg3d0e0542d57",
+  "_key": "!items!DlaBg3d0e0542d57",
+  "type": "background",
+  "name": "Planar philosopher",
+  "img": "icons/magic/symbols/triangle-glow-green.webp",
+  "effects": [],
+  "system": {
+    "identifier": "planar-philosopher",
+    "source": {
+      "book": "PAM",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>You gain Scion of the Outer Planes. Your faction’s members can provide modest hospitality.</p>"
+    },
+    "advancement": {
+      "DlaBgAdvb2382e05": {
+        "_id": "DlaBgAdvb2382e05",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:arc"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "skills:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv55b17cc1": {
+        "_id": "DlaBgAdv55b17cc1",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdvcebdf501": {
+        "_id": "DlaBgAdvcebdf501",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgFb1119b20d7",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdvd15e2422": {
+        "_id": "DlaBgAdvd15e2422",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgFd15e24228a",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Планарный философ",
+        "description": "<p>Получаешь «Наследника Внешних Планов». Члены твоей фракции могут дать скромный стол и кров.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaBgGb06dae285a",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGdcfe8762da",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG0a68080cf2",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 10
+        }
+      },
+      "backgroundReference": "/backgrounds/821-planar-philosopher/"
+    }
+  }
+}

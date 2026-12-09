@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF514b4fd7de",
+  "_key": "!items!DlaBgF514b4fd7de",
+  "type": "feat",
+  "name": "All Eyes on You",
+  "img": "icons/equipment/shield/heater-steel-boss-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "far-traveler-feature",
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your unusual appearance or manner elicits curiosity and can open a conversation or an audience.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct22103a44": {
+        "_id": "DlaBgAct22103a44",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Все взгляды прикованы к вам",
+        "description": "<p>Необычный облик или манеры вызывают интерес и помогают завязать разговор или добиться встречи.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

@@ -1,5 +1,6 @@
 import { MODULE, isMeleeWeapon } from "./rules.mjs";
 import { activeToken, form, local, readDocument, select, sendNotice, targetTokens, warn } from "./foundry.mjs";
+import { rollSpellSave } from "./spell-saves.mjs";
 
 const SMITES = {
   "searing-smite": { type: "fire", sides: 6, base: 1, scaling: true },
@@ -38,21 +39,23 @@ export async function registerSpellUse(activity, usage, results) {
       dc: actor.classes?.paladin?.spellcasting?.save ?? actor.system.abilities.cha.dc,
       item: item.uuid
     });
-  } else if (spell === "compelled-duel") {
-    const source = activeToken(actor);
-    const targets = results.message?.system?.targets ?? [];
-    const target = targets.length === 1 ? readDocument(targets[0].token) : null;
-    if (!target || target === source || !targetTokens(source, 30).includes(target)) return;
-    if (!target.actor?.isOwner) return warn("OathNeedsGM");
-    const dc = actor.classes?.paladin?.spellcasting?.save ?? actor.system.abilities.cha.dc;
-    const [save] = await target.actor.rollSavingThrow({ ability: "wis", target: dc }) ?? [];
-    if (!save) return;
-    if (save.total >= dc) await actor.endConcentration(active.id);
-    else await targetEffect(target, actor, {
-      spell, effect: active.id, expires: game.time.worldTime + 60,
-      item: item.uuid, source: source.uuid, target: target.uuid
-    });
   }
+}
+
+export async function resolveCompelledDuel(activity, message, target, concentration) {
+  const { actor, item } = activity;
+  const source = message.getAssociatedToken?.() ?? activeToken(actor);
+  const effect = actor.effects.get(concentration);
+  if (!effect?.statuses.has(CONFIG.specialStatusEffects.CONCENTRATING) || !target.actor.isOwner
+    || !source || target === source || !targetTokens(source, 30).includes(target)) return;
+  const dc = actor.classes?.paladin?.spellcasting?.save ?? actor.system.abilities.cha.dc;
+  const save = await rollSpellSave(target, { ability: "wis", dc, origin: message, activity });
+  if (!save) return;
+  if (save.total >= dc) await actor.endConcentration(effect.id);
+  else await targetEffect(target, actor, {
+    spell: "compelled-duel", effect: effect.id, expires: game.time.worldTime + 60,
+    item: item.uuid, source: source.uuid, target: target.uuid
+  });
 }
 
 function pendingSmite(message) {
@@ -123,8 +126,7 @@ export async function resolveSpellHit(message, victim) {
   if (!rule.save) return;
   const large = ["lg", "huge", "grg"].includes(victim.system.traits.size);
   const advantage = pending.spell === "ensnaring-strike" && large;
-  const [save] = await victim.rollSavingThrow({ ability: rule.save, target: pending.dc,
-    rolls: [{ options: { advantage } }] }, {}, { data: { system: { origin: message.id } } }) ?? [];
+  const save = await rollSpellSave(target, { ability: rule.save, dc: pending.dc, origin: message, advantage });
   if (!save) return;
   if (save.total < pending.dc) {
     if (rule.status === "prone") {
@@ -151,7 +153,10 @@ export async function processSpellTurn(actor) {
       continue;
     }
     if (mark.spell === "searing-smite") {
-      const [save] = await actor.rollSavingThrow({ ability: "con", target: mark.dc }) ?? [];
+      const token = activeToken(actor);
+      const combat = game.combats.active;
+      const save = token ? await rollSpellSave(token, { ability: "con", dc: mark.dc, phase:
+        `${effect.id}.${combat?.id}.${combat?.round}.${combat?.turn}` }) : null;
       if (!save) continue;
       if (save.total >= mark.dc) {
         await actor.deleteEmbeddedDocuments("ActiveEffect", [effect.id]);
@@ -173,7 +178,10 @@ export async function endSpellTurn(actor) {
   for (const effect of spellMarks(actor)) {
     const data = effect.getFlag(MODULE, "spellMark");
     if (data.spell === "blinding-smite") {
-      const [save] = await actor.rollSavingThrow({ ability: "con", target: data.dc }) ?? [];
+      const token = activeToken(actor);
+      const combat = game.combats.active;
+      const save = token ? await rollSpellSave(token, { ability: "con", dc: data.dc, phase:
+        `${effect.id}.${combat?.id}.${combat?.round}.${combat?.turn}` }) : null;
       if (save?.total >= data.dc) await effect.delete();
     }
     if (data.spell === "staggering-smite") {

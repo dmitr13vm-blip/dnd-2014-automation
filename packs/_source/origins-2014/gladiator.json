@@ -1,0 +1,129 @@
+{
+  "_id": "DlaBg0bd8b2e1993",
+  "_key": "!items!DlaBg0bd8b2e1993",
+  "type": "background",
+  "name": "Gladiator",
+  "img": "icons/sundries/books/book-red-exclamation.webp",
+  "effects": [],
+  "system": {
+    "identifier": "gladiator",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Showmanship in the arena earns hospitality. You can substitute an inexpensive unusual weapon for the musical instrument.</p>"
+    },
+    "advancement": {
+      "DlaBgAdv1537a3b6": {
+        "_id": "DlaBgAdv1537a3b6",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:acr",
+            "skills:prf"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdvc7963d60": {
+        "_id": "DlaBgAdvc7963d60",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "tool:disg"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:music:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv7550cda0": {
+        "_id": "DlaBgAdv7550cda0",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgF1baf34d6f9",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Гладиатор",
+        "description": "<p>Получай приют за зрелищные выступления на арене. Вместо музыкального инструмента можно выбрать недорогое необычное оружие.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "tool": "music-or-arena"
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG7184e0cda5",
+                "quantity": 1
+              },
+              {
+                "id": "DlaBgG0b8fa2d97d",
+                "quantity": 1
+              },
+              {
+                "id": "DlaBgG95c98698cd",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG241562d91d",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 15
+        }
+      },
+      "backgroundReference": "/backgrounds/757-entertainer/"
+    }
+  }
+}

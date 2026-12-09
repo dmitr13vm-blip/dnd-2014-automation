@@ -1,0 +1,154 @@
+{
+  "_id": "DlaBg46844392328",
+  "_key": "!items!DlaBg46844392328",
+  "type": "background",
+  "name": "Witchlight Hand",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "witchlight-hand",
+    "source": {
+      "book": "WBW",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>You have a place among the carnival staff. Choose the companion you met there with the GM.</p>"
+    },
+    "advancement": {
+      "DlaBgAdv47d39b17": {
+        "_id": "DlaBgAdv47d39b17",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:prf",
+            "skills:slt"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv6ed2def6": {
+        "_id": "DlaBgAdv6ed2def6",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv86565fc0": {
+        "_id": "DlaBgAdv86565fc0",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:disg",
+                "tool:music:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv0ef44022": {
+        "_id": "DlaBgAdv0ef44022",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgF0ef44022ed",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Подручный Ведьмосвета",
+        "description": "<p>У тебя есть место среди работников карнавала. Выбери с ведущим товарища, с которым там познакомился.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "tool": "music-or-disguise"
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear008",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG2d3ede27b7",
+                "quantity": 1
+              },
+              {
+                "id": "DlaBgGa1ec79e00e",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGb5f7b4e70b",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 8
+        }
+      },
+      "backgroundReference": "/backgrounds/793-witchlight-hand/"
+    }
+  }
+}

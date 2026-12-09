@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF96402bd16a",
+  "_key": "!items!DlaBgF96402bd16a",
+  "type": "feat",
+  "name": "City Secrets",
+  "img": "icons/sundries/books/book-red-exclamation.webp",
+  "effects": [],
+  "system": {
+    "identifier": "urchin-feature",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Outside combat you and companions you lead can travel through a city at double the usual speed.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgActc25234c7": {
+        "_id": "DlaBgActc25234c7",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Городские тайны",
+        "description": "<p>Вне боя ты и спутники, которых ты ведёшь, передвигаетесь по городу вдвое быстрее.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

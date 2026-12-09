@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF204ca9fb30",
+  "_key": "!items!DlaBgF204ca9fb30",
+  "type": "feat",
+  "name": "Quandrix Initiate",
+  "img": "icons/sundries/books/book-worn-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "quandrix-student-feature",
+    "source": {
+      "book": "SCC",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Gain Strixhaven Initiate with Quandrix’s cantrips and spell lists.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct6aa91bda": {
+        "_id": "DlaBgAct6aa91bda",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Поступивший в Квандрикс",
+        "description": "<p>Получаешь «Поступившего в Стриксхейвен» с заговорами и списками Квандрикса.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

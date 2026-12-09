@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgGbce4626fd3",
+  "_key": "!items!DlaBgGbce4626fd3",
+  "type": "loot",
+  "name": "Chain of Ten Gold Coins",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "gold-coin-chain",
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Chain of Ten Gold Coins. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Цепочка из десяти золотых монет",
+        "description": "<p>Цепочка из десяти золотых монет. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

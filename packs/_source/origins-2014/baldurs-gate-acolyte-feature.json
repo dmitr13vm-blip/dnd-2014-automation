@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF077c3e8226",
+  "_key": "!items!DlaBgF077c3e8226",
+  "type": "feat",
+  "name": "Religious Community",
+  "img": "icons/magic/fire/flame-burning-chain.webp",
+  "effects": [],
+  "system": {
+    "identifier": "baldurs-gate-acolyte-feature",
+    "source": {
+      "book": "BGDA",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your ties in Baldur’s Gate’s temples help you find support and hear news about other congregations.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgActb8d228c1": {
+        "_id": "DlaBgActb8d228c1",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Религиозная община",
+        "description": "<p>Связи при храмах Врат Балдура помогают получить поддержку и узнавать новости других общин.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

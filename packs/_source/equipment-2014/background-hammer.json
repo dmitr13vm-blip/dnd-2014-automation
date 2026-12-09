@@ -1,0 +1,45 @@
+{
+  "_id": "DlaBgG3ef81cb18b",
+  "_key": "!items!DlaBgG3ef81cb18b",
+  "type": "loot",
+  "name": "Hammer",
+  "img": "icons/tools/hand/hammer-cobbler-steel.webp",
+  "effects": [],
+  "system": {
+    "identifier": "hammer",
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Hammer. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 3,
+      "units": "lb"
+    },
+    "price": {
+      "value": 1,
+      "denomination": "gp"
+    },
+    "rarity": "",
+    "identified": true,
+    "type": {
+      "value": "",
+      "subtype": ""
+    },
+    "unidentified": {
+      "description": ""
+    },
+    "properties": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Молоток",
+        "description": "<p>Молоток. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

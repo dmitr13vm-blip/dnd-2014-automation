@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgG1c42ddc028",
+  "_key": "!items!DlaBgG1c42ddc028",
+  "type": "loot",
+  "name": "Cart",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "cart",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Cart. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Телега",
+        "description": "<p>Телега. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

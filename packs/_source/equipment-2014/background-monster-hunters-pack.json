@@ -1,0 +1,69 @@
+{
+  "_id": "DlaBgG934975fd5e",
+  "_key": "!items!DlaBgG934975fd5e",
+  "type": "container",
+  "name": "Monster Hunter’s Pack",
+  "img": "icons/containers/bags/pouch-leather-brown.webp",
+  "effects": [],
+  "system": {
+    "identifier": "monster-hunters-pack",
+    "source": {
+      "book": "COS",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>A chest containing a crowbar, a hammer, three wooden stakes, a holy symbol, holy water, manacles, a steel mirror, an oil flask, a tinderbox, and three torches.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Набор охотника на монстров",
+        "description": "<p>Сундук с ломиком, молотком, тремя деревянными кольями, священным символом, святой водой, наручниками, стальным зеркалом, маслом, трутницей и тремя факелами.</p>"
+      },
+      "backgroundContents": [
+        {
+          "id": "DlaBgGbe0c96b17d",
+          "quantity": 1
+        },
+        {
+          "id": "DlaBgG3ef81cb18b",
+          "quantity": 1
+        },
+        {
+          "id": "DlaBgG1835f1ae04",
+          "quantity": 3
+        },
+        {
+          "id": "DlaGearKit000003",
+          "quantity": 1
+        },
+        {
+          "id": "DlaHolyWater0001",
+          "quantity": 1
+        },
+        {
+          "id": "DlaBgG7c3d2081d7",
+          "quantity": 1
+        },
+        {
+          "id": "DlaBgG8654c7226a",
+          "quantity": 1
+        },
+        {
+          "id": "DlaBgG74ca628dcb",
+          "quantity": 1
+        },
+        {
+          "id": "DlaBag0100000007",
+          "quantity": 1
+        },
+        {
+          "id": "DlaBag0200000007",
+          "quantity": 3
+        }
+      ]
+    }
+  }
+}

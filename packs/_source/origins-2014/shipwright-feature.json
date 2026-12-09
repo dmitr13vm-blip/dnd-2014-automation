@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF77cf0f239e",
+  "_key": "!items!DlaBgF77cf0f239e",
+  "type": "feat",
+  "name": "I’ll Patch It!",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "shipwright-feature",
+    "source": {
+      "book": "GOS",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>You can make practical emergency ship repairs under the circumstances defined by the ship’s damage and available materials.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgActb4ed9d37": {
+        "_id": "DlaBgActb4ed9d37",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "я залатаю!",
+        "description": "<p>Ты умеешь срочно латать судно, если позволяют повреждения и доступные материалы.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

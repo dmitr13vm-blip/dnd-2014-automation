@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF69b4312ed0",
+  "_key": "!items!DlaBgF69b4312ed0",
+  "type": "feat",
+  "name": "Rustic Hospitality",
+  "img": "icons/sundries/books/book-red-exclamation.webp",
+  "effects": [],
+  "system": {
+    "identifier": "folk-hero-feature",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Common people may hide you, grant refuge, or help you recover as long as it does not put them in serious danger.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct8f361b17": {
+        "_id": "DlaBgAct8f361b17",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Деревенское гостеприимство",
+        "description": "<p>Простые жители могут дать тебе убежище, скрыть или помочь восстановиться, если это не подвергает их серьёзной опасности.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

@@ -35,8 +35,9 @@ test("all 37 standard weapons and the unarmed attack are independent native atta
     martialM: "battleaxe flail glaive greataxe greatsword halberd lance longsword maul morningstar pike rapier scimitar shortsword trident war-pick warhammer whip",
     martialR: "blowgun hand-crossbow heavy-crossbow longbow net"
   };
-  const allItems = await Promise.all((await readdir(equipment)).map(file => json(new URL(file, equipment))));
-  const weapons = allItems.filter(item => item.type === "weapon");
+  const files = await readdir(equipment);
+  const allItems = await Promise.all(files.map(file => json(new URL(file, equipment))));
+  const weapons = allItems.filter((item, index) => item.type === "weapon" && !files[index].startsWith("background-"));
   assert.equal(weapons.length, 38);
   for (const [type, identifiers] of Object.entries(weaponsByType)) {
     assert.deepEqual(weapons.filter(weapon => weapon.system.type.value === type)

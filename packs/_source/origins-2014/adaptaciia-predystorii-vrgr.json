@@ -1,0 +1,31 @@
+{
+  "_id": "DlaBgF2447cd14a7",
+  "_key": "!items!DlaBgF2447cd14a7",
+  "type": "feat",
+  "name": "Ravenloft background adaptations",
+  "img": "icons/sundries/books/book-worn-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "adaptaciia-predystorii-vrgr",
+    "source": {
+      "book": "VRGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>A Ravenloft campaign can replace a background feature with a published domain feature. Agree on the replacement with the GM.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Адаптации предысторий Равенлофта",
+        "description": "<p>В кампании Равенлофта можно заменить умение предыстории на опубликованное умение домена. Согласуй замену с ведущим.</p>"
+      },
+      "backgroundReference": "/backgrounds/845-adaptaciia-predystorii-vrgr/"
+    }
+  }
+}

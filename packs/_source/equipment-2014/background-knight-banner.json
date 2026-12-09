@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgG3da2373c9e",
+  "_key": "!items!DlaBgG3da2373c9e",
+  "type": "loot",
+  "name": "Knightly Banner",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "knight-banner",
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Knightly Banner. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Знамя ордена",
+        "description": "<p>Знамя ордена. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

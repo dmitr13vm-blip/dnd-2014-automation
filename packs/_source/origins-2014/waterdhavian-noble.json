@@ -1,0 +1,163 @@
+{
+  "_id": "DlaBg35331c3c0b7",
+  "_key": "!items!DlaBg35331c3c0b7",
+  "type": "background",
+  "name": "Waterdhavian Noble",
+  "img": "icons/equipment/shield/heater-steel-boss-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "waterdhavian-noble",
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your family credit can cover an affluent lifestyle in Waterdeep within the limits of its resources.</p>"
+    },
+    "advancement": {
+      "DlaBgAdvaa90d4bc": {
+        "_id": "DlaBgAdvaa90d4bc",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:his",
+            "skills:per"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv6e00fba9": {
+        "_id": "DlaBgAdv6e00fba9",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv173c9d20": {
+        "_id": "DlaBgAdv173c9d20",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:game:*",
+                "tool:music:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv4769bece": {
+        "_id": "DlaBgAdv4769bece",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgF4769becef4",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Дворянин Глубоководья",
+        "description": "<p>Семейный кредит позволяет жить обеспеченно в Глубоководье в пределах возможностей семьи.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear005",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear004",
+                "quantity": 1
+              },
+              {
+                "id": "DlaBgGacd33eb754",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG6b57ad7556",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG90b6987a8f",
+                "quantity": 1
+              },
+              {
+                "id": "DlaBgG1326b2e707",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 20
+        }
+      },
+      "backgroundReference": "/backgrounds/771-waterdhavian-noble/"
+    }
+  }
+}

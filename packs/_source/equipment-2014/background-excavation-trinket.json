@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgG4e1133364b",
+  "_key": "!items!DlaBgG4e1133364b",
+  "type": "loot",
+  "name": "Excavation Trinket",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "excavation-trinket",
+    "source": {
+      "book": "TOA",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Excavation Trinket. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Безделушка с раскопок",
+        "description": "<p>Безделушка с раскопок. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

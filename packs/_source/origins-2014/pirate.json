@@ -1,0 +1,136 @@
+{
+  "_id": "DlaBg03bdd14ef87",
+  "_key": "!items!DlaBg03bdd14ef87",
+  "type": "background",
+  "name": "Pirate",
+  "img": "icons/sundries/books/book-red-exclamation.webp",
+  "effects": [],
+  "system": {
+    "identifier": "pirate",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your reputation often makes ordinary people overlook petty offenses or give you room rather than confront you.</p>"
+    },
+    "advancement": {
+      "DlaBgAdvf7b1fec0": {
+        "_id": "DlaBgAdvf7b1fec0",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:ath",
+            "skills:prc"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdvc2e2d7e3": {
+        "_id": "DlaBgAdvc2e2d7e3",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "tool:navg",
+            "tool:vehicle:water"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdva03bb2d2": {
+        "_id": "DlaBgAdva03bb2d2",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgFa03bb2d264",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Пират",
+        "description": "<p>Из-за твоей репутации обычные люди часто закрывают глаза на мелкие проступки и избегают открытого конфликта.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaBgGf0c341761c",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG52bdb652f8",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGbfff652d25",
+                "quantity": 1
+              },
+              {
+                "id": "DlaBgGdd06146777",
+                "quantity": 1
+              },
+              {
+                "id": "DlaBgG95c98698cd",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGc997d5fa19",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 10
+        }
+      },
+      "backgroundReference": "/backgrounds/770-pirate/"
+    }
+  }
+}

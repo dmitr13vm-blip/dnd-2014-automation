@@ -1,0 +1,144 @@
+{
+  "_id": "DlaBgGab9f594994",
+  "_key": "!items!DlaBgGab9f594994",
+  "type": "tool",
+  "name": "Glassblower's Tools",
+  "img": "icons/commodities/tech/metal-insert.webp",
+  "effects": [],
+  "system": {
+    "identifier": "glassblowers-tools",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Glassblower's Tools. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 5,
+      "units": "lb"
+    },
+    "price": {
+      "value": 30,
+      "denomination": "gp"
+    },
+    "attunement": "",
+    "equipped": false,
+    "rarity": "",
+    "identified": true,
+    "ability": "int",
+    "chatFlavor": "",
+    "proficient": null,
+    "bonus": "",
+    "type": {
+      "value": "art",
+      "baseItem": "glassblower"
+    },
+    "unidentified": {
+      "description": ""
+    },
+    "properties": [],
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "activities": {
+      "exr1ggiri2k6TK2n": {
+        "type": "check",
+        "activation": {
+          "type": "",
+          "value": null,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "duration": {
+          "concentration": false,
+          "value": "",
+          "units": "inst",
+          "special": "",
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "prompt": true,
+          "override": false
+        },
+        "check": {
+          "ability": "int",
+          "dc": {
+            "calculation": "",
+            "formula": ""
+          },
+          "associated": [],
+          "visible": true,
+          "bonus": ""
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "sort": 100000,
+        "img": "",
+        "behaviors": [],
+        "flags": {},
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          },
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false,
+          "identifier": ""
+        },
+        "_id": "exr1ggiri2k6TK2n",
+        "name": "Use Tools"
+      }
+    },
+    "attuned": false
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Инструменты стеклодува",
+        "description": "<p>Инструменты стеклодува. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

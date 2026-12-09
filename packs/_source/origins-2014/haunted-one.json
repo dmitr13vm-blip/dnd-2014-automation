@@ -1,0 +1,152 @@
+{
+  "_id": "DlaBgad431f1930e",
+  "_key": "!items!DlaBgad431f1930e",
+  "type": "background",
+  "name": "Haunted One",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "haunted-one",
+    "source": {
+      "book": "COS",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>People who recognize what you survived may shelter or aid you even when unsure what to make of your history.</p>"
+    },
+    "advancement": {
+      "DlaBgAdv681efb8e": {
+        "_id": "DlaBgAdv681efb8e",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "skills:arc",
+                "skills:inv",
+                "skills:rel",
+                "skills:sur"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv89840a24": {
+        "_id": "DlaBgAdv89840a24",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:exotic:abyssal",
+                "languages:exotic:celestial",
+                "languages:exotic:deep",
+                "languages:standard:draconic",
+                "languages:exotic:infernal",
+                "languages:exotic:primordial",
+                "languages:exotic:sylvan",
+                "languages:exotic:undercommon"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv12df8ca1": {
+        "_id": "DlaBgAdv12df8ca1",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv2e474895": {
+        "_id": "DlaBgAdv2e474895",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgF2e474895da",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Преследуемый",
+        "description": "<p>Люди, осознавшие, через что ты прошёл, могут дать кров или помочь, даже если не понимают всех обстоятельств.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaBgG934975fd5e",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG88dd47128a",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGc997d5fa19",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "sp": 1
+        }
+      },
+      "backgroundReference": "/backgrounds/789-haunted-one/"
+    }
+  }
+}

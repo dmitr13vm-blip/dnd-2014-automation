@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgGb558731639",
+  "_key": "!items!DlaBgGb558731639",
+  "type": "loot",
+  "name": "Bottle of Blue Ink",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "blue-ink",
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Bottle of Blue Ink. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Флакон синих чернил",
+        "description": "<p>Флакон синих чернил. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

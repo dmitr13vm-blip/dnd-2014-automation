@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF28a9e1b558",
+  "_key": "!items!DlaBgF28a9e1b558",
+  "type": "feat",
+  "name": "Silverquill Initiate",
+  "img": "icons/sundries/books/book-worn-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "silverquill-student-feature",
+    "source": {
+      "book": "SCC",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Gain Strixhaven Initiate with Silverquill’s cantrips and spell lists.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct299f4f6f": {
+        "_id": "DlaBgAct299f4f6f",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Поступивший в Сильверквилл",
+        "description": "<p>Получаешь «Поступившего в Стриксхейвен» с заговорами и списками Сильверквилла.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

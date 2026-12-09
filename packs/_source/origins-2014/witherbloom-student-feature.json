@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgFfb418df04e",
+  "_key": "!items!DlaBgFfb418df04e",
+  "type": "feat",
+  "name": "Witherbloom Initiate",
+  "img": "icons/sundries/books/book-worn-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "witherbloom-student-feature",
+    "source": {
+      "book": "SCC",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Gain Strixhaven Initiate with Witherbloom’s cantrips and spell lists.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgActf798e6f1": {
+        "_id": "DlaBgActf798e6f1",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Поступивший в Визерблум",
+        "description": "<p>Получаешь «Поступившего в Стриксхейвен» с заговорами и списками Визерблума.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

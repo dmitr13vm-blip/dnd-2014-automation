@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgFa178a9caa2",
+  "_key": "!items!DlaBgFa178a9caa2",
+  "type": "feat",
+  "name": "Patriar",
+  "img": "icons/magic/fire/flame-burning-chain.webp",
+  "effects": [],
+  "system": {
+    "identifier": "baldurs-gate-noble-feature",
+    "source": {
+      "book": "BGDA",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Patriar ties can open doors in the elite of Baldur’s Gate.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct85c9480d": {
+        "_id": "DlaBgAct85c9480d",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Патриар",
+        "description": "<p>Связи патриаров открывают двери среди элиты Врат Балдура.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

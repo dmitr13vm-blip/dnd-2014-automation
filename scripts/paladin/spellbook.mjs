@@ -1,5 +1,5 @@
 import { MODULE, paladinLevel, preparationLimit } from "./rules.mjs";
-import { escape, form, local, warn } from "./foundry.mjs";
+import { enqueue, escape, form, local, warn } from "./foundry.mjs";
 
 export const OATH_SPELLS = {
   "oath-of-devotion": [
@@ -41,6 +41,7 @@ export const OATH_SPELLS = {
 };
 
 let catalogue;
+const spellbooks = new Map();
 
 async function getCatalogue() {
   const pack = game.packs.get(`${MODULE}.paladin-spells-2014`);
@@ -64,34 +65,59 @@ function spellData(document, prepared) {
   return data;
 }
 
-export async function syncOathSpells(actor) {
-  if (!actor.isOwner) return;
+export function availablePaladinSpells(documents, actor) {
   const level = paladinLevel(actor);
+  const maxLevel = level < 2 ? 0 : Math.min(5, Math.ceil(level / 4));
   const subclass = actor.itemTypes.subclass.find(item => item.system.classIdentifier === "paladin");
   const oath = OATH_SPELLS[subclass?.system.identifier];
-  const keys = new Set((oath ?? []).flatMap((tier, i) => level >= [3, 5, 9, 13, 17][i] ? tier : []));
-  const current = actor.itemTypes.spell.filter(isPaladinSpell);
+  const oathKeys = new Set((oath ?? []).flatMap((tier, i) => level >= [3, 5, 9, 13, 17][i] ? tier : []));
+  return new Map(documents.flatMap(spell => {
+    const key = spell.system.identifier;
+    if (oathKeys.has(key)) return [[key, { spell, always: true }]];
+    if (spell.getFlag(MODULE, "paladinSpell") && spell.system.level > 0 && spell.system.level <= maxLevel) {
+      return [[key, { spell, always: false }]];
+    }
+    return [];
+  }));
+}
+
+async function updateSpellbook(actor) {
   const documents = await getCatalogue();
-  const updates = current.filter(item => item.getFlag(MODULE, "paladinOathSpell") && !keys.has(item.system.identifier))
-    .map(item => ({ _id: item.id, "system.prepared": 0, [`flags.${MODULE}.-=paladinOathSpell`]: null }));
+  if (!documents.length) return;
+  const available = availablePaladinSpells(documents, actor);
+  const current = actor.itemTypes.spell.filter(isPaladinSpell);
+  const existing = new Map(current.map(item => [item.system.identifier, item]));
+  const retired = [];
+  const updates = [];
+  for (const known of current) {
+    const entry = available.get(known.system.identifier);
+    if (!entry && known.getFlag(MODULE, "paladinCatalogue")) {
+      retired.push(known.id);
+    } else if (!entry?.always && known.getFlag(MODULE, "paladinOathSpell")) {
+      updates.push({ _id: known.id, "system.prepared": 0, [`flags.${MODULE}.-=paladinOathSpell`]: null });
+    }
+  }
   const items = [];
-  for (const key of keys) {
-    const known = current.find(item => item.system.identifier === key);
+  for (const [key, { spell, always }] of available) {
+    const known = existing.get(key);
     if (known) {
-      if (known.system.prepared !== 2 || !known.getFlag(MODULE, "paladinOathSpell")) {
+      if (always && (known.system.prepared !== 2 || !known.getFlag(MODULE, "paladinOathSpell"))) {
         updates.push({ _id: known.id, "system.prepared": 2, [`flags.${MODULE}.paladinOathSpell`]: true });
       }
       continue;
     }
-    const document = documents.find(spell => spell.system.identifier === key);
-    if (document) {
-      const data = spellData(document, 2);
-      data.flags[MODULE].paladinOathSpell = true;
-      items.push(data);
-    }
+    const data = spellData(spell, always ? 2 : 0);
+    data.flags[MODULE].paladinCatalogue = true;
+    if (always) data.flags[MODULE].paladinOathSpell = true;
+    items.push(data);
   }
+  if (retired.length) await actor.deleteEmbeddedDocuments("Item", retired);
   if (updates.length) await actor.updateEmbeddedDocuments("Item", updates);
   if (items.length) await actor.createEmbeddedDocuments("Item", items);
+}
+
+export async function syncOathSpells(actor) {
+  if (actor?.isOwner) return enqueue(spellbooks, actor.uuid, () => updateSpellbook(actor));
 }
 
 export async function preparePaladinSpells(actor) {
@@ -99,12 +125,10 @@ export async function preparePaladinSpells(actor) {
   if (level < 2) return;
   await syncOathSpells(actor);
   const limit = preparationLimit(actor);
-  const maxLevel = Math.min(5, Math.ceil(level / 4));
   const existing = actor.itemTypes.spell.filter(isPaladinSpell);
   const always = new Set(existing.filter(item => item.system.prepared === 2).map(item => item.system.identifier));
-  const candidates = (await getCatalogue()).filter(spell =>
-    spell.getFlag(MODULE, "paladinSpell") && spell.system.level <= maxLevel && !always.has(spell.system.identifier)
-    && (!spell.getFlag(MODULE, "paladinTceSpell") || game.settings.get(MODULE, "paladinOptions")));
+  const candidates = [...availablePaladinSpells(await getCatalogue(), actor).values()]
+    .map(({ spell }) => spell).filter(spell => !always.has(spell.system.identifier));
   const prepared = new Set(existing.filter(spell => spell.system.prepared === 1).map(spell => spell.system.identifier));
   const switches = candidates.map(spell => {
     const key = spell.system.identifier;
@@ -122,9 +146,6 @@ export async function preparePaladinSpells(actor) {
     const desired = selected.has(spell.system.identifier) ? 1 : 0;
     return desired !== spell.system.prepared ? [{ _id: spell.id, "system.prepared": desired }] : [];
   });
-  const newSpells = candidates.filter(spell => selected.has(spell.system.identifier)
-    && !existing.some(item => item.system.identifier === spell.system.identifier)).map(spell => spellData(spell, 1));
   if (updates.length) await actor.updateEmbeddedDocuments("Item", updates);
-  if (newSpells.length) await actor.createEmbeddedDocuments("Item", newSpells);
   ui.notifications.info(local("SpellsPrepared", { count: selected.size, limit }));
 }

@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgGa1ec79e00e",
+  "_key": "!items!DlaBgGa1ec79e00e",
+  "type": "loot",
+  "name": "Carnival Uniform",
+  "img": "icons/equipment/chest/robe-collared-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "carnival-uniform",
+    "source": {
+      "book": "WBW",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Carnival Uniform. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Форма карнавала",
+        "description": "<p>Форма карнавала. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

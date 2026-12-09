@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF5f5363878f",
+  "_key": "!items!DlaBgF5f5363878f",
+  "type": "feat",
+  "name": "Shadow Network",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "volstrucker-agent-feature",
+    "source": {
+      "book": "EGW",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Use your former organization’s network to pass messages to contacts through its covert methods.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct3b6bee22": {
+        "_id": "DlaBgAct3b6bee22",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Теневая сеть",
+        "description": "<p>Пользуйся скрытыми каналами Волстракеров, чтобы отправлять сообщения их контактам.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

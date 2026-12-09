@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgG53ac6e37a1",
+  "_key": "!items!DlaBgG53ac6e37a1",
+  "type": "loot",
+  "name": "School Uniform",
+  "img": "icons/equipment/chest/robe-collared-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "school-uniform",
+    "source": {
+      "book": "SCC",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>School Uniform. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Школьная форма",
+        "description": "<p>Школьная форма. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

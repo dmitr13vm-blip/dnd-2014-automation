@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF4a9b14c8e9",
+  "_key": "!items!DlaBgF4a9b14c8e9",
+  "type": "feat",
+  "name": "False Identity",
+  "img": "icons/sundries/books/book-red-exclamation.webp",
+  "effects": [],
+  "system": {
+    "identifier": "charlatan-feature",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>You maintain a documented second identity and can reproduce documents or handwriting you have seen.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgActcacc6bcf": {
+        "_id": "DlaBgActcacc6bcf",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Поддельная личность",
+        "description": "<p>У тебя есть подтверждённая документами вторая личность. Ты умеешь подделывать документы или почерк, с которыми знаком.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "_id": "DlaBgG419bdcea0e",
+  "_key": "!items!DlaBgG419bdcea0e",
+  "type": "loot",
+  "name": "Small Knife",
+  "img": "icons/weapons/daggers/knife-green.webp",
+  "effects": [],
+  "system": {
+    "identifier": "small-knife",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Small Knife. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.5,
+      "units": "lb"
+    },
+    "price": {
+      "value": 5,
+      "denomination": "sp"
+    },
+    "rarity": "",
+    "identified": true,
+    "type": {
+      "value": "",
+      "subtype": ""
+    },
+    "unidentified": {
+      "description": ""
+    },
+    "properties": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Маленький нож",
+        "description": "<p>Маленький нож. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

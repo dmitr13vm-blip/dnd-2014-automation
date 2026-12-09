@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgFd68ade7cd1",
+  "_key": "!items!DlaBgFd68ade7cd1",
+  "type": "feat",
+  "name": "Conclave’s Shelter",
+  "img": "icons/sundries/documents/document-sealed-signatures-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "selesnya-initiate-feature",
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Conclave members can house, feed, or care for you and your companions when they are able.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct92e66c2e": {
+        "_id": "DlaBgAct92e66c2e",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Убежище Конклава",
+        "description": "<p>Члены Конклава могут дать тебе и спутникам еду, кров или уход, когда позволяют условия.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

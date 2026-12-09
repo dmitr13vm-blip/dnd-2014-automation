@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgG8ce33c6c86",
+  "_key": "!items!DlaBgG8ce33c6c86",
+  "type": "loot",
+  "name": "Miner’s Pick",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "pick",
+    "source": {
+      "book": "TOA",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Miner’s Pick. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Кирка",
+        "description": "<p>Кирка. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

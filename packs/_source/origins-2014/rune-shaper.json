@@ -1,0 +1,31 @@
+{
+  "_id": "DlaBgFe14e449780",
+  "_key": "!items!DlaBgFe14e449780",
+  "type": "feat",
+  "name": "Rune Shaper",
+  "img": "icons/magic/symbols/rune-sigil-black-pink.webp",
+  "effects": [],
+  "system": {
+    "identifier": "rune-shaper",
+    "source": {
+      "book": "BPGG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Learn Comprehend Languages and a number of runes equal to half your proficiency bonus, rounded down, selecting from the runes allowed by the feat. Inscribe chosen runes during a long rest.</p>"
+    },
+    "type": {
+      "value": "feat"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Ваятель рун",
+        "description": "<p>Выучи «Понимание языков» и число рун, равное половине бонуса мастерства с округлением вниз. Наноси выбранные руны во время продолжительного отдыха.</p>"
+      },
+      "originFeature": true
+    }
+  }
+}

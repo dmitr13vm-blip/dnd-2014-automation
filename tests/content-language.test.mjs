@@ -1,13 +1,15 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
+import { readFile } from "node:fs/promises";
 
 import { localizeDocument } from "../scripts/content-language.mjs";
 import { content } from "../scripts/generated/content.mjs";
 
 const moduleId = "dnd-2014-automation";
 
-test("the content of all six compendiums has both languages and a rulebook source", () => {
-  const valid = new Set(["PHB", "MM", "DMG", "SCAG", "XGE", "TCE", "ERLW", "BMT"]);
+test("the content of all six compendiums has both languages and a rulebook source", async () => {
+  const manifest = JSON.parse(await readFile(new URL("../module.json", import.meta.url), "utf8"));
+  const valid = new Set(Object.keys(manifest.flags.dnd5e.sourceBooks));
   const entries = Object.values(content).flatMap(Object.values);
   for (const entry of entries.flatMap(entry => [entry, ...Object.values(entry.items ?? {})])) {
     assert.ok(valid.has(entry.source.book), entry.key);

@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgG19f77c0e94",
+  "_key": "!items!DlaBgG19f77c0e94",
+  "type": "loot",
+  "name": "Stick of Incense",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "incense-stick",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Stick of Incense. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Палочка благовоний",
+        "description": "<p>Палочка благовоний. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

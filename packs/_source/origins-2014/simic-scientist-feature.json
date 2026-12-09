@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgFcde07881d1",
+  "_key": "!items!DlaBgFcde07881d1",
+  "type": "feat",
+  "name": "Researcher",
+  "img": "icons/sundries/documents/document-sealed-signatures-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "simic-scientist-feature",
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>If you lack relevant knowledge, the Combine’s contacts or materials are a way to learn where to look for it.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct4c603287": {
+        "_id": "DlaBgAct4c603287",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Исследователь",
+        "description": "<p>Если сведений нет, контакты и материалы Симиков подскажут, где их искать.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF22cd881f5d",
+  "_key": "!items!DlaBgF22cd881f5d",
+  "type": "feat",
+  "name": "Legal Authority",
+  "img": "icons/sundries/documents/document-sealed-signatures-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "azorius-functionary-feature",
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Within your office’s jurisdiction your authority can gain access or allow you to act on routine Azorius business.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgActde205aa3": {
+        "_id": "DlaBgActde205aa3",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Представитель Закона",
+        "description": "<p>В рамках полномочий службы твой статус позволяет получить доступ и вести обычные дела Азориусов.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

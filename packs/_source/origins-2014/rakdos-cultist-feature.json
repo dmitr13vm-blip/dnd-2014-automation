@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgFcc3594b0f9",
+  "_key": "!items!DlaBgFcc3594b0f9",
+  "type": "feat",
+  "name": "Fearsome Reputation",
+  "img": "icons/sundries/documents/document-sealed-signatures-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "rakdos-cultist-feature",
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your standing among the Rakdos makes many bystanders unwilling to oppose minor abuses or disturbances.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgActf58880dc": {
+        "_id": "DlaBgActf58880dc",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Устрашающая репутация",
+        "description": "<p>Репутация у Ракдосов заставляет многих свидетелей терпеть мелкие бесчинства и нарушения.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

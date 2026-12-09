@@ -1,0 +1,108 @@
+{
+  "_id": "DlaBgb6fb731fe39",
+  "_key": "!items!DlaBgb6fb731fe39",
+  "type": "background",
+  "name": "Courtier",
+  "img": "icons/equipment/shield/heater-steel-boss-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "courtier",
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>You know how to navigate courts and bureaucracies and which people normally have influence there.</p>"
+    },
+    "advancement": {
+      "DlaBgAdv6e4e7588": {
+        "_id": "DlaBgAdv6e4e7588",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:ins",
+            "skills:per"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdva4b493d2": {
+        "_id": "DlaBgAdva4b493d2",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv57ae1854": {
+        "_id": "DlaBgAdv57ae1854",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgF57ae185405",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Придворный",
+        "description": "<p>Ты разбираешься в порядке двора и канцелярий и обычно знаешь, у кого там есть влияние.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear005",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 5
+        }
+      },
+      "backgroundReference": "/backgrounds/775-courtier/"
+    }
+  }
+}

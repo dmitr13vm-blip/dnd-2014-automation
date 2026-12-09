@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgGcfcda814f4",
+  "_key": "!items!DlaBgGcfcda814f4",
+  "type": "loot",
+  "name": "Banner Scrap",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "banner-scrap",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Banner Scrap. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Обрывок знамени",
+        "description": "<p>Обрывок знамени. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

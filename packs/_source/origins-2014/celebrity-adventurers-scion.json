@@ -1,0 +1,133 @@
+{
+  "_id": "DlaBgbda0da09394",
+  "_key": "!items!DlaBgbda0da09394",
+  "type": "background",
+  "name": "Celebrity Adventurer’s Scion",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "celebrity-adventurers-scion",
+    "source": {
+      "book": "AI",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>When your family name matters, people may grant you access, social standing, or a favorable first impression.</p>"
+    },
+    "advancement": {
+      "DlaBgAdv7cb91061": {
+        "_id": "DlaBgAdv7cb91061",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:prc",
+            "skills:prf"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv5875c3e5": {
+        "_id": "DlaBgAdv5875c3e5",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv2c63b278": {
+        "_id": "DlaBgAdv2c63b278",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "tool:disg"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv2613069c": {
+        "_id": "DlaBgAdv2613069c",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgF2613069c00",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Потомок знаменитого авантюриста",
+        "description": "<p>Если собеседникам известно имя твоей семьи, оно может открыть доступ, поднять статус или улучшить первое впечатление.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaBgG58e660eaec",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear005",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 30
+        }
+      },
+      "backgroundReference": "/backgrounds/809-celebrity-adventurers-scion/"
+    }
+  }
+}

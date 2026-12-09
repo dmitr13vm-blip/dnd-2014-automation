@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF8235ba4323",
+  "_key": "!items!DlaBgF8235ba4323",
+  "type": "feat",
+  "name": "Immigrant Experience",
+  "img": "icons/magic/fire/flame-burning-chain.webp",
+  "effects": [],
+  "system": {
+    "identifier": "baldurs-gate-outlander-feature",
+    "source": {
+      "book": "BGDA",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your familiarity with immigrant communities can help you find people who share your homeland or circumstances.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct216dbda9": {
+        "_id": "DlaBgAct216dbda9",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Опыт иммигранта",
+        "description": "<p>Знание приезжих общин помогает найти земляков или людей с похожим опытом.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

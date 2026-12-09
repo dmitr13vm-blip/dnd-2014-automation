@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgG5be9e96c22",
+  "_key": "!items!DlaBgG5be9e96c22",
+  "type": "loot",
+  "name": "Clan Gemstone",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "clan-gem",
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Clan Gemstone. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Клановый самоцвет",
+        "description": "<p>Клановый самоцвет. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

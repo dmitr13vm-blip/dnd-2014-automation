@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgGce3dcb1332",
+  "_key": "!items!DlaBgGce3dcb1332",
+  "type": "loot",
+  "name": "Bronze Discus",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "bronze-discus",
+    "source": {
+      "book": "MOT",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Bronze Discus. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Бронзовый диск",
+        "description": "<p>Бронзовый диск. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

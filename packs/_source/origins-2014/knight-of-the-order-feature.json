@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF07e0b5a987",
+  "_key": "!items!DlaBgF07e0b5a987",
+  "type": "feat",
+  "name": "Knightly Regard",
+  "img": "icons/equipment/shield/heater-steel-boss-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "knight-of-the-order-feature",
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Members and sympathizers of your order can provide appropriate aid and hospitality.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgActb1031a90": {
+        "_id": "DlaBgActb1031a90",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Рыцарские связи",
+        "description": "<p>Члены ордена и их сторонники могут оказать соразмерную помощь и предоставить гостеприимство.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

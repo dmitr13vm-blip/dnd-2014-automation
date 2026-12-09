@@ -2,6 +2,7 @@ import { measureWithin } from "../geometry.mjs";
 import { activeToken, enqueue, escape, form, local, noTotalCover, readDocument, runOnce, select,
   targetTokens } from "./foundry.mjs";
 import { MODULE } from "./rules.mjs";
+import { rollSpellSave } from "./spell-saves.mjs";
 
 const AREAS = new Set(["spirit-guardians", "moonbeam", "cloudkill"]);
 const queues = new Map();
@@ -96,10 +97,7 @@ async function damageFromArea(token, area, combat) {
   const cast = game.messages.get(area.cast);
   const units = area.key === "moonbeam" ? "con" : area.key === "cloudkill" ? "con" : "wis";
   const dc = activity.save.dc.value;
-  const [save] = await actor.rollSavingThrow({ ability: units, target: dc }, { configure: false }, {
-    data: { speaker: ChatMessage.getSpeaker({ actor, token, scene: token.parent }),
-      system: { ...activity.messageSources, origin: cast?.id } }
-  }) ?? [];
+  const save = await rollSpellSave(token, { ability: units, dc, origin: cast, activity, phase: turn });
   if (!save) return;
   const base = area.key === "moonbeam" ? [2, 10, "radiant"]
     : area.key === "cloudkill" ? [5, 8, "poison"] : [3, 8, area.damage];

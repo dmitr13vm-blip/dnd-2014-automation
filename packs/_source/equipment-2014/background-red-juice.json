@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgGcd093f8e14",
+  "_key": "!items!DlaBgGcd093f8e14",
+  "type": "loot",
+  "name": "Sweet Red Juice",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "red-juice",
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Sweet Red Juice. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Бутылка сладкого красного сока",
+        "description": "<p>Бутылка сладкого красного сока. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

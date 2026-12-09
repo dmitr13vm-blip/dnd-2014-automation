@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgFb653af582a",
+  "_key": "!items!DlaBgFb653af582a",
+  "type": "feat",
+  "name": "Wildspace Adaptation",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "wildspacer-feature",
+    "source": {
+      "book": "SAS",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Gain Tough. Weightlessness itself does not impose disadvantage on your melee attack rolls.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgActad81fbff": {
+        "_id": "DlaBgActad81fbff",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Адаптация Дикого космоса",
+        "description": "<p>Получаешь «Крепкого». Невесомость сама по себе не накладывает помеху на твои рукопашные атаки.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

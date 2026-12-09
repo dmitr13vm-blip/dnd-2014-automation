@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF17d1406071",
+  "_key": "!items!DlaBgF17d1406071",
+  "type": "feat",
+  "name": "Inside Informant",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "rival-intern-feature",
+    "source": {
+      "book": "AI",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>An old colleague can discreetly share information about your former organization when doing so is feasible.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct03678dfd": {
+        "_id": "DlaBgAct03678dfd",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Информатор",
+        "description": "<p>Бывший коллега может тайком поделиться сведениями о прежней организации, когда это возможно.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

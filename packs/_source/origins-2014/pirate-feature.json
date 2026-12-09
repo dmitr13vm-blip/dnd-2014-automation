@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgFa03bb2d264",
+  "_key": "!items!DlaBgFa03bb2d264",
+  "type": "feat",
+  "name": "Bad Reputation",
+  "img": "icons/sundries/books/book-red-exclamation.webp",
+  "effects": [],
+  "system": {
+    "identifier": "pirate-feature",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your reputation often makes ordinary people overlook petty offenses or give you room rather than confront you.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct03bdd14e": {
+        "_id": "DlaBgAct03bdd14e",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Дурная репутация",
+        "description": "<p>Из-за твоей репутации обычные люди часто закрывают глаза на мелкие проступки и избегают открытого конфликта.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "_id": "DlaBg23a1f74bc58",
+  "_key": "!items!DlaBg23a1f74bc58",
+  "type": "background",
+  "name": "Athlete",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "athlete",
+    "source": {
+      "book": "MOT",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>You can find fans, earn hospitality, and gain a warmer reception where your athletic reputation is known.</p>"
+    },
+    "advancement": {
+      "DlaBgAdv4ac71484": {
+        "_id": "DlaBgAdv4ac71484",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:ath",
+            "skills:acr"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdva17af526": {
+        "_id": "DlaBgAdva17af526",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv4d3e6a68": {
+        "_id": "DlaBgAdv4d3e6a68",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "tool:vehicle:land"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdvbc2e0a70": {
+        "_id": "DlaBgAdvbc2e0a70",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgFbc2e0a702b",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Атлет",
+        "description": "<p>Там, где знают твои спортивные успехи, можно найти поклонников, ночлег и более тёплый приём.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaBgGce3dcb1332",
+                "quantity": 1
+              },
+              {
+                "id": "DlaBgGd3b29b6540",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGb952769726",
+                "quantity": 1
+              },
+              {
+                "id": "DlaBgGe2314b01f2",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG4da4c0c7a6",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 10
+        }
+      },
+      "backgroundReference": "/backgrounds/787-athlete/"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgFa5bd0e0cd7",
+  "_key": "!items!DlaBgFa5bd0e0cd7",
+  "type": "feat",
+  "name": "House Connections",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "house-agent-feature",
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Choose the dragonmarked house you work for. Its contacts can help with shelter, supplies, or access when appropriate to your assignment.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct20a0b9a5": {
+        "_id": "DlaBgAct20a0b9a5",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Связь с Домом",
+        "description": "<p>Выбери драконмеченый Дом. Его люди могут помочь с ночлегом, ресурсами или доступом, если это соответствует поручению.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

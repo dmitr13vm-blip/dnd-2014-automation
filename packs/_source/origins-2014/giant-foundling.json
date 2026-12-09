@@ -1,0 +1,130 @@
+{
+  "_id": "DlaBgdb8be24019d",
+  "_key": "!items!DlaBgdb8be24019d",
+  "type": "background",
+  "name": "Giant foundling",
+  "img": "icons/magic/symbols/rune-sigil-black-pink.webp",
+  "effects": [],
+  "system": {
+    "identifier": "giant-foundling",
+    "source": {
+      "book": "BPGG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your upbringing grants Strike of the Giants. Choose a giant tradition for the feat.</p>"
+    },
+    "advancement": {
+      "DlaBgAdvfd16ddde": {
+        "_id": "DlaBgAdvfd16ddde",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:sur",
+            "skills:itm"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv409a52d5": {
+        "_id": "DlaBgAdv409a52d5",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:giant"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv473f8a9e": {
+        "_id": "DlaBgAdv473f8a9e",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgF08275f89c2",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Великаний подкидыш",
+        "description": "<p>Воспитание среди великанов даёт черту «Удар великанов». Выбери одну великанью традицию.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaBgG5f00368a6a",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG4da4c0c7a6",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG99b8338c42",
+                "quantity": 1
+              },
+              {
+                "id": "DlaBgGbaef6771bd",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 10
+        }
+      },
+      "backgroundReference": "/backgrounds/820-giant-foundling/"
+    }
+  }
+}

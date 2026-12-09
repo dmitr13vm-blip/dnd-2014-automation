@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgG1326b2e707",
+  "_key": "!items!DlaBgG1326b2e707",
+  "type": "loot",
+  "name": "Wineskin of Fine Wine",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "wine-wineskin",
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Wineskin of Fine Wine. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Бурдюк с отличным вином",
+        "description": "<p>Бурдюк с отличным вином. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

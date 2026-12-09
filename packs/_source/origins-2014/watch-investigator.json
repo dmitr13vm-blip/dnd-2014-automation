@@ -1,0 +1,125 @@
+{
+  "_id": "DlaBgea4c0f99567",
+  "_key": "!items!DlaBgea4c0f99567",
+  "type": "background",
+  "name": "Watch Investigator",
+  "img": "icons/equipment/shield/heater-steel-boss-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "watch-investigator",
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>As a watch investigator you are trained in Investigation in place of Athletics. Your contacts know the city’s watch and underworld.</p>"
+    },
+    "advancement": {
+      "DlaBgAdvdc5f8dfe": {
+        "_id": "DlaBgAdvdc5f8dfe",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:inv",
+            "skills:ins"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv34f659b6": {
+        "_id": "DlaBgAdv34f659b6",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdva6e063fd": {
+        "_id": "DlaBgAdva6e063fd",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgF7f52ae5577",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "grants": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Сыщик городской стражи",
+        "description": "<p>Сыщик стражи владеет Расследованием вместо Атлетики. Твои контакты знают городскую стражу и преступный мир.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaBgG4597bfb9a4",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGa6a81df985",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG7c3d2081d7",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 10
+        }
+      },
+      "backgroundReference": "/backgrounds/772-city-watch/"
+    }
+  }
+}

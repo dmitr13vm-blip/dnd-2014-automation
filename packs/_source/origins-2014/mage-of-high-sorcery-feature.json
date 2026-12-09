@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgFc6718f0508",
+  "_key": "!items!DlaBgFc6718f0508",
+  "type": "feat",
+  "name": "Initiate of High Sorcery",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "mage-of-high-sorcery-feature",
+    "source": {
+      "book": "SDQ",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Gain Initiate of High Sorcery and choose a lunar tradition.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgActf8d7498b": {
+        "_id": "DlaBgActf8d7498b",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Посвященный в Высшее Волшебство",
+        "description": "<p>Получаешь «Посвящённого в Высшее Волшебство» и выбираешь лунную традицию.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

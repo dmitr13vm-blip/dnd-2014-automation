@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgFcfee7b62b2",
+  "_key": "!items!DlaBgFcfee7b62b2",
+  "type": "feat",
+  "name": "Official Inquiry",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "investigator-feature",
+    "source": {
+      "book": "VRGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your contacts and methods can help you gain access to records, people, or scenes relevant to an investigation.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgActea077ff9": {
+        "_id": "DlaBgActea077ff9",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Официальный запрос",
+        "description": "<p>Связи и опыт позволяют добиваться доступа к записям, людям и местам, относящимся к расследованию.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

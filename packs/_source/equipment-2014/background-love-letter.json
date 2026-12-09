@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgG7184e0cda5",
+  "_key": "!items!DlaBgG7184e0cda5",
+  "type": "loot",
+  "name": "Admirer’s Love Letter",
+  "img": "icons/sundries/documents/document-official-capital.webp",
+  "effects": [],
+  "system": {
+    "identifier": "love-letter",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>A personal letter received from an admirer. Decide with the GM who wrote it.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Любовное письмо от поклонницы",
+        "description": "<p>Личное письмо от поклонницы. С ведущим можно определить, кто его написал.</p>"
+      }
+    }
+  }
+}

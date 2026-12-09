@@ -1,0 +1,121 @@
+{
+  "_id": "DlaBgS0231c7f655",
+  "name": "Chromatic Orb",
+  "type": "spell",
+  "system": {
+    "description": {
+      "value": "<p>Make a ranged spell attack. Choose acid, cold, fire, lightning, poison, or thunder for the damage.</p>"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "duration": {
+      "units": "inst"
+    },
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      }
+    },
+    "range": {
+      "units": "ft",
+      "value": "90"
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "level": 1,
+    "school": "evo",
+    "materials": {
+      "value": "Diamond worth at least 50 gp",
+      "cost": 50,
+      "consumed": false
+    },
+    "preparation": {
+      "mode": "prepared",
+      "prepared": false
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material"
+    ],
+    "activities": {
+      "dnd5eactivity000": {
+        "attack": {
+          "ability": "",
+          "bonus": "",
+          "critical": {
+            "threshold": null
+          },
+          "flat": false,
+          "type": {
+            "value": "ranged",
+            "classification": ""
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": [
+            {
+              "number": 3,
+              "denomination": 8,
+              "bonus": "",
+              "types": [
+                "acid",
+                "cold",
+                "fire",
+                "lightning",
+                "poison",
+                "thunder"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "whole",
+                "number": 1,
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "_id": "dnd5eactivity000",
+        "type": "attack",
+        "consumption": {
+          "spellSlot": true
+        },
+        "name": "Cast"
+      }
+    },
+    "identifier": "chromatic-orb",
+    "ability": "int",
+    "method": "innate",
+    "prepared": 2
+  },
+  "sort": 0,
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Хроматическая сфера",
+        "description": "<p>Соверши дальнобойную атаку заклинанием. Выбери урон кислотой, холодом, огнём, электричеством, ядом или звуком.</p>"
+      },
+      "originSpell": true
+    }
+  },
+  "img": "icons/magic/fire/projectile-fireball-orange-yellow.webp",
+  "effects": [],
+  "_key": "!items!DlaBgS0231c7f655"
+}

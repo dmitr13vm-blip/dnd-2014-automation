@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF972c51e05a",
+  "_key": "!items!DlaBgF972c51e05a",
+  "type": "feat",
+  "name": "Respect of the Stout Folk",
+  "img": "icons/equipment/shield/heater-steel-boss-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "clan-crafter-feature",
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Dwarves who recognize your craft can grant shelter and a favorable reception.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct5657b918": {
+        "_id": "DlaBgAct5657b918",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Уважение крепкого народа",
+        "description": "<p>Дварфы, признавшие твоё ремесло, могут дать приют и оказать тёплый приём.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

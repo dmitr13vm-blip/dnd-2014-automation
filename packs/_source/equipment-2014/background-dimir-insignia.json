@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgGcd8f823633",
+  "_key": "!items!DlaBgGcd8f823633",
+  "type": "loot",
+  "name": "Dimir Insignia",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "dimir-insignia",
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Dimir Insignia. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Инсигния Димиров",
+        "description": "<p>Инсигния Димиров. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

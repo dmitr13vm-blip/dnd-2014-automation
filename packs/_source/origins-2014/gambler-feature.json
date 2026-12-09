@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF390eb8e967",
+  "_key": "!items!DlaBgF390eb8e967",
+  "type": "feat",
+  "name": "Never Tell Me the Odds",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "gambler-feature",
+    "source": {
+      "book": "AI",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>The GM can assess the danger or likely payoff of a proposed risk when your experience as a gambler would help.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct0de4e1d8": {
+        "_id": "DlaBgAct0de4e1d8",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Не говори мне о шансах",
+        "description": "<p>Когда пригодится опыт игрока, ведущий оценит для тебя опасность и возможную выгоду задуманного риска.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

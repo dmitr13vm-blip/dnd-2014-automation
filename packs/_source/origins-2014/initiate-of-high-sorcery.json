@@ -1,0 +1,31 @@
+{
+  "_id": "DlaBgFc43ff4630c",
+  "_key": "!items!DlaBgFc43ff4630c",
+  "type": "feat",
+  "name": "Initiate of High Sorcery",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "initiate-of-high-sorcery",
+    "source": {
+      "book": "SDQ",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Learn one wizard cantrip and two first-circle spells from your chosen moon. Each of the two leveled spells has one free cast per long rest.</p>"
+    },
+    "type": {
+      "value": "feat"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Посвящённый в Высшее Волшебство",
+        "description": "<p>Выучи один заговор волшебника и два заклинания 1-го круга от выбранной луны. Каждое из двух заклинаний можно один раз сотворить без ячейки за продолжительный отдых.</p>"
+      },
+      "originFeature": true
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgFb82b5f5b10",
+  "_key": "!items!DlaBgFb82b5f5b10",
+  "type": "feat",
+  "name": "Inheritance",
+  "img": "icons/equipment/shield/heater-steel-boss-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "inheritor-feature",
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Agree with the GM on the item, property, or secret inherited and its connection to the campaign.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgActeadf958c": {
+        "_id": "DlaBgActeadf958c",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Наследие",
+        "description": "<p>Определи с ведущим унаследованный предмет, имущество или тайну и их место в кампании.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgGb952769726",
+  "_key": "!items!DlaBgGb952769726",
+  "type": "loot",
+  "name": "Lucky Charm",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "lucky-charm",
+    "source": {
+      "book": "AI",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Lucky Charm. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Талисман на удачу",
+        "description": "<p>Талисман на удачу. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

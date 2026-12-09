@@ -1,0 +1,122 @@
+{
+  "_id": "DlaBgea077ff913f",
+  "_key": "!items!DlaBgea077ff913f",
+  "type": "background",
+  "name": "Investigator",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "investigator",
+    "source": {
+      "book": "VRGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your contacts and methods can help you gain access to records, people, or scenes relevant to an investigation.</p>"
+    },
+    "advancement": {
+      "DlaBgAdv699a398e": {
+        "_id": "DlaBgAdv699a398e",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "skills:prc",
+                "skills:ins",
+                "skills:inv"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv63578d19": {
+        "_id": "DlaBgAdv63578d19",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "tool:disg",
+            "tool:thief"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdvcfee7b62": {
+        "_id": "DlaBgAdvcfee7b62",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgFcfee7b62b2",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Следователь",
+        "description": "<p>Связи и опыт позволяют добиваться доступа к записям, людям и местам, относящимся к расследованию.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaBgGfff500cefc",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGb613aedde8",
+                "quantity": 1
+              },
+              {
+                "id": "DlaBgG88dd47128a",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGc997d5fa19",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 10
+        }
+      },
+      "backgroundReference": "/backgrounds/790-investigator/"
+    }
+  }
+}

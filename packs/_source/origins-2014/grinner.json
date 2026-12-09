@@ -1,0 +1,129 @@
+{
+  "_id": "DlaBg0c07614f69b",
+  "_key": "!items!DlaBg0c07614f69b",
+  "type": "background",
+  "name": "Grinner",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "grinner",
+    "source": {
+      "book": "EGW",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Perform a coded version of the ballad to make contact with nearby members of your network.</p>"
+    },
+    "advancement": {
+      "DlaBgAdv0a1a5f11": {
+        "_id": "DlaBgAdv0a1a5f11",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:dec",
+            "skills:prf"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdve5df807c": {
+        "_id": "DlaBgAdve5df807c",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "tool:thief"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:music:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdvf54d012f": {
+        "_id": "DlaBgAdvf54d012f",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgFf54d012f66",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Ухмылка",
+        "description": "<p>Исполняй закодированный вариант баллады, чтобы выйти на связь с местными участниками сети.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear005",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG58e660eaec",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "tool": "music"
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG3ece398b1f",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 15
+        }
+      },
+      "backgroundReference": "/backgrounds/817-grinner/"
+    }
+  }
+}

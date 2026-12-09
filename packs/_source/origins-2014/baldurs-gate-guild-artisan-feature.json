@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF6759800735",
+  "_key": "!items!DlaBgF6759800735",
+  "type": "feat",
+  "name": "Professional Connections",
+  "img": "icons/magic/fire/flame-burning-chain.webp",
+  "effects": [],
+  "system": {
+    "identifier": "baldurs-gate-guild-artisan-feature",
+    "source": {
+      "book": "BGDA",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Local guild contacts know craftsmen and clients and can put you in touch with them.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct18d032a7": {
+        "_id": "DlaBgAct18d032a7",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Профессиональные связи",
+        "description": "<p>Местные гильдии знают ремесленников и клиентов и могут познакомить тебя с ними.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

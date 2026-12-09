@@ -12,7 +12,7 @@
       "rules": "2014"
     },
     "description": {
-      "value": "<p>Choose any two skill proficiencies. You are Medium, your walking speed is 30 feet, and you have 60-foot darkvision and Fey Ancestry. You speak Common, Elvish, and one other language of your choice.</p>"
+      "value": "<p>Choose your heritage when you add this race to a character. A half-elf has 60-foot darkvision, Fey Ancestry, and normally speaks Common, Elvish, and one other language. Ability score increases and additional benefits are set by the selected heritage.</p>"
     },
     "advancement": {
       "DlaOriginGrant01": {
@@ -142,7 +142,1260 @@
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Полуэльф",
-        "description": "<p>Выбери владение двумя навыками. Ты Среднего размера, твоя скорость ходьбы 30 футов. У тебя тёмное зрение на 60 футов и «Наследие фей». Ты знаешь Общий, Эльфийский и ещё один выбранный язык.</p>"
+        "description": "<p>При добавлении полуэльфа на лист выбери наследие. У полуэльфа тёмное зрение 60 футов и Наследие фей. Обычно он знает Общий, Эльфийский и ещё один язык. Прибавки к характеристикам и дополнительные умения определяются при выборе наследия.</p>"
+      },
+      "halfElfHeritages": {
+        "aquatic": {
+          "source": {
+            "book": "SCAG",
+            "rules": "2014"
+          },
+          "advancement": {
+            "DlaOriginGrant01": {
+              "_id": "DlaOriginGrant01",
+              "type": "ItemGrant",
+              "configuration": {
+                "items": [
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginFeat001",
+                    "optional": false
+                  }
+                ],
+                "optional": false
+              },
+              "value": {},
+              "level": 0,
+              "title": ""
+            },
+            "DlaHalfElfAsi000": {
+              "_id": "DlaHalfElfAsi000",
+              "type": "AbilityScoreImprovement",
+              "configuration": {
+                "points": 2,
+                "fixed": {
+                  "str": 0,
+                  "dex": 0,
+                  "con": 0,
+                  "int": 0,
+                  "wis": 0,
+                  "cha": 2
+                },
+                "cap": 1,
+                "locked": [
+                  "cha"
+                ]
+              },
+              "value": {},
+              "level": 0,
+              "title": ""
+            },
+            "DlaOriginTrait01": {
+              "_id": "DlaOriginTrait01",
+              "type": "Trait",
+              "configuration": {
+                "mode": "default",
+                "allowReplacements": false,
+                "grants": [
+                  "languages:standard:common",
+                  "languages:standard:elvish"
+                ],
+                "choices": [
+                  {
+                    "count": 1,
+                    "pool": [
+                      "languages:*"
+                    ]
+                  }
+                ]
+              },
+              "value": {
+                "chosen": []
+              },
+              "level": 0,
+              "title": ""
+            },
+            "DlaHalfElfSize00": {
+              "_id": "DlaHalfElfSize00",
+              "type": "Size",
+              "configuration": {
+                "sizes": [
+                  "med"
+                ]
+              },
+              "value": {
+                "size": ""
+              },
+              "level": 0,
+              "title": ""
+            }
+          },
+          "movement": {
+            "burrow": null,
+            "climb": null,
+            "fly": null,
+            "swim": 30,
+            "walk": 30,
+            "units": "ft",
+            "hover": false
+          },
+          "effects": []
+        },
+        "detection": {
+          "source": {
+            "book": "ERLW",
+            "rules": "2014"
+          },
+          "advancement": {
+            "DlaOriginGrant01": {
+              "_id": "DlaOriginGrant01",
+              "type": "ItemGrant",
+              "configuration": {
+                "items": [
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginFeat001",
+                    "optional": false
+                  }
+                ],
+                "optional": false
+              },
+              "value": {},
+              "level": 0,
+              "title": ""
+            },
+            "DlaHalfElfAsi000": {
+              "_id": "DlaHalfElfAsi000",
+              "type": "AbilityScoreImprovement",
+              "configuration": {
+                "points": 1,
+                "fixed": {
+                  "str": 0,
+                  "dex": 0,
+                  "con": 0,
+                  "int": 0,
+                  "wis": 2,
+                  "cha": 0
+                },
+                "cap": 1,
+                "locked": [
+                  "wis"
+                ]
+              },
+              "value": {},
+              "level": 0,
+              "title": ""
+            },
+            "DlaOriginTrait01": {
+              "_id": "DlaOriginTrait01",
+              "type": "Trait",
+              "configuration": {
+                "mode": "default",
+                "allowReplacements": false,
+                "grants": [
+                  "languages:standard:common",
+                  "languages:standard:elvish"
+                ],
+                "choices": [
+                  {
+                    "count": 1,
+                    "pool": [
+                      "languages:*"
+                    ]
+                  }
+                ]
+              },
+              "value": {
+                "chosen": []
+              },
+              "level": 0,
+              "title": ""
+            },
+            "DlaHalfElfSize00": {
+              "_id": "DlaHalfElfSize00",
+              "type": "Size",
+              "configuration": {
+                "sizes": [
+                  "med"
+                ]
+              },
+              "value": {
+                "size": ""
+              },
+              "level": 0,
+              "title": ""
+            },
+            "DlaOriginGrant02": {
+              "_id": "DlaOriginGrant02",
+              "type": "ItemGrant",
+              "configuration": {
+                "items": [
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginFeat003",
+                    "optional": false
+                  },
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginFeat005",
+                    "optional": false
+                  }
+                ],
+                "optional": false
+              },
+              "value": {},
+              "level": 0,
+              "title": ""
+            },
+            "DlaOriginGrant03": {
+              "_id": "DlaOriginGrant03",
+              "type": "ItemGrant",
+              "configuration": {
+                "items": [
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0019",
+                    "optional": false
+                  },
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0020",
+                    "optional": false
+                  }
+                ],
+                "optional": false,
+                "spell": {
+                  "ability": [
+                    "int"
+                  ],
+                  "method": "innate",
+                  "uses": {
+                    "max": "1",
+                    "per": "lr",
+                    "requireSlot": false
+                  },
+                  "prepared": 2
+                }
+              },
+              "value": {},
+              "level": 0,
+              "title": ""
+            },
+            "DlaOriginGrant04": {
+              "_id": "DlaOriginGrant04",
+              "type": "ItemGrant",
+              "configuration": {
+                "items": [
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0021",
+                    "optional": false
+                  }
+                ],
+                "optional": false,
+                "spell": {
+                  "ability": [
+                    "int"
+                  ],
+                  "method": "innate",
+                  "uses": {
+                    "max": "1",
+                    "per": "lr",
+                    "requireSlot": false
+                  },
+                  "prepared": 2
+                }
+              },
+              "value": {},
+              "level": 3,
+              "title": ""
+            }
+          },
+          "movement": {
+            "burrow": null,
+            "climb": null,
+            "fly": null,
+            "swim": null,
+            "walk": 30,
+            "units": "ft",
+            "hover": false
+          },
+          "effects": []
+        },
+        "drow": {
+          "source": {
+            "book": "SCAG",
+            "rules": "2014"
+          },
+          "advancement": {
+            "DlaOriginGrant01": {
+              "_id": "DlaOriginGrant01",
+              "type": "ItemGrant",
+              "configuration": {
+                "items": [
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginFeat001",
+                    "optional": false
+                  }
+                ],
+                "optional": false
+              },
+              "value": {},
+              "level": 0,
+              "title": ""
+            },
+            "DlaHalfElfAsi000": {
+              "_id": "DlaHalfElfAsi000",
+              "type": "AbilityScoreImprovement",
+              "configuration": {
+                "points": 2,
+                "fixed": {
+                  "str": 0,
+                  "dex": 0,
+                  "con": 0,
+                  "int": 0,
+                  "wis": 0,
+                  "cha": 2
+                },
+                "cap": 1,
+                "locked": [
+                  "cha"
+                ]
+              },
+              "value": {},
+              "level": 0,
+              "title": ""
+            },
+            "DlaOriginTrait01": {
+              "_id": "DlaOriginTrait01",
+              "type": "Trait",
+              "configuration": {
+                "mode": "default",
+                "allowReplacements": false,
+                "grants": [
+                  "languages:standard:common",
+                  "languages:standard:elvish"
+                ],
+                "choices": [
+                  {
+                    "count": 1,
+                    "pool": [
+                      "languages:*"
+                    ]
+                  }
+                ]
+              },
+              "value": {
+                "chosen": []
+              },
+              "level": 0,
+              "title": ""
+            },
+            "DlaHalfElfSize00": {
+              "_id": "DlaHalfElfSize00",
+              "type": "Size",
+              "configuration": {
+                "sizes": [
+                  "med"
+                ]
+              },
+              "value": {
+                "size": ""
+              },
+              "level": 0,
+              "title": ""
+            },
+            "DlaOriginGrant03": {
+              "_id": "DlaOriginGrant03",
+              "type": "ItemGrant",
+              "configuration": {
+                "items": [
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0004",
+                    "optional": false
+                  }
+                ],
+                "optional": false,
+                "spell": {
+                  "ability": [
+                    "cha"
+                  ],
+                  "method": "innate",
+                  "uses": {
+                    "max": "",
+                    "per": "",
+                    "requireSlot": false
+                  },
+                  "prepared": 2
+                }
+              },
+              "value": {},
+              "level": 0,
+              "title": ""
+            },
+            "DlaOriginGrant04": {
+              "_id": "DlaOriginGrant04",
+              "type": "ItemGrant",
+              "configuration": {
+                "items": [
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0017",
+                    "optional": false
+                  }
+                ],
+                "optional": false,
+                "spell": {
+                  "ability": [
+                    "cha"
+                  ],
+                  "method": "innate",
+                  "uses": {
+                    "max": "1",
+                    "per": "lr",
+                    "requireSlot": false
+                  },
+                  "prepared": 2
+                }
+              },
+              "value": {},
+              "level": 3,
+              "title": ""
+            },
+            "DlaOriginGrant05": {
+              "_id": "DlaOriginGrant05",
+              "type": "ItemGrant",
+              "configuration": {
+                "items": [
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0018",
+                    "optional": false
+                  }
+                ],
+                "optional": false,
+                "spell": {
+                  "ability": [
+                    "cha"
+                  ],
+                  "method": "innate",
+                  "uses": {
+                    "max": "1",
+                    "per": "lr",
+                    "requireSlot": false
+                  },
+                  "prepared": 2
+                }
+              },
+              "value": {},
+              "level": 5,
+              "title": ""
+            }
+          },
+          "movement": {
+            "burrow": null,
+            "climb": null,
+            "fly": null,
+            "swim": null,
+            "walk": 30,
+            "units": "ft",
+            "hover": false
+          },
+          "effects": []
+        },
+        "high-cantrip": {
+          "source": {
+            "book": "SCAG",
+            "rules": "2014"
+          },
+          "advancement": {
+            "DlaOriginGrant01": {
+              "_id": "DlaOriginGrant01",
+              "type": "ItemGrant",
+              "configuration": {
+                "items": [
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginFeat001",
+                    "optional": false
+                  }
+                ],
+                "optional": false
+              },
+              "value": {},
+              "level": 0,
+              "title": ""
+            },
+            "DlaHalfElfAsi000": {
+              "_id": "DlaHalfElfAsi000",
+              "type": "AbilityScoreImprovement",
+              "configuration": {
+                "points": 2,
+                "fixed": {
+                  "str": 0,
+                  "dex": 0,
+                  "con": 0,
+                  "int": 0,
+                  "wis": 0,
+                  "cha": 2
+                },
+                "cap": 1,
+                "locked": [
+                  "cha"
+                ]
+              },
+              "value": {},
+              "level": 0,
+              "title": ""
+            },
+            "DlaOriginTrait01": {
+              "_id": "DlaOriginTrait01",
+              "type": "Trait",
+              "configuration": {
+                "mode": "default",
+                "allowReplacements": false,
+                "grants": [
+                  "languages:standard:common",
+                  "languages:standard:elvish"
+                ],
+                "choices": [
+                  {
+                    "count": 1,
+                    "pool": [
+                      "languages:*"
+                    ]
+                  }
+                ]
+              },
+              "value": {
+                "chosen": []
+              },
+              "level": 0,
+              "title": ""
+            },
+            "DlaHalfElfSize00": {
+              "_id": "DlaHalfElfSize00",
+              "type": "Size",
+              "configuration": {
+                "sizes": [
+                  "med"
+                ]
+              },
+              "value": {
+                "size": ""
+              },
+              "level": 0,
+              "title": ""
+            },
+            "DlaHalfCantrip01": {
+              "_id": "DlaHalfCantrip01",
+              "type": "ItemChoice",
+              "configuration": {
+                "choices": {
+                  "0": {
+                    "count": 1,
+                    "replacement": false
+                  }
+                },
+                "allowDrops": false,
+                "type": "spell",
+                "pool": [
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0001"
+                  },
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0002"
+                  },
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0003"
+                  },
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0004"
+                  },
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0005"
+                  },
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0006"
+                  },
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0007"
+                  },
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0008"
+                  },
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0009"
+                  },
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0010"
+                  },
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0011"
+                  },
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0012"
+                  },
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0013"
+                  },
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0014"
+                  },
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0015"
+                  },
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0016"
+                  }
+                ],
+                "spell": {
+                  "ability": [
+                    "int"
+                  ],
+                  "method": "innate",
+                  "uses": {
+                    "max": "",
+                    "per": "",
+                    "requireSlot": false
+                  },
+                  "prepared": 2
+                },
+                "restriction": {
+                  "level": "0"
+                }
+              },
+              "value": {},
+              "level": 0,
+              "title": ""
+            }
+          },
+          "movement": {
+            "burrow": null,
+            "climb": null,
+            "fly": null,
+            "swim": null,
+            "walk": 30,
+            "units": "ft",
+            "hover": false
+          },
+          "effects": []
+        },
+        "high-training": {
+          "source": {
+            "book": "SCAG",
+            "rules": "2014"
+          },
+          "advancement": {
+            "DlaOriginGrant01": {
+              "_id": "DlaOriginGrant01",
+              "type": "ItemGrant",
+              "configuration": {
+                "items": [
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginFeat001",
+                    "optional": false
+                  }
+                ],
+                "optional": false
+              },
+              "value": {},
+              "level": 0,
+              "title": ""
+            },
+            "DlaHalfElfAsi000": {
+              "_id": "DlaHalfElfAsi000",
+              "type": "AbilityScoreImprovement",
+              "configuration": {
+                "points": 2,
+                "fixed": {
+                  "str": 0,
+                  "dex": 0,
+                  "con": 0,
+                  "int": 0,
+                  "wis": 0,
+                  "cha": 2
+                },
+                "cap": 1,
+                "locked": [
+                  "cha"
+                ]
+              },
+              "value": {},
+              "level": 0,
+              "title": ""
+            },
+            "DlaOriginTrait01": {
+              "_id": "DlaOriginTrait01",
+              "type": "Trait",
+              "configuration": {
+                "mode": "default",
+                "allowReplacements": false,
+                "grants": [
+                  "languages:standard:common",
+                  "languages:standard:elvish"
+                ],
+                "choices": [
+                  {
+                    "count": 1,
+                    "pool": [
+                      "languages:*"
+                    ]
+                  }
+                ]
+              },
+              "value": {
+                "chosen": []
+              },
+              "level": 0,
+              "title": ""
+            },
+            "DlaHalfElfSize00": {
+              "_id": "DlaHalfElfSize00",
+              "type": "Size",
+              "configuration": {
+                "sizes": [
+                  "med"
+                ]
+              },
+              "value": {
+                "size": ""
+              },
+              "level": 0,
+              "title": ""
+            },
+            "DlaOriginTrait02": {
+              "_id": "DlaOriginTrait02",
+              "type": "Trait",
+              "configuration": {
+                "mode": "default",
+                "allowReplacements": false,
+                "grants": [
+                  "weapon:mar:longsword",
+                  "weapon:mar:shortsword",
+                  "weapon:mar:longbow",
+                  "weapon:sim:shortbow"
+                ],
+                "choices": []
+              },
+              "value": {
+                "chosen": []
+              },
+              "level": 0,
+              "title": ""
+            }
+          },
+          "movement": {
+            "burrow": null,
+            "climb": null,
+            "fly": null,
+            "swim": null,
+            "walk": 30,
+            "units": "ft",
+            "hover": false
+          },
+          "effects": []
+        },
+        "storm": {
+          "source": {
+            "book": "ERLW",
+            "rules": "2014"
+          },
+          "advancement": {
+            "DlaOriginGrant01": {
+              "_id": "DlaOriginGrant01",
+              "type": "ItemGrant",
+              "configuration": {
+                "items": [
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginFeat001",
+                    "optional": false
+                  }
+                ],
+                "optional": false
+              },
+              "value": {},
+              "level": 0,
+              "title": ""
+            },
+            "DlaHalfElfAsi000": {
+              "_id": "DlaHalfElfAsi000",
+              "type": "AbilityScoreImprovement",
+              "configuration": {
+                "points": 0,
+                "fixed": {
+                  "str": 0,
+                  "dex": 1,
+                  "con": 0,
+                  "int": 0,
+                  "wis": 0,
+                  "cha": 2
+                },
+                "cap": 2,
+                "locked": [
+                  "cha",
+                  "dex"
+                ]
+              },
+              "value": {},
+              "level": 0,
+              "title": ""
+            },
+            "DlaOriginTrait01": {
+              "_id": "DlaOriginTrait01",
+              "type": "Trait",
+              "configuration": {
+                "mode": "default",
+                "allowReplacements": false,
+                "grants": [
+                  "languages:standard:common",
+                  "languages:standard:elvish"
+                ],
+                "choices": [
+                  {
+                    "count": 1,
+                    "pool": [
+                      "languages:*"
+                    ]
+                  }
+                ]
+              },
+              "value": {
+                "chosen": []
+              },
+              "level": 0,
+              "title": ""
+            },
+            "DlaHalfElfSize00": {
+              "_id": "DlaHalfElfSize00",
+              "type": "Size",
+              "configuration": {
+                "sizes": [
+                  "med"
+                ]
+              },
+              "value": {
+                "size": ""
+              },
+              "level": 0,
+              "title": ""
+            },
+            "DlaOriginGrant02": {
+              "_id": "DlaOriginGrant02",
+              "type": "ItemGrant",
+              "configuration": {
+                "items": [
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginFeat004",
+                    "optional": false
+                  },
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginFeat006",
+                    "optional": false
+                  }
+                ],
+                "optional": false
+              },
+              "value": {},
+              "level": 0,
+              "title": ""
+            },
+            "DlaOriginGrant03": {
+              "_id": "DlaOriginGrant03",
+              "type": "ItemGrant",
+              "configuration": {
+                "items": [
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0022",
+                    "optional": false
+                  }
+                ],
+                "optional": false,
+                "spell": {
+                  "ability": [
+                    "cha"
+                  ],
+                  "method": "innate",
+                  "uses": {
+                    "max": "",
+                    "per": "",
+                    "requireSlot": false
+                  },
+                  "prepared": 2
+                }
+              },
+              "value": {},
+              "level": 0,
+              "title": ""
+            },
+            "DlaOriginGrant04": {
+              "_id": "DlaOriginGrant04",
+              "type": "ItemGrant",
+              "configuration": {
+                "items": [
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0023",
+                    "optional": false
+                  }
+                ],
+                "optional": false,
+                "spell": {
+                  "ability": [
+                    "cha"
+                  ],
+                  "method": "innate",
+                  "uses": {
+                    "max": "1",
+                    "per": "lr",
+                    "requireSlot": false
+                  },
+                  "prepared": 2
+                }
+              },
+              "value": {},
+              "level": 3,
+              "title": ""
+            }
+          },
+          "movement": {
+            "burrow": null,
+            "climb": null,
+            "fly": null,
+            "swim": null,
+            "walk": 30,
+            "units": "ft",
+            "hover": false
+          },
+          "effects": [
+            {
+              "_id": "DlaStormDefend00",
+              "_key": "!items.effects!DlaHalfElf000010.DlaStormDefend00",
+              "name": "Storm’s Boon",
+              "type": "base",
+              "transfer": true,
+              "system": {
+                "changes": [
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "lightning"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "wood-fleet": {
+          "source": {
+            "book": "SCAG",
+            "rules": "2014"
+          },
+          "advancement": {
+            "DlaOriginGrant01": {
+              "_id": "DlaOriginGrant01",
+              "type": "ItemGrant",
+              "configuration": {
+                "items": [
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginFeat001",
+                    "optional": false
+                  }
+                ],
+                "optional": false
+              },
+              "value": {},
+              "level": 0,
+              "title": ""
+            },
+            "DlaHalfElfAsi000": {
+              "_id": "DlaHalfElfAsi000",
+              "type": "AbilityScoreImprovement",
+              "configuration": {
+                "points": 2,
+                "fixed": {
+                  "str": 0,
+                  "dex": 0,
+                  "con": 0,
+                  "int": 0,
+                  "wis": 0,
+                  "cha": 2
+                },
+                "cap": 1,
+                "locked": [
+                  "cha"
+                ]
+              },
+              "value": {},
+              "level": 0,
+              "title": ""
+            },
+            "DlaOriginTrait01": {
+              "_id": "DlaOriginTrait01",
+              "type": "Trait",
+              "configuration": {
+                "mode": "default",
+                "allowReplacements": false,
+                "grants": [
+                  "languages:standard:common",
+                  "languages:standard:elvish"
+                ],
+                "choices": [
+                  {
+                    "count": 1,
+                    "pool": [
+                      "languages:*"
+                    ]
+                  }
+                ]
+              },
+              "value": {
+                "chosen": []
+              },
+              "level": 0,
+              "title": ""
+            },
+            "DlaHalfElfSize00": {
+              "_id": "DlaHalfElfSize00",
+              "type": "Size",
+              "configuration": {
+                "sizes": [
+                  "med"
+                ]
+              },
+              "value": {
+                "size": ""
+              },
+              "level": 0,
+              "title": ""
+            }
+          },
+          "movement": {
+            "burrow": null,
+            "climb": null,
+            "fly": null,
+            "swim": null,
+            "walk": 35,
+            "units": "ft",
+            "hover": false
+          },
+          "effects": []
+        },
+        "wood-mask": {
+          "source": {
+            "book": "SCAG",
+            "rules": "2014"
+          },
+          "advancement": {
+            "DlaOriginGrant01": {
+              "_id": "DlaOriginGrant01",
+              "type": "ItemGrant",
+              "configuration": {
+                "items": [
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginFeat001",
+                    "optional": false
+                  }
+                ],
+                "optional": false
+              },
+              "value": {},
+              "level": 0,
+              "title": ""
+            },
+            "DlaHalfElfAsi000": {
+              "_id": "DlaHalfElfAsi000",
+              "type": "AbilityScoreImprovement",
+              "configuration": {
+                "points": 2,
+                "fixed": {
+                  "str": 0,
+                  "dex": 0,
+                  "con": 0,
+                  "int": 0,
+                  "wis": 0,
+                  "cha": 2
+                },
+                "cap": 1,
+                "locked": [
+                  "cha"
+                ]
+              },
+              "value": {},
+              "level": 0,
+              "title": ""
+            },
+            "DlaOriginTrait01": {
+              "_id": "DlaOriginTrait01",
+              "type": "Trait",
+              "configuration": {
+                "mode": "default",
+                "allowReplacements": false,
+                "grants": [
+                  "languages:standard:common",
+                  "languages:standard:elvish"
+                ],
+                "choices": [
+                  {
+                    "count": 1,
+                    "pool": [
+                      "languages:*"
+                    ]
+                  }
+                ]
+              },
+              "value": {
+                "chosen": []
+              },
+              "level": 0,
+              "title": ""
+            },
+            "DlaHalfElfSize00": {
+              "_id": "DlaHalfElfSize00",
+              "type": "Size",
+              "configuration": {
+                "sizes": [
+                  "med"
+                ]
+              },
+              "value": {
+                "size": ""
+              },
+              "level": 0,
+              "title": ""
+            },
+            "DlaOriginGrant02": {
+              "_id": "DlaOriginGrant02",
+              "type": "ItemGrant",
+              "configuration": {
+                "items": [
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginFeat002",
+                    "optional": false
+                  }
+                ],
+                "optional": false
+              },
+              "value": {},
+              "level": 0,
+              "title": ""
+            }
+          },
+          "movement": {
+            "burrow": null,
+            "climb": null,
+            "fly": null,
+            "swim": null,
+            "walk": 30,
+            "units": "ft",
+            "hover": false
+          },
+          "effects": []
+        },
+        "wood-training": {
+          "source": {
+            "book": "SCAG",
+            "rules": "2014"
+          },
+          "advancement": {
+            "DlaOriginGrant01": {
+              "_id": "DlaOriginGrant01",
+              "type": "ItemGrant",
+              "configuration": {
+                "items": [
+                  {
+                    "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginFeat001",
+                    "optional": false
+                  }
+                ],
+                "optional": false
+              },
+              "value": {},
+              "level": 0,
+              "title": ""
+            },
+            "DlaHalfElfAsi000": {
+              "_id": "DlaHalfElfAsi000",
+              "type": "AbilityScoreImprovement",
+              "configuration": {
+                "points": 2,
+                "fixed": {
+                  "str": 0,
+                  "dex": 0,
+                  "con": 0,
+                  "int": 0,
+                  "wis": 0,
+                  "cha": 2
+                },
+                "cap": 1,
+                "locked": [
+                  "cha"
+                ]
+              },
+              "value": {},
+              "level": 0,
+              "title": ""
+            },
+            "DlaOriginTrait01": {
+              "_id": "DlaOriginTrait01",
+              "type": "Trait",
+              "configuration": {
+                "mode": "default",
+                "allowReplacements": false,
+                "grants": [
+                  "languages:standard:common",
+                  "languages:standard:elvish"
+                ],
+                "choices": [
+                  {
+                    "count": 1,
+                    "pool": [
+                      "languages:*"
+                    ]
+                  }
+                ]
+              },
+              "value": {
+                "chosen": []
+              },
+              "level": 0,
+              "title": ""
+            },
+            "DlaHalfElfSize00": {
+              "_id": "DlaHalfElfSize00",
+              "type": "Size",
+              "configuration": {
+                "sizes": [
+                  "med"
+                ]
+              },
+              "value": {
+                "size": ""
+              },
+              "level": 0,
+              "title": ""
+            },
+            "DlaOriginTrait02": {
+              "_id": "DlaOriginTrait02",
+              "type": "Trait",
+              "configuration": {
+                "mode": "default",
+                "allowReplacements": false,
+                "grants": [
+                  "weapon:mar:longsword",
+                  "weapon:mar:shortsword",
+                  "weapon:mar:longbow",
+                  "weapon:sim:shortbow"
+                ],
+                "choices": []
+              },
+              "value": {
+                "chosen": []
+              },
+              "level": 0,
+              "title": ""
+            }
+          },
+          "movement": {
+            "burrow": null,
+            "climb": null,
+            "fly": null,
+            "swim": null,
+            "walk": 30,
+            "units": "ft",
+            "hover": false
+          },
+          "effects": []
+        }
       }
     }
   }

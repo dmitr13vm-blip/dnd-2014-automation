@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF2195681b8f",
+  "_key": "!items!DlaBgF2195681b8f",
+  "type": "feat",
+  "name": "Prismari Initiate",
+  "img": "icons/sundries/books/book-worn-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "prismari-student-feature",
+    "source": {
+      "book": "SCC",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Gain Strixhaven Initiate with Prismari’s cantrips and spell lists.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct7c9c7e36": {
+        "_id": "DlaBgAct7c9c7e36",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Поступивший в Призмари",
+        "description": "<p>Получаешь «Поступившего в Стриксхейвен» с заговорами и списками Призмари.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

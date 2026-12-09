@@ -8,6 +8,7 @@ import { MODULE, spellSlots } from "./rules.mjs";
 const RITES = ["atonement", "bless-water", "coming-of-age", "dedication", "funeral-rite", "wedding"];
 const PACK = `${MODULE}.equipment-2014`;
 const FLAG = `flags.${MODULE}.spellChoice`;
+const ORDERS = ["approach", "drop", "flee", "grovel", "halt", "other"];
 
 function counterable(message, token) {
   if (!token || message.type !== "usage" || !message.isContentVisible || message.getFlag(MODULE, "spellResolved")
@@ -24,21 +25,26 @@ export async function collectSpellChoice(activity, usage, dialog, message) {
   const token = activeToken(actor);
   let entries;
   if (key === "ceremony") entries = RITES.map(rite => [rite, local(`Rite.${rite}`)]);
+  else if (key === "command") entries = ORDERS.map(order => [order, local(`Order.${order}`)]);
   else {
     if (!token || !reactionAvailable(token)) return warn("ReactionSpent");
     entries = [...game.messages].reverse().filter(cast => counterable(cast, token)).slice(0, 10)
       .map(cast => [cast.id, `${cast.getAssociatedActor().name} · ${cast.getAssociatedItem().name}`]);
     if (!entries.length) return warn("NoCounterspell");
   }
-  const picked = await form(item.name, select("option", local("SpellOption"), entries), { modal: true });
+  const text = key === "command" ? `<label class="form-group"><span>${escape(local("CommandWord"))}</span>
+    <input name="word" maxlength="24"></label>` : "";
+  const picked = await form(item.name, select("option", local("SpellOption"), entries) + text, { modal: true });
   const result = picked?.get("option");
   if (!entries.some(([id]) => id === result)) return;
-  return activity.use({ ...usage, dlaSpellChoice: result }, dialog, message);
+  const value = result === "other" ? picked.get("word")?.trim() : result;
+  if (!value || key === "command" && /\s/.test(value)) return warn("CommandWord");
+  return activity.use({ ...usage, dlaSpellChoice: value }, dialog, message);
 }
 
 export function assignSpellChoice(activity, usage, dialog, message) {
   const key = activity.item.system.identifier;
-  if (!["ceremony", "counterspell"].includes(key)) return;
+  if (!["ceremony", "counterspell", "command"].includes(key)) return;
   if (!usage.dlaSpellChoice) {
     void runOnce(`${activity.uuid}.spell-option`, () => collectSpellChoice(activity, usage, dialog, message));
     return false;

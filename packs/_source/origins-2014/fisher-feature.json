@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF8e7fafec0a",
+  "_key": "!items!DlaBgF8e7fafec0a",
+  "type": "feat",
+  "name": "Harvest the Water",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "fisher-feature",
+    "source": {
+      "book": "GOS",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>An hour spent fishing can feed you and up to ten others where fish are available.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct827961b4": {
+        "_id": "DlaBgAct827961b4",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Богатый улов",
+        "description": "<p>За час рыбной ловли можно накормить себя и ещё до десяти существ, если в водоёме есть рыба.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

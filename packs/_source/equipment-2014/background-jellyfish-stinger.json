@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgG715baa9e0b",
+  "_key": "!items!DlaBgG715baa9e0b",
+  "type": "loot",
+  "name": "Bottled Jellyfish Stinger",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "jellyfish-stinger",
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Bottled Jellyfish Stinger. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Жало медузы в склянке",
+        "description": "<p>Жало медузы в склянке. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

@@ -1,0 +1,134 @@
+import { inheritedRollMode } from "../chat-mode.mjs";
+import { escape, local, readDocument, runOnce } from "./foundry.mjs";
+import { MODULE } from "./rules.mjs";
+
+const pending = new Map();
+
+function controller(actor) {
+  const players = [...game.users].filter(user => user.active && !user.isGM && actor.testUserPermission(user, "OWNER"));
+  return players.find(user => user.character?.uuid === actor.uuid) ?? players[0] ?? game.users.activeGM ?? game.user;
+}
+
+function requestKey(origin, token, ability, phase) {
+  return `${origin?.id ?? foundry.utils.randomID()}.${token.uuid}.${ability}.${phase}`;
+}
+
+function canRoll(request, actor, user) {
+  return user && actor?.testUserPermission(user, "OWNER")
+    && (user.id === request.recipient || user.id === game.users.activeGM?.id);
+}
+
+function verifyRequest(message, request) {
+  const token = readDocument(request.token);
+  const origin = game.messages.get(request.origin);
+  const source = origin?.getAssociatedActor?.();
+  const author = message.author;
+  const validAuthor = author && (author.isGM || source?.testUserPermission(author, "OWNER") && author.id === origin.author?.id);
+  if (!validAuthor || !canRoll(request, token?.actor, game.user)
+    || !CONFIG.DND5E.abilities[request.ability] || !Number.isFinite(request.dc)
+    || token?.actor?.uuid !== request.actor) return;
+  return { token, origin };
+}
+
+function rollFor(token, ability, dc, origin, context, receipt, advantage=false) {
+  const mode = origin ? inheritedRollMode(origin) : CONFIG.Dice.BasicRoll.getMessageMode();
+  return token.actor.rollSavingThrow({ ability, target: dc, ...(advantage ? { rolls: [{ options: { advantage } }] } : {}) },
+    { configure: true }, {
+    rollMode: receipt && mode === "self" ? "gm" : mode,
+    data: {
+      speaker: ChatMessage.getSpeaker({ actor: token.actor, token, scene: token.parent }),
+      system: { ...context, origin: origin?.id },
+      flags: { [MODULE]: { spellSaveReceipt: receipt, spellSave: { item: context.item?.uuid } } }
+    }
+  });
+}
+
+function matchedRoll(message, request, token) {
+  if (message.type !== "save" || message.getFlag(MODULE, "spellSaveReceipt") !== request.key
+    || message.system?.ability && message.system.ability !== request.ability
+    || message.getAssociatedActor()?.uuid !== token.actor.uuid || !canRoll(request, token.actor, message.author)) return;
+  const roll = message.rolls[0];
+  return roll && Number.isFinite(roll.total) ? roll : undefined;
+}
+
+export async function rollSpellSave(token, { ability, dc, origin, activity, phase="cast", advantage=false }) {
+  if (!token?.actor || !ability || !Number.isFinite(dc)) return;
+  const recipient = controller(token.actor);
+  const context = activity?.messageSources ?? {};
+  if (recipient.id === game.user.id) {
+    const [roll] = await rollFor(token, ability, dc, origin, context, undefined, advantage) ?? [];
+    return roll;
+  }
+  const key = requestKey(origin, token, ability, phase);
+  const request = { key, token: token.uuid, actor: token.actor.uuid, recipient: recipient.id, origin: origin?.id,
+    ability, dc, activity: activity?.uuid, advantage };
+  for (const message of game.messages) {
+    const previous = matchedRoll(message, request, token);
+    if (previous) return previous;
+  }
+  if (pending.has(key)) return pending.get(key).result;
+  let resolve;
+  const result = new Promise(callback => { resolve = callback; });
+  pending.set(key, { request, token, resolve, result });
+  const title = origin?.getAssociatedItem?.()?.name ?? activity?.item?.name ?? local("SpellSavingThrow");
+  try {
+    if (!game.messages.some(message => message.getFlag(MODULE, "spellSaveRequest")?.key === key)) {
+      await ChatMessage.create({
+        whisper: [recipient.id], content: `<p>${escape(local("SpellSaveRequest", { target: token.name, spell: title }))}</p>`,
+        flags: { [MODULE]: { spellSaveRequest: request } }
+      });
+    }
+  } catch (error) {
+    pending.delete(key);
+    throw error;
+  }
+  return result;
+}
+
+function addButton(message, html, request) {
+  const context = verifyRequest(message, request);
+  if (!context || !html?.querySelector || html.querySelector("[data-dla-saving-throw]")) return;
+  const { token, origin } = context;
+  if (game.messages.some(card => matchedRoll(card, request, token))) return;
+  const button = document.createElement("button");
+  button.type = "button";
+  button.dataset.dlaSavingThrow = request.key;
+  const ability = CONFIG.DND5E.abilities[request.ability].label;
+  button.textContent = local("SpellSaveButton", { ability, dc: request.dc });
+  button.addEventListener("click", () => void runOnce(`${request.key}.player-save`, async () => {
+    if (game.messages.some(card => matchedRoll(card, request, token))) return;
+    const activity = origin?.getAssociatedActivity?.() ?? readDocument(request.activity);
+    button.disabled = true;
+    try {
+      await rollFor(token, request.ability, request.dc, origin, activity?.messageSources ?? {}, request.key, request.advantage);
+    } finally {
+      button.disabled = game.messages.some(card => matchedRoll(card, request, token));
+    }
+  }));
+  (html.querySelector(".message-content") ?? html).append(button);
+}
+
+export function registerSpellSaves(supported, resume) {
+  Hooks.on("renderChatMessageHTML", (message, html) => {
+    const request = message.getFlag(MODULE, "spellSaveRequest");
+    if (supported() && request) addButton(message, html, request);
+  });
+  Hooks.on("createChatMessage", message => {
+    if (!supported()) return;
+    const key = message.getFlag(MODULE, "spellSaveReceipt");
+    if (!key) return;
+    const entry = pending.get(key);
+    if (entry) {
+      const roll = matchedRoll(message, entry.request, entry.token);
+      if (roll) {
+        pending.delete(key);
+        entry.resolve(roll);
+      }
+    } else if (game.user.isActiveGM) {
+      const request = game.messages.find(card => card.getFlag(MODULE, "spellSaveRequest")?.key === key)
+        ?.getFlag(MODULE, "spellSaveRequest");
+      const token = request && readDocument(request.token);
+      if (token && matchedRoll(message, request, token)) resume(game.messages.get(request.origin));
+    }
+  });
+}

@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgFdd6f6a87f6",
+  "_key": "!items!DlaBgFdd6f6a87f6",
+  "type": "feat",
+  "name": "Military Rank",
+  "img": "icons/sundries/books/book-red-exclamation.webp",
+  "effects": [],
+  "system": {
+    "identifier": "soldier-feature",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Forces loyal to your old organization may acknowledge your rank. You can request routine aid or access appropriate to it.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgActe0c08c2b": {
+        "_id": "DlaBgActe0c08c2b",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Воинское звание",
+        "description": "<p>Служащие твоей прежней организации признают звание. Через него можно попросить обычной помощи или получить положенный доступ.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

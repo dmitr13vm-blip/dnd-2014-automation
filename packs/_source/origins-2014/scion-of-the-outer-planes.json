@@ -1,0 +1,31 @@
+{
+  "_id": "DlaBgFb1119b20d7",
+  "_key": "!items!DlaBgFb1119b20d7",
+  "type": "feat",
+  "name": "Scion of the Outer Planes",
+  "img": "icons/magic/symbols/triangle-glow-green.webp",
+  "effects": [],
+  "system": {
+    "identifier": "scion-of-the-outer-planes",
+    "source": {
+      "book": "PAM",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Choose a planar influence. It grants the corresponding resistance and cantrip.</p>"
+    },
+    "type": {
+      "value": "feat"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Наследник Внешних Планов",
+        "description": "<p>Выбери планарное влияние. Оно даёт соответствующее сопротивление и заговор.</p>"
+      },
+      "originFeature": true
+    }
+  }
+}

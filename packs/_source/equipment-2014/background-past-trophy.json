@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgGe2314b01f2",
+  "_key": "!items!DlaBgGe2314b01f2",
+  "type": "loot",
+  "name": "Trophy from a Past Victory",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "past-trophy",
+    "source": {
+      "book": "MOT",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Trophy from a Past Victory. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Трофей прошлой победы",
+        "description": "<p>Трофей прошлой победы. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

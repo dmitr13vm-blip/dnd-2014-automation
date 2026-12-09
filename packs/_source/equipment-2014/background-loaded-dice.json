@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgGfb784cbfeb",
+  "_key": "!items!DlaBgGfb784cbfeb",
+  "type": "loot",
+  "name": "Loaded Dice",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "loaded-dice",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Loaded Dice. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Шулерские кости",
+        "description": "<p>Шулерские кости. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

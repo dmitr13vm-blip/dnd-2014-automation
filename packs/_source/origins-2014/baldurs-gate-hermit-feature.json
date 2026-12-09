@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgFe82ebbb37b",
+  "_key": "!items!DlaBgFe82ebbb37b",
+  "type": "feat",
+  "name": "The Real City",
+  "img": "icons/magic/fire/flame-burning-chain.webp",
+  "effects": [],
+  "system": {
+    "identifier": "baldurs-gate-hermit-feature",
+    "source": {
+      "book": "BGDA",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your life away from the city’s formal society makes it easier to reach its overlooked residents.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct29199bd8": {
+        "_id": "DlaBgAct29199bd8",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Настоящий город",
+        "description": "<p>Жизнь в стороне от официального города помогает общаться с теми его жителями, которых обычно не замечают.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

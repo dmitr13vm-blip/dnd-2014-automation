@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgG241562d91d",
+  "_key": "!items!DlaBgG241562d91d",
+  "type": "loot",
+  "name": "Costume",
+  "img": "icons/equipment/chest/robe-collared-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "costume",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Costume. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Костюм",
+        "description": "<p>Костюм. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

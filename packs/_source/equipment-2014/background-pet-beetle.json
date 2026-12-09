@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgG10aeeb7e31",
+  "_key": "!items!DlaBgG10aeeb7e31",
+  "type": "loot",
+  "name": "Pet Beetle",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "pet-beetle",
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Pet Beetle. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Ручной жук",
+        "description": "<p>Ручной жук. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgG41491c476c",
+  "_key": "!items!DlaBgG41491c476c",
+  "type": "loot",
+  "name": "Research Notebook",
+  "img": "icons/sundries/books/book-worn-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "research-notes",
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Research Notebook. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Книга с исследовательскими заметками",
+        "description": "<p>Книга с исследовательскими заметками. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

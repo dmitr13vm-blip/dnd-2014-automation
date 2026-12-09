@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgGd14948ef9c",
+  "_key": "!items!DlaBgGd14948ef9c",
+  "type": "loot",
+  "name": "Faction Insignia",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "faction-insignia",
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Faction Insignia. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Эмблема фракции",
+        "description": "<p>Эмблема фракции. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

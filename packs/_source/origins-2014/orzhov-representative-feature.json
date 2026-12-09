@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF6f09868cf4",
+  "_key": "!items!DlaBgF6f09868cf4",
+  "type": "feat",
+  "name": "Leverage",
+  "img": "icons/sundries/documents/document-sealed-signatures-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "orzhov-representative-feature",
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>The Syndicate’s influence can put you in contact with those indebted to it or help arrange favors.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct41d13d7a": {
+        "_id": "DlaBgAct41d13d7a",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Рычаги давления",
+        "description": "<p>Влияние Синдиката помогает выйти на его должников и устроить нужную услугу.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

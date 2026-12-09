@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgG0772b029bf",
+  "_key": "!items!DlaBgG0772b029bf",
+  "type": "loot",
+  "name": "Bottle of Colored Ink",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "colored-ink",
+    "source": {
+      "book": "SDQ",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Bottle of Colored Ink. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Цветные чернила",
+        "description": "<p>Цветные чернила. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

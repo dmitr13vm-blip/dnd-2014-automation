@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgG7d1b2d28a2",
+  "_key": "!items!DlaBgG7d1b2d28a2",
+  "type": "loot",
+  "name": "Half-empty Bottle",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "half-empty-bottle",
+    "source": {
+      "book": "BMT",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Half-empty Bottle. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Полупустая бутылка",
+        "description": "<p>Полупустая бутылка. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

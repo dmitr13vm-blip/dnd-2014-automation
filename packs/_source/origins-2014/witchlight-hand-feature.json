@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF0ef44022ed",
+  "_key": "!items!DlaBgF0ef44022ed",
+  "type": "feat",
+  "name": "Carnival Fixture",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "witchlight-hand-feature",
+    "source": {
+      "book": "WBW",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>You have a place among the carnival staff. Choose the companion you met there with the GM.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct46844392": {
+        "_id": "DlaBgAct46844392",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Работник карнавала",
+        "description": "<p>У тебя есть место среди работников карнавала. Выбери с ведущим товарища, с которым там познакомился.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

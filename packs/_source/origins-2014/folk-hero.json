@@ -1,0 +1,129 @@
+{
+  "_id": "DlaBg8f361b17f7f",
+  "_key": "!items!DlaBg8f361b17f7f",
+  "type": "background",
+  "name": "Folk hero",
+  "img": "icons/sundries/books/book-red-exclamation.webp",
+  "effects": [],
+  "system": {
+    "identifier": "folk-hero",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Common people may hide you, grant refuge, or help you recover as long as it does not put them in serious danger.</p>"
+    },
+    "advancement": {
+      "DlaBgAdvc643912e": {
+        "_id": "DlaBgAdvc643912e",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:sur",
+            "skills:ani"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdvefcc40ef": {
+        "_id": "DlaBgAdvefcc40ef",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "tool:vehicle:land"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:art:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv69b4312e": {
+        "_id": "DlaBgAdv69b4312e",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgF69b4312ed0",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Народный герой",
+        "description": "<p>Простые жители могут дать тебе убежище, скрыть или помочь восстановиться, если это не подвергает их серьёзной опасности.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "tool": "art"
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG7371126a0f",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG64c3000eb6",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGc997d5fa19",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 10
+        }
+      },
+      "backgroundReference": "/backgrounds/763-folk-hero/"
+    }
+  }
+}

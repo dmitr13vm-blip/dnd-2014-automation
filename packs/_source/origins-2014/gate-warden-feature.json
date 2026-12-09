@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF3f2051cf32",
+  "_key": "!items!DlaBgF3f2051cf32",
+  "type": "feat",
+  "name": "Planar Infusion",
+  "img": "icons/magic/symbols/triangle-glow-green.webp",
+  "effects": [],
+  "system": {
+    "identifier": "gate-warden-feature",
+    "source": {
+      "book": "PAM",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>You gain Scion of the Outer Planes and know where to look for lodging and information near planar crossings.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct1221aeb2": {
+        "_id": "DlaBgAct1221aeb2",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Планарное влияние",
+        "description": "<p>Получаешь «Наследника Внешних Планов» и знаешь, где искать ночлег и сведения возле планарных переходов.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

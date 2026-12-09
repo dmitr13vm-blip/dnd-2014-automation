@@ -1,0 +1,41 @@
+{
+  "_id": "DlaBgF08275f89c2",
+  "_key": "!items!DlaBgF08275f89c2",
+  "type": "feat",
+  "name": "Strike of the Giants",
+  "img": "icons/magic/symbols/rune-sigil-black-pink.webp",
+  "effects": [],
+  "system": {
+    "identifier": "strike-of-the-giants",
+    "source": {
+      "book": "BPGG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Choose a giant heritage. Once on each turn after a melee weapon or thrown weapon hit, you can invoke its damage and effect. Uses equal proficiency bonus per long rest.</p>"
+    },
+    "type": {
+      "value": "feat"
+    },
+    "activities": {},
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Удар великанов",
+        "description": "<p>Выбери наследие великанов. Один раз за ход при попадании рукопашным или метательным оружием можешь применить его дополнительный урон и эффект. Число применений равно бонусу мастерства за продолжительный отдых.</p>"
+      },
+      "originFeature": true
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgFd2253e60cd",
+  "_key": "!items!DlaBgFd2253e60cd",
+  "type": "feat",
+  "name": "Ear to the Ground",
+  "img": "icons/equipment/shield/heater-steel-boss-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "urban-bounty-hunter-feature",
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Contacts in settlements can help you learn where to begin looking for a mark.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct948e6eab": {
+        "_id": "DlaBgAct948e6eab",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Ухо к земле",
+        "description": "<p>Знакомые в поселениях могут подсказать, где начать поиски цели.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

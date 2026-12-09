@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF26dd3a5f25",
+  "_key": "!items!DlaBgF26dd3a5f25",
+  "type": "feat",
+  "name": "Legion Station",
+  "img": "icons/sundries/documents/document-sealed-signatures-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "boros-legionnaire-feature",
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Boros stations offer temporary shelter and ordinary supplies to members in good standing.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct88f8a861": {
+        "_id": "DlaBgAct88f8a861",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Пункт легиона",
+        "description": "<p>Легионеры в добром положении получают на постах Боросов временный приют и обычное снабжение.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

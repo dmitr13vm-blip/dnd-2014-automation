@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF4769becef4",
+  "_key": "!items!DlaBgF4769becef4",
+  "type": "feat",
+  "name": "Kept in Style",
+  "img": "icons/equipment/shield/heater-steel-boss-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "waterdhavian-noble-feature",
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your family credit can cover an affluent lifestyle in Waterdeep within the limits of its resources.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct35331c3c": {
+        "_id": "DlaBgAct35331c3c",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Поддержание стиля",
+        "description": "<p>Семейный кредит позволяет жить обеспеченно в Глубоководье в пределах возможностей семьи.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

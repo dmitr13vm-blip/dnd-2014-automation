@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readFile, readdir } from "node:fs/promises";
 import { test } from "node:test";
 
-import { OATH_SPELLS } from "../scripts/paladin/spellbook.mjs";
+import { OATH_SPELLS, availablePaladinSpells } from "../scripts/paladin/spellbook.mjs";
 import { saveMultiplier } from "../scripts/paladin/spell-automation.mjs";
 
 const moduleId = "dnd-2014-automation";
@@ -52,7 +52,12 @@ test("race and background advancements and summon profiles point to independent 
   ]);
   const ids = new Set(origins.map(doc => doc._id));
   const actorIds = new Set(summons.map(doc => doc._id));
-  assert.equal(origins.filter(doc => doc.type === "race").length, 10);
+  const races = origins.filter(doc => doc.type === "race");
+  assert.equal(races.length, 1);
+  assert.equal(races[0].name, "Half-Elf");
+  assert.ok(races[0].flags[moduleId].halfElfHeritages["high-cantrip"]);
+  assert.ok(races[0].flags[moduleId].halfElfHeritages["wood-mask"]);
+  assert.ok(races[0].flags[moduleId].halfElfHeritages.storm);
   const rewarded = origins.find(doc => doc.system.identifier === "rewarded");
   const choices = Object.values(rewarded.system.advancement).find(entry => entry.type === "ItemChoice").configuration.pool;
   const feats = choices.map(entry => origins.find(doc => entry.uuid.endsWith(doc._id))?.system.identifier);
@@ -68,11 +73,45 @@ test("race and background advancements and summon profiles point to independent 
   }
   for (const doc of [...origins, ...spells].filter(doc => doc.type === "spell")) {
     for (const activity of Object.values(doc.system.activities)) {
+      if (activity.type !== "summon") continue;
       for (const profile of activity.profiles ?? []) {
         assert.match(profile.uuid, new RegExp(`^Compendium\\.${moduleId}\\.paladin-steeds-2014\\.Actor\\.`));
         assert.ok(actorIds.has(profile.uuid.split(".").at(-1)), profile.uuid);
       }
     }
+  }
+});
+
+test("the paladin receives the entire eligible spellbook and oath spells are always prepared", async () => {
+  const spells = (await documents("paladin-spells-2014")).map(doc => ({
+    ...doc, getFlag: (scope, key) => doc.flags[scope]?.[key]
+  }));
+  const actor = {
+    classes: { paladin: { system: { levels: 5, source: { rules: "2014" } } } },
+    itemTypes: { subclass: [{ system: { classIdentifier: "paladin", identifier: "oath-of-the-crown" } }] }
+  };
+  const actual = availablePaladinSpells(spells, actor);
+  assert.equal(actual.get("bless")?.always, false);
+  assert.equal(actual.get("prayer-of-healing")?.always, false);
+  assert.equal(actual.get("warding-bond")?.always, true);
+  assert.equal(actual.has("aura-of-vitality"), false);
+  assert.equal(actual.has("toll-the-dead"), false);
+});
+
+test("all background equipment and contained equipment resolve to module documents", async () => {
+  const [origins, gear] = await Promise.all([documents("origins-2014"), documents("equipment-2014")]);
+  const authored = origins.filter(doc => doc.type === "background" && doc.flags[moduleId].backgroundGear);
+  const equipment = new Set(gear.map(doc => doc._id));
+  assert.equal(authored.filter(doc => doc.flags[moduleId].backgroundReference
+    && doc._id !== undefined).length, authored.length);
+  assert.equal(new Set(authored.map(doc => doc.flags[moduleId].backgroundReference)).size, 84);
+  for (const doc of authored) {
+    for (const entry of doc.flags[moduleId].backgroundGear.entries) {
+      for (const choice of entry.options ?? []) assert.ok(equipment.has(choice.id), choice.id);
+    }
+  }
+  for (const entry of gear) {
+    for (const choice of entry.flags[moduleId].backgroundContents ?? []) assert.ok(equipment.has(choice.id), choice.id);
   }
 });
 

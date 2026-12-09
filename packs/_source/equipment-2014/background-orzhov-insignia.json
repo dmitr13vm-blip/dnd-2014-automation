@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgGeb649a4337",
+  "_key": "!items!DlaBgGeb649a4337",
+  "type": "loot",
+  "name": "Orzhov Insignia",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "orzhov-insignia",
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Orzhov Insignia. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Инсигния Орзовов",
+        "description": "<p>Инсигния Орзовов. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

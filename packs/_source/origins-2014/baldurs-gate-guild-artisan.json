@@ -1,0 +1,141 @@
+{
+  "_id": "DlaBg18d032a7fad",
+  "_key": "!items!DlaBg18d032a7fad",
+  "type": "background",
+  "name": "Baldur’s Gate Guild artisan",
+  "img": "icons/magic/fire/flame-burning-chain.webp",
+  "effects": [],
+  "system": {
+    "identifier": "baldurs-gate-guild-artisan",
+    "source": {
+      "book": "BGDA",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Local guild contacts know craftsmen and clients and can put you in touch with them.</p>"
+    },
+    "advancement": {
+      "DlaBgAdv8c148a27": {
+        "_id": "DlaBgAdv8c148a27",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:ins",
+            "skills:per"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdvb387746a": {
+        "_id": "DlaBgAdvb387746a",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdvac433bb7": {
+        "_id": "DlaBgAdvac433bb7",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:art:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv67598007": {
+        "_id": "DlaBgAdv67598007",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgF6759800735",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Гильдейский ремесленник Врат Балдура",
+        "description": "<p>Местные гильдии знают ремесленников и клиентов и могут познакомить тебя с ними.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "tool": "art"
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG9639f03e0b",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG4da4c0c7a6",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 15
+        }
+      },
+      "backgroundReference": "/backgrounds/842-baldurs-gate-guild-artisan/"
+    }
+  }
+}

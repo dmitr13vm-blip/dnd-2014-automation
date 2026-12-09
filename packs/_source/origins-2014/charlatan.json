@@ -1,0 +1,132 @@
+{
+  "_id": "DlaBgcacc6bcf3a6",
+  "_key": "!items!DlaBgcacc6bcf3a6",
+  "type": "background",
+  "name": "Charlatan",
+  "img": "icons/sundries/books/book-red-exclamation.webp",
+  "effects": [],
+  "system": {
+    "identifier": "charlatan",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>You maintain a documented second identity and can reproduce documents or handwriting you have seen.</p>"
+    },
+    "advancement": {
+      "DlaBgAdv44c3f331": {
+        "_id": "DlaBgAdv44c3f331",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:slt",
+            "skills:dec"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv2e3f74db": {
+        "_id": "DlaBgAdv2e3f74db",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "tool:disg",
+            "tool:forg"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv4a9b14c8": {
+        "_id": "DlaBgAdv4a9b14c8",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgF4a9b14c8e9",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Шарлатан",
+        "description": "<p>У тебя есть подтверждённая документами вторая личность. Ты умеешь подделывать документы или почерк, с которыми знаком.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear005",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG58e660eaec",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG2b44099a65",
+                "quantity": 10
+              },
+              {
+                "id": "DlaBgGfb784cbfeb",
+                "quantity": 1
+              },
+              {
+                "id": "DlaBgG714a11eb99",
+                "quantity": 1
+              },
+              {
+                "id": "DlaBgG03f01c1e41",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 15
+        }
+      },
+      "backgroundReference": "/backgrounds/769-charlatan/"
+    }
+  }
+}

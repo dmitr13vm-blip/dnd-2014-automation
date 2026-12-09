@@ -1,0 +1,140 @@
+{
+  "_id": "DlaBgSb7b739dd89",
+  "name": "Arms of Hadar",
+  "type": "spell",
+  "system": {
+    "description": {
+      "value": "<p>Creatures within 10 feet make Strength saves against necrotic damage. On a failure they lose reactions until their next turn. Success halves the damage.</p>"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "duration": {
+      "units": "inst"
+    },
+    "target": {
+      "affects": {
+        "type": "creature",
+        "special": "Exclude the caster"
+      },
+      "template": {
+        "type": "radius",
+        "size": "10",
+        "units": "ft"
+      }
+    },
+    "range": {
+      "units": "self"
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "level": 1,
+    "school": "con",
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "preparation": {
+      "mode": "prepared",
+      "prepared": false
+    },
+    "properties": [
+      "vocal",
+      "somatic"
+    ],
+    "activities": {
+      "dnd5eactivity000": {
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "number": 2,
+              "denomination": 6,
+              "bonus": "",
+              "types": [
+                "necrotic"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "whole",
+                "number": 1,
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "_id": "dnd5eactivity000",
+        "type": "save",
+        "consumption": {
+          "spellSlot": true
+        },
+        "name": "Cast",
+        "effects": [
+          {
+            "_id": "734c3cedc0043183",
+            "level": {},
+            "onSave": false
+          }
+        ]
+      }
+    },
+    "identifier": "arms-of-hadar",
+    "ability": "int",
+    "method": "innate",
+    "prepared": 2
+  },
+  "sort": 0,
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Руки Хадара",
+        "description": "<p>Существа в 10 футах совершают спасбросок Силы против урона некротической энергией. При провале теряют реакции до своего следующего хода. При успехе урон вдвое меньше.</p>"
+      },
+      "originSpell": true
+    }
+  },
+  "img": "icons/skills/toxins/cauldron-bubbles-overflow-green.webp",
+  "effects": [
+    {
+      "_id": "734c3cedc0043183",
+      "_key": "!items.effects!DlaBgSb7b739dd89.734c3cedc0043183",
+      "name": "No Reactions",
+      "type": "base",
+      "img": "icons/skills/toxins/cauldron-bubbles-overflow-green.webp",
+      "system": {
+        "changes": []
+      },
+      "statuses": [
+        "noReactions"
+      ],
+      "transfer": false,
+      "duration": {
+        "value": 6,
+        "units": "seconds"
+      }
+    }
+  ],
+  "_key": "!items!DlaBgSb7b739dd89"
+}

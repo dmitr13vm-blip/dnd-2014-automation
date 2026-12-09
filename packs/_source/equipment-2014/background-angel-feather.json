@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgGd286fd5986",
+  "_key": "!items!DlaBgGd286fd5986",
+  "type": "loot",
+  "name": "Angel’s Feather",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "angel-feather",
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Angel’s Feather. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Перо ангела",
+        "description": "<p>Перо ангела. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

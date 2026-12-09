@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF2e474895da",
+  "_key": "!items!DlaBgF2e474895da",
+  "type": "feat",
+  "name": "Heart of Darkness",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "haunted-one-feature",
+    "source": {
+      "book": "COS",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>People who recognize what you survived may shelter or aid you even when unsure what to make of your history.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgActad431f19": {
+        "_id": "DlaBgActad431f19",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Сердце тьмы",
+        "description": "<p>Люди, осознавшие, через что ты прошёл, могут дать кров или помочь, даже если не понимают всех обстоятельств.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

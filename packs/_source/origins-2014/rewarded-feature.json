@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF868a400e73",
+  "_key": "!items!DlaBgF868a400e73",
+  "type": "feat",
+  "name": "Fortune’s Favor",
+  "img": "icons/sundries/gaming/playing-cards.webp",
+  "effects": [],
+  "system": {
+    "identifier": "rewarded-feature",
+    "source": {
+      "book": "BMT",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Choose Lucky, Magic Initiate, or Skilled to reflect your change in fortune.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct2074bb73": {
+        "_id": "DlaBgAct2074bb73",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "улыбка Фортуны",
+        "description": "<p>Выбери «Везунчика», «Посвящённого в магию» или «Одарённого» как следствие удачного поворота судьбы.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

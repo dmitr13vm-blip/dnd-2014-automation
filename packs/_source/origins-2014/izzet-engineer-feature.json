@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgFf6b7a917b6",
+  "_key": "!items!DlaBgFf6b7a917b6",
+  "type": "feat",
+  "name": "Urban Infrastructure",
+  "img": "icons/sundries/documents/document-sealed-signatures-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "izzet-engineer-feature",
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>You know the city’s systems and can find or identify infrastructure and contacts who maintain it.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct193a1bdb": {
+        "_id": "DlaBgAct193a1bdb",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Городская инфраструктура",
+        "description": "<p>Ты знаешь городские коммуникации и находишь нужные узлы и людей, которые их обслуживают.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

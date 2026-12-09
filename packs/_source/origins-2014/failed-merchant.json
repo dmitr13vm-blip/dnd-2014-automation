@@ -1,0 +1,141 @@
+{
+  "_id": "DlaBg0a34595f231",
+  "_key": "!items!DlaBg0a34595f231",
+  "type": "background",
+  "name": "Failed Merchant",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "failed-merchant",
+    "source": {
+      "book": "AI",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your merchant contacts are a way to ask where a specific item can be found for sale.</p>"
+    },
+    "advancement": {
+      "DlaBgAdv0fabe9eb": {
+        "_id": "DlaBgAdv0fabe9eb",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:inv",
+            "skills:per"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv84a9ca67": {
+        "_id": "DlaBgAdv84a9ca67",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv4de3d496": {
+        "_id": "DlaBgAdv4de3d496",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:art:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv1d6293eb": {
+        "_id": "DlaBgAdv1d6293eb",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgF1d6293eb4a",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Неудавшийся торговец",
+        "description": "<p>Торговые контакты помогают выяснить, у кого можно купить определённый предмет.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "tool": "art"
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG9db94d5652",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear005",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 10
+        }
+      },
+      "backgroundReference": "/backgrounds/810-failed-merchant/"
+    }
+  }
+}

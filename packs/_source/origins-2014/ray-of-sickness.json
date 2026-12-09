@@ -1,0 +1,158 @@
+{
+  "_id": "DlaBgS8c82f74aca",
+  "name": "Ray of Sickness",
+  "type": "spell",
+  "system": {
+    "description": {
+      "value": "<p>A ranged spell attack deals poison damage. On a hit, the target makes a Constitution save against being poisoned until the end of your next turn.</p>"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "duration": {
+      "units": "inst"
+    },
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      }
+    },
+    "range": {
+      "units": "ft",
+      "value": "60"
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "level": 1,
+    "school": "nec",
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "preparation": {
+      "mode": "prepared",
+      "prepared": false
+    },
+    "properties": [
+      "vocal",
+      "somatic"
+    ],
+    "activities": {
+      "dnd5eactivity000": {
+        "attack": {
+          "ability": "",
+          "bonus": "",
+          "critical": {
+            "threshold": null
+          },
+          "flat": false,
+          "type": {
+            "value": "ranged",
+            "classification": ""
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": [
+            {
+              "number": 2,
+              "denomination": 8,
+              "bonus": "",
+              "types": [
+                "poison"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "whole",
+                "number": 1,
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "_id": "dnd5eactivity000",
+        "type": "attack",
+        "consumption": {
+          "spellSlot": true
+        },
+        "name": "Cast"
+      },
+      "DlaRaySicknessSv": {
+        "_id": "DlaRaySicknessSv",
+        "type": "save",
+        "name": "Poison Save",
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting"
+          }
+        },
+        "consumption": {
+          "spellSlot": false
+        },
+        "effects": [
+          {
+            "_id": "bfe11a32b6c88520",
+            "level": {},
+            "onSave": false
+          }
+        ]
+      }
+    },
+    "identifier": "ray-of-sickness",
+    "ability": "int",
+    "method": "innate",
+    "prepared": 2
+  },
+  "sort": 0,
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Луч болезни",
+        "description": "<p>Дальнобойная атака наносит урон ядом. При попадании цель совершает спасбросок Телосложения, чтобы не стать отравленной до конца твоего следующего хода.</p>"
+      },
+      "originSpell": true
+    }
+  },
+  "img": "icons/magic/acid/projectile-faceted-glob.webp",
+  "effects": [
+    {
+      "_id": "bfe11a32b6c88520",
+      "_key": "!items.effects!DlaBgS8c82f74aca.bfe11a32b6c88520",
+      "name": "Poisoned",
+      "type": "base",
+      "img": "icons/magic/acid/projectile-faceted-glob.webp",
+      "system": {
+        "changes": []
+      },
+      "statuses": [
+        "poisoned"
+      ],
+      "transfer": false,
+      "duration": {
+        "value": 6,
+        "units": "seconds"
+      }
+    }
+  ],
+  "_key": "!items!DlaBgS8c82f74aca"
+}

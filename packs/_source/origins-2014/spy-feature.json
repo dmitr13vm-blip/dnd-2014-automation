@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF9de3000a7e",
+  "_key": "!items!DlaBgF9de3000a7e",
+  "type": "feat",
+  "name": "Spy",
+  "img": "icons/sundries/books/book-red-exclamation.webp",
+  "effects": [],
+  "system": {
+    "identifier": "spy-feature",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Use a covert contact to exchange messages and learn of opportunities for your organization.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct57d4aa37": {
+        "_id": "DlaBgAct57d4aa37",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Шпион",
+        "description": "<p>Тайный связной передаёт сообщения и помогает узнавать о возможностях для твоей организации.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

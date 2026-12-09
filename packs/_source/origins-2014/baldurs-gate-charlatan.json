@@ -1,0 +1,132 @@
+{
+  "_id": "DlaBg5b0548ab175",
+  "_key": "!items!DlaBg5b0548ab175",
+  "type": "background",
+  "name": "Baldur’s Gate Charlatan",
+  "img": "icons/magic/fire/flame-burning-chain.webp",
+  "effects": [],
+  "system": {
+    "identifier": "baldurs-gate-charlatan",
+    "source": {
+      "book": "BGDA",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Use your fabricated claim and the contacts that know it to seek access and recognition where it is plausible.</p>"
+    },
+    "advancement": {
+      "DlaBgAdv789a1f7f": {
+        "_id": "DlaBgAdv789a1f7f",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:slt",
+            "skills:dec"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv2e3f74db": {
+        "_id": "DlaBgAdv2e3f74db",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "tool:disg",
+            "tool:forg"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv582ba65e": {
+        "_id": "DlaBgAdv582ba65e",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgF582ba65e07",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Шарлатан Врат Балдура",
+        "description": "<p>Используй выдуманные права на наследство и знающих о них людей, чтобы добиться доступа там, где легенда правдоподобна.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear005",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG58e660eaec",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG2b44099a65",
+                "quantity": 10
+              },
+              {
+                "id": "DlaBgGfb784cbfeb",
+                "quantity": 1
+              },
+              {
+                "id": "DlaBgG714a11eb99",
+                "quantity": 1
+              },
+              {
+                "id": "DlaBgG03f01c1e41",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 15
+        }
+      },
+      "backgroundReference": "/backgrounds/830-baldurs-gate-charlatan/"
+    }
+  }
+}

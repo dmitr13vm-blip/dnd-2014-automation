@@ -1,0 +1,144 @@
+{
+  "_id": "DlaBgad81fbffb29",
+  "_key": "!items!DlaBgad81fbffb29",
+  "type": "background",
+  "name": "Wildspacer",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "wildspacer",
+    "source": {
+      "book": "SAS",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Gain Tough. Weightlessness itself does not impose disadvantage on your melee attack rolls.</p>"
+    },
+    "advancement": {
+      "DlaBgAdv262a015f": {
+        "_id": "DlaBgAdv262a015f",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:ath",
+            "skills:sur"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv785b635d": {
+        "_id": "DlaBgAdv785b635d",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "tool:navg",
+            "tool:vehicle:space"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv20acbaf5": {
+        "_id": "DlaBgAdv20acbaf5",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgFdede1e0004",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdvb653af58": {
+        "_id": "DlaBgAdvb653af58",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgFb653af582a",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Дикий космонавт",
+        "description": "<p>Получаешь «Крепкого». Невесомость сама по себе не накладывает помеху на твои рукопашные атаки.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaBgGf0c341761c",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG4da4c0c7a6",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgG189ca9efae",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBag0200000003",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 10
+        }
+      },
+      "backgroundReference": "/multiverse/backgrounds/814-wildspacer/"
+    }
+  }
+}

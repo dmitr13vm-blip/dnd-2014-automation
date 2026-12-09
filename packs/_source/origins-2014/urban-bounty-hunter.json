@@ -1,0 +1,117 @@
+{
+  "_id": "DlaBg948e6eab254",
+  "_key": "!items!DlaBg948e6eab254",
+  "type": "background",
+  "name": "Urban Bounty Hunter",
+  "img": "icons/equipment/shield/heater-steel-boss-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "urban-bounty-hunter",
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Contacts in settlements can help you learn where to begin looking for a mark.</p>"
+    },
+    "advancement": {
+      "DlaBgAdvb8e5b525": {
+        "_id": "DlaBgAdvb8e5b525",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "skills:dec",
+                "skills:ins",
+                "skills:per",
+                "skills:ste"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdva339885e": {
+        "_id": "DlaBgAdva339885e",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "tool:game:*",
+                "tool:music:*",
+                "tool:thief"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdvd2253e60": {
+        "_id": "DlaBgAdvd2253e60",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgFd2253e60cd",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Городской охотник за головами",
+        "description": "<p>Знакомые в поселениях могут подсказать, где начать поиски цели.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaBgG897998906b",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 20
+        }
+      },
+      "backgroundReference": "/backgrounds/781-urban-bounty-hunter/"
+    }
+  }
+}

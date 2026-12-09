@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF6b31f94d72",
+  "_key": "!items!DlaBgF6b31f94d72",
+  "type": "feat",
+  "name": "Rune Shaper",
+  "img": "icons/magic/symbols/rune-sigil-black-pink.webp",
+  "effects": [],
+  "system": {
+    "identifier": "rune-carver-feature",
+    "source": {
+      "book": "BPGG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your training gives you the Rune Shaper feat.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct26bafd6a": {
+        "_id": "DlaBgAct26bafd6a",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Ваятель рун",
+        "description": "<p>Обучение даёт черту «Ваятель рун».</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

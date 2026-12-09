@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF1d6293eb4a",
+  "_key": "!items!DlaBgF1d6293eb4a",
+  "type": "feat",
+  "name": "Supply Chain",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "failed-merchant-feature",
+    "source": {
+      "book": "AI",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your merchant contacts are a way to ask where a specific item can be found for sale.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct0a34595f": {
+        "_id": "DlaBgAct0a34595f",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Цепочка поставок",
+        "description": "<p>Торговые контакты помогают выяснить, у кого можно купить определённый предмет.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

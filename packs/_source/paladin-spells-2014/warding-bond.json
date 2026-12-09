@@ -162,17 +162,75 @@
             "priority": null
           },
           {
-            "key": "system.bonuses.abilities.save",
-            "mode": 2,
+            "key": "system.rolls.ability.save.bonus",
             "value": "+1",
-            "priority": null
+            "priority": null,
+            "type": "add"
           },
           {
             "key": "system.traits.dr.value",
             "type": "add",
-            "value": "ALL",
-            "phase": "initial",
-            "priority": null
+            "value": "acid"
+          },
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "bludgeoning"
+          },
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "cold"
+          },
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "fire"
+          },
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "force"
+          },
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "lightning"
+          },
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "necrotic"
+          },
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "piercing"
+          },
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "poison"
+          },
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "psychic"
+          },
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "radiant"
+          },
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "slashing"
+          },
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "thunder"
           }
         ]
       },

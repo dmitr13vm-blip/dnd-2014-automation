@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgGee5deed446",
+  "_key": "!items!DlaBgGee5deed446",
+  "type": "loot",
+  "name": "Animal Hide",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "animal-hide",
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Animal Hide. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Шкура животного",
+        "description": "<p>Шкура животного. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

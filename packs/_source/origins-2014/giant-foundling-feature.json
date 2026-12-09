@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgFba3fc4d4df",
+  "_key": "!items!DlaBgFba3fc4d4df",
+  "type": "feat",
+  "name": "Strike of the Giants",
+  "img": "icons/magic/symbols/rune-sigil-black-pink.webp",
+  "effects": [],
+  "system": {
+    "identifier": "giant-foundling-feature",
+    "source": {
+      "book": "BPGG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your upbringing grants Strike of the Giants. Choose a giant tradition for the feat.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgActdb8be240": {
+        "_id": "DlaBgActdb8be240",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Удар великанов",
+        "description": "<p>Воспитание среди великанов даёт черту «Удар великанов». Выбери одну великанью традицию.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

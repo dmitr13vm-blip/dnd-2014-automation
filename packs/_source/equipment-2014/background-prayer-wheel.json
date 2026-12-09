@@ -1,0 +1,45 @@
+{
+  "_id": "DlaBgGa605f0a968",
+  "_key": "!items!DlaBgGa605f0a968",
+  "type": "loot",
+  "name": "Prayer Wheel",
+  "img": "icons/tools/instruments/drum-brown-red.webp",
+  "effects": [],
+  "system": {
+    "identifier": "prayer-wheel",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Prayer Wheel. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.5,
+      "units": "lb"
+    },
+    "price": {
+      "value": 1,
+      "denomination": "gp"
+    },
+    "rarity": "",
+    "identified": true,
+    "type": {
+      "value": "",
+      "subtype": ""
+    },
+    "unidentified": {
+      "description": ""
+    },
+    "properties": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Молитвенный барабан",
+        "description": "<p>Молитвенный барабан. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

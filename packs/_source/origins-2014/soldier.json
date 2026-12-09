@@ -1,0 +1,146 @@
+{
+  "_id": "DlaBge0c08c2b1f5",
+  "_key": "!items!DlaBge0c08c2b1f5",
+  "type": "background",
+  "name": "Soldier",
+  "img": "icons/sundries/books/book-red-exclamation.webp",
+  "effects": [],
+  "system": {
+    "identifier": "soldier",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Forces loyal to your old organization may acknowledge your rank. You can request routine aid or access appropriate to it.</p>"
+    },
+    "advancement": {
+      "DlaBgAdv930b70e2": {
+        "_id": "DlaBgAdv930b70e2",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:ath",
+            "skills:itm"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv92f3bfa3": {
+        "_id": "DlaBgAdv92f3bfa3",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "tool:vehicle:land"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:game:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdvdd6f6a87": {
+        "_id": "DlaBgAdvdd6f6a87",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgFdd6f6a87f6",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Солдат",
+        "description": "<p>Служащие твоей прежней организации признают звание. Через него можно попросить обычной помощи или получить положенный доступ.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaBgG3e03552a64",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaGearWpn000002",
+                "quantity": 1
+              },
+              {
+                "id": "DlaBgG9d1b0e3d11",
+                "quantity": 1
+              },
+              {
+                "id": "DlaBgGcfcda814f4",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear007",
+                "quantity": 1
+              },
+              {
+                "id": "DlaRewardGear008",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGc997d5fa19",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 10
+        }
+      },
+      "backgroundReference": "/backgrounds/767-soldier/"
+    }
+  }
+}

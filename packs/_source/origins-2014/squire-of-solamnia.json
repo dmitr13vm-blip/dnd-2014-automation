@@ -1,0 +1,41 @@
+{
+  "_id": "DlaBgFb361baca69",
+  "_key": "!items!DlaBgFb361baca69",
+  "type": "feat",
+  "name": "Squire of Solamnia",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "squire-of-solamnia",
+    "source": {
+      "book": "SDQ",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Mounting or dismounting costs 5 feet of movement. Before an attack you can choose to gain advantage. On a hit it deals an extra 1d8 and costs a use. Uses equal proficiency bonus per long rest.</p>"
+    },
+    "type": {
+      "value": "feat"
+    },
+    "activities": {},
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Оруженосец Соламнии",
+        "description": "<p>Посадка на верховое животное и спешивание стоят 5 футов перемещения. Перед атакой можешь получить преимущество. При попадании добавь 1к8 и потрать применение. Число применений равно бонусу мастерства за продолжительный отдых.</p>"
+      },
+      "originFeature": true
+    }
+  }
+}

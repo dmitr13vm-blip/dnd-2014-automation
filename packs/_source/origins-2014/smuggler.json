@@ -1,0 +1,115 @@
+{
+  "_id": "DlaBg5b6f6fa155c",
+  "_key": "!items!DlaBg5b6f6fa155c",
+  "type": "background",
+  "name": "Smuggler",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "smuggler",
+    "source": {
+      "book": "GOS",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your smuggling contacts can locate a safe place to hide your party near settlements where you have worked.</p>"
+    },
+    "advancement": {
+      "DlaBgAdv47cd327f": {
+        "_id": "DlaBgAdv47cd327f",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": true,
+          "grants": [
+            "skills:ath",
+            "skills:dec"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv85cf6d81": {
+        "_id": "DlaBgAdv85cf6d81",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "tool:vehicle:water"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 0,
+        "title": ""
+      },
+      "DlaBgAdv74ed79e0": {
+        "_id": "DlaBgAdv74ed79e0",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgF74ed79e02c",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Контрабандист",
+        "description": "<p>Контакты контрабандистов помогают найти укрытие для группы в поселениях, где ты работал.</p>"
+      },
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaBgG0bf6463775",
+                "quantity": 1
+              },
+              {
+                "id": "DlaBgG01bdbad725",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaBgGc997d5fa19",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 15
+        }
+      },
+      "backgroundReference": "/backgrounds/784-smuggler/"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF9f76a094b8",
+  "_key": "!items!DlaBgF9f76a094b8",
+  "type": "feat",
+  "name": "City Guard",
+  "img": "icons/magic/fire/flame-burning-chain.webp",
+  "effects": [],
+  "system": {
+    "identifier": "baldurs-gate-soldier-feature",
+    "source": {
+      "book": "BGDA",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Local guard contacts can provide help and information connected to your service.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgActbcd00bd1": {
+        "_id": "DlaBgActbcd00bd1",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Городской стражник",
+        "description": "<p>Знакомые из стражи могут дать помощь или сведения, связанные с твоей службой.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

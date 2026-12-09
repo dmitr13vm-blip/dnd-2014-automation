@@ -1,0 +1,139 @@
+{
+  "_id": "DlaBgS99444f1fc1",
+  "name": "Find Familiar",
+  "type": "spell",
+  "system": {
+    "description": {
+      "value": "<p>Summon a spirit in a chosen animal form. It can scout and deliver your touch spells but cannot attack.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "PHB",
+      "page": "pg. 143",
+      "license": "CC-BY-4.0",
+      "rules": "2014"
+    },
+    "activation": {
+      "type": "hour",
+      "condition": "",
+      "value": 1
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "affects": {
+        "type": "space",
+        "choice": false,
+        "count": "",
+        "special": ""
+      },
+      "template": {
+        "units": "any",
+        "contiguous": false,
+        "type": ""
+      }
+    },
+    "range": {
+      "value": "10",
+      "units": "ft",
+      "special": ""
+    },
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "level": 1,
+    "school": "con",
+    "materials": {
+      "value": "10 gp worth of charcoal, incense, and herbs that must be consumed by fire in a brass brazier",
+      "consumed": true,
+      "cost": 10,
+      "supply": 0
+    },
+    "preparation": {
+      "mode": "prepared",
+      "prepared": false
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "ritual"
+    ],
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    },
+    "identifier": "find-familiar"
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Поиск фамильяра",
+        "description": "<p>Призови духа в выбранной форме животного. Он может разведывать и передавать заклинания касанием, но не атакует.</p>"
+      },
+      "originSpell": true
+    }
+  },
+  "img": "icons/creatures/birds/corvid-flying-wings-purple.webp",
+  "effects": [
+    {
+      "name": "Familiar",
+      "img": "icons/creatures/birds/corvid-flying-wings-purple.webp",
+      "origin": null,
+      "transfer": false,
+      "_id": "ElS7F2Oh06jeZtpi",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "name",
+            "value": "{} Familiar",
+            "priority": null,
+            "type": "override"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "<p>This creature is a @UUID[Compendium.dnd5e.spells.Item.JGT5bNqu9REL7Fuz]{Familiar}. A familiar can't attack, but it can take other actions as normal.</p>",
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.367",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": 1772822662813,
+        "modifiedTime": 1772822776833,
+        "lastModifiedBy": "dnd5ebuilder0000"
+      },
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!DlaBgS99444f1fc1.ElS7F2Oh06jeZtpi"
+    }
+  ],
+  "_key": "!items!DlaBgS99444f1fc1"
+}

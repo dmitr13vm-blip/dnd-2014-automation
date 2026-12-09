@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgGa7bb4a38c1",
+  "_key": "!items!DlaBgGa7bb4a38c1",
+  "type": "loot",
+  "name": "Knightly Seal",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "knight-seal",
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Knightly Seal. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Печать ордена",
+        "description": "<p>Печать ордена. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

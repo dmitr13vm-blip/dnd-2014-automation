@@ -1,0 +1,45 @@
+{
+  "_id": "DlaBgG95c98698cd",
+  "_key": "!items!DlaBgG95c98698cd",
+  "type": "loot",
+  "name": "Trinket",
+  "img": "icons/commodities/materials/hair-tuft-white.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trinket",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Trinket. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "rarity": "",
+    "identified": true,
+    "type": {
+      "value": "",
+      "subtype": ""
+    },
+    "unidentified": {
+      "description": ""
+    },
+    "properties": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Безделушка",
+        "description": "<p>Безделушка. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

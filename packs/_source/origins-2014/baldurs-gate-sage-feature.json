@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF2d918c238c",
+  "_key": "!items!DlaBgF2d918c238c",
+  "type": "feat",
+  "name": "Rumor Monger",
+  "img": "icons/magic/fire/flame-burning-chain.webp",
+  "effects": [],
+  "system": {
+    "identifier": "baldurs-gate-sage-feature",
+    "source": {
+      "book": "BGDA",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Academic and other city contacts bring you rumors and hints about where to investigate.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct5390c9bc": {
+        "_id": "DlaBgAct5390c9bc",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Собиратель слухов",
+        "description": "<p>Учёные и другие городские знакомые приносят слухи и подсказывают, где искать дальше.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

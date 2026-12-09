@@ -3,7 +3,7 @@
   "_key": "!items!DlaRewarded00001",
   "type": "background",
   "name": "Rewarded",
-  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "img": "icons/sundries/gaming/playing-cards.webp",
   "effects": [],
   "system": {
     "identifier": "rewarded",
@@ -103,17 +103,76 @@
         },
         "value": {},
         "level": 0,
-        "title": ""
+        "title": "Fortune’s Favor"
       }
     }
   },
   "flags": {
     "dnd-2014-automation": {
+      "rewarded": true,
       "contentLocale": {
         "name": "Награждённый",
         "description": "<p>После трудной жизни тебе неожиданно улыбнулась удача и открыла путь к приключениям. Ты владеешь Проницательностью и Убеждением, одним языком и одним игровым набором по выбору. Выбери «Везунчика», «Посвящённого в магию» или «Одарённого». Ты получаешь чёрные чернила, перо, пять листов бумаги, свой игровой набор, перстень-печатку, хорошую одежду и кошель с 18 зм.</p>"
       },
-      "rewarded": true
+      "backgroundGear": {
+        "entries": [
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear001",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear002",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear003",
+                "quantity": 5
+              }
+            ]
+          },
+          {
+            "tool": "game"
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear004",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear005",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "options": [
+              {
+                "id": "DlaRewardGear006",
+                "quantity": 1
+              }
+            ]
+          }
+        ],
+        "currency": {
+          "gp": 18
+        }
+      },
+      "backgroundReference": "/backgrounds/858-rewarded/"
     }
   }
 }

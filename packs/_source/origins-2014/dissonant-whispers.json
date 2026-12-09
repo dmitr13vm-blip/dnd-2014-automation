@@ -1,0 +1,109 @@
+{
+  "_id": "DlaBgS5b838f3f07",
+  "name": "Dissonant Whispers",
+  "type": "spell",
+  "system": {
+    "description": {
+      "value": "<p>A creature that can hear you makes a Wisdom save against psychic damage. On a failure it uses its reaction, if available, to move away from you without entering obvious danger.</p>"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "duration": {
+      "units": "inst"
+    },
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      }
+    },
+    "range": {
+      "units": "ft",
+      "value": "60"
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "level": 1,
+    "school": "enc",
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "preparation": {
+      "mode": "prepared",
+      "prepared": false
+    },
+    "properties": [
+      "vocal"
+    ],
+    "activities": {
+      "dnd5eactivity000": {
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "number": 3,
+              "denomination": 6,
+              "bonus": "",
+              "types": [
+                "psychic"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "whole",
+                "number": 1,
+                "formula": ""
+              }
+            }
+          ]
+        },
+        "_id": "dnd5eactivity000",
+        "type": "save",
+        "consumption": {
+          "spellSlot": true
+        },
+        "name": "Cast"
+      }
+    },
+    "identifier": "dissonant-whispers",
+    "ability": "int",
+    "method": "innate",
+    "prepared": 2
+  },
+  "sort": 0,
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Диссонирующий шёпот",
+        "description": "<p>Существо, которое тебя слышит, совершает спасбросок Мудрости против психического урона. При провале оно тратит доступную реакцию, чтобы удалиться от тебя, избегая явной опасности.</p>"
+      },
+      "originSpell": true
+    }
+  },
+  "img": "icons/skills/toxins/cauldron-bubbles-overflow-green.webp",
+  "effects": [],
+  "_key": "!items!DlaBgS5b838f3f07"
+}

@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgGcccb5ec3fa",
+  "_key": "!items!DlaBgGcccb5ec3fa",
+  "type": "loot",
+  "name": "Folded Unit Flag",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "folded-unit-flag",
+    "source": {
+      "book": "GOS",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Folded Unit Flag. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Сложенный флаг отряда",
+        "description": "<p>Сложенный флаг отряда. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

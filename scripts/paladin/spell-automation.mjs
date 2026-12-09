@@ -7,6 +7,9 @@ import { applyDamageWithChoices } from "./reactions.mjs";
 import { creatureKind, MODULE } from "./rules.mjs";
 import { areaSpell, chooseAreaOptions, markSpellArea, registerAreaSpells } from "./spell-areas.mjs";
 import { assignSpellChoice, offerCounterspell, registerRites, resolveCeremony, resolveCounterspell } from "./spell-choices.mjs";
+import { resolveCompelledDuel } from "./spell-effects.mjs";
+import { registerSpellSaves, rollSpellSave } from "./spell-saves.mjs";
+import { attachWardingBond, registerWardingBond } from "./warding-bond.mjs";
 
 const PACK = `${MODULE}.paladin-spells-2014`;
 const toSeconds = { round: 6, minute: 60, hour: 3600, day: 86400, week: 604800, month: 2592000 };
@@ -49,7 +52,7 @@ function timedRule(key, activity) {
   if (activity.id === "DlaTierHolyBurst") return true;
   if (areaSpell(activity.item) && activity.type === "utility") return false;
   if (key === "sanctuary" && activity.type === "save") return false;
-  if (["compelled-duel", "elemental-weapon", "holy-weapon", "aura-of-life", "aura-of-purity",
+  if (["elemental-weapon", "holy-weapon", "aura-of-life", "aura-of-purity",
     "circle-of-power", "crusaders-mantle"].includes(key)) return false;
   return !["summon", "enchant", "attack"].includes(activity.type);
 }
@@ -151,6 +154,7 @@ async function applyEffect(actor, template, activity, message, data={}) {
     },
     system: { origin: { activity: activity.uuid, effect: concentration?.uuid, message: message.uuid, profile: template?.id } }
   });
+  if (key === "command" && game.combats.active?.started) result.duration = {};
   if (result.system.changes?.length) {
     result.system.changes = await CONFIG.ActiveEffect.documentClass.forApplication(result.system.changes, activity, actor);
   }
@@ -163,19 +167,9 @@ export function hasFeyAncestry(actor) {
     && feat.getFlag(MODULE, "originFeature")) ?? false;
 }
 
-function saveContext(source, token, activity, message) {
-  return { data: {
-    speaker: ChatMessage.getSpeaker({ actor: token.actor, token, scene: token.parent }),
-    system: { ...activity.messageSources, origin: message?.id },
-    flags: { [MODULE]: { spellSave: { caster: source.uuid, item: activity.item.uuid } } }
-  }, rollMode: mode(message) };
-}
-
-async function saveAgainst(token, activity, message, ability=activity.save?.ability?.first()) {
+async function saveAgainst(token, activity, message, ability=activity.save?.ability?.first(), phase) {
   const dc = spellDC(activity, activity.actor);
-  if (!ability || !dc) return null;
-  const [roll] = await token.actor.rollSavingThrow({ ability, target: dc }, { configure: false },
-    saveContext(activity.actor, token, activity, message)) ?? [];
+  const roll = await rollSpellSave(token, { ability, dc, origin: message, activity, phase });
   return roll ? roll.total >= dc : null;
 }
 
@@ -206,10 +200,9 @@ async function dealDamage(actor, parts, roll, cast, multiplier=1) {
 async function canCastOn(activity, source, targets, message) {
   const key = activity.item.system.identifier;
   const neg = wardTriggers.has(activity.type) && !["zone-of-truth", "detect-thoughts"].includes(key);
-  if (neg) return sanctuaryTargets(activity.actor, targets, message);
+  if (neg) return sanctuaryTargets(activity.actor, targets, message, activity);
   if (key === "warding-bond") return targets.filter(token => token.actor !== source
-    && !spellEffects(token.actor, key).length && !spellEffects(source, key).length
-    && ![...source.effects].some(effect => effect.getFlag(MODULE, "bondSource")));
+    && source.system.attributes.hp.value > 0);
   return targets;
 }
 
@@ -239,6 +232,12 @@ async function resolveUsage(message) {
   const parts = damageParts(roll);
   let rows = targets.map(token => ({ token, actor: token.actor }));
   if (isSelf) rows = [{ token: message.getAssociatedToken?.(), actor: source }];
+  if (key === "compelled-duel") {
+    const [target] = targets;
+    if (targets.length === 1) await resolveCompelledDuel(activity, message, target, ready.concentration);
+    await message.setFlag(MODULE, "spellResolved", true);
+    return;
+  }
   if (key === "ceremony" || key === "counterspell") {
     if (key === "ceremony") await resolveCeremony(activity, message, choice, rows);
     else await resolveCounterspell(activity, message, choice);
@@ -253,11 +252,12 @@ async function resolveUsage(message) {
     const chosen = (ready.chosen ?? []).filter(uuid => message.system.targets.some(target => target.token === uuid));
     await applyEffect(source, null, activity, message, { damage: choice, chosen });
   } else {
-    for (const { token, actor } of rows) {
-      await enqueue(queues, actor.uuid, async () => {
+    await Promise.all(rows.map(async ({ token, actor }) => {
+      if (actor.getFlag(MODULE, `spellApplications.${message.id}`)) return;
+      const saved = activity.type === "save" && token ? await saveAgainst(token, activity, message) : false;
+      if (saved === null) return;
+      return enqueue(queues, actor.uuid, async () => {
         if (actor.getFlag(MODULE, `spellApplications.${message.id}`)) return;
-        const saved = activity.type === "save" && token ? await saveAgainst(token, activity, message) : false;
-        if (saved === null) return;
         if (["revivify", "raise-dead"].includes(key)) {
           if (!actor.statuses.has("dead") || ["construct", "undead"].includes(creatureKind(actor))) return;
           await actor.toggleStatusEffect("dead", { active: false });
@@ -279,18 +279,17 @@ async function resolveUsage(message) {
         } else if (roll) await dealDamage(actor, parts, roll, message, saveMultiplier(saved, activity.damage?.onSave));
         const applicable = templates.filter(({ effect, ref }) =>
           (!saved || ref.onSave === true) && (!effectChoices.has(key) || effect.id === choice));
+        if (key === "warding-bond") {
+          await attachWardingBond(source, token, message.getAssociatedToken?.(), () =>
+            applyEffect(actor, applicable[0]?.effect, activity, message, { target: token?.uuid }));
+          await actor.setFlag(MODULE, `spellApplications.${message.id}`, true);
+          return;
+        }
         for (const { effect } of applicable) {
-          const applied = await applyEffect(actor, effect, activity, message, { target: token?.uuid });
-          if (key === "warding-bond" && applied) {
-            await source.createEmbeddedDocuments("ActiveEffect", [{
-              name: activity.item.name, img: activity.item.img, type: "base",
-              duration: { value: 3600, units: "seconds" }, system: { changes: [] },
-              flags: { [MODULE]: { bondSource: applied.uuid } }
-            }]);
-          }
+          await applyEffect(actor, effect, activity, message, { target: token?.uuid, command: key === "command" ? choice : undefined });
         }
         if (!applicable.length && timed && !saved && ["sanctuary", "protection-from-evil-and-good", "gentle-repose", "death-ward",
-          "heroism", "warding-bond"].includes(key)) {
+          "heroism"].includes(key)) {
           await applyEffect(actor, null, activity, message, { target: token?.uuid });
         }
         if (key === "heroism" && !saved) await heroism(actor, activity.actor);
@@ -298,7 +297,7 @@ async function resolveUsage(message) {
           && !["undead", "construct"].includes(creatureKind(actor))) await actor.toggleStatusEffect("stable", { active: true });
         await actor.setFlag(MODULE, `spellApplications.${message.id}`, true);
       });
-    }
+    }));
   }
   if (wardTriggers.has(activity.type) || ready.roll && roll?.type === "damage") {
     if (targets.some(token => isEnemy(source, token))) await endSanctuary(source);
@@ -338,7 +337,8 @@ async function markReady(activity, results) {
     if (!rolls?.length) return;
     roll = rolls[0].parent?.id;
   }
-  await message.setFlag(MODULE, "spellReady", { roll, area, chosen });
+  const concentration = results.effects?.find(effect => effect.statuses.has(CONFIG.specialStatusEffects.CONCENTRATING))?.id;
+  await message.setFlag(MODULE, "spellReady", { roll, area, chosen, concentration });
 }
 
 async function pickOption(activity, usage, dialog, message) {
@@ -368,7 +368,7 @@ async function endSanctuary(actor) {
   if (ids.length && actor.isOwner) await actor.deleteEmbeddedDocuments("ActiveEffect", ids);
 }
 
-async function sanctuaryTargets(source, targets, message) {
+async function sanctuaryTargets(source, targets, message, activity) {
   if (message?.system?.target?.template?.type) return targets;
   const allowed = [];
   for (const target of targets) {
@@ -378,8 +378,9 @@ async function sanctuaryTargets(source, targets, message) {
       continue;
     }
     const spell = ward.getFlag(MODULE, "spellEffect");
-    const [roll] = await source.rollSavingThrow({ ability: "wis", target: spell.dc },
-      { configure: false }, { rollMode: mode(message) }) ?? [];
+    const attacker = message?.getAssociatedToken?.() ?? activeToken(source);
+    const roll = await rollSpellSave(attacker, { ability: "wis", dc: spell.dc, origin: message, activity,
+      phase: `sanctuary.${target.uuid}` });
     if (roll?.total >= spell.dc) allowed.push(target);
     else await sendNotice(source, `<p>${escape(local("SanctuaryBlocked", { target: target.name }))}</p>`, message?.whisper);
   }
@@ -395,7 +396,7 @@ function installSanctuary(supported) {
     const targets = records ? records.map(getToken).filter(Boolean)
       : [...game.user.targets].map(token => token.document ?? token);
     if (targets.some(token => spellEffects(token.actor, "sanctuary").length)) {
-      const allowed = await sanctuaryTargets(this.actor, targets, game.messages.get(message.data?.system?.origin));
+      const allowed = await sanctuaryTargets(this.actor, targets, game.messages.get(message.data?.system?.origin), this);
       if (!allowed.length) return [];
       foundry.utils.setProperty(message, "data.system.targets", allowed.map(targetDescriptor));
     }
@@ -448,13 +449,17 @@ async function heroism(target, caster) {
   if (bonus > target.system.attributes.hp.temp) await target.update({ "system.attributes.hp.temp": bonus });
 }
 
-async function atTurnEnd(token) {
+async function atTurnEnd(token, phase) {
   if (!token?.actor || !token.actor.isOwner) return;
   for (const effect of token.actor.effects) {
     const data = effect.getFlag(MODULE, "spellEffect");
+    if (data?.key === "command" && data.turn === phase) {
+      await effect.delete();
+      continue;
+    }
     if (!active(effect) || !repeatSaves.has(data?.key)) continue;
     const activity = readDocument(data.activity);
-    if (activity && await saveAgainst(token, activity, game.messages.get(data.cast), repeatSaves.get(data.key))) {
+    if (activity && await saveAgainst(token, activity, game.messages.get(data.cast), repeatSaves.get(data.key), phase)) {
       await effect.delete();
     }
   }
@@ -468,6 +473,15 @@ async function atTurnStart(token, combatant, combat, round) {
   if (caster && !actor.statuses.has("dead")) await heroism(actor, caster);
   const current = `${combat.id}.${round}.${combatant.id}`;
   if (actor.getFlag(MODULE, "spellTurn") === current) return;
+  const command = spellEffects(actor, "command")[0];
+  if (command) {
+    const data = command.getFlag(MODULE, "spellEffect");
+    await command.setFlag(MODULE, "spellEffect", { ...data, turn: current });
+    const orderKey = `Order.${data.command}`;
+    const order = ["approach", "drop", "flee", "grovel", "halt"].includes(data.command) ? local(orderKey) : data.command;
+    await sendNotice(actor, `<p>${escape(local("CommandTurn", { target: token.name, order }))}</p>`);
+    if (data.command === "grovel") await actor.toggleStatusEffect("prone", { active: true });
+  }
   const nearby = targetTokens(token, 10, other => noTotalCover(other, token));
   const shroud = nearby.flatMap(other => spellEffects(other.actor, "spirit-shroud")).some(effect =>
     effect.getFlag(MODULE, "spellEffect").chosen.includes(token.uuid));
@@ -523,8 +537,6 @@ function spellDamage(actor, amount, changes, options) {
   if (!hp) return;
   if (amount < 0 && Object.values(actor.getFlag(MODULE, "spiritShroudWounds") ?? {})
     .some(mark => mark && mark > game.time.worldTime)) return false;
-  const bond = !options.dlaTransferredBond && amount > 0 && spellEffects(actor, "warding-bond")[0];
-  if (bond) options.dlaSharedBond = bond.getFlag(MODULE, "spellEffect").source;
   if (amount > 0 && hp.value > 0 && changes[key] === 0) {
     const ward = spellEffects(actor, "death-ward")[0];
     if (ward) {
@@ -555,16 +567,6 @@ async function afterDamage(actor, amount, options) {
   if (amount <= 0) return;
   const origin = options.originatingMessage ?? options.origin;
   const attacker = origin?.getAssociatedActor?.();
-  const bonded = readDocument(options.dlaSharedBond);
-  if (bonded?.isOwner && bonded.uuid !== actor.uuid) {
-    const token = activeToken(actor);
-    const source = activeToken(bonded);
-    if (!token || !source || token.parent === source.parent && measureWithin(token, source, 60)) {
-      await bonded.applyDamage(amount, { isDelta: true, dlaTransferredBond: true });
-    } else {
-      await deleteMarks(actor, "warding-bond");
-    }
-  }
   const armor = options[laterAttack];
   if (armor?.source.isOwner && armor.damage) {
     await armor.source.applyDamage([{ type: "cold", value: armor.damage }], { isDelta: true });
@@ -624,7 +626,23 @@ function addTemporaryBonusRolls(supported) {
   };
 }
 
+function stoppedByCommand(actor) {
+  const combat = game.combats.active;
+  const combatant = combat?.combatant;
+  if (!actor || combatant?.actor?.uuid !== actor.uuid) return false;
+  const turn = `${combat.id}.${combat.round}.${combatant.id}`;
+  return spellEffects(actor, "command").some(effect => {
+    const order = effect.getFlag(MODULE, "spellEffect");
+    return order.turn === turn && ["halt", "grovel"].includes(order.command);
+  });
+}
+
 export function registerSpellAutomation(supported) {
+  const resume = message => {
+    if (message?.id) void runOnce(`${message.id}.spell-resolve`, () => resolveUsage(message));
+  };
+  registerSpellSaves(supported, resume);
+  registerWardingBond(supported);
   registerAreaSpells(supported);
   registerRites(supported);
   Hooks.once("setup", () => {
@@ -632,6 +650,7 @@ export function registerSpellAutomation(supported) {
     addTemporaryBonusRolls(supported);
   });
   Hooks.on("dnd5e.preUseActivity", (activity, usage, dialog, message) => {
+    if (supported() && stoppedByCommand(activity.actor)) return warn("CommandNoAction");
     if (!supported() || !moduleSpell(activity.item) || !activity.actor) return;
     const key = activity.item.system.identifier;
     if (assignSpellChoice(activity, usage, dialog, message) === false) return false;
@@ -662,12 +681,19 @@ export function registerSpellAutomation(supported) {
     void runOnce(`${results.message?.id}.spell-ready`, () => markReady(activity, results));
   });
   Hooks.on("updateChatMessage", (message, changes) => {
-    if (supported() && changes.flags?.[MODULE]?.spellReady) {
-      void runOnce(`${message.id}.spell-resolve`, () => resolveUsage(message));
-    }
+    if (supported() && changes.flags?.[MODULE]?.spellReady) resume(message);
   });
   Hooks.on("dnd5e.preRollDamageV2", (...args) => { if (supported()) attackRiders(...args); });
-  Hooks.on("dnd5e.preRollAttackV2", (...args) => { if (supported()) configureSpellAttack(...args); });
+  Hooks.on("dnd5e.preRollAttackV2", (config, ...args) => {
+    if (!supported()) return;
+    if (stoppedByCommand(config.subject?.actor)) return warn("CommandNoAction");
+    configureSpellAttack(config, ...args);
+  });
+  Hooks.on("preMoveToken", (token, move) => {
+    if (supported() && move.pending.distance && move.method !== "teleport" && stoppedByCommand(token.actor)) {
+      return warn("CommandNoAction");
+    }
+  });
   Hooks.on("dnd5e.preApplyDamage", (...args) => { if (supported()) return spellDamage(...args); });
   Hooks.on("dnd5e.applyDamage", (actor, amount, options) => {
     if (supported()) void runOnce(`${actor.uuid}.spell-damage`, () => afterDamage(actor, amount, options));
@@ -675,12 +701,14 @@ export function registerSpellAutomation(supported) {
   Hooks.on("combatTurnChange", (combat, previous, current) => {
     if (!supported() || !game.user.isActiveGM || !current?.round
       || (previous?.combatantId === current.combatantId && previous.round === current.round)) return;
-    void runOnce(`${combat.id}.spell-turn`, async () => {
-      const ended = previous?.round && combat.combatants.get(previous.combatantId);
-      const starting = combat.combatants.get(current.combatantId);
-      if (ended) await atTurnEnd(ended.token);
-      if (starting) await atTurnStart(starting.token, starting, combat, current.round);
-    });
+    const ended = previous?.round && combat.combatants.get(previous.combatantId);
+    const starting = combat.combatants.get(current.combatantId);
+    if (starting) void runOnce(`${combat.id}.${current.round}.${starting.id}.spell-start`,
+      () => atTurnStart(starting.token, starting, combat, current.round));
+    if (ended) {
+      const phase = `${combat.id}.${previous.round}.${ended.id}`;
+      void runOnce(`${phase}.spell-end`, () => atTurnEnd(ended.token, phase));
+    }
   });
   Hooks.on("createChatMessage", message => {
     if (!supported() || message.type !== "attack" || !responsible(message)) return;
@@ -690,12 +718,21 @@ export function registerSpellAutomation(supported) {
     if (guidedTarget?.actor.isOwner) {
       void runOnce(`${message.id}.guiding-bolt-use`, () => deleteMarks(guidedTarget.actor, "guiding-bolt"));
     }
-    if (message.getAssociatedItem()?.system.identifier !== "guiding-bolt") return;
-    const activity = message.getAssociatedActivity();
+    const key = message.getAssociatedItem()?.system.identifier;
+    if (!["guiding-bolt", "ray-of-sickness"].includes(key)) return;
+    const activity = message.getAssociatedActivity({ scaled: true });
     if (!moduleSpell(activity?.item)) return;
-    void runOnce(`${message.id}.guiding-bolt`, async () => {
+    void runOnce(`${message.id}.spell-hit-effect`, async () => {
       const target = getToken(attackHits(message)[0]);
-      if (target?.actor.isOwner) await applyEffect(target.actor, activity.item.effects.contents[0], activity, message);
+      if (!target?.actor.isOwner) return;
+      if (key === "ray-of-sickness") {
+        const poison = activity.item.system.activities.get("DlaRaySicknessSv");
+        const saved = await saveAgainst(target, poison, message, "con", "poison");
+        if (saved !== false) return;
+        await applyEffect(target.actor, activity.item.effects.contents[0], poison, message);
+      } else {
+        await applyEffect(target.actor, activity.item.effects.contents[0], activity, message);
+      }
     });
   });
 }

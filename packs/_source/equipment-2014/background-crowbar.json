@@ -1,0 +1,45 @@
+{
+  "_id": "DlaBgGbe0c96b17d",
+  "_key": "!items!DlaBgGbe0c96b17d",
+  "type": "loot",
+  "name": "Crowbar",
+  "img": "icons/tools/hand/pry-bar-hook-steel.webp",
+  "effects": [],
+  "system": {
+    "identifier": "crowbar",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Crowbar. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 5,
+      "units": "lb"
+    },
+    "price": {
+      "value": 2,
+      "denomination": "gp"
+    },
+    "rarity": "",
+    "identified": true,
+    "type": {
+      "value": "",
+      "subtype": ""
+    },
+    "unidentified": {
+      "description": ""
+    },
+    "properties": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Ломик",
+        "description": "<p>Ломик. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

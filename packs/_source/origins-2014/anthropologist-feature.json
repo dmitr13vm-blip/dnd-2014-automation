@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF1c5920f741",
+  "_key": "!items!DlaBgF1c5920f741",
+  "type": "feat",
+  "name": "Adept Linguist",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "anthropologist-feature",
+    "source": {
+      "book": "TOA",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>After studying a people who do not share your language, you can learn to communicate simple ideas with them.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct2a5b6eb7": {
+        "_id": "DlaBgAct2a5b6eb7",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Младший лингвист",
+        "description": "<p>После наблюдения за народом, не знающим твоих языков, ты можешь научиться выражать ему простые мысли.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

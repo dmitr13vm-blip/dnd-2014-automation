@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgG30f9734af3",
+  "_key": "!items!DlaBgG30f9734af3",
+  "type": "loot",
+  "name": "Scroll of a Law",
+  "img": "icons/sundries/documents/document-official-capital.webp",
+  "effects": [],
+  "system": {
+    "identifier": "law-scroll",
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Scroll of a Law. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Свиток с текстом закона",
+        "description": "<p>Свиток с текстом закона. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

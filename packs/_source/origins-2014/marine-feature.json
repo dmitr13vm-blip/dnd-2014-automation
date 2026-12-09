@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgFdc30f8b94f",
+  "_key": "!items!DlaBgFdc30f8b94f",
+  "type": "feat",
+  "name": "Steady",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "marine-feature",
+    "source": {
+      "book": "GOS",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>With safe footing you travel up to twice the usual hours before forced-march checks. You can find a safe route for your group to land a boat.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct8fe26efb": {
+        "_id": "DlaBgAct8fe26efb",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Выносливый",
+        "description": "<p>На надёжной дороге ты идёшь до вдвое большего числа часов до проверок форсированного марша. Ты можешь найти группе безопасное место для высадки.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

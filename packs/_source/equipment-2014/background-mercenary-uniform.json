@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgG68570c1879",
+  "_key": "!items!DlaBgG68570c1879",
+  "type": "loot",
+  "name": "Mercenary’s Uniform",
+  "img": "icons/equipment/chest/robe-collared-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "mercenary-uniform",
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Mercenary’s Uniform. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Форма наёмника",
+        "description": "<p>Форма наёмника. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

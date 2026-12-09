@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF71f1407760",
+  "_key": "!items!DlaBgF71f1407760",
+  "type": "feat",
+  "name": "Lorehold Initiate",
+  "img": "icons/sundries/books/book-worn-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "lorehold-student-feature",
+    "source": {
+      "book": "SCC",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Gain Strixhaven Initiate with Lorehold’s cantrips and spell lists.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct1fe772fb": {
+        "_id": "DlaBgAct1fe772fb",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Поступление в ЛОРХОЛД",
+        "description": "<p>Получаешь «Поступившего в Стриксхейвен» с заговорами и списками Лорхолда.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

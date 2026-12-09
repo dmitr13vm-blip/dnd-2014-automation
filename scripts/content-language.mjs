@@ -91,6 +91,12 @@ function nameFor(name, entry, language) {
 }
 
 export function localizeDocument(doc, language=contentLanguage()) {
+  const legacy = doc.type === "race" && doc.system?.identifier?.startsWith("half-elf-")
+    && doc._source?.flags?.[MODULE]?.contentLocale?.name;
+  if (legacy && (doc._source.name.startsWith("Half-Elf (") || doc._source.name.startsWith("Полуэльф ("))) {
+    doc.name = language === "ru" ? "Полуэльф" : "Half-Elf";
+    return;
+  }
   const entry = entryFor(doc);
   if (!entry || !doc._source) return;
   doc.name = nameFor(doc._source.name, entry, language);

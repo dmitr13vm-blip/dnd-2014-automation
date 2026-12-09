@@ -1,0 +1,45 @@
+{
+  "_id": "DlaBgG3b27a5208f",
+  "_key": "!items!DlaBgG3b27a5208f",
+  "type": "loot",
+  "name": "Fishing Tackle",
+  "img": "icons/tools/fishing/rod-brown-gold.webp",
+  "effects": [],
+  "system": {
+    "identifier": "fishing-tackle",
+    "source": {
+      "book": "GOS",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Fishing Tackle. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 4,
+      "units": "lb"
+    },
+    "price": {
+      "value": 1,
+      "denomination": "gp"
+    },
+    "rarity": "",
+    "identified": true,
+    "type": {
+      "value": "",
+      "subtype": ""
+    },
+    "unidentified": {
+      "description": ""
+    },
+    "properties": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Рыболовные снасти",
+        "description": "<p>Рыболовные снасти. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

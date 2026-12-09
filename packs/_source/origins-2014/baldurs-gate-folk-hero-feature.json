@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgFc3d96371a8",
+  "_key": "!items!DlaBgFc3d96371a8",
+  "type": "feat",
+  "name": "Class Warfare",
+  "img": "icons/magic/fire/flame-burning-chain.webp",
+  "effects": [],
+  "system": {
+    "identifier": "baldurs-gate-folk-hero-feature",
+    "source": {
+      "book": "BGDA",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Common residents sympathetic to your cause can share information or offer help they can safely provide.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgAct3b401725": {
+        "_id": "DlaBgAct3b401725",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Классовая месть",
+        "description": "<p>Горожане, сочувствующие твоему делу, могут поделиться сведениями или безопасной для них помощью.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

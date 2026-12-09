@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgG04a53363b5",
+  "_key": "!items!DlaBgG04a53363b5",
+  "type": "loot",
+  "name": "Poetry Book",
+  "img": "icons/sundries/books/book-worn-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "poetry-book",
+    "source": {
+      "book": "SCC",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Poetry Book. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Сборник поэзии",
+        "description": "<p>Сборник поэзии. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

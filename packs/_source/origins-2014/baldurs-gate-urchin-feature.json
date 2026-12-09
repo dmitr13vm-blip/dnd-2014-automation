@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF46ee0f1d36",
+  "_key": "!items!DlaBgF46ee0f1d36",
+  "type": "feat",
+  "name": "Gatekeeper Connections",
+  "img": "icons/magic/fire/flame-burning-chain.webp",
+  "effects": [],
+  "system": {
+    "identifier": "baldurs-gate-urchin-feature",
+    "source": {
+      "book": "BGDA",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your contacts among the city’s gate attendants can help with local access and information.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgActabc96671": {
+        "_id": "DlaBgActabc96671",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Связи с Привратниками",
+        "description": "<p>Знакомые среди привратников города помогают с проходом и местными сведениями.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

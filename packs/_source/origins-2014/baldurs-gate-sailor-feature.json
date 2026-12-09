@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF8ba1447f22",
+  "_key": "!items!DlaBgF8ba1447f22",
+  "type": "feat",
+  "name": "Smuggler’s Sense",
+  "img": "icons/magic/fire/flame-burning-chain.webp",
+  "effects": [],
+  "system": {
+    "identifier": "baldurs-gate-sailor-feature",
+    "source": {
+      "book": "BGDA",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Your familiarity with the docks helps you recognize likely smuggling routes and contacts.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgActa9a249a3": {
+        "_id": "DlaBgActa9a249a3",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Чутьё контрабандиста",
+        "description": "<p>Знание доков помогает распознавать возможные пути и контакты контрабандистов.</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

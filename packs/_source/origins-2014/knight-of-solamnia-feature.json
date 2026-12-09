@@ -1,0 +1,39 @@
+{
+  "_id": "DlaBgF0def1c3d58",
+  "_key": "!items!DlaBgF0def1c3d58",
+  "type": "feat",
+  "name": "Squire of Solamnia",
+  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "knight-of-solamnia-feature",
+    "source": {
+      "book": "SDQ",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Gain the Squire of Solamnia feat.</p>"
+    },
+    "type": {
+      "value": "background"
+    },
+    "activities": {
+      "DlaBgActb3ce93f5": {
+        "_id": "DlaBgActb3ce93f5",
+        "type": "utility",
+        "activation": {
+          "type": "special"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Оруженосец Соламнии",
+        "description": "<p>Получаешь черту «Оруженосец Соламнии».</p>"
+      },
+      "backgroundFeature": true
+    }
+  }
+}

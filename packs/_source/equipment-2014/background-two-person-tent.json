@@ -1,0 +1,45 @@
+{
+  "_id": "DlaBgGa584f9f214",
+  "_key": "!items!DlaBgGa584f9f214",
+  "type": "loot",
+  "name": "Two-person Tent",
+  "img": "icons/environment/wilderness/camp-improvised.webp",
+  "effects": [],
+  "system": {
+    "identifier": "two-person-tent",
+    "source": {
+      "book": "TOA",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Two-person Tent. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 20,
+      "units": "lb"
+    },
+    "price": {
+      "value": 2,
+      "denomination": "gp"
+    },
+    "rarity": "",
+    "identified": true,
+    "type": {
+      "value": "",
+      "subtype": ""
+    },
+    "unidentified": {
+      "description": ""
+    },
+    "properties": []
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Двухместная палатка",
+        "description": "<p>Двухместная палатка. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

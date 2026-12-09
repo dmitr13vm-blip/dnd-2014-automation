@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgGda733827b9",
+  "_key": "!items!DlaBgGda733827b9",
+  "type": "loot",
+  "name": "Former Employer’s Ledger",
+  "img": "icons/sundries/books/book-worn-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "former-company-ledger",
+    "source": {
+      "book": "AI",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Former Employer’s Ledger. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Бухгалтерская книга бывшего работодателя",
+        "description": "<p>Бухгалтерская книга бывшего работодателя. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}

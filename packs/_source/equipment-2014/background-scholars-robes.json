@@ -1,0 +1,27 @@
+{
+  "_id": "DlaBgG02ecb3924d",
+  "_key": "!items!DlaBgG02ecb3924d",
+  "type": "loot",
+  "name": "Scholar’s Robes",
+  "img": "icons/equipment/chest/robe-collared-blue.webp",
+  "effects": [],
+  "system": {
+    "identifier": "scholars-robes",
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Scholar’s Robes. This is part of the background’s starting equipment.</p>"
+    },
+    "quantity": 1
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Ряса учёного",
+        "description": "<p>Ряса учёного. Предмет стартового снаряжения предыстории.</p>"
+      }
+    }
+  }
+}
