@@ -1,0 +1,61 @@
+{
+  "_id": "DlaFa875c0e0126f",
+  "_key": "!items!DlaFa875c0e0126f",
+  "name": "Baleful scion",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/shadow.webp",
+  "system": {
+    "identifier": "baleful-scion",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PAM",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Increase one ability by 1. Once per turn on a hit deal extra 1d6 necrotic damage and regain HP equal to that extra damage. Proficiency uses per long rest.</p>"
+    },
+    "activities": {},
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "prerequisites": {
+      "level": 4
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Зловещий наследник",
+        "description": "<p>Характеристика +1 на выбор. Раз в ход при попадании можно добавить 1к6 некротического урона и вылечиться на величину добавленного урона. Бонус владения применений за продолжительный отдых.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/223-baleful-scion/",
+        "prerequisites": [
+          "level/4",
+          "feat/scion-of-the-outer-planes/evil"
+        ],
+        "prerequisiteRu": "4 уровень, «Наследник внешних планов (злой внешний план)»",
+        "abilities": [
+          "str",
+          "dex",
+          "con",
+          "int",
+          "wis",
+          "cha"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

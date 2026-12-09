@@ -1,0 +1,64 @@
+{
+  "_id": "DlaF3288357d60a1",
+  "_key": "!items!DlaF3288357d60a1",
+  "name": "Absorb Elements",
+  "type": "spell",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "effects": [],
+  "system": {
+    "identifier": "absorb-elements",
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>React to acid, cold, fire, lightning, or thunder damage to gain resistance to it until your next turn and add 1d6 of that type to the first melee hit on your next turn. Increase the damage by 1d6 per slot above 1st.</p>"
+    },
+    "activation": {
+      "type": "reaction",
+      "value": 1
+    },
+    "duration": {
+      "value": "1",
+      "units": "round"
+    },
+    "range": {
+      "units": "self"
+    },
+    "level": 1,
+    "school": "abj",
+    "properties": [
+      "somatic"
+    ],
+    "target": {
+      "affects": {
+        "type": "self"
+      },
+      "template": {}
+    },
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "utility",
+        "activation": {
+          "override": false
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Поглощение стихий",
+        "description": "<p>Реакцией на урон кислотой, холодом, огнём, электричеством или звуком получите сопротивление этому типу до своего следующего хода. Первое рукопашное попадание в следующий ход наносит дополнительно 1к6 этого типа за круг ячейки.</p>"
+      }
+    }
+  }
+}

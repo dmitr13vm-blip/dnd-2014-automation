@@ -1,0 +1,63 @@
+{
+  "_id": "DlaF7630b05f64b2",
+  "_key": "!items!DlaF7630b05f64b2",
+  "name": "Squat nimbleness",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/monk.webp",
+  "system": {
+    "identifier": "squat-nimbleness",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Strength or Dexterity +1, walking speed +5, Athletics or Acrobatics proficiency, and advantage on checks to escape a grapple.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Низкорослое проворство",
+        "description": "<p>Сила или Ловкость +1, скорость ходьбы +5 футов, владение Атлетикой или Акробатикой и преимущество на проверки попытки вырваться из захвата.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/153-squat-nimbleness/",
+        "prerequisites": [
+          "dwarfOrSmall"
+        ],
+        "prerequisiteRu": "Дварф или Маленькая раса",
+        "abilities": [
+          "str",
+          "dex"
+        ],
+        "choices": [
+          "athletics"
+        ],
+        "spells": false
+      }
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaF1a232ab96b02",
+      "_key": "!items.effects!DlaF7630b05f64b2.DlaF1a232ab96b02",
+      "type": "base",
+      "name": "Squat nimbleness",
+      "img": "modules/dnd-2014-automation/assets/monk/monk.webp",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "value": "5",
+            "type": "add"
+          }
+        ]
+      }
+    }
+  ]
+}

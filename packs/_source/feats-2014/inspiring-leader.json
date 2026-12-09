@@ -1,0 +1,50 @@
+{
+  "_id": "DlaFaba7abf23542",
+  "_key": "!items!DlaFaba7abf23542",
+  "name": "Inspiring leader",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/abilities/healing-gauntlet.webp",
+  "system": {
+    "identifier": "inspiring-leader",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Speak for 10 minutes to up to six friendly creatures within 30 feet that understand you, including yourself. They gain temporary HP equal to your level + Charisma modifier. A creature benefits again only after a rest.</p>"
+    },
+    "activities": {
+      "DlaFa8a5898b251a": {
+        "_id": "DlaFa8a5898b251a",
+        "type": "utility",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Воодушевляющий лидер",
+        "description": "<p>За 10 минут речи до шести дружественных существ в 30 футах, включая вас, получают временные хиты в размере вашего уровня + Харизма, если понимают вас. Повторно существо получает бонус после отдыха.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/110-inspiring-leader/",
+        "prerequisites": [
+          "score/cha/13"
+        ],
+        "prerequisiteRu": "Харизма 13 или выше",
+        "abilities": [],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

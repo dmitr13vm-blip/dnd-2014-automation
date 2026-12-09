@@ -1,0 +1,42 @@
+{
+  "_id": "DlaFa6f443d2f9f7",
+  "_key": "!items!DlaFa6f443d2f9f7",
+  "name": "Eldritch adept",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/shadow.webp",
+  "system": {
+    "identifier": "eldritch-adept",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "TCE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Learn one Eldritch Invocation. If it has any prerequisite, only a warlock who satisfies it can select it. You may replace it whenever you gain a level.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Адепт таинств",
+        "description": "<p>Изучите одно таинство. Если у него есть требования, выбрать его может только колдун, который им соответствует. Таинство можно заменить при получении уровня.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/159-eldritch-adept/",
+        "prerequisites": [
+          "spellcasting,pact"
+        ],
+        "prerequisiteRu": "умение «Использование заклинаний» или «Магия договора»",
+        "abilities": [],
+        "choices": [
+          "invocation"
+        ],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

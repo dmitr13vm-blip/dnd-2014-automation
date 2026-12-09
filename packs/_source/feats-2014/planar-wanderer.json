@@ -1,0 +1,53 @@
+{
+  "_id": "DlaF3da5fdb6e84f",
+  "_key": "!items!DlaF3da5fdb6e84f",
+  "name": "Planar wanderer",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/astral-self.webp",
+  "system": {
+    "identifier": "planar-wanderer",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PAM",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Increase one ability by 1. After a long rest choose acid, cold or fire resistance. Use a planar portal to orient yourself and attempt to open it without its key, risking damage and exhaustion on failure.</p>"
+    },
+    "activities": {},
+    "prerequisites": {
+      "level": 4
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Планарный странник",
+        "description": "<p>Характеристика +1 на выбор. После продолжительного отдыха выбирайте сопротивление кислоте, холоду или огню. Можно определить направление портала и попытаться открыть его без ключа с риском урона и истощения.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/227-planar-wanderer/",
+        "prerequisites": [
+          "level/4",
+          "feat/scion-of-the-outer-planes"
+        ],
+        "prerequisiteRu": "4 уровень, черта «Наследник внешних планов»",
+        "abilities": [
+          "str",
+          "dex",
+          "con",
+          "int",
+          "wis",
+          "cha"
+        ],
+        "choices": [
+          "planarResistance"
+        ],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

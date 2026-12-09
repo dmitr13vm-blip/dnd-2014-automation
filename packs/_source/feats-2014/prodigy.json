@@ -1,0 +1,45 @@
+{
+  "_id": "DlaFcdb5acda31d9",
+  "_key": "!items!DlaFcdb5acda31d9",
+  "name": "Prodigy",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/ki.webp",
+  "system": {
+    "identifier": "prodigy",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Choose one skill, one tool and one language, and gain expertise in a proficient skill.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Вундеркинд",
+        "description": "<p>Выберите владение навыком, инструментом и языком, а также компетентность в навыке с владением.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/145-prodigy/",
+        "prerequisites": [
+          "race/half-elf,half-orc,human"
+        ],
+        "prerequisiteRu": "Полуэльф, Полуорк или Человек",
+        "abilities": [],
+        "choices": [
+          "skill",
+          "tool",
+          "language",
+          "expertise"
+        ],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

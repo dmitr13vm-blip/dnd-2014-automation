@@ -1,0 +1,43 @@
+{
+  "_id": "DlaFb4f5825939b4",
+  "_key": "!items!DlaFb4f5825939b4",
+  "name": "Revenant blade",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/abilities/radiant-shield.webp",
+  "system": {
+    "identifier": "revenant-blade",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Strength or Dexterity +1. With a two-handed double-bladed scimitar gain +1 AC and treat it as a finesse weapon.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Призрачный клинок",
+        "description": "<p>Сила или Ловкость +1. Двуручный двулезвийный скимитар даёт КД +1 и становится фехтовальным.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/174-revenant-blade/",
+        "prerequisites": [
+          "race/elf"
+        ],
+        "prerequisiteRu": "Эльф",
+        "abilities": [
+          "str",
+          "dex"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

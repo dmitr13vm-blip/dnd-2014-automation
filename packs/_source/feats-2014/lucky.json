@@ -1,0 +1,59 @@
+{
+  "_id": "DlaF1ce141634707",
+  "_key": "!items!DlaF1ce141634707",
+  "name": "Lucky",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/wild-magic.webp",
+  "system": {
+    "identifier": "lucky",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Three luck points per long rest. Choose between the original d20 and an extra d20 on your attack, check or save after rolling and before the outcome. You can also use a point on an attack against you and choose the d20 the attacker uses.</p>"
+    },
+    "activities": {
+      "DlaF8c8d7c3cec31": {
+        "_id": "DlaF8c8d7c3cec31",
+        "type": "utility",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "3",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Везунчик",
+        "description": "<p>Три очка удачи за продолжительный отдых. После броска атаки, проверки или спасброска до объявления результата бросьте дополнительный к20 и выберите куб. Можно потратить очко на атаку по вам и выбрать куб атакующего.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/106-lucky/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [],
+        "choices": [],
+        "spells": false
+      },
+      "originFeature": true
+    }
+  },
+  "effects": []
+}

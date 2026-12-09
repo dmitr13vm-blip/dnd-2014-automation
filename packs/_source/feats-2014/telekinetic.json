@@ -1,0 +1,52 @@
+{
+  "_id": "DlaF967527f0cf8f",
+  "_key": "!items!DlaF967527f0cf8f",
+  "name": "Telekinetic",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/ki.webp",
+  "system": {
+    "identifier": "telekinetic",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "TCE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Intelligence, Wisdom or Charisma +1. Learn an invisible, component-free Mage Hand. Existing Mage Hand gains 30 feet of range. As a bonus action move a creature within 30 feet 5 feet toward or away from you on a failed Strength save; it may choose to fail.</p>"
+    },
+    "activities": {
+      "DlaF89264f3368fc": {
+        "_id": "DlaF89264f3368fc",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Телекинетик",
+        "description": "<p>Интеллект, Мудрость или Харизма +1. Изучите невидимую «Волшебную руку» без компонентов. Известная рука получает +30 футов дальности. Бонусным действием переместите цель в 30 футах на 5 футов к себе или от себя при провале спасброска Силы. Существо может согласиться.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/169-telekinetic/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [
+          "int",
+          "wis",
+          "cha"
+        ],
+        "choices": [],
+        "spells": true
+      }
+    }
+  },
+  "effects": []
+}

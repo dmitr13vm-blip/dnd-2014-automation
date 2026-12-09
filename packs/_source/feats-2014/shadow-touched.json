@@ -1,0 +1,42 @@
+{
+  "_id": "DlaF0dfcb119016f",
+  "_key": "!items!DlaF0dfcb119016f",
+  "name": "Shadow touched",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/shadow.webp",
+  "system": {
+    "identifier": "shadow-touched",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "TCE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Intelligence, Wisdom or Charisma +1. Learn Invisibility and a 1st-level illusion or necromancy spell. Cast each once free per long rest and with slots using the increased ability.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Затронутый тенью",
+        "description": "<p>Интеллект, Мудрость или Харизма +1. Изучите «Невидимость» и заклинание 1-го круга иллюзии или некромантии. Каждое можно сотворить бесплатно раз за продолжительный отдых и с ячейками, используя повышенную характеристику.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/160-shadow-touched/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [
+          "int",
+          "wis",
+          "cha"
+        ],
+        "choices": [],
+        "spells": true
+      }
+    }
+  },
+  "effects": []
+}

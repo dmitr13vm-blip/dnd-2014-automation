@@ -1,0 +1,54 @@
+{
+  "_id": "DlaF8cc8ebe3dea7",
+  "_key": "!items!DlaF8cc8ebe3dea7",
+  "name": "Dragon fear",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/ascendant-dragon.webp",
+  "system": {
+    "identifier": "dragon-fear",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Strength, Constitution or Charisma +1. Spend a Breath Weapon use to frighten chosen creatures in 30 feet that fail a Wisdom save. Fear lasts a minute and damage permits another save.</p>"
+    },
+    "activities": {
+      "DlaFd27ff450db21": {
+        "_id": "DlaFd27ff450db21",
+        "type": "utility",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Драконий страх",
+        "description": "<p>Сила, Телосложение или Харизма +1. Потратьте применение дыхания, чтобы выбранные существа в 30 футах совершили спасбросок Мудрости против испуга на минуту. Урон позволяет повторить спасбросок.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/148-dragon-fear/",
+        "prerequisites": [
+          "race/dragonborn"
+        ],
+        "prerequisiteRu": "Драконорождённый",
+        "abilities": [
+          "str",
+          "con",
+          "cha"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

@@ -1,0 +1,41 @@
+{
+  "_id": "DlaF259c4c3a3dc2",
+  "_key": "!items!DlaF259c4c3a3dc2",
+  "name": "Strixhaven initiate",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/astral-self.webp",
+  "system": {
+    "identifier": "strixhaven-initiate",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "SCC",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Choose a college, two cantrips and a 1st-level spell from its lists, plus Intelligence, Wisdom or Charisma. The levelled spell can be cast once free per long rest and with slots.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Поступивший в Стриксхейвен",
+        "description": "<p>Выберите колледж, два заговора и заклинание 1-го круга из его списков, а также Интеллект, Мудрость или Харизму. Заклинание можно сотворить бесплатно раз за продолжительный отдых и с ячейками.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/179-strixhaven-initiate/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [],
+        "choices": [
+          "college"
+        ],
+        "spells": false
+      },
+      "originFeature": true
+    }
+  },
+  "effects": []
+}

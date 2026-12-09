@@ -1,0 +1,40 @@
+{
+  "_id": "DlaF468f03e93647",
+  "_key": "!items!DlaF468f03e93647",
+  "name": "Svirfneblin magic",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/astral-self.webp",
+  "system": {
+    "identifier": "svirfneblin-magic",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Cast Nondetection on yourself at will without components. Cast Blindness/Deafness, Blur, and Disguise Self once each per long rest with Intelligence.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Магия свирфнеблинов",
+        "description": "<p>«Необнаружимость» на себя по желанию без компонентов. «Слепота/глухота», «Размытый образ» и «Маскировка» по разу за продолжительный отдых с Интеллектом.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/178-svirfneblin-magic/",
+        "prerequisites": [
+          "race/deep-gnome"
+        ],
+        "prerequisiteRu": "Гном (глубинный гном)",
+        "abilities": [],
+        "choices": [],
+        "spells": true
+      }
+    }
+  },
+  "effects": []
+}

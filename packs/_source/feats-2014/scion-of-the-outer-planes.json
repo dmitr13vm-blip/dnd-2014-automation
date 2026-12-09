@@ -1,0 +1,41 @@
+{
+  "_id": "DlaF68bc45617f67",
+  "_key": "!items!DlaF68bc45617f67",
+  "name": "Scion of the outer planes",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/astral-self.webp",
+  "system": {
+    "identifier": "scion-of-the-outer-planes",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PAM",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Choose a plane alignment. Gain its damage resistance and cantrip, choosing Intelligence, Wisdom, or Charisma for casting.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Наследник внешних планов",
+        "description": "<p>Выберите мировоззрение плана. Получите соответствующее сопротивление и заговор с Интеллектом, Мудростью или Харизмой на выбор.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/233-scion-of-the-outer-planes/",
+        "prerequisites": [
+          "campaign/PAM"
+        ],
+        "prerequisiteRu": "кампания в сеттинге «Planescape»",
+        "abilities": [],
+        "choices": [],
+        "spells": false
+      },
+      "originFeature": true
+    }
+  },
+  "effects": []
+}

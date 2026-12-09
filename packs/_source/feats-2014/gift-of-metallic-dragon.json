@@ -1,0 +1,58 @@
+{
+  "_id": "DlaF597e99f6ee88",
+  "_key": "!items!DlaF597e99f6ee88",
+  "name": "Gift of metallic dragon",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/abilities/radiant-shield.webp",
+  "system": {
+    "identifier": "gift-of-metallic-dragon",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "FTD",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Learn Cure Wounds, with one free casting per long rest and slot casting. React when you or an adjacent ally is hit to add your proficiency bonus to their AC for that attack. Proficiency uses per long rest.</p>"
+    },
+    "activities": {
+      "DlaF7a34cf222c72": {
+        "_id": "DlaF7a34cf222c72",
+        "type": "utility",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Дар металлического дракона",
+        "description": "<p>Изучите «Лечение ран» с бесплатным сотворением за продолжительный отдых и доступом к ячейкам. При попадании по вам или соседнему союзнику реакцией добавьте бонус владения к КД против этой атаки. Бонус владения применений за продолжительный отдых.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/175-gift-of-metallic-dragon/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [],
+        "choices": [],
+        "spells": true
+      }
+    }
+  },
+  "effects": []
+}

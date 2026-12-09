@@ -1,0 +1,58 @@
+{
+  "_id": "DlaF137c39be61bc",
+  "_key": "!items!DlaF137c39be61bc",
+  "name": "Knight of the Sword",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
+  "system": {
+    "identifier": "knight-of-the-sword",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "SDQ",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Intelligence, Wisdom or Charisma +1. Once per turn after hitting, force a Wisdom save. On failure frighten until your next turn ends; on success impose disadvantage on the next attack before that time. Proficiency uses per long rest.</p>"
+    },
+    "activities": {},
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "prerequisites": {
+      "level": 4
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Рыцарь Меча",
+        "description": "<p>Интеллект, Мудрость или Харизма +1. Раз в ход после попадания потребуйте спасбросок Мудрости. При провале испуг до конца вашего следующего хода, при успехе помеха следующей атаке до того же срока. Бонус владения применений за продолжительный отдых.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/255-knight-of-the-sword/",
+        "prerequisites": [
+          "level/4",
+          "solamnia"
+        ],
+        "prerequisiteRu": "4 уровень, предыстория «Соламнийский Рыцарь»",
+        "abilities": [
+          "int",
+          "wis",
+          "cha"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

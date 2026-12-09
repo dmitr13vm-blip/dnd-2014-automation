@@ -1,0 +1,71 @@
+{
+  "_id": "DlaFc97ac2c15e77",
+  "_key": "!items!DlaFc97ac2c15e77",
+  "name": "Fade away",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/wild-magic.webp",
+  "system": {
+    "identifier": "fade-away",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Dexterity or Intelligence +1. After taking damage react to become invisible until your next turn ends or until you attack, deal damage, or force a save. Once per short or long rest.</p>"
+    },
+    "activities": {
+      "DlaFa1ba848781c1": {
+        "_id": "DlaFa1ba848781c1",
+        "type": "utility",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Исчезновение",
+        "description": "<p>Ловкость или Интеллект +1. Реакцией на урон станьте невидимым до конца своего следующего хода, атаки, нанесения урона или вынужденного спасброска. Раз за короткий или продолжительный отдых.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/151-fade-away/",
+        "prerequisites": [
+          "race/gnome"
+        ],
+        "prerequisiteRu": "Гном",
+        "abilities": [
+          "dex",
+          "int"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

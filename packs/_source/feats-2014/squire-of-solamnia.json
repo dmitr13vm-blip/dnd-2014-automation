@@ -1,0 +1,51 @@
+{
+  "_id": "DlaF83473cf2d673",
+  "_key": "!items!DlaF83473cf2d673",
+  "name": "Squire of Solamnia",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
+  "system": {
+    "identifier": "squire-of-solamnia",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "SDQ",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Mount or dismount for 5 feet. Once per turn, you may attack with advantage and deal an extra d8 on a hit. Spend the use only on a hit; proficiency bonus per long rest.</p>"
+    },
+    "activities": {},
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Оруженосец рыцаря Соламнии",
+        "description": "<p>Сесть в седло и спешиться стоит 5 футов. Раз в ход можете атаковать с преимуществом и добавить к8 урона при попадании. Применение расходуется только при попадании. Бонус владения применений за продолжительный отдых.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/252-squire-of-solamnia/",
+        "prerequisites": [
+          "campaign/SDQ",
+          "classes/fighter,paladin/knight-of-solamnia"
+        ],
+        "prerequisiteRu": "кампания «Саге о Копье»; Воин или Паладин или предыстория «Соламнийский Рыцарь»",
+        "abilities": [],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

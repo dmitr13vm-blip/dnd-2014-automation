@@ -1,0 +1,40 @@
+{
+  "_id": "DlaF00636205e6f2",
+  "_key": "!items!DlaF00636205e6f2",
+  "name": "War Caster",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/astral-self.webp",
+  "system": {
+    "identifier": "war-caster",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Advantage on Constitution saves to maintain concentration after taking damage. Somatic components work with weapons or shields in both hands. In place of an opportunity attack, you may cast a one-action spell targeting only the provoking creature.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Боевой заклинатель",
+        "description": "<p>Преимущество на спасброски Телосложения для удержания концентрации от урона. Оружие и щиты в руках не мешают соматике. Вместо провоцированной атаки можно сотворить заклинание за действие только на спровоцировавшее существо.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/104-war-caster/",
+        "prerequisites": [
+          "spell"
+        ],
+        "prerequisiteRu": "Способность накладывать хотя бы одно заклинание",
+        "abilities": [],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

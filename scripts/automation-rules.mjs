@@ -1,4 +1,26 @@
 export const AUTOMATION_RULES = {
+  "elemental-adept": {
+    minimum: { type: "number", min: 1, max: 12, default: 2 },
+    ignoreResistance: { type: "boolean", default: true }
+  },
+  "heavy-armor-master": {
+    reduction: { type: "number", min: 0, max: 100, default: 3 }
+  },
+  "great-weapon-master": {
+    penalty: { type: "number", min: 0, max: 20, default: 5 },
+    damage: { type: "number", min: 0, max: 100, default: 10 }
+  },
+  "sharpshooter": {
+    penalty: { type: "number", min: 0, max: 20, default: 5 },
+    damage: { type: "number", min: 0, max: 100, default: 10 }
+  },
+  "telekinetic": {
+    distance: { type: "number", min: 0, max: 120, default: 5 },
+    range: { type: "number", min: 0, max: 120, default: 30 }
+  },
+  "healer": {
+    healing: { type: "formula", default: "1d6 + 4" }
+  },
   "barbarian-rage": {
     seconds: { type: "number", min: 6, max: 3600, default: 60 },
     damageBonus: { type: "number", min: 0, max: 100, default: null },

@@ -1,0 +1,76 @@
+{
+  "_id": "DlaF9f174566d3a8",
+  "_key": "!items!DlaF9f174566d3a8",
+  "name": "Soul of the storm giant",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/storm-herald.webp",
+  "system": {
+    "identifier": "soul-of-the-storm-giant",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "BPGG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Strength, Wisdom or Charisma +1. As a bonus action gain lightning and thunder resistance, impose disadvantage on attacks against you and halve nearby creatures’ speed on failed Strength saves. Uses equal proficiency per long rest.</p>"
+    },
+    "activities": {
+      "DlaF4d78d3f5d6f9": {
+        "_id": "DlaF4d78d3f5d6f9",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "prerequisites": {
+      "level": 4
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Душа штормового великана",
+        "description": "<p>Сила, Мудрость или Харизма +1. Бонусным действием получите сопротивление электричеству и звуку, дайте помеху атакам по вам и замедлите ближайших существ при провале спасброска Силы. Бонус владения применений за продолжительный отдых.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/213-soul-of-the-storm-giant/",
+        "prerequisites": [
+          "level/4",
+          "feat/strike-of-the-giants/storm"
+        ],
+        "prerequisiteRu": "4 уровень, черта «Удар Великанов (Штормовой удар)»",
+        "abilities": [
+          "str",
+          "wis",
+          "cha"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

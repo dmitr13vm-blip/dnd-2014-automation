@@ -1,0 +1,76 @@
+{
+  "_id": "DlaFbaeed15cc159",
+  "_key": "!items!DlaFbaeed15cc159",
+  "name": "Knight of the Rose",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/abilities/radiant-shield.webp",
+  "system": {
+    "identifier": "knight-of-the-rose",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "SDQ",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Constitution, Wisdom or Charisma +1. As a bonus action grant yourself or a visible ally within 30 feet 1d8 + proficiency + the increased ability modifier temporary HP. Proficiency uses per long rest.</p>"
+    },
+    "activities": {
+      "DlaF95f1435fff21": {
+        "_id": "DlaF95f1435fff21",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "prerequisites": {
+      "level": 4
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Рыцарь Розы",
+        "description": "<p>Телосложение, Мудрость или Харизма +1. Бонусным действием дайте себе или видимому союзнику в 30 футах 1к8 + владение + модификатор увеличенной характеристики временных хитов. Бонус владения применений за продолжительный отдых.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/254-knight-of-the-rose/",
+        "prerequisites": [
+          "level/4",
+          "solamnia"
+        ],
+        "prerequisiteRu": "4 уровень, предыстория «Соламнийский Рыцарь»",
+        "abilities": [
+          "con",
+          "wis",
+          "cha"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

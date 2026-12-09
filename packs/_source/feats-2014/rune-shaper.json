@@ -1,0 +1,41 @@
+{
+  "_id": "DlaFd87ace60010a",
+  "_key": "!items!DlaFd87ace60010a",
+  "name": "Rune shaper",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/giant.webp",
+  "system": {
+    "identifier": "rune-shaper",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "BPGG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Learn Comprehend Languages and cast it without a slot once per long rest. Choose giant runes equal to half your proficiency bonus rounded down. After a long rest, inscribe the known runes on a nonmagical object. Carry it to cast the inscribed spells with slots. Once per long rest, cast one rune’s spell without a slot or materials. Use Intelligence, Wisdom, or Charisma.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Ваятель рун",
+        "description": "<p>Изучите «Понимание языков» и применяйте без ячейки раз за продолжительный отдых. Выберите число рун великанов по половине бонуса владения с округлением вниз. После продолжительного отдыха начертите известные руны на немагическом предмете. Пока вы несёте его, используйте собственные ячейки для заклинаний рун. Одно заклинание любой начертанной руны можно сотворить без ячейки и материалов раз за продолжительный отдых. Выберите Интеллект, Мудрость или Харизму.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/218-rune-shaper/",
+        "prerequisites": [
+          "spellcasting,rune"
+        ],
+        "prerequisiteRu": "умение «Использование заклинаний» или предыстория «Резчик рун»",
+        "abilities": [],
+        "choices": [],
+        "spells": false
+      },
+      "originFeature": true
+    }
+  },
+  "effects": []
+}

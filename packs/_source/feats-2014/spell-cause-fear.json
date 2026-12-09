@@ -1,0 +1,96 @@
+{
+  "_id": "DlaF40f3d9406fcb",
+  "_key": "!items!DlaF40f3d9406fcb",
+  "name": "Cause Fear",
+  "type": "spell",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "effects": [
+    {
+      "_id": "DlaFCauseFearE01",
+      "_key": "!items.effects!DlaF40f3d9406fcb.DlaFCauseFearE01",
+      "type": "base",
+      "name": "Frightened",
+      "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+      "statuses": [
+        "frightened"
+      ],
+      "transfer": false
+    }
+  ],
+  "system": {
+    "identifier": "cause-fear",
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>A living creature that fails a Wisdom save is frightened while you concentrate, repeating the save at the end of each turn. Higher slots add targets.</p>"
+    },
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "range": {
+      "units": "ft",
+      "value": "60"
+    },
+    "level": 1,
+    "school": "nec",
+    "properties": [
+      "vocal",
+      "concentration"
+    ],
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      },
+      "template": {}
+    },
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "save",
+        "activation": {
+          "override": false
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting"
+          }
+        },
+        "damage": {
+          "onSave": "none"
+        },
+        "effects": [
+          {
+            "_id": "DlaFCauseFearE01",
+            "onSave": false
+          }
+        ]
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Вызов страха",
+        "description": "<p>Существо, которое провалило спасбросок Мудрости, испугано, пока вы поддерживаете концентрацию, и повторяет спасбросок в конце каждого хода. Конструкты и нежить не подвержены эффекту. Повышенные круги добавляют цели.</p>"
+      }
+    }
+  }
+}

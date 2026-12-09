@@ -1,0 +1,61 @@
+{
+  "_id": "DlaF08910a786e0b",
+  "_key": "!items!DlaF08910a786e0b",
+  "name": "Fey teleportation",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/astral-self.webp",
+  "system": {
+    "identifier": "fey-teleportation",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Intelligence or Charisma +1 and Sylvan. Cast Misty Step without a slot once per short or long rest with Intelligence.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Телепортация фей",
+        "description": "<p>Интеллект или Харизма +1 и Сильван. Можно сотворить «Туманный шаг» без ячейки раз за короткий или продолжительный отдых с Интеллектом.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/156-fey-teleportation/",
+        "prerequisites": [
+          "race/high-elf"
+        ],
+        "prerequisiteRu": "Эльф (высший)",
+        "abilities": [
+          "int",
+          "cha"
+        ],
+        "choices": [],
+        "spells": true
+      }
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaF68f56a2d3f75",
+      "_key": "!items.effects!DlaF08910a786e0b.DlaF68f56a2d3f75",
+      "type": "base",
+      "name": "Fey teleportation",
+      "img": "modules/dnd-2014-automation/assets/monk/astral-self.webp",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.languages.value",
+            "value": "sylvan",
+            "type": "add"
+          }
+        ]
+      }
+    }
+  ]
+}

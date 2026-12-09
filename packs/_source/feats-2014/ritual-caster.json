@@ -1,0 +1,40 @@
+{
+  "_id": "DlaF774af2dd7965",
+  "_key": "!items!DlaF774af2dd7965",
+  "name": "Ritual caster",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/astral-self.webp",
+  "system": {
+    "identifier": "ritual-caster",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Choose a spellcasting class and record two of its 1st-level rituals in a ritual book. You may copy further rituals from that class up to half your level rounded up at 2 hours and 50 gp per spell level.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Ритуальный заклинатель",
+        "description": "<p>Выберите класс заклинателя и запишите два его ритуала 1-го круга в книгу. Другие ритуалы этого класса можно переписать до половины вашего уровня с округлением вверх за 2 часа и 50 зм за круг.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/135-ritual-caster/",
+        "prerequisites": [
+          "score/int,wis/13"
+        ],
+        "prerequisiteRu": "Интеллект или Мудрость 13 или выше",
+        "abilities": [],
+        "choices": [],
+        "spells": true
+      }
+    }
+  },
+  "effects": []
+}

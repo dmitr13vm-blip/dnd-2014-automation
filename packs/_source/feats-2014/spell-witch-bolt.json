@@ -1,0 +1,91 @@
+{
+  "_id": "DlaF7ba04626e9b8",
+  "_key": "!items!DlaF7ba04626e9b8",
+  "name": "Witch Bolt",
+  "type": "spell",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "effects": [],
+  "system": {
+    "identifier": "witch-bolt",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>A ranged spell attack deals 1d12 lightning on a hit. While concentrating, use an action on later turns to deal another 1d12 while the target is still in range and without total cover. Higher slots increase the initial damage.</p>"
+    },
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "range": {
+      "units": "ft",
+      "value": "30"
+    },
+    "level": 1,
+    "school": "evo",
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      },
+      "template": {}
+    },
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "attack",
+        "activation": {
+          "override": false
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 12,
+              "types": [
+                "lightning"
+              ],
+              "scaling": {
+                "mode": "whole",
+                "number": 1
+              }
+            }
+          ],
+          "includeBase": false
+        },
+        "attack": {
+          "type": {
+            "value": "ranged",
+            "classification": "spell"
+          }
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Ведьмин снаряд",
+        "description": "<p>Дальнобойная атака заклинанием наносит 1к12 электричеством. Пока сохраняется концентрация, можно повторять 1к12 действием в следующие ходы, если цель в радиусе и без полного укрытия. Повышенные круги увеличивают начальный урон.</p>"
+      }
+    }
+  }
+}

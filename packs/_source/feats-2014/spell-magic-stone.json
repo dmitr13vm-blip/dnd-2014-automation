@@ -1,0 +1,90 @@
+{
+  "_id": "DlaF0e6d260a0082",
+  "_key": "!items!DlaF0e6d260a0082",
+  "name": "Magic Stone",
+  "type": "spell",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "effects": [],
+  "system": {
+    "identifier": "magic-stone",
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Enchant up to three pebbles. A stone thrown or launched by sling uses your spell attack modifier and deals 1d6 + your casting ability modifier bludgeoning damage on a hit.</p>"
+    },
+    "activation": {
+      "type": "bonus",
+      "value": 1
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "range": {
+      "units": "ft",
+      "value": "60"
+    },
+    "level": 0,
+    "school": "trs",
+    "properties": [
+      "vocal",
+      "somatic"
+    ],
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      },
+      "template": {}
+    },
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "attack",
+        "activation": {
+          "override": false
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 6,
+              "types": [
+                "bludgeoning"
+              ],
+              "scaling": {
+                "mode": "whole",
+                "number": 1
+              },
+              "bonus": "@mod"
+            }
+          ],
+          "includeBase": false
+        },
+        "attack": {
+          "type": {
+            "value": "ranged",
+            "classification": "spell"
+          }
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Волшебный камень",
+        "description": "<p>Зачаруйте до трёх камешков. Брошенный рукой или пращой камень использует ваш модификатор атаки заклинанием и наносит 1к6 + модификатор базовой характеристики дробящего урона.</p>"
+      }
+    }
+  }
+}

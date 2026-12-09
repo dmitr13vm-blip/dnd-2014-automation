@@ -1,0 +1,77 @@
+{
+  "_id": "DlaFf63a88b3e882",
+  "_key": "!items!DlaFf63a88b3e882",
+  "name": "Snare",
+  "type": "spell",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "effects": [],
+  "system": {
+    "identifier": "snare",
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Use 25 feet of rope to trap a 5-foot-radius circle. A Small, Medium, or Large creature entering it makes a Dexterity save or is suspended and restrained.</p>"
+    },
+    "activation": {
+      "type": "minute",
+      "value": 1
+    },
+    "duration": {
+      "value": "8",
+      "units": "hour"
+    },
+    "range": {
+      "units": "touch"
+    },
+    "level": 1,
+    "school": "abj",
+    "properties": [
+      "somatic",
+      "material"
+    ],
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      },
+      "template": {}
+    },
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "save",
+        "activation": {
+          "override": false
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting"
+          }
+        },
+        "damage": {
+          "onSave": "none"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Петля",
+        "description": "<p>Израсходуйте 25 футов верёвки на ловушку в круге радиусом 5 футов. Маленькое, Среднее или Большое существо при входе совершает спасбросок Ловкости или повисает опутанным.</p>"
+      }
+    }
+  }
+}

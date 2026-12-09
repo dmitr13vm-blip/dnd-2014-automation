@@ -1,0 +1,89 @@
+{
+  "_id": "DlaFf23f92066126",
+  "_key": "!items!DlaFf23f92066126",
+  "name": "Catapult",
+  "type": "spell",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "effects": [],
+  "system": {
+    "identifier": "catapult",
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Launch a loose object weighing 1 to 5 pounds in a straight line up to 90 feet. A creature that fails its Dexterity save stops it and takes 3d8 bludgeoning damage. Higher slots add 1d8 and 5 pounds per level.</p>"
+    },
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "duration": {
+      "units": "inst"
+    },
+    "range": {
+      "units": "ft",
+      "value": "60"
+    },
+    "level": 1,
+    "school": "trs",
+    "properties": [
+      "somatic"
+    ],
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      },
+      "template": {}
+    },
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "save",
+        "activation": {
+          "override": false
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 3,
+              "denomination": 8,
+              "types": [
+                "bludgeoning"
+              ],
+              "scaling": {
+                "mode": "whole",
+                "number": 1
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting"
+          }
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Катапульта",
+        "description": "<p>Метните свободный предмет весом от 1 до 5 фунтов по прямой до 90 футов. Существо, провалившее спасбросок Ловкости, останавливает предмет и получает 3к8 дробящего урона. Каждый круг выше первого добавляет 1к8 и 5 фунтов.</p>"
+      }
+    }
+  }
+}

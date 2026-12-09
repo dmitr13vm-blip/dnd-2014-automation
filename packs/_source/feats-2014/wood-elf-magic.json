@@ -1,0 +1,40 @@
+{
+  "_id": "DlaFbcc209dc42c1",
+  "_key": "!items!DlaFbcc209dc42c1",
+  "name": "Wood elf magic",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/beast.webp",
+  "system": {
+    "identifier": "wood-elf-magic",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Choose a druid cantrip. Learn Longstrider and Pass without Trace, each cast once per long rest with Wisdom.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Магия лесных эльфов",
+        "description": "<p>Выберите заговор друида. Изучите «Скороход» и «Бесследное передвижение», каждое раз за продолжительный отдых с Мудростью.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/152-wood-elf-magic/",
+        "prerequisites": [
+          "race/wood-elf"
+        ],
+        "prerequisiteRu": "Эльф (лесной)",
+        "abilities": [],
+        "choices": [],
+        "spells": true
+      }
+    }
+  },
+  "effects": []
+}

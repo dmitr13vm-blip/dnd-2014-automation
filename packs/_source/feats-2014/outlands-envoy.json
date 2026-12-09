@@ -1,0 +1,51 @@
+{
+  "_id": "DlaFcb6e00e44019",
+  "_key": "!items!DlaFcb6e00e44019",
+  "name": "Outlands envoy",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/astral-self.webp",
+  "system": {
+    "identifier": "outlands-envoy",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PAM",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Increase one ability by 1. Learn Misty Step and Tongues, each cast once per long rest for free and with slots. Misty Step can also bring one willing adjacent creature.</p>"
+    },
+    "activities": {},
+    "prerequisites": {
+      "level": 4
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Посол Внешних земель",
+        "description": "<p>Характеристика +1 на выбор. Изучите «Туманный шаг» и «Языки», каждое раз за продолжительный отдых без ячейки и доступно с ячейкой. «Туманный шаг» позволяет взять согласное соседнее существо.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/226-outlands-envoy/",
+        "prerequisites": [
+          "level/4",
+          "feat/scion-of-the-outer-planes/outlands"
+        ],
+        "prerequisiteRu": "4 уровень, «Наследник внешних планов (Внешние земли)»",
+        "abilities": [
+          "str",
+          "dex",
+          "con",
+          "int",
+          "wis",
+          "cha"
+        ],
+        "choices": [],
+        "spells": true
+      }
+    }
+  },
+  "effects": []
+}

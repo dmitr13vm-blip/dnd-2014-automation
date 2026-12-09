@@ -1,0 +1,45 @@
+{
+  "_id": "DlaFd1964f12ff03",
+  "_key": "!items!DlaFd1964f12ff03",
+  "name": "Resilient",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/monk.webp",
+  "system": {
+    "identifier": "resilient",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Choose an ability. Increase it by 1 and gain proficiency in its saving throws.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Устойчивый",
+        "description": "<p>Выберите характеристику. Увеличьте её на 1 и получите владение её спасбросками.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/140-resilient/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [
+          "str",
+          "dex",
+          "con",
+          "int",
+          "wis",
+          "cha"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

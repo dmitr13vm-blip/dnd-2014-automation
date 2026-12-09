@@ -1,0 +1,38 @@
+{
+  "_id": "DlaFa489377b9136",
+  "_key": "!items!DlaFa489377b9136",
+  "name": "Sharpshooter",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/kensei.webp",
+  "system": {
+    "identifier": "sharpshooter",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Long range no longer disadvantages ranged weapon attacks. They ignore half and three-quarters cover. Before attacking with a proficient ranged weapon you can take −5 to hit for +10 damage.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Меткий стрелок",
+        "description": "<p>Предельная дальность больше не даёт помеху дальнобойным атакам оружием. Игнорируйте укрытие на половину и три четверти. Перед атакой дальнобойным оружием с владением можно взять −5 к атаке за +10 урона.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/127-sharpshooter/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

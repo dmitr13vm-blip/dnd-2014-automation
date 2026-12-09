@@ -1,0 +1,41 @@
+{
+  "_id": "DlaF671c21a2518b",
+  "_key": "!items!DlaF671c21a2518b",
+  "name": "Slasher",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/open-hand.webp",
+  "system": {
+    "identifier": "slasher",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "TCE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Strength or Dexterity +1. Once per turn a slashing hit can reduce speed by 10 feet until your next turn starts. On a slashing critical the target also has disadvantage on attacks until then.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Рубака",
+        "description": "<p>Сила или Ловкость +1. Раз в ход рубящее попадание может уменьшить скорость на 10 футов до начала вашего следующего хода. Рубящий крит также даёт цели помеху к атакам на тот же срок.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/168-slasher/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [
+          "str",
+          "dex"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

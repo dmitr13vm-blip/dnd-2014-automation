@@ -9,6 +9,7 @@ import { registerVampireHooks } from "./vampire-spawn.mjs";
 import { registerChatModeCompatibility } from "./chat-mode.mjs";
 import { registerWeaponCombat, waitForAttack } from "./weapon-combat.mjs";
 import { registerBarbarian } from "./barbarian/register.mjs";
+import { registerFeats } from "./feats/register.mjs";
 import { registerMonk } from "./monk/register.mjs";
 import { auraOfProtection } from "./aura-of-protection.mjs";
 import { applySavingThrowAuras, savingThrowAuraBonus } from "./saving-throws.mjs";
@@ -174,6 +175,7 @@ Hooks.once("init", () => {
   registerVisualHooks();
   registerActivityVisuals();
   saveSheets.register(Hooks);
+  registerFeats(supported);
   registerPaladinHooks(supported);
   registerBarbarian(supported, waitForAttack);
   registerMonk(supported, waitForAttack);

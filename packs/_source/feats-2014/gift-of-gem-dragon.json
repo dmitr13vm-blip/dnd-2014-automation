@@ -1,0 +1,70 @@
+{
+  "_id": "DlaFcb7f6911cd1b",
+  "_key": "!items!DlaFcb7f6911cd1b",
+  "name": "Gift of gem dragon",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/ascendant-dragon.webp",
+  "system": {
+    "identifier": "gift-of-gem-dragon",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "FTD",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Intelligence, Wisdom or Charisma +1. React to damage from a creature within 10 feet. It saves Strength or takes 2d8 force damage and is pushed up to 10 feet; a success halves damage and prevents pushing. Proficiency uses per long rest.</p>"
+    },
+    "activities": {
+      "DlaFe5aabd0408d0": {
+        "_id": "DlaFe5aabd0408d0",
+        "type": "utility",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Дар самоцветного дракона",
+        "description": "<p>Интеллект, Мудрость или Харизма +1. Реакцией на урон от существа в 10 футах потребуйте спасбросок Силы. При провале 2к8 силового урона и толчок до 10 футов, при успехе половина без толчка. Бонус владения применений за продолжительный отдых.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/176-gift-of-gem-dragon/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [
+          "int",
+          "wis",
+          "cha"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

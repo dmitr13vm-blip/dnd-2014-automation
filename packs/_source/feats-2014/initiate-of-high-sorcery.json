@@ -1,0 +1,42 @@
+{
+  "_id": "DlaF428dd17a7580",
+  "_key": "!items!DlaF428dd17a7580",
+  "name": "Initiate of High Sorcery",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/astral-self.webp",
+  "system": {
+    "identifier": "initiate-of-high-sorcery",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "SDQ",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Choose a moon, a wizard cantrip, and two 1st-level spells from that moon. Each spell has one free casting per long rest and may be cast with slots.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Посвящённый в Высшее волшебство",
+        "description": "<p>Выберите луну, заговор волшебника и два заклинания 1-го круга из списка луны. Каждое заклинание можно сотворить раз без ячейки за продолжительный отдых и с ячейками.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/248-initiate-of-high-sorcery/",
+        "prerequisites": [
+          "campaign/SDQ",
+          "classes/sorcerer,wizard/mage-of-high-sorcery"
+        ],
+        "prerequisiteRu": "кампания в Саге о Копье; Чародей, Волшебник или предыстория «Маг Высшего Волшебства»",
+        "abilities": [],
+        "choices": [],
+        "spells": false
+      },
+      "originFeature": true
+    }
+  },
+  "effects": []
+}

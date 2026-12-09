@@ -1,0 +1,41 @@
+{
+  "_id": "DlaF282257114254",
+  "_key": "!items!DlaF282257114254",
+  "name": "Athlete",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/monk.webp",
+  "system": {
+    "identifier": "athlete",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Strength or Dexterity +1. Standing up costs 5 feet, climbing costs no extra movement, and 5 feet of running is enough for a running jump.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Атлетичный",
+        "description": "<p>Сила или Ловкость +1. Вставание стоит 5 футов, лазание без дополнительного расхода, для прыжка с разбега достаточно 5 футов.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/102-athlete/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [
+          "str",
+          "dex"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

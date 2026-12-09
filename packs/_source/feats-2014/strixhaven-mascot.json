@@ -1,0 +1,72 @@
+{
+  "_id": "DlaF238d90672f71",
+  "_key": "!items!DlaF238d90672f71",
+  "name": "Strixhaven Mascot",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/beast.webp",
+  "system": {
+    "identifier": "strixhaven-mascot",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "SCC",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Cast Find Familiar as a ritual for your college&#x27;s mascot. Replace an attack with its attack using the familiar&#x27;s reaction. Swap places with it within 60 feet once per long rest or by spending a spell slot.</p>"
+    },
+    "activities": {
+      "DlaFe2e8cf6d2626": {
+        "_id": "DlaFe2e8cf6d2626",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "prerequisites": {
+      "level": 4
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Талисман Стриксхейвена",
+        "description": "<p>Призывайте талисман колледжа ритуалом «Поиск фамильяра». Можно заменить одну свою атаку атакой талисмана за его реакцию. Меняйтесь местами в пределах 60 футов раз за продолжительный отдых или за ячейку.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/180-strixhaven-mascot/",
+        "prerequisites": [
+          "level/4",
+          "strixhaven"
+        ],
+        "prerequisiteRu": "4 уровень, черта «Поступивший в Стриксхейвен»",
+        "abilities": [],
+        "choices": [],
+        "spells": true
+      }
+    }
+  },
+  "effects": []
+}

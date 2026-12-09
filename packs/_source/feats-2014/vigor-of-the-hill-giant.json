@@ -1,0 +1,58 @@
+{
+  "_id": "DlaF9f1c66b97420",
+  "_key": "!items!DlaF9f1c66b97420",
+  "name": "Vigor of the hill giant",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/giant.webp",
+  "system": {
+    "identifier": "vigor-of-the-hill-giant",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "BPGG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Strength, Constitution or Wisdom +1. React when about to be moved at least 5 feet or knocked prone to prevent both. If you eat during a short rest and spend Hit Dice to heal, recover extra HP equal to Constitution modifier + proficiency bonus.</p>"
+    },
+    "activities": {
+      "DlaFbe89bd65b66e": {
+        "_id": "DlaFbe89bd65b66e",
+        "type": "utility",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true
+        }
+      }
+    },
+    "prerequisites": {
+      "level": 4
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Стойкость холмового великана",
+        "description": "<p>Сила, Телосложение или Мудрость +1. Реакцией можно предотвратить перемещение минимум на 5 футов или падение ничком. Если вы едите и тратите кости хитов за короткий отдых, восстановите дополнительно хиты в размере модификатора Телосложения + бонус владения.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/220-vigor-of-the-hill-giant/",
+        "prerequisites": [
+          "level/4",
+          "feat/strike-of-the-giants/hill"
+        ],
+        "prerequisiteRu": "4 уровень, черта «Удар Великанов  (Холмовой удар)»",
+        "abilities": [
+          "str",
+          "con",
+          "wis"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

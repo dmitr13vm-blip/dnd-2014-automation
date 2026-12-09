@@ -1,0 +1,40 @@
+{
+  "_id": "DlaF4ed3655ea94b",
+  "_key": "!items!DlaF4ed3655ea94b",
+  "name": "Actor",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/ki.webp",
+  "system": {
+    "identifier": "actor",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Charisma +1. You have advantage on Deception and Performance checks to pass as another person and can imitate a voice or sound heard for at least a minute. A listener can contest your Deception with Insight.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Артистичный",
+        "description": "<p>Харизма +1. Преимущество на Обман и Выступление при выдаче себя за другого. Можно копировать голос или звук, услышанный хотя бы минуту. Слушатель может противопоставить Проницательность вашему Обману.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/101-actor/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [
+          "cha"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

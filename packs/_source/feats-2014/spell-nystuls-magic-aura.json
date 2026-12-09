@@ -1,0 +1,67 @@
+{
+  "_id": "DlaF74a8bedff1b9",
+  "_key": "!items!DlaF74a8bedff1b9",
+  "name": "Nystul’s Magic Aura",
+  "type": "spell",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "effects": [],
+  "system": {
+    "identifier": "nystuls-magic-aura",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Make a willing creature or object appear to detection spells as if it had a different type, alignment, or magical aura. Casting it for 30 days on the same target makes it permanent until dispelled.</p>"
+    },
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "duration": {
+      "value": "24",
+      "units": "hour"
+    },
+    "range": {
+      "units": "touch"
+    },
+    "level": 2,
+    "school": "ill",
+    "properties": [
+      "vocal",
+      "somatic",
+      "material"
+    ],
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      },
+      "template": {}
+    },
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "utility",
+        "activation": {
+          "override": false
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Магическая аура Нистула",
+        "description": "<p>Согласная цель или предмет определяется магией как другой тип, мировоззрение или магическая аура. Повторяя сотворение на той же цели 30 дней, можно продлить действие до рассеивания.</p>"
+      }
+    }
+  }
+}

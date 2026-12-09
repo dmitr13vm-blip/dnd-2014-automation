@@ -1,10 +1,14 @@
-# D&D 2014 Automation 0.0.19
+# D&D 2014 Automation
 
 This first prototype targets Foundry VTT 14.369 and D&D 5e 6.1.2 with the 2014 (Legacy) rules. It ships its own 2014 Paladin class and shows Aura of Protection in the standard saving throw workflow and character sheet. English and Russian UI translations are provided.
 
 ## Monk (2014)
 
 Add the class from the **Monk (2014)** compendium. The native advancement window offers traditions, disciplines, and optional features. Ki, Martial Arts attacks, and techniques are available on the sheet. Light, terrain, flight, and falls depend on scene data and may require GM adjudication.
+
+## Feats (2014)
+
+During an Ability Score Improvement, select **Choose a 2014 feat** in the native advancement window. The world's D&D 5e settings must allow feats. Alternatively, open the **Feats (2014)** compendium. After acquiring a feat, open **Feat options** to edit its choices, and use its Effects and Activities tabs for the native bonuses and actions. The campaign source setting enables Planescape and Dragonlance premises with the codes PAM and SDQ. See the changelog for covered mechanics and manual cases. [Changelog](CHANGELOG.md)
 
 ## Installation
 

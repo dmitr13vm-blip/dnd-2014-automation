@@ -1,0 +1,136 @@
+{
+  "_id": "DlaFd77387b3d4c7",
+  "_key": "!items!DlaFd77387b3d4c7",
+  "name": "Ice Knife",
+  "type": "spell",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "effects": [],
+  "system": {
+    "identifier": "ice-knife",
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Make a ranged spell attack for 1d10 piercing. The shard explodes regardless of the hit. Creatures within 5 feet take 2d6 cold on a failed Dexterity save. Higher slots increase the cold damage.</p>"
+    },
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "duration": {
+      "units": "inst"
+    },
+    "range": {
+      "units": "ft",
+      "value": "60"
+    },
+    "level": 1,
+    "school": "con",
+    "properties": [
+      "somatic",
+      "material"
+    ],
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      },
+      "template": {}
+    },
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "attack",
+        "activation": {
+          "override": false
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 10,
+              "types": [
+                "piercing"
+              ],
+              "scaling": {
+                "mode": "whole",
+                "number": 1
+              }
+            }
+          ],
+          "includeBase": false
+        },
+        "attack": {
+          "type": {
+            "value": "ranged",
+            "classification": "spell"
+          }
+        }
+      },
+      "DlaFKnifeBurst01": {
+        "_id": "DlaFKnifeBurst01",
+        "name": "Ice Knife: Burst",
+        "type": "save",
+        "activation": {
+          "override": true,
+          "type": "special",
+          "value": 1
+        },
+        "consumption": {
+          "spellSlot": false
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "type": "creature"
+          },
+          "template": {
+            "type": "radius",
+            "size": "5",
+            "units": "ft"
+          }
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting"
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "number": 2,
+              "denomination": 6,
+              "types": [
+                "cold"
+              ],
+              "scaling": {
+                "mode": "whole",
+                "number": 1
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Ледяной нож",
+        "description": "<p>Совершите дальнобойную атаку заклинанием на 1к10 колющего урона. Осколок взрывается при любом результате. Существа в 5 футах получают 2к6 холода при провале спасброска Ловкости. Круг выше первого добавляет к6 холода.</p>"
+      }
+    }
+  }
+}

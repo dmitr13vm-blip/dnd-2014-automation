@@ -1,0 +1,42 @@
+{
+  "_id": "DlaF684902822bc9",
+  "_key": "!items!DlaF684902822bc9",
+  "name": "Fey touched",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/astral-self.webp",
+  "system": {
+    "identifier": "fey-touched",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "TCE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Intelligence, Wisdom or Charisma +1. Learn Misty Step and a 1st-level divination or enchantment spell. Cast each once free per long rest and with slots using the increased ability.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Затронутый феями",
+        "description": "<p>Интеллект, Мудрость или Харизма +1. Изучите «Туманный шаг» и заклинание 1-го круга прорицания или очарования. Каждое можно сотворить бесплатно раз за продолжительный отдых и с ячейками, используя повышенную характеристику.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/161-fey-touched/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [
+          "int",
+          "wis",
+          "cha"
+        ],
+        "choices": [],
+        "spells": true
+      }
+    }
+  },
+  "effects": []
+}

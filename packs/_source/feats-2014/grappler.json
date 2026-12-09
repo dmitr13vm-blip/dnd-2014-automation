@@ -1,0 +1,50 @@
+{
+  "_id": "DlaFf7932291ca38",
+  "_key": "!items!DlaFf7932291ca38",
+  "name": "Grappler",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/open-hand.webp",
+  "system": {
+    "identifier": "grappler",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>You have advantage attacking a creature you grapple. As an action, attempt a second grapple check to restrain both it and yourself until the grapple ends.</p>"
+    },
+    "activities": {
+      "DlaF8abdc51fe19b": {
+        "_id": "DlaF8abdc51fe19b",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Борец",
+        "description": "<p>Преимущество на атаки по схваченному вами существу. Действием повторите проверку захвата, чтобы при успехе оба стали опутанными до конца захвата.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/105-grappler/",
+        "prerequisites": [
+          "score/str/13"
+        ],
+        "prerequisiteRu": "Сила 13 или выше",
+        "abilities": [],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

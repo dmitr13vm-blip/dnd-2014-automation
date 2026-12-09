@@ -1,0 +1,42 @@
+{
+  "_id": "DlaF8f82f8f470b5",
+  "_key": "!items!DlaF8f82f8f470b5",
+  "name": "Linguist",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/ki.webp",
+  "system": {
+    "identifier": "linguist",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Intelligence +1 and three languages. You can create a cipher understood by people you teach or who crack it with Intelligence against your Intelligence score + proficiency bonus.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Языковед",
+        "description": "<p>Интеллект +1 и три языка. Можете создавать шифры. Их понимает обученный читатель или тот, кто взломал шифр проверкой Интеллекта против значения вашего Интеллекта + владение.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/142-linguist/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [
+          "int"
+        ],
+        "choices": [
+          "languages"
+        ],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

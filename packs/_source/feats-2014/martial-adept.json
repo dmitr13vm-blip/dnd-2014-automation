@@ -1,0 +1,60 @@
+{
+  "_id": "DlaF8a03a095c654",
+  "_key": "!items!DlaF8a03a095c654",
+  "name": "Martial adept",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/open-hand.webp",
+  "system": {
+    "identifier": "martial-adept",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Learn two Battle Master maneuvers. One d6 superiority die returns on a short or long rest. Maneuver save DC is 8 + proficiency + Strength or Dexterity modifier.</p>"
+    },
+    "activities": {
+      "DlaF064d3cbd60ad": {
+        "_id": "DlaF064d3cbd60ad",
+        "type": "utility",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Воинский адепт",
+        "description": "<p>Изучите два приёма Мастера боевых искусств. Один куб превосходства к6 за короткий или продолжительный отдых. Сл приёма равна 8 + владение + модификатор Силы или Ловкости.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/109-martial-adept/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [],
+        "choices": [
+          "maneuvers"
+        ],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

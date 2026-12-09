@@ -1,6 +1,7 @@
 import { MODULE } from "./rules.mjs";
 import { activeToken, confirmRule, local, readDocument, runOnce, warn } from "./foundry.mjs";
 import { automationEnabled } from "../rule-config.mjs";
+import { isSubtle } from "../feats/metamagic.mjs";
 import { feature } from "../barbarian/rules.mjs";
 
 const RESURRECTION = new Set(["revivify", "raise-dead", "reincarnate", "resurrection", "true-resurrection"]);
@@ -61,13 +62,14 @@ export function castingRequirements(activity, message) {
   const properties = item.system.properties;
   const materials = item.system.materials;
   const errors = [];
-  if (properties?.has("vocal") && verbalBlocked(actor)) errors.push({ key: "CastSilenced" });
+  const subtle = isSubtle(activity, message);
+  if (!subtle && properties?.has("vocal") && verbalBlocked(actor)) errors.push({ key: "CastSilenced" });
   if (hasStatus(actor, "incapacitated") || hasStatus(actor, "unconscious")) errors.push({ key: "CastIncapacitated" });
 
   const equipment = inventory(actor);
   const hands = equipment.filter(held).reduce((count, item) => count + (item.getFlag?.(MODULE, "heldHands") === 2 ? 2 : 1), 0);
   const hasFreeHand = hands < 2;
-  const somatic = properties?.has("somatic");
+  const somatic = !subtle && properties?.has("somatic");
   const material = properties?.has("material") && !freeResurrection(activity, message);
   const specific = material && (materials?.cost > 0 || materials?.consumed);
   const candidates = material ? specificMaterials(actor, item) : [];

@@ -745,6 +745,28 @@
         "spikedDamage": "Spiked Retribution damage",
         "spiritShield": "Spirit Shield dice formula",
         "Title": "Barbarian Primal Paths"
+      },
+      "elemental-adept": {
+        "minimum": "Minimum roll on damage dice",
+        "ignoreResistance": "Ignore resistance"
+      },
+      "great-weapon-master": {
+        "penalty": "Attack penalty",
+        "damage": "Damage bonus"
+      },
+      "sharpshooter": {
+        "penalty": "Attack penalty",
+        "damage": "Damage bonus"
+      },
+      "heavy-armor-master": {
+        "reduction": "Damage reduction"
+      },
+      "telekinetic": {
+        "distance": "Push or pull distance",
+        "range": "Target range"
+      },
+      "healer": {
+        "healing": "Healing before adding target Hit Dice"
       }
     },
     "Rules": {
@@ -780,7 +802,8 @@
         "origins": "Ancestry and background automation",
         "auras": "Aura of Protection",
         "barbarian": "Barbarian",
-        "monk": "Monk"
+        "monk": "Monk",
+        "feats": "Feats (2014)"
       }
     },
     "Barbarian": {
@@ -1001,6 +1024,28 @@
         "monk-opportunist": {
           "title": "Opportunist",
           "prompt": "Use your reaction to attack {target}?"
+        }
+      }
+    },
+    "Feats": {
+      "CampaignsName": "2014 feat campaign sources",
+      "CampaignsHint": "Enable campaign prerequisites with the source codes PAM and SDQ, separated by a comma.",
+      "Decisions": {
+        "feat-telekinesis": {
+          "title": "Telekinetic",
+          "prompt": "Voluntarily fail the save to be moved?"
+        },
+        "feat-defensive-duelist": {
+          "title": "Defensive Duelist",
+          "prompt": "Spend your reaction to add {bonus} to AC against this attack?"
+        },
+        "feat-metallic": {
+          "title": "Protective Wings",
+          "prompt": "Spend a reaction and a use to add {bonus} to AC against this attack?"
+        },
+        "feat-second-chance": {
+          "title": "Second Chance",
+          "prompt": "Spend a reaction and a use to make the attacker reroll?"
         }
       }
     }

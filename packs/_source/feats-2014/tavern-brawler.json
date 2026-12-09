@@ -1,0 +1,51 @@
+{
+  "_id": "DlaFfc02e637edcb",
+  "_key": "!items!DlaFfc02e637edcb",
+  "name": "Tavern brawler",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/monk.webp",
+  "system": {
+    "identifier": "tavern-brawler",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Strength or Constitution +1, proficiency with improvised weapons, and d4 unarmed damage. After landing an unarmed or improvised-weapon hit on your turn you can grapple the target as a bonus action.</p>"
+    },
+    "activities": {
+      "DlaF485dd632a74e": {
+        "_id": "DlaF485dd632a74e",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Драчун",
+        "description": "<p>Сила или Телосложение +1, владение импровизированным оружием и к4 урона безоружным ударом. После попадания таким ударом в свой ход можно схватить цель бонусным действием.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/112-tavern-brawler/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [
+          "str",
+          "con"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

@@ -1,0 +1,91 @@
+{
+  "_id": "DlaF868511870b99",
+  "_key": "!items!DlaF868511870b99",
+  "name": "Thunderclap",
+  "type": "spell",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "effects": [],
+  "system": {
+    "identifier": "thunderclap",
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Creatures other than you within 5 feet take 1d6 thunder on a failed Constitution save. The sound carries 100 feet. Add a die at levels 5, 11, and 17.</p>"
+    },
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "duration": {
+      "units": "inst"
+    },
+    "range": {
+      "units": "self"
+    },
+    "level": 0,
+    "school": "evo",
+    "properties": [
+      "somatic"
+    ],
+    "target": {
+      "affects": {
+        "type": "enemy"
+      },
+      "template": {
+        "type": "radius",
+        "size": "5",
+        "units": "ft"
+      }
+    },
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "save",
+        "activation": {
+          "override": false
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 6,
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "whole",
+                "number": 1
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting"
+          }
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Раскат грома",
+        "description": "<p>Все существа в 5 футах, кроме вас, получают 1к6 звуком при провале спасброска Телосложения. Звук слышен за 100 футов. Добавьте по кости на уровнях 5, 11 и 17.</p>"
+      }
+    }
+  }
+}

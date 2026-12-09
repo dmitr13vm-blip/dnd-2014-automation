@@ -1,0 +1,54 @@
+{
+  "_id": "DlaFb238befd4231",
+  "_key": "!items!DlaFb238befd4231",
+  "name": "Adept of the White Robes",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
+  "system": {
+    "identifier": "adept-of-the-white-robes",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "SDQ",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Learn a 2nd-level abjuration or divination spell, cast free once per long rest and with slots. React to reduce damage to a creature within 30 feet by spending a slot for a d6 per slot level.</p>"
+    },
+    "activities": {
+      "DlaF38739b2832e8": {
+        "_id": "DlaF38739b2832e8",
+        "type": "utility",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true
+        }
+      }
+    },
+    "prerequisites": {
+      "level": 4
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Адепт Белых одежд",
+        "description": "<p>Выберите заклинание 2-го круга школы ограждения или прорицания с бесплатным сотворением за продолжительный отдых и ячейками. Реакцией уменьшите урон существа в 30 футах, потратив ячейку, на к6 за круг ячейки.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/251-adept-of-the-white-robes/",
+        "prerequisites": [
+          "level/4",
+          "feat/initiate-of-high-sorcery/solinari"
+        ],
+        "prerequisiteRu": "4 уровень, черта «Посвящённый в Высшее волшебство» (Солинари)",
+        "abilities": [],
+        "choices": [],
+        "spells": true
+      }
+    }
+  },
+  "effects": []
+}

@@ -1,0 +1,65 @@
+{
+  "_id": "DlaF09bfd993012d",
+  "_key": "!items!DlaF09bfd993012d",
+  "name": "Infernal constitution",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/sun-soul.webp",
+  "system": {
+    "identifier": "infernal-constitution",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Constitution +1, resistance to cold and poison, and advantage on saves against being poisoned.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Инфернальное телосложение",
+        "description": "<p>Телосложение +1, сопротивление холоду и яду, преимущество на спасброски от отравления.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/150-infernal-constitution/",
+        "prerequisites": [
+          "race/tiefling"
+        ],
+        "prerequisiteRu": "Тифлинг",
+        "abilities": [
+          "con"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaFcd76fe3faba7",
+      "_key": "!items.effects!DlaF09bfd993012d.DlaFcd76fe3faba7",
+      "type": "base",
+      "name": "Infernal constitution",
+      "img": "modules/dnd-2014-automation/assets/monk/sun-soul.webp",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "value": "cold",
+            "type": "add"
+          },
+          {
+            "key": "system.traits.dr.value",
+            "value": "poison",
+            "type": "add"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "_id": "DlaFf6cda28ebe75",
+  "_key": "!items!DlaFf6cda28ebe75",
+  "name": "Dwarven Fortitude",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/monk.webp",
+  "system": {
+    "identifier": "dwarven-fortitude",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Constitution +1. Whenever you Dodge in combat, you can spend a Hit Die to restore HP with your Constitution modifier.</p>"
+    },
+    "activities": {
+      "DlaF8aa05a772967": {
+        "_id": "DlaF8aa05a772967",
+        "type": "utility",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Дварфийская стойкость",
+        "description": "<p>Телосложение +1. При Уклонении в бою можно потратить кость хитов для лечения с модификатором Телосложения.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/147-dwarven-fortitude/",
+        "prerequisites": [
+          "race/dwarf"
+        ],
+        "prerequisiteRu": "Дварф",
+        "abilities": [
+          "con"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

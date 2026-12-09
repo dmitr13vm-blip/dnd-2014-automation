@@ -1,0 +1,58 @@
+{
+  "_id": "DlaFf9a3bf509df0",
+  "_key": "!items!DlaFf9a3bf509df0",
+  "name": "Gunner",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/kensei.webp",
+  "system": {
+    "identifier": "gunner",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "TCE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Dexterity +1 and firearms proficiency. Ignore firearm loading and disadvantage on ranged attacks caused by adjacent enemies.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Знаток огнестрельного оружия",
+        "description": "<p>Ловкость +1 и владение огнестрельным оружием. Игнорируйте его «перезарядку» и помеху дальнобойным атакам от соседних врагов.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/162-gunner/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [
+          "dex"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaF29243b4c69f5",
+      "_key": "!items.effects!DlaFf9a3bf509df0.DlaF29243b4c69f5",
+      "type": "base",
+      "name": "Gunner",
+      "img": "modules/dnd-2014-automation/assets/monk/kensei.webp",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.weaponProf.value",
+            "value": "firearm",
+            "type": "add"
+          }
+        ]
+      }
+    }
+  ]
+}

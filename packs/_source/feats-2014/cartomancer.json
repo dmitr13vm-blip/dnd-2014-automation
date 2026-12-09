@@ -1,0 +1,44 @@
+{
+  "_id": "DlaFfb29a6229f07",
+  "_key": "!items!DlaFfb29a6229f07",
+  "name": "Cartomancer",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/astral-self.webp",
+  "system": {
+    "identifier": "cartomancer",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "BMT",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Use cards as a spellcasting focus and learn Prestidigitation with card-themed effects. After a long rest put an eligible one-action spell from your class list into a card for 8 hours, then cast it as a bonus action.</p>"
+    },
+    "activities": {},
+    "prerequisites": {
+      "level": 4
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Картомант",
+        "description": "<p>Карты служат фокусировкой, а «Фокусы» используют карточные эффекты. После продолжительного отдыха можно на 8 часов поместить подходящее заклинание своего класса за действие в карту и сотворить его бонусным действием.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/224-cartomancer/",
+        "prerequisites": [
+          "level/4",
+          "spellcasting"
+        ],
+        "prerequisiteRu": "4 уровень, умение «Использование заклинаний»",
+        "abilities": [],
+        "choices": [],
+        "spells": true
+      }
+    }
+  },
+  "effects": []
+}

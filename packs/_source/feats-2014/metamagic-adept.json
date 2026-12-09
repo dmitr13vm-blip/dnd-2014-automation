@@ -1,0 +1,52 @@
+{
+  "_id": "DlaFe13666f3ba6b",
+  "_key": "!items!DlaFe13666f3ba6b",
+  "name": "Metamagic adept",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/astral-self.webp",
+  "system": {
+    "identifier": "metamagic-adept",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "TCE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Choose two different Metamagic options. Gain two sorcery points per long rest restricted to Metamagic. You can replace one option at an ASI.</p>"
+    },
+    "activities": {},
+    "uses": {
+      "max": "2",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Адепт метамагии",
+        "description": "<p>Выберите две разные метамагии. Получите два очка чародейства за продолжительный отдых только для метамагии. При повышении характеристик один вариант можно заменить.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/158-metamagic-adept/",
+        "prerequisites": [
+          "spellcasting,pact"
+        ],
+        "prerequisiteRu": "умение «Использование заклинаний» или «Магия договора»",
+        "abilities": [],
+        "choices": [
+          "metamagic"
+        ],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

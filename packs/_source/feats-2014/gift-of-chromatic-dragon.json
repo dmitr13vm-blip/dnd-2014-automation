@@ -1,0 +1,66 @@
+{
+  "_id": "DlaFdf52a5424bc1",
+  "_key": "!items!DlaFdf52a5424bc1",
+  "name": "Gift of chromatic dragon",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/ascendant-dragon.webp",
+  "system": {
+    "identifier": "gift-of-chromatic-dragon",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "FTD",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Infuse a simple or martial weapon as a bonus action for one minute with +1d4 acid, cold, fire, lightning or poison damage once per long rest. React to resist one instance of one of those damage types; proficiency uses per long rest.</p>"
+    },
+    "activities": {
+      "DlaF12b4bbe7e501": {
+        "_id": "DlaF12b4bbe7e501",
+        "type": "utility",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Дар цветного дракона",
+        "description": "<p>Раз за продолжительный отдых бонусным действием добавьте простому или воинскому оружию +1к4 урона кислотой, холодом, огнём, электричеством или ядом на минуту. Реакцией получите сопротивление одному такому попаданию. Бонус владения реакций за продолжительный отдых.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/177-gift-of-chromatic-dragon/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

@@ -1,0 +1,42 @@
+{
+  "_id": "DlaF6e0f381894f0",
+  "_key": "!items!DlaF6e0f381894f0",
+  "name": "Aberrant dragonmark",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/ascendant-dragon.webp",
+  "system": {
+    "identifier": "aberrant-dragonmark",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Constitution +1. Learn a sorcerer cantrip and 1st-level spell using Constitution. The spell recharges on a short rest. When casting it with the mark, you may expend one Hit Die for temporary HP on an even roll or nearby force damage on an odd roll.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Искажённая метка дракона",
+        "description": "<p>Телосложение +1. Выберите заговор и заклинание 1-го круга чародея с Телосложением. Заклинание восстанавливается за короткий отдых. При сотворении через метку можно бросить кость хитов: чётное число даёт временные хиты, нечётное наносит силовой урон ближайшему существу.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/173-aberrant-dragonmark/",
+        "prerequisites": [
+          "dragonmark"
+        ],
+        "prerequisiteRu": "Отсутствие другой Метки Дракона",
+        "abilities": [
+          "con"
+        ],
+        "choices": [],
+        "spells": true
+      }
+    }
+  },
+  "effects": []
+}

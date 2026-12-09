@@ -8,6 +8,7 @@ const packNames = {
   "monk-2014": { en: "Monk (2014)", ru: "Монах (2014)" },
   "paladin-spells-2014": { en: "Paladin Spells (2014)", ru: "Заклинания паладина (2014)" },
   "paladin-steeds-2014": { en: "Paladin Summons (2014)", ru: "Призываемые существа паладина (2014)" },
+  "feats-2014": { en: "Feats (2014)", ru: "Черты (2014)" },
   "equipment-2014": { en: "Weapons & Equipment (2014)", ru: "Оружие и снаряжение (2014)" },
   "origins-2014": { en: "Species & Backgrounds (2014)", ru: "Расы и предыстории (2014)" },
   "enemies-2014": { en: "Enemies (2014)", ru: "Противники (2014)" }

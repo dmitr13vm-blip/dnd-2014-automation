@@ -1,0 +1,42 @@
+{
+  "_id": "DlaFf2d8bd52bfb8",
+  "_key": "!items!DlaFf2d8bd52bfb8",
+  "name": "Telepathic",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/ki.webp",
+  "system": {
+    "identifier": "telepathic",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "TCE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Intelligence, Wisdom or Charisma +1. You can speak one-way telepathically to a visible creature within 60 feet in a language it understands. Cast Detect Thoughts once without a slot or components per long rest, and also with slots.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Телепат",
+        "description": "<p>Интеллект, Мудрость или Харизма +1. Говорите телепатически в одну сторону с видимым существом в 60 футах на понятном ему языке. «Обнаружение мыслей» бесплатно и без компонентов раз за продолжительный отдых, также доступно с ячейками.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/170-telepathic/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [
+          "int",
+          "wis",
+          "cha"
+        ],
+        "choices": [],
+        "spells": true
+      }
+    }
+  },
+  "effects": []
+}

@@ -1,0 +1,48 @@
+{
+  "_id": "DlaF3a075450a3fb",
+  "_key": "!items!DlaF3a075450a3fb",
+  "name": "Shield master",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/abilities/radiant-shield.webp",
+  "system": {
+    "identifier": "shield-master",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>After the Attack action you can shove a creature within 5 feet with your shield as a bonus action. Add shield AC to Dexterity saves against effects targeting you alone. On a successful Dexterity save for half damage, spend your reaction to take none.</p>"
+    },
+    "activities": {
+      "DlaFce866b6cdb9f": {
+        "_id": "DlaFce866b6cdb9f",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Мастер щитов",
+        "description": "<p>После действия «Атака» можно толкнуть щитом цель в 5 футах бонусным действием. Прибавляйте КД щита к спасброску Ловкости против воздействия только на вас. При успехе спасброска Ловкости на половину урона можно реакцией избежать урона.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/125-shield-master/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

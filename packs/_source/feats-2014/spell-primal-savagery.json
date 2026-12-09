@@ -1,0 +1,87 @@
+{
+  "_id": "DlaF7045d9fc1835",
+  "_key": "!items!DlaF7045d9fc1835",
+  "name": "Primal Savagery",
+  "type": "spell",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "effects": [],
+  "system": {
+    "identifier": "primal-savagery",
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Make a melee spell attack for 1d10 acid damage. Add a die at character levels 5, 11, and 17.</p>"
+    },
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "duration": {
+      "units": "inst"
+    },
+    "range": {
+      "units": "ft",
+      "value": "5"
+    },
+    "level": 0,
+    "school": "trs",
+    "properties": [
+      "somatic"
+    ],
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      },
+      "template": {}
+    },
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "attack",
+        "activation": {
+          "override": false
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 10,
+              "types": [
+                "acid"
+              ],
+              "scaling": {
+                "mode": "whole",
+                "number": 1
+              }
+            }
+          ],
+          "includeBase": false
+        },
+        "attack": {
+          "type": {
+            "value": "melee",
+            "classification": "spell"
+          }
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Первобытная дикость",
+        "description": "<p>Совершите рукопашную атаку заклинанием на 1к10 урона кислотой. Добавьте по кости на уровнях 5, 11 и 17.</p>"
+      }
+    }
+  }
+}

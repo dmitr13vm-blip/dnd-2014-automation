@@ -1,3 +1,4 @@
+import { guardWithFeat } from "../feats/hits.mjs";
 import { inheritedRollMode } from "../chat-mode.mjs";
 import { tryBeastTail } from "../barbarian/path-combat.mjs";
 import { resolveMonkMiss } from "../monk/strikes.mjs";
@@ -140,7 +141,7 @@ export async function adjustAttack(attack, activity) {
     const target = readDocument(record.token);
     if (!target?.actor || target.parent !== source.parent || !noTotalCover(source, target)) continue;
     if (!critical && !hits.includes(record.token)) {
-      if (await tryBeastTail(attack, target, source, record)) {
+      if (await guardWithFeat(attack, activity, source, target, record) || await tryBeastTail(attack, target, source, record)) {
         misses.push(record.token);
         continue;
       }

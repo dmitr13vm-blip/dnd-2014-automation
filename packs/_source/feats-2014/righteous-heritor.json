@@ -1,0 +1,79 @@
+{
+  "_id": "DlaF572229363af9",
+  "_key": "!items!DlaF572229363af9",
+  "name": "Righteous heritor",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/abilities/healing-gauntlet.webp",
+  "system": {
+    "identifier": "righteous-heritor",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PAM",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Increase one ability by 1. React when an ally within 30 feet takes damage to reduce it by 1d10 + proficiency. Proficiency uses per long rest.</p>"
+    },
+    "activities": {
+      "DlaF3194d9750d1b": {
+        "_id": "DlaF3194d9750d1b",
+        "type": "utility",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "prerequisites": {
+      "level": 4
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Праведный наследник",
+        "description": "<p>Характеристика +1 на выбор. Реакцией уменьшите урон союзника в 30 футах на 1к10 + владение. Бонус владения применений за продолжительный отдых.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/228-righteous-heritor/",
+        "prerequisites": [
+          "level/4",
+          "feat/scion-of-the-outer-planes/good"
+        ],
+        "prerequisiteRu": "4 уровень, черта «Наследник внешних планов (добрый внешний план)»",
+        "abilities": [
+          "str",
+          "dex",
+          "con",
+          "int",
+          "wis",
+          "cha"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

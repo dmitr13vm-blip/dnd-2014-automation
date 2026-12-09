@@ -1,0 +1,42 @@
+{
+  "_id": "DlaF6b118828c56c",
+  "_key": "!items!DlaF6b118828c56c",
+  "name": "Fighting initiate",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
+  "system": {
+    "identifier": "fighting-initiate",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "TCE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Choose a fighter fighting style you do not already know. You can replace it with another eligible style at an ASI.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Посвящённый в боевое искусство",
+        "description": "<p>Выберите ещё незнакомый боевой стиль воина. При повышении характеристик его можно заменить другим подходящим стилем.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/165-fighting-initiate/",
+        "prerequisites": [
+          "martial"
+        ],
+        "prerequisiteRu": "владение хотя бы одним воинским оружием",
+        "abilities": [],
+        "choices": [
+          "style"
+        ],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

@@ -1,0 +1,76 @@
+{
+  "_id": "DlaF13fc12f32de0",
+  "_key": "!items!DlaF13fc12f32de0",
+  "name": "Knight of the Crown",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
+  "system": {
+    "identifier": "knight-of-the-crown",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "SDQ",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Strength, Dexterity or Constitution +1. As a bonus action let an ally within 30 feet make one weapon attack as a reaction with extra d8 damage. Proficiency uses per long rest.</p>"
+    },
+    "activities": {
+      "DlaFfe345097e6d1": {
+        "_id": "DlaFfe345097e6d1",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "prerequisites": {
+      "level": 4
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Рыцарь Короны",
+        "description": "<p>Сила, Ловкость или Телосложение +1. Бонусным действием дайте союзнику в 30 футах реакцией атаковать оружием с дополнительным к8 урона. Бонус владения применений за продолжительный отдых.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/253-knight-of-the-crown/",
+        "prerequisites": [
+          "level/4",
+          "solamnia"
+        ],
+        "prerequisiteRu": "4 уровень, предыстория «Соламнийский Рыцарь»",
+        "abilities": [
+          "str",
+          "dex",
+          "con"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

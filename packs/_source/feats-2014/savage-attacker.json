@@ -1,0 +1,38 @@
+{
+  "_id": "DlaFf02b5dcdbc36",
+  "_key": "!items!DlaFf02b5dcdbc36",
+  "name": "Savage attacker",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/wild-magic.webp",
+  "system": {
+    "identifier": "savage-attacker",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Once per turn when rolling melee weapon damage, reroll the weapon damage dice and choose either total.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Дикий атакующий",
+        "description": "<p>Раз в ход при броске урона рукопашного оружия можно перебросить кости оружия и выбрать один итог.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/111-savage-attacker/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

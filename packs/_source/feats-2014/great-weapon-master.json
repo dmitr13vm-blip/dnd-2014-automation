@@ -1,0 +1,38 @@
+{
+  "_id": "DlaF85d2312498a9",
+  "_key": "!items!DlaF85d2312498a9",
+  "name": "Great weapon master",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
+  "system": {
+    "identifier": "great-weapon-master",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Before a proficient heavy melee attack, choose −5 to hit for +10 damage. On your turn a melee weapon critical or reducing a creature to 0 HP with it lets you make a melee weapon attack as a bonus action.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Мастер большого оружия",
+        "description": "<p>Перед атакой тяжёлым рукопашным оружием с владением можно взять −5 к атаке за +10 урона. Крит или доведение цели до 0 хитов рукопашным оружием позволяет в свой ход сделать рукопашную атаку бонусным действием.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/120-great-weapon-master/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

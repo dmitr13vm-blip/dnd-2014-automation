@@ -1,0 +1,42 @@
+{
+  "_id": "DlaFa4e3580c41cf",
+  "_key": "!items!DlaFa4e3580c41cf",
+  "name": "Heavy armor master",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/abilities/radiant-shield.webp",
+  "system": {
+    "identifier": "heavy-armor-master",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Strength +1. Heavy armor reduces bludgeoning, piercing, and slashing damage from nonmagical weapons by 3.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Мастер тяжёлых доспехов",
+        "description": "<p>Сила +1. Тяжёлый доспех уменьшает на 3 дробящий, колющий и рубящий урон немагического оружия.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/124-heavy-armor-master/",
+        "prerequisites": [
+          "armor/hvy"
+        ],
+        "prerequisiteRu": "Владение тяжёлыми доспехами",
+        "abilities": [
+          "str"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

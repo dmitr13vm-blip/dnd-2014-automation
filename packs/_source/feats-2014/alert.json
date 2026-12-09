@@ -1,0 +1,57 @@
+{
+  "_id": "DlaF8f1dba76b561",
+  "_key": "!items!DlaF8f1dba76b561",
+  "name": "Alert",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/ki.webp",
+  "system": {
+    "identifier": "alert",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Initiative +5. While conscious you cannot be surprised, and unseen attackers gain no advantage against you solely for being unseen.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Бдительный",
+        "description": "<p>Инициатива +5. В сознании вас нельзя застать врасплох. Невидимость атакующего сама по себе не даёт ему преимущества против вас.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/103-alert/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [],
+        "choices": [],
+        "spells": false
+      },
+      "originFeature": true
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaF70f5d02a0551",
+      "_key": "!items.effects!DlaF8f1dba76b561.DlaF70f5d02a0551",
+      "type": "base",
+      "name": "Alert",
+      "img": "modules/dnd-2014-automation/assets/monk/ki.webp",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.init.bonus",
+            "value": "5",
+            "type": "add"
+          }
+        ]
+      }
+    }
+  ]
+}

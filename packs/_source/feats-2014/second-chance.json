@@ -1,0 +1,68 @@
+{
+  "_id": "DlaF28ea21d89bc4",
+  "_key": "!items!DlaF28ea21d89bc4",
+  "name": "Second chance",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/wild-magic.webp",
+  "system": {
+    "identifier": "second-chance",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Dexterity, Constitution or Charisma +1. When a visible creature hits you, react to force an attack reroll. Recover at the start of combat or after a short or long rest.</p>"
+    },
+    "activities": {
+      "DlaF8b8f5f955c05": {
+        "_id": "DlaF8b8f5f955c05",
+        "type": "utility",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll"
+        },
+        {
+          "period": "initiative",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Второй шанс",
+        "description": "<p>Ловкость, Телосложение или Харизма +1. При попадании видимого существа можно реакцией вынудить его перебросить атаку. Использование возвращается в начале боя или после отдыха.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/144-second-chance/",
+        "prerequisites": [
+          "race/halfling"
+        ],
+        "prerequisiteRu": "Полурослик",
+        "abilities": [
+          "dex",
+          "con",
+          "cha"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

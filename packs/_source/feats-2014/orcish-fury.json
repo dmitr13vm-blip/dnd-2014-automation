@@ -1,0 +1,53 @@
+{
+  "_id": "DlaF192e8fc1a7cd",
+  "_key": "!items!DlaF192e8fc1a7cd",
+  "name": "Orcish fury",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
+  "system": {
+    "identifier": "orcish-fury",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Strength or Constitution +1. Once per rest add one weapon damage die after a weapon hit. After using Relentless Endurance you may make a weapon attack as a reaction.</p>"
+    },
+    "activities": {},
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Орочье буйство",
+        "description": "<p>Сила или Телосложение +1. Раз за отдых добавьте одну кость оружия при попадании. После «Непоколебимой стойкости» можно реакцией атаковать оружием.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/154-orcish-fury/",
+        "prerequisites": [
+          "race/half-orc"
+        ],
+        "prerequisiteRu": "Полуорк",
+        "abilities": [
+          "str",
+          "con"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

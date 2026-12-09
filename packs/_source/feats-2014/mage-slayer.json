@@ -1,0 +1,38 @@
+{
+  "_id": "DlaFa8a6e1427b45",
+  "_key": "!items!DlaFa8a6e1427b45",
+  "name": "Mage slayer",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/open-hand.webp",
+  "system": {
+    "identifier": "mage-slayer",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>You may strike in melee as a reaction when a creature within 5 feet casts a spell. Creatures you damage have disadvantage on the save to maintain concentration. You have advantage on saves against spells cast within 5 feet of you.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Убийца магов",
+        "description": "<p>Если существо в 5 футах творит заклинание, можно атаковать его в ближнем бою реакцией. Ваш урон даёт помеху спасброску концентрации. Преимущество на спасброски от заклинаний, сотворённых в 5 футах от вас.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/139-mage-slayer/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

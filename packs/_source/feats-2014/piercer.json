@@ -1,0 +1,41 @@
+{
+  "_id": "DlaFd690cb13668f",
+  "_key": "!items!DlaFd690cb13668f",
+  "name": "Piercer",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/kensei.webp",
+  "system": {
+    "identifier": "piercer",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "TCE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Strength or Dexterity +1. Once per turn reroll one piercing damage die after a hit, taking the new result. Add one additional piercing die on a piercing critical.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Пронзатель",
+        "description": "<p>Сила или Ловкость +1. Раз в ход при попадании перебросьте одну кость колющего урона и используйте новый итог. На колющем крите бросьте ещё одну кость колющего урона.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/167-piercer/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [
+          "str",
+          "dex"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

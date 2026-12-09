@@ -2,7 +2,7 @@
   "id": "dnd-2014-automation",
   "title": "D&D 2014 Automation",
   "description": "Independent 2014 rules compendiums and automation for paladins, spells, Half-Elf, backgrounds, and encounters.",
-  "version": "0.0.23",
+  "version": "0.0.24",
   "compatibility": {
     "minimum": "14.369"
   },
@@ -145,6 +145,22 @@
           "types": [
             "race",
             "background",
+            "feat",
+            "spell"
+          ]
+        }
+      }
+    },
+    {
+      "name": "feats-2014",
+      "label": "Feats (2014)",
+      "path": "packs/feats-2014",
+      "type": "Item",
+      "system": "dnd5e",
+      "flags": {
+        "dnd5e": {
+          "rulesVersion": "legacy",
+          "types": [
             "feat",
             "spell"
           ]

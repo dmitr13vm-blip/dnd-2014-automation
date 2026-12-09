@@ -1,0 +1,52 @@
+{
+  "_id": "DlaF18dde2537e69",
+  "_key": "!items!DlaF18dde2537e69",
+  "name": "Strike of the giants",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/giant.webp",
+  "system": {
+    "identifier": "strike-of-the-giants",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "BPGG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Choose one giant strike. Once per turn on a melee weapon or thrown-weapon hit add the strike’s damage and resolve its rider. Proficiency bonus uses per long rest.</p>"
+    },
+    "activities": {},
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Удар великанов",
+        "description": "<p>Выберите удар великанов. Раз в ход при попадании рукопашным или метательным оружием добавьте соответствующий урон и примените дополнительный эффект. Бонус владения применений за продолжительный отдых.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/234-strike-of-the-giants/",
+        "prerequisites": [
+          "martial,giant"
+        ],
+        "prerequisiteRu": "владение воинским оружием или предыстория «Великаний подкидыш»",
+        "abilities": [],
+        "choices": [
+          "giant"
+        ],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

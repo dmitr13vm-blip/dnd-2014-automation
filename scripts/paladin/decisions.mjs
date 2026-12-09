@@ -13,7 +13,7 @@ const promptActions = new Set([
   "barbarian-infectious-fury", "barbarian-forced-attack", "barbarian-tail-defense", "barbarian-spirit-shield",
   "barbarian-retaliation", "barbarian-unstable-backlash", "barbarian-desert-retort", "barbarian-sea-retort",
   "barbarian-grapple-defense", "monk-defend", "monk-mastery", "monk-return-missile", "monk-redirect", "monk-sun-shield",
-  "monk-opportunist"
+  "monk-opportunist", "feat-telekinesis", "feat-defensive-duelist", "feat-metallic", "feat-second-chance"
 ]);
 let clientDecisions = Promise.resolve();
 
@@ -36,6 +36,7 @@ function takingAttack(actor, request, choice) {
 }
 
 function promptLabel(action) {
+  if (action.startsWith("feat-")) return moduleText(`Feats.Decisions.${action}.title`);
   if (action.startsWith("barbarian-")) return moduleText(`Barbarian.Decisions.${action}.title`);
   if (action.startsWith("monk-")) return moduleText(`Monk.Decisions.${action}.title`);
   return local(action === "ceremony-consent" ? "CeremonyConsent" : `Late.${action}`);
@@ -64,7 +65,8 @@ function show(actor, request) {
     const consent = action === "ceremony-consent";
     const label = promptLabel(action);
     const content = `<p>${escape(consent ? local("CeremonyConsentPrompt", { ...details, rite: local(`Rite.${details.rite}`) })
-      : action.startsWith("barbarian-") ? moduleText(`Barbarian.Decisions.${action}.prompt`, details)
+      : action.startsWith("feat-") ? moduleText(`Feats.Decisions.${action}.prompt`, details)
+        : action.startsWith("barbarian-") ? moduleText(`Barbarian.Decisions.${action}.prompt`, details)
         : action.startsWith("monk-") ? moduleText(`Monk.Decisions.${action}.prompt`, details)
         : local(`Prompt.${action}`, details))}</p>`
       + (choices.length > 1 ? select("option", label, choices.map(({ id, name }) => [id, name])) : "");

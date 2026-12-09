@@ -1,0 +1,48 @@
+{
+  "_id": "DlaF23b9846269a8",
+  "_key": "!items!DlaF23b9846269a8",
+  "name": "Skill expert",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/ki.webp",
+  "system": {
+    "identifier": "skill-expert",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "TCE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Choose an ability to increase by 1, a skill to gain proficiency in, and a proficient skill to gain expertise in.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Эксперт в навыке",
+        "description": "<p>Выберите характеристику +1, навык для владения и навык с владением для компетентности.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/172-skill-expert/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [
+          "str",
+          "dex",
+          "con",
+          "int",
+          "wis",
+          "cha"
+        ],
+        "choices": [
+          "skill",
+          "expertise"
+        ],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

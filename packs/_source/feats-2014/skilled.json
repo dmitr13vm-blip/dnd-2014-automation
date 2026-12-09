@@ -1,0 +1,41 @@
+{
+  "_id": "DlaFd15dd1949172",
+  "_key": "!items!DlaFd15dd1949172",
+  "name": "Skilled",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/ki.webp",
+  "system": {
+    "identifier": "skilled",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Choose proficiency in any three skills or tools.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Одарённый",
+        "description": "<p>Выберите владение тремя навыками или инструментами в любом сочетании.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/130-skilled/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [],
+        "choices": [
+          "skilled"
+        ],
+        "spells": false
+      },
+      "originFeature": true
+    }
+  },
+  "effects": []
+}

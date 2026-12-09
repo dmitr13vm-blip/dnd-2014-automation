@@ -1,0 +1,43 @@
+{
+  "_id": "DlaF604f5ee1f71a",
+  "_key": "!items!DlaF604f5ee1f71a",
+  "name": "Weapon master",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
+  "system": {
+    "identifier": "weapon-master",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Strength or Dexterity +1. Choose proficiency in four simple or martial weapons.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Мастер оружия",
+        "description": "<p>Сила или Ловкость +1. Выберите владение четырьмя простыми или воинскими оружиями.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/122-weapon-master/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [
+          "str",
+          "dex"
+        ],
+        "choices": [
+          "weapons"
+        ],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

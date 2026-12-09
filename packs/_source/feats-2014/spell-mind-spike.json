@@ -1,0 +1,91 @@
+{
+  "_id": "DlaF56e9858d5bc3",
+  "_key": "!items!DlaF56e9858d5bc3",
+  "name": "Mind Spike",
+  "type": "spell",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "effects": [],
+  "system": {
+    "identifier": "mind-spike",
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>On a failed Wisdom save, deal 3d8 psychic and know a creature’s location while it stays on your plane. On a success, deal half damage only. Higher slots add 1d6 each.</p>"
+    },
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "range": {
+      "units": "ft",
+      "value": "60"
+    },
+    "level": 2,
+    "school": "div",
+    "properties": [
+      "somatic",
+      "concentration"
+    ],
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      },
+      "template": {}
+    },
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "save",
+        "activation": {
+          "override": false
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 3,
+              "denomination": 8,
+              "types": [
+                "psychic"
+              ],
+              "scaling": {
+                "mode": "whole",
+                "number": 1
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting"
+          }
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Ментальный шип",
+        "description": "<p>При провале спасброска Мудрости цель получает 3к8 психического урона, и вы знаете её положение на своём плане, пока сохраняется концентрация. При успехе только половина урона. Круг выше второго добавляет 1к6.</p>"
+      }
+    }
+  }
+}

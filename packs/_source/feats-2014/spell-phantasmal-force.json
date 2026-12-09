@@ -1,0 +1,80 @@
+{
+  "_id": "DlaF350ec9388d9a",
+  "_key": "!items!DlaF350ec9388d9a",
+  "name": "Phantasmal Force",
+  "type": "spell",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "effects": [],
+  "system": {
+    "identifier": "phantasmal-force",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>An eligible creature that fails an Intelligence save perceives a chosen illusion and rationalizes inconsistencies. An Investigation check can reveal it. A damaging illusion can deal 1d6 psychic per round within 5 feet.</p>"
+    },
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "range": {
+      "units": "ft",
+      "value": "60"
+    },
+    "level": 2,
+    "school": "ill",
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      },
+      "template": {}
+    },
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "save",
+        "activation": {
+          "override": false
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "save": {
+          "ability": [
+            "int"
+          ],
+          "dc": {
+            "calculation": "spellcasting"
+          }
+        },
+        "damage": {
+          "onSave": "none"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Воображаемая сила",
+        "description": "<p>Подходящее существо при провале спасброска Интеллекта воспринимает выбранную иллюзию и объясняет себе несоответствия. Расследование позволяет раскрыть обман. Вредящая иллюзия в 5 футах может наносить 1к6 психического урона за раунд.</p>"
+      }
+    }
+  }
+}

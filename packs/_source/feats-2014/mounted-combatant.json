@@ -1,0 +1,38 @@
+{
+  "_id": "DlaF8d128be0696b",
+  "_key": "!items!DlaF8d128be0696b",
+  "name": "Mounted combatant",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/beast.webp",
+  "system": {
+    "identifier": "mounted-combatant",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>While mounted and conscious, gain advantage with melee attacks against unmounted creatures smaller than your mount. You can redirect an attack on the mount to yourself. On Dexterity saves for half damage, your mount takes none on success and half on failure.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Верховой боец",
+        "description": "<p>В седле, пока дееспособны, атакуйте в ближнем бою с преимуществом пеших существ меньше скакуна. Можете перенаправить на себя атаку по скакуну. Его спасброски Ловкости на половину урона дают ноль при успехе и половину при провале.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/107-mounted-combatant/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

@@ -1,0 +1,50 @@
+{
+  "_id": "DlaF51b575be4f69",
+  "_key": "!items!DlaF51b575be4f69",
+  "name": "Defensive duelist",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/abilities/radiant-shield.webp",
+  "system": {
+    "identifier": "defensive-duelist",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>While wielding a proficient finesse weapon, spend your reaction when a melee attack hits you to add your proficiency bonus to AC for that attack.</p>"
+    },
+    "activities": {
+      "DlaF2a0d1a4d0992": {
+        "_id": "DlaF2a0d1a4d0992",
+        "type": "utility",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Оборонительный дуэлянт",
+        "description": "<p>Когда рукопашная атака попадает по вам, можно реакцией прибавить бонус владения к КД против этой атаки, если в руке фехтовальное оружие с владением.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/129-defensive-duelist/",
+        "prerequisites": [
+          "score/dex/13"
+        ],
+        "prerequisiteRu": "Ловкость 13 или выше",
+        "abilities": [],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

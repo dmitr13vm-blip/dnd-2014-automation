@@ -1,0 +1,43 @@
+{
+  "_id": "DlaF512d7baa0c4c",
+  "_key": "!items!DlaF512d7baa0c4c",
+  "name": "Flames of Phlegethos",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/sun-soul.webp",
+  "system": {
+    "identifier": "flames-of-phlegethos",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Intelligence or Charisma +1. You may reroll 1s on fire damage dice from your spells, taking the new rolls. After casting a fire spell, flames can light you and deal 1d4 fire to adjacent melee attackers until your next turn ends.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Пламя Флегетоса",
+        "description": "<p>Интеллект или Харизма +1. Единицы на костях урона огненных заклинаний можно перебросить, используя новый итог. После огненного заклинания пламя может освещать вас и наносить к4 огня соседним рукопашным атакующим до конца вашего следующего хода.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/155-flames-of-phlegethos/",
+        "prerequisites": [
+          "race/tiefling"
+        ],
+        "prerequisiteRu": "Тифлинг",
+        "abilities": [
+          "int",
+          "cha"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

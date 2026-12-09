@@ -1,0 +1,51 @@
+{
+  "_id": "DlaFde875e9cbb1e",
+  "_key": "!items!DlaFde875e9cbb1e",
+  "name": "Cohort of chaos",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/wild-magic.webp",
+  "system": {
+    "identifier": "cohort-of-chaos",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PAM",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Increase one ability by 1. A natural 1 or 20 on an attack or save can trigger a random chaotic effect that lasts until your next turn starts.</p>"
+    },
+    "activities": {},
+    "prerequisites": {
+      "level": 4
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Когорта Хаоса",
+        "description": "<p>Характеристика +1 на выбор. Натуральная 1 или 20 на атаке или спасброске может вызвать случайный хаотический эффект до начала вашего следующего хода.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/225-cohort-of-chaos/",
+        "prerequisites": [
+          "level/4",
+          "feat/scion-of-the-outer-planes/chaotic"
+        ],
+        "prerequisiteRu": "4 уровень, «Наследник внешних планов (хаотичный внешний план)»",
+        "abilities": [
+          "str",
+          "dex",
+          "con",
+          "int",
+          "wis",
+          "cha"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

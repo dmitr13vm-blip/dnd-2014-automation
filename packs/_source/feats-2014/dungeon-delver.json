@@ -1,0 +1,38 @@
+{
+  "_id": "DlaF26021628db9f",
+  "_key": "!items!DlaF26021628db9f",
+  "name": "Dungeon delver",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/shadow.webp",
+  "system": {
+    "identifier": "dungeon-delver",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Advantage to find secret doors and to avoid or resist traps, resistance to trap damage, and normal travel pace still allows you to search for traps.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Исследователь подземелий",
+        "description": "<p>Преимущество на поиск тайных дверей и спасброски против ловушек. Сопротивление урону ловушек. Обычный темп движения позволяет искать ловушки.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/117-dungeon-delver/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

@@ -1,0 +1,56 @@
+{
+  "_id": "DlaF83d6311e87d4",
+  "_key": "!items!DlaF83d6311e87d4",
+  "name": "Mobile",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/monk.webp",
+  "system": {
+    "identifier": "mobile",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Speed +10 feet. Dash ignores extra movement cost from difficult terrain that turn. A creature you attack in melee cannot make opportunity attacks against you that turn.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Подвижный",
+        "description": "<p>Скорость +10 футов. В ход Рывка труднопроходимая местность не увеличивает расход перемещения. Существо, которое вы атаковали в ближнем бою, не может до конца хода провоцированно атаковать вас.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/132-mobile/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaF12c3f139c601",
+      "_key": "!items.effects!DlaF83d6311e87d4.DlaF12c3f139c601",
+      "type": "base",
+      "name": "Mobile",
+      "img": "modules/dnd-2014-automation/assets/monk/monk.webp",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "value": "10",
+            "type": "add"
+          }
+        ]
+      }
+    }
+  ]
+}

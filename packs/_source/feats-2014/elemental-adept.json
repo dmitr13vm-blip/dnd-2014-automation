@@ -1,0 +1,45 @@
+{
+  "_id": "DlaF67c8cf26a277",
+  "_key": "!items!DlaF67c8cf26a277",
+  "name": "Elemental adept",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/storm-herald.webp",
+  "system": {
+    "identifier": "elemental-adept",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Choose acid, cold, fire, lightning, or thunder. Your spells ignore resistance to that damage, and you can treat 1 on their matching damage dice as 2. You may take the feat again for a different type.</p>"
+    },
+    "activities": {},
+    "prerequisites": {
+      "repeatable": true
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Стихийный адепт",
+        "description": "<p>Выберите кислоту, холод, огонь, электричество или звук. Ваши заклинания игнорируют сопротивление этому урону, а единицы на соответствующих костях можно считать двойками. Черту можно взять повторно для другой стихии.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/136-elemental-adept/",
+        "prerequisites": [
+          "spell"
+        ],
+        "prerequisiteRu": "Способность накладывать хотя бы одно заклинание",
+        "abilities": [],
+        "choices": [
+          "element"
+        ],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

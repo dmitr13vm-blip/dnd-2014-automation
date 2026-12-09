@@ -1,0 +1,40 @@
+{
+  "_id": "DlaF1a1b8c0a906f",
+  "_key": "!items!DlaF1a1b8c0a906f",
+  "name": "Spell sniper",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/astral-self.webp",
+  "system": {
+    "identifier": "spell-sniper",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Double the range of spells that require a spell attack. Ranged spell attacks ignore half and three-quarters cover. Learn one attack cantrip from an eligible spellcasting class using its spellcasting ability.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Меткие заклинания",
+        "description": "<p>Дальность заклинаний с броском атаки удваивается. Дальнобойные атаки заклинаниями игнорируют укрытие на половину и три четверти. Выберите заговор с атакой и базовую характеристику его класса.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/126-spell-sniper/",
+        "prerequisites": [
+          "spell"
+        ],
+        "prerequisiteRu": "Способность накладывать хотя бы одно заклинание",
+        "abilities": [],
+        "choices": [],
+        "spells": true
+      }
+    }
+  },
+  "effects": []
+}

@@ -1,0 +1,48 @@
+{
+  "_id": "DlaF8cc32a04d00f",
+  "_key": "!items!DlaF8cc32a04d00f",
+  "name": "Healer",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/abilities/healing-gauntlet.webp",
+  "system": {
+    "identifier": "healer",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Using a healer’s kit to stabilize also gives 1 HP. As an action spend a kit use to restore 1d6 + 4 + the target’s maximum Hit Dice. A target benefits from this healing once per short or long rest.</p>"
+    },
+    "activities": {
+      "DlaF1e5085c7589d": {
+        "_id": "DlaF1e5085c7589d",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Лекарь",
+        "description": "<p>Стабилизация набором лекаря также даёт 1 хит. Действием потратьте использование набора для лечения на 1к6 + 4 + число костей хитов цели. Такое лечение доступно цели раз за отдых.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/119-healer/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

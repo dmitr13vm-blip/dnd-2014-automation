@@ -1,0 +1,48 @@
+{
+  "_id": "DlaFb0b56a5fd93d",
+  "_key": "!items!DlaFb0b56a5fd93d",
+  "name": "Polearm master",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
+  "system": {
+    "identifier": "polearm-master",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>After using only a glaive, halberd, quarterstaff or spear with the Attack action, make a d4 bludgeoning attack using its other end as a bonus action. A creature entering the reach of those weapons or a pike can provoke your opportunity attack.</p>"
+    },
+    "activities": {
+      "DlaFebd4697236a9": {
+        "_id": "DlaFebd4697236a9",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Мастер древкового оружия",
+        "description": "<p>После действия «Атака» только глефой, алебардой, боевым посохом или копьём можно бонусным действием атаковать обратным концом на к4 дробящего урона. Вход в досягаемость такого оружия или пики может спровоцировать вашу атаку.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/121-polearm-master/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

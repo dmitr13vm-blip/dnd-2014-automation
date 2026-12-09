@@ -1,0 +1,50 @@
+{
+  "_id": "DlaF6ee02f5641a8",
+  "_key": "!items!DlaF6ee02f5641a8",
+  "name": "Bountiful luck",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/wild-magic.webp",
+  "system": {
+    "identifier": "bountiful-luck",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>React when a visible ally within 30 feet rolls a natural 1 on an attack, check, or save. The ally rerolls and takes the new result. You cannot use halfling Lucky before your next turn ends.</p>"
+    },
+    "activities": {
+      "DlaF46e746096788": {
+        "_id": "DlaF46e746096788",
+        "type": "utility",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Бездонная удача",
+        "description": "<p>Реакцией дайте видимому союзнику в 30 футах перебросить натуральную 1 на атаке, проверке или спасброске. Применяется новый итог. Везучесть полурослика у вас недоступна до конца следующего хода.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/143-bountiful-luck/",
+        "prerequisites": [
+          "race/halfling"
+        ],
+        "prerequisiteRu": "Полурослик",
+        "abilities": [],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

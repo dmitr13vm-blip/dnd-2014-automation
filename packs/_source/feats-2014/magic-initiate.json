@@ -1,0 +1,39 @@
+{
+  "_id": "DlaF439fc425d75b",
+  "_key": "!items!DlaF439fc425d75b",
+  "name": "Magic initiate",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/astral-self.webp",
+  "system": {
+    "identifier": "magic-initiate",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Choose bard, cleric, druid, sorcerer, warlock, or wizard. Learn two cantrips and one 1st-level spell of that class, using its casting ability. Cast the 1st-level spell once per long rest through the feat.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Посвящённый в магию",
+        "description": "<p>Выберите барда, жреца, друида, чародея, колдуна или волшебника. Изучите два заговора и заклинание 1-го круга с характеристикой этого класса. Черта даёт одно сотворение заклинания за продолжительный отдых.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/133-magic-initiate/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [],
+        "choices": [],
+        "spells": false
+      },
+      "originFeature": true
+    }
+  },
+  "effects": []
+}

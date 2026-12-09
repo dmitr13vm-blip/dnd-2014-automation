@@ -1,0 +1,59 @@
+{
+  "_id": "DlaFea79e85881bd",
+  "_key": "!items!DlaFea79e85881bd",
+  "name": "Lightly armored",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/abilities/radiant-shield.webp",
+  "system": {
+    "identifier": "lightly-armored",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Strength or Dexterity +1 and light armor proficiency.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Знаток лёгких доспехов",
+        "description": "<p>Сила или Ловкость +1 и владение лёгкими доспехами.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/113-lightly-armored/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [
+          "str",
+          "dex"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaF877f7e92eec7",
+      "_key": "!items.effects!DlaFea79e85881bd.DlaF877f7e92eec7",
+      "type": "base",
+      "name": "Lightly armored",
+      "img": "modules/dnd-2014-automation/assets/abilities/radiant-shield.webp",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.armorProf.value",
+            "value": "lgt",
+            "type": "add"
+          }
+        ]
+      }
+    }
+  ]
+}

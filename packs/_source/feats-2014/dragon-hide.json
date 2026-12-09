@@ -1,0 +1,44 @@
+{
+  "_id": "DlaF79eacdb2f9b3",
+  "_key": "!items!DlaF79eacdb2f9b3",
+  "name": "Dragon hide",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/ascendant-dragon.webp",
+  "system": {
+    "identifier": "dragon-hide",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Strength, Constitution or Charisma +1. Unarmored AC is 13 + Dexterity. Retractable claws let unarmed strikes deal 1d4 + Strength slashing damage.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Драконья шкура",
+        "description": "<p>Сила, Телосложение или Харизма +1. КД без доспехов равен 13 + Ловкость. Выдвижные когти позволяют безоружному удару наносить 1к4 + Сила рубящего урона.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/149-dragon-hide/",
+        "prerequisites": [
+          "race/dragonborn"
+        ],
+        "prerequisiteRu": "Драконорождённый",
+        "abilities": [
+          "str",
+          "con",
+          "cha"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

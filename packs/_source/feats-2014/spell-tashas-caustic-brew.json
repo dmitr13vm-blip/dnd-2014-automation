@@ -1,0 +1,83 @@
+{
+  "_id": "DlaFf9bb62e8a15f",
+  "_key": "!items!DlaFf9bb62e8a15f",
+  "name": "Tasha’s Caustic Brew",
+  "type": "spell",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "effects": [],
+  "system": {
+    "identifier": "tashas-caustic-brew",
+    "source": {
+      "book": "TCE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Creatures failing a Dexterity save in a 30-foot line are covered in acid and take 2d4 acid at the start of each turn until someone removes it with an action. Higher slots add 2d4 each.</p>"
+    },
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "range": {
+      "units": "self"
+    },
+    "level": 1,
+    "school": "evo",
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "target": {
+      "affects": {
+        "type": "creature"
+      },
+      "template": {
+        "type": "line",
+        "size": "30",
+        "width": "5",
+        "units": "ft"
+      }
+    },
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "save",
+        "activation": {
+          "override": false
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting"
+          }
+        },
+        "damage": {
+          "onSave": "none"
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Едкое варево Таши",
+        "description": "<p>Существа, провалившие спасбросок Ловкости в линии 30 футов, покрываются кислотой и в начале каждого хода получают 2к4, пока её не уберут действием. Каждый круг выше первого добавляет 2к4.</p>"
+      }
+    }
+  }
+}

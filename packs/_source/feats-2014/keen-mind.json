@@ -1,0 +1,40 @@
+{
+  "_id": "DlaF793afdbe3567",
+  "_key": "!items!DlaF793afdbe3567",
+  "name": "Keen mind",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/ki.webp",
+  "system": {
+    "identifier": "keen-mind",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Intelligence +1. You always know north, time to the next sunrise or sunset, and can recall things seen or heard within the past month.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Отличная память",
+        "description": "<p>Интеллект +1. Вы знаете направление на север, время до рассвета или заката и помните увиденное и услышанное за прошедший месяц.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/131-keen-mind/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [
+          "int"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

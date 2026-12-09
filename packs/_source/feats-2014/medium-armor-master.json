@@ -1,0 +1,40 @@
+{
+  "_id": "DlaF70825c6f5446",
+  "_key": "!items!DlaF70825c6f5446",
+  "name": "Medium armor master",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/abilities/radiant-shield.webp",
+  "system": {
+    "identifier": "medium-armor-master",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Medium armor no longer disadvantages your Stealth. Its Dexterity contribution can reach +3.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Мастер средних доспехов",
+        "description": "<p>Средние доспехи не дают помеху Скрытности. КД в них может учитывать до +3 от Ловкости.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/123-medium-armor-master/",
+        "prerequisites": [
+          "armor/med"
+        ],
+        "prerequisiteRu": "Владение средними доспехами",
+        "abilities": [],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

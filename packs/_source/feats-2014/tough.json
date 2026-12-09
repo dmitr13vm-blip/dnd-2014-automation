@@ -1,0 +1,62 @@
+{
+  "_id": "DlaFc1f0cd9eff02",
+  "_key": "!items!DlaFc1f0cd9eff02",
+  "name": "Tough",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/monk.webp",
+  "system": {
+    "identifier": "tough",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Maximum HP increases by 2 for each character level, including existing levels.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Крепкий",
+        "description": "<p>Максимум хитов увеличивается на 2 за каждый уровень персонажа, в том числе уже полученный.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/118-tough/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [],
+        "choices": [],
+        "spells": false
+      },
+      "originFeature": true
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaFd389f5f850b3",
+      "_key": "!items.effects!DlaFc1f0cd9eff02.DlaFd389f5f850b3",
+      "type": "base",
+      "name": "Tough",
+      "img": "icons/sundries/books/book-red-exclamation.webp",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.hp.bonuses.level",
+            "type": "add",
+            "value": "2"
+          }
+        ]
+      },
+      "flags": {
+        "dnd-2014-automation": {
+          "toughInHitPoints": true
+        }
+      }
+    }
+  ]
+}

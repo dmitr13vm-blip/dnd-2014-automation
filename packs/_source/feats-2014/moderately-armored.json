@@ -1,0 +1,66 @@
+{
+  "_id": "DlaFc2187c05655c",
+  "_key": "!items!DlaFc2187c05655c",
+  "name": "Moderately armored",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/abilities/radiant-shield.webp",
+  "system": {
+    "identifier": "moderately-armored",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Strength or Dexterity +1 and proficiency with medium armor and shields.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Знаток средних доспехов",
+        "description": "<p>Сила или Ловкость +1, владение средними доспехами и щитами.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/114-moderately-armored/",
+        "prerequisites": [
+          "armor/lgt"
+        ],
+        "prerequisiteRu": "Владение лёгкими доспехами",
+        "abilities": [
+          "str",
+          "dex"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaF4538ed47822b",
+      "_key": "!items.effects!DlaFc2187c05655c.DlaF4538ed47822b",
+      "type": "base",
+      "name": "Moderately armored",
+      "img": "modules/dnd-2014-automation/assets/abilities/radiant-shield.webp",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.armorProf.value",
+            "value": "med",
+            "type": "add"
+          },
+          {
+            "key": "system.traits.armorProf.value",
+            "value": "shl",
+            "type": "add"
+          }
+        ]
+      }
+    }
+  ]
+}

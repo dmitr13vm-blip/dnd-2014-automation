@@ -1,0 +1,68 @@
+{
+  "_id": "DlaFf791f342e1ce",
+  "_key": "!items!DlaFf791f342e1ce",
+  "name": "Guile of the cloud giant",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/storm-herald.webp",
+  "system": {
+    "identifier": "guile-of-the-cloud-giant",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "BPGG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Strength, Constitution or Charisma +1. When a visible creature hits you, react to halve its damage and teleport up to 30 feet. Proficiency bonus uses per long rest.</p>"
+    },
+    "activities": {
+      "DlaF518a36291878": {
+        "_id": "DlaF518a36291878",
+        "type": "utility",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "prerequisites": {
+      "level": 4
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Коварство облачного великана",
+        "description": "<p>Сила, Телосложение или Харизма +1. При попадании видимого существа реакцией получите сопротивление урону этой атаки и телепортируйтесь до 30 футов. Бонус владения применений за продолжительный отдых.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/215-guile-of-the-cloud-giant/",
+        "prerequisites": [
+          "level/4",
+          "feat/strike-of-the-giants/cloud"
+        ],
+        "prerequisiteRu": "4 уровень, черта «Удар Великанов  (Облачный удар)»",
+        "abilities": [
+          "str",
+          "con",
+          "cha"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

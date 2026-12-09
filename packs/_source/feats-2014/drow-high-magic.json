@@ -1,0 +1,40 @@
+{
+  "_id": "DlaFfdc0855d6965",
+  "_key": "!items!DlaFfdc0855d6965",
+  "name": "Drow high magic",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/astral-self.webp",
+  "system": {
+    "identifier": "drow-high-magic",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Cast Detect Magic at will, and Levitate and Dispel Magic once per long rest each, with Charisma.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Высшая магия дроу",
+        "description": "<p>«Обнаружение магии» по желанию, «Левитация» и «Рассеивание магии» по разу за продолжительный отдых. Базовая характеристика Харизма.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/146-drow-high-magic/",
+        "prerequisites": [
+          "race/drow"
+        ],
+        "prerequisiteRu": "Эльф (дроу)",
+        "abilities": [],
+        "choices": [],
+        "spells": true
+      }
+    }
+  },
+  "effects": []
+}

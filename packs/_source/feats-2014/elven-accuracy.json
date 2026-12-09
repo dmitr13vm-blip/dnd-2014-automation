@@ -1,0 +1,45 @@
+{
+  "_id": "DlaF087b3f696ed6",
+  "_key": "!items!DlaF087b3f696ed6",
+  "name": "Elven accuracy",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/kensei.webp",
+  "system": {
+    "identifier": "elven-accuracy",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Dexterity, Intelligence, Wisdom or Charisma +1. When attacking with advantage using one of those abilities, you may reroll one of the two d20s once.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Эльфийская точность",
+        "description": "<p>Ловкость, Интеллект, Мудрость или Харизма +1. Когда атакуете с преимуществом одной из этих характеристик, можно один раз перебросить один из двух к20.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/157-elven-accuracy/",
+        "prerequisites": [
+          "race/elf,half-elf"
+        ],
+        "prerequisiteRu": "Эльф или Полуэльф",
+        "abilities": [
+          "dex",
+          "int",
+          "wis",
+          "cha"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

@@ -1,0 +1,38 @@
+{
+  "_id": "DlaFdff2bb5279f7",
+  "_key": "!items!DlaFdff2bb5279f7",
+  "name": "Sentinel",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
+  "system": {
+    "identifier": "sentinel",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>A hit with your opportunity attack reduces the target’s speed to 0 for the turn. Creatures provoke from you even after Disengaging. When a creature within 5 feet attacks an eligible ally, you may attack it in melee as a reaction.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Страж",
+        "description": "<p>Попадание провоцированной атакой обнуляет скорость цели до конца хода. Отход не защищает от ваших провоцированных атак. Когда существо в 5 футах атакует подходящего союзника, можно реакцией атаковать его в ближнем бою.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/138-sentinel/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

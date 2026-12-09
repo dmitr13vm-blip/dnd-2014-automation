@@ -1,0 +1,61 @@
+{
+  "_id": "DlaF1f0d43ea013d",
+  "_key": "!items!DlaF1f0d43ea013d",
+  "name": "Agent of order",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
+  "system": {
+    "identifier": "agent-of-order",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PAM",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Increase one ability by 1. Once per turn after dealing damage, impose extra 1d8 force damage and a Wisdom save against being restrained until your next turn starts. Proficiency uses per long rest.</p>"
+    },
+    "activities": {},
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "prerequisites": {
+      "level": 4
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Агент Порядка",
+        "description": "<p>Характеристика +1 на выбор. Раз в ход после урона можно нанести 1к8 силового урона и потребовать спасбросок Мудрости против опутывания до начала вашего следующего хода. Бонус владения применений за продолжительный отдых.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/222-agent-of-order/",
+        "prerequisites": [
+          "level/4",
+          "feat/scion-of-the-outer-planes/lawful"
+        ],
+        "prerequisiteRu": "4 уровень, черта «Наследник внешних планов (законный внешний план)»",
+        "abilities": [
+          "str",
+          "dex",
+          "con",
+          "int",
+          "wis",
+          "cha"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

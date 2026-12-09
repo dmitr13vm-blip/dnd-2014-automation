@@ -1,0 +1,69 @@
+{
+  "_id": "DlaFd5f2e5c77054",
+  "_key": "!items!DlaFd5f2e5c77054",
+  "name": "Chef",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/abilities/healing-gauntlet.webp",
+  "system": {
+    "identifier": "chef",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "TCE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Constitution or Wisdom +1 and cook’s utensils proficiency. During a short rest prepare food for 4 + proficiency creatures; each spending a Hit Die regains d8 extra HP. Create proficiency bonus treats that grant proficiency bonus temporary HP and keep for 8 hours.</p>"
+    },
+    "activities": {
+      "DlaF637f9a735b10": {
+        "_id": "DlaF637f9a735b10",
+        "type": "utility",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Шеф-повар",
+        "description": "<p>Телосложение или Мудрость +1 и владение утварью повара. За короткий отдых приготовьте еду для 4 + владение существ. Потративший кость хитов лечится дополнительно на к8. Число лакомств и временные хиты от каждого равны бонусу владения, срок хранения 8 часов.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/171-chef/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [
+          "con",
+          "wis"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaF260a95b96794",
+      "_key": "!items.effects!DlaFd5f2e5c77054.DlaF260a95b96794",
+      "type": "base",
+      "name": "Chef",
+      "img": "modules/dnd-2014-automation/assets/abilities/healing-gauntlet.webp",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.tools.cook.value",
+            "value": "1",
+            "type": "upgrade"
+          }
+        ]
+      }
+    }
+  ]
+}

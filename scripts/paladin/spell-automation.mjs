@@ -42,7 +42,7 @@ export function moduleSpell(item) {
   if (!automationEnabled("spells", item)) return false;
   if (item?.type === "feat" && item.getFlag?.(MODULE, "summonHealing")) return true;
   return item?.type === "spell" && (item.pack === PACK || item._stats?.compendiumSource?.startsWith(`Compendium.${PACK}.`)
-    || item.getFlag?.(MODULE, "monkSpell") || item.getFlag?.(MODULE, "originSpell") || typeof item.getFlag?.(MODULE, "paladinSpell") === "boolean");
+    || item.getFlag?.(MODULE, "featSpell") || item.getFlag?.(MODULE, "monkSpell") || item.getFlag?.(MODULE, "originSpell") || typeof item.getFlag?.(MODULE, "paladinSpell") === "boolean");
 }
 
 const mode = message => message ? inheritedRollMode(message) : CONFIG.Dice.BasicRoll.getMessageMode();
@@ -417,7 +417,7 @@ function targetPrompt(activity, usage, dialog, message) {
     && (key !== "lesser-restoration" || validSpellTarget(key, target.actor)) && (!target.hidden || game.user.isGM);
   const inRange = target => targetInRange(source, target, range, false) && validSpellTarget(key, target.actor);
   const mode = requirementMode(activity.item);
-  const cap = scaledTargetCount(activity) ? Infinity : key === "ceremony" && usage.dlaSpellChoice === "wedding" ? 2
+  const cap = usage.dlaMetamagic?.key === "twinned" ? 2 : scaledTargetCount(activity) ? Infinity : key === "ceremony" && usage.dlaSpellChoice === "wedding" ? 2
     : Number(affects.count) || (["beacon-of-hope", "word-of-radiance"].includes(key) || String(affects.count).includes("@") ? Infinity : 1);
   const records = message.data?.system?.targets ?? [];
   const issue = key === "warding-bond" ? "WardingBondTarget"

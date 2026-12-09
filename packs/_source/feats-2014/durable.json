@@ -1,0 +1,40 @@
+{
+  "_id": "DlaF6802cb5d70b4",
+  "_key": "!items!DlaF6802cb5d70b4",
+  "name": "Durable",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/monk.webp",
+  "system": {
+    "identifier": "durable",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Constitution +1. When rolling a Hit Die to recover HP, the minimum recovered is twice your Constitution modifier, at least 2 HP.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Стойкий",
+        "description": "<p>Телосложение +1. При лечении костью хитов восстанавливается минимум удвоенный модификатор Телосложения, но не меньше 2 хитов.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/137-durable/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [
+          "con"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

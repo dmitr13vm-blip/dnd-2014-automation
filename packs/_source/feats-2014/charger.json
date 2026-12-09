@@ -1,0 +1,48 @@
+{
+  "_id": "DlaFe2faa9211ea1",
+  "_key": "!items!DlaFe2faa9211ea1",
+  "name": "Charger",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/monk.webp",
+  "system": {
+    "identifier": "charger",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>After taking the Dash action, make one melee attack or shove as a bonus action. If you travel at least 10 feet straight immediately beforehand, choose +5 to that attack&#x27;s damage on a hit or a 10-foot push with a successful shove.</p>"
+    },
+    "activities": {
+      "DlaFa3e9cf1ef878": {
+        "_id": "DlaFa3e9cf1ef878",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Налётчик",
+        "description": "<p>После действия «Рывок» можно бонусным действием атаковать в ближнем бою или толкнуть. Пройдя прямо не менее 10 футов перед этим, добавьте +5 урона при попадании либо толкните на 10 футов при успехе.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/128-charger/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

@@ -1,0 +1,56 @@
+{
+  "_id": "DlaF9b8db4409741",
+  "_key": "!items!DlaF9b8db4409741",
+  "name": "Poisoner",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/shadow.webp",
+  "system": {
+    "identifier": "poisoner",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "TCE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Ignore resistance to poison damage. Apply poison as a bonus action. One hour and 50 gp with a poisoner’s kit yields proficiency bonus doses. A dose deals 2d8 poison and poisons until your next turn ends on a failed DC 14 Constitution save.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Отравитель",
+        "description": "<p>Игнорируйте сопротивление яду. Наносите яд бонусным действием. За час и 50 зм с набором отравителя приготовьте число доз по бонусу владения. Доза даёт 2к8 урона ядом и отравляет до конца вашего следующего хода при провале спасброска Телосложения Сл 14.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/164-poisoner/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaF872773e30d38",
+      "_key": "!items.effects!DlaF9b8db4409741.DlaF872773e30d38",
+      "type": "base",
+      "name": "Poisoner",
+      "img": "modules/dnd-2014-automation/assets/monk/shadow.webp",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.tools.pois.value",
+            "value": "1",
+            "type": "upgrade"
+          }
+        ]
+      }
+    }
+  ]
+}

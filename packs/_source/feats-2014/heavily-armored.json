@@ -1,0 +1,60 @@
+{
+  "_id": "DlaFcd576548245f",
+  "_key": "!items!DlaFcd576548245f",
+  "name": "Heavily armored",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/abilities/radiant-shield.webp",
+  "system": {
+    "identifier": "heavily-armored",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Strength +1 and heavy armor proficiency.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Знаток тяжёлых доспехов",
+        "description": "<p>Сила +1 и владение тяжёлыми доспехами.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/115-heavily-armored/",
+        "prerequisites": [
+          "armor/med"
+        ],
+        "prerequisiteRu": "Владение средними доспехами",
+        "abilities": [
+          "str"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaF34448cd45a8c",
+      "_key": "!items.effects!DlaFcd576548245f.DlaF34448cd45a8c",
+      "type": "base",
+      "name": "Heavily armored",
+      "img": "modules/dnd-2014-automation/assets/abilities/radiant-shield.webp",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.armorProf.value",
+            "value": "hvy",
+            "type": "add"
+          }
+        ]
+      }
+    }
+  ]
+}

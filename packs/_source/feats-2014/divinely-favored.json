@@ -1,0 +1,44 @@
+{
+  "_id": "DlaF646282a6ccc3",
+  "_key": "!items!DlaF646282a6ccc3",
+  "name": "Divinely Favored",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/abilities/dawnburst.webp",
+  "system": {
+    "identifier": "divinely-favored",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "SDQ",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Choose Intelligence, Wisdom or Charisma. Gain a cleric cantrip, Augury, and a 1st-level spell from a list determined by your alignment. Cast each levelled spell free once per long rest and with slots.</p>"
+    },
+    "activities": {},
+    "prerequisites": {
+      "level": 4
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Любимец богов",
+        "description": "<p>Выберите Интеллект, Мудрость или Харизму. Получите заговор жреца, «Гадание» и заклинание 1-го круга из списка по вашему мировоззрению. Заклинания можно наложить бесплатно раз за продолжительный отдых и с ячейками.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/247-divinely-favored/",
+        "prerequisites": [
+          "level/4",
+          "campaign/SDQ"
+        ],
+        "prerequisiteRu": "4 уровень, кампания «Саге о Копье»",
+        "abilities": [],
+        "choices": [],
+        "spells": true
+      }
+    }
+  },
+  "effects": []
+}

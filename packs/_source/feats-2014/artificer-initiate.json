@@ -1,0 +1,40 @@
+{
+  "_id": "DlaFa349caeb6615",
+  "_key": "!items!DlaFa349caeb6615",
+  "name": "Artificer initiate",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/astral-self.webp",
+  "system": {
+    "identifier": "artificer-initiate",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "TCE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Learn one artificer cantrip and one 1st-level artificer spell with Intelligence. Cast the spell once without a slot per long rest and with slots. Choose one artisan tool proficiency and use those tools as a focus for Intelligence spells.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Посвящённый в изобретательство",
+        "description": "<p>Выберите заговор и заклинание 1-го круга изобретателя с Интеллектом. Заклинание можно сотворить раз бесплатно за продолжительный отдых и с ячейками. Выберите владение ремесленным инструментом и используйте его как фокус для заклинаний Интеллекта.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/166-artificer-initiate/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [],
+        "choices": [
+          "artisan"
+        ],
+        "spells": true
+      }
+    }
+  },
+  "effects": []
+}

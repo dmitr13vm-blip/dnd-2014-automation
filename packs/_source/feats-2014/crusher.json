@@ -1,0 +1,41 @@
+{
+  "_id": "DlaF83e07eacf53c",
+  "_key": "!items!DlaF83e07eacf53c",
+  "name": "Crusher",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/open-hand.webp",
+  "system": {
+    "identifier": "crusher",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "TCE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Strength or Constitution +1. Once per turn a bludgeoning hit can move a target at most one size larger by 5 feet to an unoccupied space. A bludgeoning critical grants advantage on attacks against that target until your next turn starts.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Крушитель",
+        "description": "<p>Сила или Телосложение +1. Раз в ход попадание дробящим уроном позволяет переместить цель в свободное место на 5 футов, если она крупнее вас максимум на размер. Крит дробящим даёт преимущество на атаки по цели до начала вашего следующего хода.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/163-crusher/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [
+          "str",
+          "con"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

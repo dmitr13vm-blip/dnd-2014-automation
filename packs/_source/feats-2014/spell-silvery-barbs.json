@@ -1,0 +1,65 @@
+{
+  "_id": "DlaF53370a85f997",
+  "_key": "!items!DlaF53370a85f997",
+  "name": "Silvery Barbs",
+  "type": "spell",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "effects": [],
+  "system": {
+    "identifier": "silvery-barbs",
+    "source": {
+      "book": "SCC",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>React when a visible creature succeeds on an attack, check, or save. It rerolls and uses the lower d20. A different chosen creature has advantage on its next such roll within one minute.</p>"
+    },
+    "activation": {
+      "type": "reaction",
+      "value": 1
+    },
+    "duration": {
+      "units": "inst"
+    },
+    "range": {
+      "units": "ft",
+      "value": "60"
+    },
+    "level": 1,
+    "school": "enc",
+    "properties": [
+      "vocal"
+    ],
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      },
+      "template": {}
+    },
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "utility",
+        "activation": {
+          "override": false
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Серебряные колкости",
+        "description": "<p>Реакцией на успешную атаку, проверку или спасбросок видимого существа заставьте его перебросить к20 и взять меньший. Другое выбранное существо получает преимущество на ближайший такой бросок в течение минуты.</p>"
+      }
+    }
+  }
+}

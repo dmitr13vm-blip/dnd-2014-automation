@@ -1,0 +1,94 @@
+{
+  "_id": "DlaF3785215602f9",
+  "_key": "!items!DlaF3785215602f9",
+  "name": "Fury of the frost giant",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/storm-herald.webp",
+  "system": {
+    "identifier": "fury-of-the-frost-giant",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "BPGG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Strength, Constitution or Wisdom +1 and cold resistance. React to a visible creature’s attack hit within 30 feet, forcing a Constitution save or dealing d8 + proficiency cold damage and reducing its speed to 0 until its next turn ends. Proficiency uses per long rest.</p>"
+    },
+    "activities": {
+      "DlaFc3f82d6b173c": {
+        "_id": "DlaFc3f82d6b173c",
+        "type": "utility",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "prerequisites": {
+      "level": 4
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Неистовство ледяного великана",
+        "description": "<p>Сила, Телосложение или Мудрость +1 и сопротивление холоду. Реакцией на попадание видимого существа в 30 футах потребуйте спасбросок Телосложения. При провале оно получает к8 + владение урона холодом и скорость 0 до конца следующего хода. Бонус владения применений за продолжительный отдых.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/216-fury-of-the-frost-giant/",
+        "prerequisites": [
+          "level/4",
+          "feat/strike-of-the-giants/frost"
+        ],
+        "prerequisiteRu": "4 уровень, черта «Удар Великанов  (Ледяной удар)»",
+        "abilities": [
+          "str",
+          "con",
+          "wis"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaFf40668faa3e6",
+      "_key": "!items.effects!DlaF3785215602f9.DlaFf40668faa3e6",
+      "type": "base",
+      "name": "Fury of the frost giant",
+      "img": "modules/dnd-2014-automation/assets/barbarian/storm-herald.webp",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "value": "cold",
+            "type": "add"
+          }
+        ]
+      }
+    }
+  ]
+}

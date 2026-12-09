@@ -1,0 +1,64 @@
+{
+  "_id": "DlaF954ab07f2b4a",
+  "_key": "!items!DlaF954ab07f2b4a",
+  "name": "Observant",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/ki.webp",
+  "system": {
+    "identifier": "observant",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Intelligence or Wisdom +1. Passive Perception and Investigation +5. Read the lips of someone whose mouth you can see if you understand the language.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Внимательный",
+        "description": "<p>Интеллект или Мудрость +1. Пассивные Восприятие и Расследование +5. Можно читать по губам, если рот говорящего виден и язык знаком.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/108-observant/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [
+          "int",
+          "wis"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaF2f9628f1427e",
+      "_key": "!items.effects!DlaF954ab07f2b4a.DlaF2f9628f1427e",
+      "type": "base",
+      "name": "Observant",
+      "img": "modules/dnd-2014-automation/assets/monk/ki.webp",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.skills.prc.bonuses.passive",
+            "value": "5",
+            "type": "add"
+          },
+          {
+            "key": "system.skills.inv.bonuses.passive",
+            "value": "5",
+            "type": "add"
+          }
+        ]
+      }
+    }
+  ]
+}

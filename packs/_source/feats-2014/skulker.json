@@ -1,0 +1,40 @@
+{
+  "_id": "DlaF67de5105a833",
+  "_key": "!items!DlaF67de5105a833",
+  "name": "Skulker",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/shadow.webp",
+  "system": {
+    "identifier": "skulker",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>You can try hiding while lightly obscured. A missed ranged attack while hidden does not reveal your position. Dim light no longer disadvantages sight-based Perception.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Проныра",
+        "description": "<p>Можно прятаться при слабой заслонённости. Промах дальнобойной атакой из укрытия не выдаёт позицию. Тусклый свет не даёт помеху Восприятию зрением.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/134-skulker/",
+        "prerequisites": [
+          "score/dex/13"
+        ],
+        "prerequisiteRu": "Ловкость 13 или выше",
+        "abilities": [],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

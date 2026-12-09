@@ -1,0 +1,107 @@
+{
+  "_id": "DlaF0a3d04bc5806",
+  "_key": "!items!DlaF0a3d04bc5806",
+  "name": "Keenness of the stone giant",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/barbarian/giant.webp",
+  "system": {
+    "identifier": "keenness-of-the-stone-giant",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "BPGG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Strength, Constitution or Wisdom +1. Gain 60-foot darkvision or extend existing darkvision by 60 feet. As a bonus action attack with a magically propelled stone within 60 feet for d10 force and a chance to knock the target prone. Proficiency uses per long rest.</p>"
+    },
+    "activities": {
+      "DlaFad927ffbb467": {
+        "_id": "DlaFad927ffbb467",
+        "type": "attack",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": "1"
+            }
+          ]
+        },
+        "attack": {
+          "ability": "str",
+          "type": {
+            "value": "ranged",
+            "classification": "spell"
+          }
+        },
+        "damage": {
+          "includeBase": false,
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 10,
+              "types": [
+                "force"
+              ]
+            }
+          ]
+        },
+        "range": {
+          "override": true,
+          "value": "60",
+          "units": "ft"
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "type": "creature",
+            "count": "1"
+          }
+        }
+      }
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "prerequisites": {
+      "level": 4
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Чуткость каменного великана",
+        "description": "<p>Сила, Телосложение или Мудрость +1. Получите тёмное зрение на 60 футов или увеличьте своё на 60. Бонусным действием можно метнуть зачарованный камень на 60 футов за к10 силового урона с возможностью сбить цель с ног. Бонус владения применений за продолжительный отдых.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/221-keenness-of-the-stone-giant/",
+        "prerequisites": [
+          "level/4",
+          "feat/strike-of-the-giants/stone"
+        ],
+        "prerequisiteRu": "4 уровень, черта «Удар Великанов  (Каменный удар)»",
+        "abilities": [
+          "str",
+          "con",
+          "wis"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": []
+}

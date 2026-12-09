@@ -1,0 +1,90 @@
+{
+  "_id": "DlaF61e11306430a",
+  "_key": "!items!DlaF61e11306430a",
+  "name": "Tasha’s Mind Whip",
+  "type": "spell",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "effects": [],
+  "system": {
+    "identifier": "tasha-mind-whip",
+    "source": {
+      "book": "TCE",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>An Intelligence save halves the 3d6 psychic damage. On failure the target loses reactions and can choose only movement, an action, or a bonus action on its next turn. Higher slots affect more targets.</p>"
+    },
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "duration": {
+      "value": "1",
+      "units": "round"
+    },
+    "range": {
+      "units": "ft",
+      "value": "90"
+    },
+    "level": 2,
+    "school": "enc",
+    "properties": [
+      "vocal"
+    ],
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      },
+      "template": {}
+    },
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "save",
+        "activation": {
+          "override": false
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 3,
+              "denomination": 6,
+              "types": [
+                "psychic"
+              ],
+              "scaling": {
+                "mode": "whole",
+                "number": 1
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "save": {
+          "ability": [
+            "int"
+          ],
+          "dc": {
+            "calculation": "spellcasting"
+          }
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Ментальная плеть Таши",
+        "description": "<p>Спасбросок Интеллекта уменьшает 3к6 психического урона вдвое. При провале цель теряет реакции и в следующий ход выбирает только перемещение, действие или бонусное действие. Повышенные круги добавляют цели.</p>"
+      }
+    }
+  }
+}

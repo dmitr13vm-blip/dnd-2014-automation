@@ -79,7 +79,8 @@ async function pickKeys(feat, label, rows, count=1) {
 
 async function magicSelection(feat, spells) {
   const key = feat.system.identifier;
-  const college = colleges[key.replace("strixhaven-", "")];
+  const college = colleges[key.replace("strixhaven-", "")] ?? colleges[feat.getFlag(MODULE, "featSelection")?.college];
+  if (key === "strixhaven-initiate" && !college) return;
   const chooser = async (label, pool, count) => pickKeys(feat, local(`BackgroundMagic.${label}`),
     [...new Set(pool.split(" "))].filter(id => spells.has(id)).map(id => [id, spells.get(id).name])
       .sort((a, b) => a[1].localeCompare(b[1])), count);
@@ -215,6 +216,9 @@ export function registerBackgroundMagic(supported) {
   });
   Hooks.on("renderCharacterActorSheet", sheet => {
     if (supported()) for (const feat of sheet.actor.itemTypes.feat) handle(feat);
+  });
+  Hooks.on("updateItem", (feat, update, _options, userId) => {
+    if (supported() && game.user.id === userId && update.flags?.[MODULE]?.featSelection?.college) handle(feat);
   });
   Hooks.on("deleteItem", (feat, _options, userId) => {
     if (!supported() || game.user.id !== userId || !feat.actor?.isOwner || !isMagicFeat(feat)) return;

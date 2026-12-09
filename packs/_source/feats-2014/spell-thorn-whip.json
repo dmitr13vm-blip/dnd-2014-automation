@@ -1,0 +1,89 @@
+{
+  "_id": "DlaFec6d8f0dad0a",
+  "_key": "!items!DlaFec6d8f0dad0a",
+  "name": "Thorn Whip",
+  "type": "spell",
+  "img": "modules/dnd-2014-automation/assets/monk/four-elements.webp",
+  "effects": [],
+  "system": {
+    "identifier": "thorn-whip",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Make a melee spell attack from up to 30 feet. On a hit deal 1d6 piercing and optionally pull a Large or smaller creature up to 10 feet toward you. Add a die at levels 5, 11, and 17.</p>"
+    },
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "duration": {
+      "units": "inst"
+    },
+    "range": {
+      "units": "ft",
+      "value": "30"
+    },
+    "level": 0,
+    "school": "trs",
+    "properties": [
+      "vocal",
+      "somatic",
+      "material"
+    ],
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      },
+      "template": {}
+    },
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "attack",
+        "activation": {
+          "override": false
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 6,
+              "types": [
+                "piercing"
+              ],
+              "scaling": {
+                "mode": "whole",
+                "number": 1
+              }
+            }
+          ],
+          "includeBase": false
+        },
+        "attack": {
+          "type": {
+            "value": "melee",
+            "classification": "spell"
+          }
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Терновый кнут",
+        "description": "<p>Совершите рукопашную атаку заклинанием до 30 футов. При попадании нанесите 1к6 колющего и можете подтянуть Большую или меньшую цель до 10 футов. Добавьте по кости на уровнях 5, 11 и 17.</p>"
+      }
+    }
+  }
+}

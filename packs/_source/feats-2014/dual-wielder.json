@@ -1,0 +1,56 @@
+{
+  "_id": "DlaF24290459ec3b",
+  "_key": "!items!DlaF24290459ec3b",
+  "name": "Dual wielder",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
+  "system": {
+    "identifier": "dual-wielder",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>AC +1 while holding separate melee weapons in both hands. Two-weapon fighting can use one-handed melee weapons that are not light, and you can ready or stow two at once.</p>"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Использование двух оружий",
+        "description": "<p>КД +1 с рукопашным оружием в каждой руке. Можно сражаться двумя одноручными рукопашными оружиями без свойства «лёгкое» и доставать или убирать оба за одно взаимодействие.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/116-dual-wielder/",
+        "prerequisites": [],
+        "prerequisiteRu": "",
+        "abilities": [],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaFe3820bbddc06",
+      "_key": "!items.effects!DlaF24290459ec3b.DlaFe3820bbddc06",
+      "type": "base",
+      "name": "Dual wielder",
+      "img": "modules/dnd-2014-automation/assets/abilities/oath-blade.webp",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "flags.dnd5e.enhancedDualWielding",
+            "value": "true",
+            "type": "override"
+          }
+        ]
+      }
+    }
+  ]
+}

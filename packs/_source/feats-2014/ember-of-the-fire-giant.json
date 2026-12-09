@@ -1,0 +1,94 @@
+{
+  "_id": "DlaF5e539fcb1fbf",
+  "_key": "!items!DlaF5e539fcb1fbf",
+  "name": "Ember of the fire giant",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/monk/sun-soul.webp",
+  "system": {
+    "identifier": "ember-of-the-fire-giant",
+    "type": {
+      "value": "feat"
+    },
+    "source": {
+      "book": "BPGG",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>Strength, Constitution or Wisdom +1 and fire resistance. Replace an attack with a 15-foot burst of fire: on a failed Dexterity save targets take 1d8 + proficiency fire damage and are blinded until your next turn starts; on a success they take half damage. Proficiency uses per long rest.</p>"
+    },
+    "activities": {
+      "DlaFdb3efcf50ba6": {
+        "_id": "DlaFdb3efcf50ba6",
+        "type": "utility",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "prerequisites": {
+      "level": 4
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Пылкость огненного великана",
+        "description": "<p>Сила, Телосложение или Мудрость +1 и сопротивление огню. Замените атаку вспышкой в 15 футах. При провале спасброска Ловкости цели получают 1к8 + владение урона огнём и ослеплены до начала вашего следующего хода. При успехе половина урона. Бонус владения применений за продолжительный отдых.</p>"
+      },
+      "featRules": {
+        "source": "https://dnd.su/feats/217-embar-of-the-fire-giant/",
+        "prerequisites": [
+          "level/4",
+          "feat/strike-of-the-giants/fire"
+        ],
+        "prerequisiteRu": "4 уровень, черта «Удар Великанов (Огненный удар)»",
+        "abilities": [
+          "str",
+          "con",
+          "wis"
+        ],
+        "choices": [],
+        "spells": false
+      }
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaF390414aff677",
+      "_key": "!items.effects!DlaF5e539fcb1fbf.DlaF390414aff677",
+      "type": "base",
+      "name": "Ember of the fire giant",
+      "img": "modules/dnd-2014-automation/assets/monk/sun-soul.webp",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "value": "fire",
+            "type": "add"
+          }
+        ]
+      }
+    }
+  ]
+}
