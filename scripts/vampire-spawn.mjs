@@ -9,6 +9,10 @@ const HEAL = Symbol("vampireBiteHealing");
 const NPC_ID = "DlaVampSpawn0001";
 const BITE = "Y3OF7ilrZH7nRDlp";
 const CLAWS = "AQylc1AMZFWu0fP7";
+const SUNLIGHT = "3lO6XvaimPKCB5te";
+const RUNNING_WATER = "zTY3HiiTYj5yJ7Io";
+const REGENERATE = "pGwOWm6umxeSdbMO";
+const WEAKNESSES = "vampire-weaknesses";
 const ESCAPE_DC = 13;
 const INCAPACITATED = ["incapacitated", "paralyzed", "petrified", "stunned", "unconscious"];
 
@@ -21,6 +25,15 @@ export function vampireAttack(activity) {
   if (!isVampireSpawn(activity?.actor)) return;
   if (activity.id === CLAWS) return "claws";
   if (activity.id === BITE) return "bite";
+}
+
+function feature(actor, identifier) {
+  return actor?.itemTypes?.feat?.find(item => item.system.identifier === identifier);
+}
+
+function featureActivity(actor, identifier, id, type) {
+  const activity = feature(actor, identifier)?.system.activities?.get(id);
+  if (activity?.type === type) return activity;
 }
 
 function hasStatus(actor, statuses) {
@@ -72,9 +85,8 @@ function turnKey(combat, state, combatant) {
   return `${combat.id}.${state.round}.${combatant.id}`;
 }
 
-export function vampireRegeneration(hp, { dead, sunlight, water, suppressed }) {
-  if (!hp?.value || dead || sunlight || water || suppressed) return 0;
-  return Math.max(0, Math.min(10, (hp.effectiveMax ?? hp.max) - hp.value));
+export function canRegenerate(hp, { dead, sunlight, water, suppressed }) {
+  return Boolean(hp?.value && !dead && !sunlight && !water && !suppressed && hp.value < (hp.effectiveMax ?? hp.max));
 }
 
 function nativeStatus(id) {
@@ -87,7 +99,8 @@ function nativeStatus(id) {
 
 function rollDisadvantage(config) {
   const actor = config.subject?.actor ?? config.subject;
-  if (!isVampireSpawn(actor) || !isInSunlight(activeToken(actor))) return;
+  if (!isVampireSpawn(actor) || !featureActivity(actor, WEAKNESSES, SUNLIGHT, "damage")
+    || !isInSunlight(activeToken(actor))) return;
   for (const roll of config.rolls ?? []) {
     roll.options ??= {};
     roll.options.disadvantage = true;
@@ -112,7 +125,6 @@ function configureAttack(config, dialog, message) {
       return warn("VampireBiteTarget");
     }
   }
-  rollDisadvantage(config);
 }
 
 async function biteWilling(activity, target, event) {
@@ -302,6 +314,16 @@ function restoreBiteReduction(actor, result, config) {
   changes[`flags.${MODULE}.biteReduction`] = 0;
 }
 
+async function activityDamage(activity, token) {
+  const rolls = await activity.rollDamage({}, { configure: false }, { create: false, data: {
+    speaker: ChatMessage.getSpeaker({ actor: token?.actor ?? activity.actor, token, scene: token?.parent }),
+    system: { targets: [] }
+  } });
+  return (rolls ?? []).map(roll => ({
+    type: roll.options.type, value: roll.total, properties: new Set(roll.options.properties ?? [])
+  }));
+}
+
 async function encounterTurn(combat, state, phase) {
   const combatant = combat.combatants.get(state?.combatantId);
   const actor = combatant?.actor;
@@ -310,33 +332,40 @@ async function encounterTurn(combat, state, phase) {
   const marker = `vampire${phase}`;
   if (actor.getFlag(MODULE, marker) === key) return;
 
-  if (phase === "End") {
-    if (actor.system.attributes.hp.value > 0 && !actor.statuses.has("dead") && isInRunningWater(combatant.token)) {
-      return actor.applyDamage([{ type: "acid", value: 20 }], { isDelta: true, [TURN]: { phase: marker, key } });
+  const token = combatant.token;
+  const sunlight = isInSunlight(token);
+  const water = isInRunningWater(token);
+  const hp = actor.system.attributes.hp;
+  const dead = actor.statuses.has("dead");
+  const activation = `turn${phase}`;
+  if (hp.value > 0 && !dead) {
+    const hazards = [
+      sunlight && featureActivity(actor, WEAKNESSES, SUNLIGHT, "damage"),
+      water && featureActivity(actor, WEAKNESSES, RUNNING_WATER, "damage")
+    ].filter(activity => activity?.activation?.type === activation);
+    if (hazards.length) {
+      const damage = (await Promise.all(hazards.map(activity => activityDamage(activity, token)))).flat();
+      if (damage.length) return actor.applyDamage(damage, { isDelta: true, [TURN]: { phase: marker, key } });
     }
-    return actor.setFlag(MODULE, marker, key);
   }
+  if (phase === "End") return actor.setFlag(MODULE, marker, key);
 
-  const sunlight = isInSunlight(combatant.token);
   const blocked = actor.getFlag(MODULE, "regenerationBlocked");
   const suppressed = blocked
     && (blocked.combat === combat.id || game.time.worldTime - blocked.time <= 6);
-  const hp = actor.system.attributes.hp;
-  const dead = actor.statuses.has("dead");
-  if (sunlight && hp.value > 0 && !dead) {
-    return actor.applyDamage([{ type: "radiant", value: 20 }], { isDelta: true, [TURN]: { phase: marker, key } });
+  const regeneration = featureActivity(actor, "regeneration", REGENERATE, "heal");
+  if (regeneration?.activation.type === activation && canRegenerate(hp, { dead, sunlight, water, suppressed })) {
+    const healing = await activityDamage(regeneration, token);
+    if (healing.length) return actor.applyDamage(healing, { isDelta: true, [TURN]: { phase: marker, key } });
   }
-  const regeneration = vampireRegeneration(hp, { dead, sunlight, water: isInRunningWater(combatant.token), suppressed });
-  const updates = {
+  await actor.update({
     [`flags.${MODULE}.regenerationBlocked`]: null,
     [`flags.${MODULE}.${marker}`]: key
-  };
-  if (regeneration) updates["system.attributes.hp.value"] = hp.value + regeneration;
-  await actor.update(updates);
+  });
 }
 
 function blockResidence(token, move) {
-  if (!isVampireSpawn(token.actor) || !token.parent?.regions) return;
+  if (!isVampireSpawn(token.actor) || !feature(token.actor, WEAKNESSES) || !token.parent?.regions) return;
   const invitations = token.actor.getFlag(MODULE, "vampireInvitations") ?? [];
   const waypoints = [move.origin, ...move.pending.waypoints, move.destination];
   const canEnter = region => zoneKind(region) !== "residence" || invitations.includes(region.uuid)
@@ -351,12 +380,14 @@ async function vampireControls(actor) {
   const regions = token.parent.regions.filter(region => zoneKind(region) === "residence");
   const held = [...token.parent.tokens].flatMap(target => grips(target.actor).filter(effect =>
     effect.getFlag(MODULE, "vampireGrip").sourceToken === token.uuid));
-  const choices = [["block", local("VampireBlockRegeneration")]];
-  if (regions.length) choices.push(["invite", local("VampireInvite")]);
+  const weaknesses = feature(actor, WEAKNESSES);
+  const choices = feature(actor, "regeneration") ? [["block", local("VampireBlockRegeneration")]] : [];
+  if (weaknesses && regions.length) choices.push(["invite", local("VampireInvite")]);
   if (held.length) choices.push(["release", local("VampireRelease")]);
-  if (hasStatus(actor, INCAPACITATED) && regionsAt(token, "resting-place").length) {
+  if (weaknesses && hasStatus(actor, INCAPACITATED) && regionsAt(token, "resting-place").length) {
     choices.push(["stake", local("VampireStake")]);
   }
+  if (!choices.length) return;
   const result = await form(local("VampireControls"), select("action", local("Confirm"), choices));
   switch (result?.get("action")) {
     case "block":
@@ -419,7 +450,11 @@ export function registerVampireHooks(supported, waitForAttack) {
       return false;
     }
   });
-  Hooks.on("dnd5e.preRollAttackV2", (...args) => { if (supported()) return configureAttack(...args); });
+  Hooks.on("dnd5e.preRollAttackV2", (config, ...args) => {
+    if (!supported()) return;
+    rollDisadvantage(config);
+    return configureAttack(config, ...args);
+  });
   for (const hook of ["dnd5e.preRollAbilityCheckV2", "dnd5e.preRollSkillV2", "dnd5e.preRollToolCheckV2"]) {
     Hooks.on(hook, config => { if (supported()) rollDisadvantage(config); });
   }

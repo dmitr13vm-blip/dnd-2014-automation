@@ -1,4 +1,4 @@
-# D&D 2014 Automation 0.0.13
+# D&D 2014 Automation 0.0.14
 
 This first prototype targets Foundry VTT 14.369 and D&D 5e 6.1.2 with the 2014 (Legacy) rules. It ships its own 2014 Paladin class and shows Aura of Protection in the standard saving throw workflow and character sheet. English and Russian UI translations are provided.
 
@@ -29,6 +29,12 @@ Open your paladin sheet to choose starting gear. **Weapons & Equipment (2014)** 
 After a melee weapon hit, the **Divine Smite** dialog lets a level 2 or higher paladin spend a spell slot before damage. Radiant and weapon damage share the same damage card. You can turn automatic damage off in the module settings. Level 3 opens the native Sacred Oath choice. Divine Sense is blocked by closed walls and total cover. Open Lay on Hands to choose the target and treatment. Protection is declared before the matching attack. Optional Tasha features are a world setting.
 
 The paladin, oath options, level 1–2 spells and Find Steed profiles come from packs built with the module. Native spell activities still use the GM's judgment for orders, forced movement and individual ongoing conditions. The new workflows are covered by automated checks and still need a live Foundry playtest.
+
+## Edit rules on the native sheets
+
+Open the gear next to AC to edit the **Defense Fighting Style** formula in **Armor Class**. The formula applies with armor equipped, and the system adds the shield separately. **Tough** contributes an additive +2 per character level, attributed to the feat in the **Hit Points** dialog.
+
+Edit the damage or damage type of the **Sunlight Hypersensitivity** activity under **Vampire Weaknesses**. Deleting the activity disables its automatic damage and disadvantage. Running Water Damage and Regeneration also use their native activity formulas.
 
 ## Verify the aura
 

@@ -5,7 +5,8 @@ import {
   MODULE, duelingApplies, greatWeaponApplies, healingCost, isHolySenseKind,
   isLayOnHandsTarget, paladinLevel, preparationLimit, rerollWeaponDice, smiteDice, spellSlots
 } from "../scripts/paladin/rules.mjs";
-import { syncDefense, updateWeaponDamage } from "../scripts/paladin/combat.mjs";
+import { updateWeaponDamage } from "../scripts/paladin/combat.mjs";
+import { syncDefense } from "../scripts/paladin/defense.mjs";
 
 const weapon = (type, options={}) => ({
   id: type, type: "weapon", system: {
@@ -79,20 +80,37 @@ test("Great Weapon Fighting adjusts only the weapon dice and only rerolls once",
   assert.deepEqual(rider.parts, ["2d8"]);
 });
 
-test("Defense toggles its transferred AC modifier only for worn armor", async () => {
-  const effect = { id: "DlaDefenseAC0001", disabled: true, getFlag: () => undefined,
-    async update(changes) { Object.assign(this, changes); } };
-  const shield = { system: { equipped: true, type: { value: "shield" } } };
-  const armor = { system: { equipped: false, type: { value: "medium" } } };
-  const actor = { isOwner: true, itemTypes: { equipment: [armor, shield], feat: [{
-    flags: { [MODULE]: { paladinStyle: "defense" } }, effects: [effect]
-  }] } };
-  await syncDefense(actor);
-  assert.equal(effect.disabled, true);
-  armor.system.equipped = true;
-  await syncDefense(actor);
-  assert.equal(effect.disabled, false);
-  armor.system.equipped = false;
-  await syncDefense(actor);
-  assert.equal(effect.disabled, true);
+test("Defense adds one editable native armor formula and removes it when the style is removed", async () => {
+  const key = "system.attributes.ac.formulas";
+  const flag = `flags.${MODULE}.defenseFormula`;
+  const custom = { label: "Existing custom armor", formula: "17", armored: false, shielded: false };
+  const tracked = new Map();
+  const ac = { formulas: [custom] };
+  const feat = {
+    flags: { [MODULE]: { paladinStyle: "defense", nativeDefense: true } }, effects: [],
+    getFlag(scope, entry) { return this.flags[scope]?.[entry]; }
+  };
+  const actor = {
+    isOwner: true, system: { _source: { attributes: { ac } } }, itemTypes: { feat: [feat] },
+    getFlag: (_scope, entry) => tracked.get(entry),
+    async update(changes) {
+      if (changes[key]) ac.formulas = changes[key];
+      if (changes[flag]) tracked.set("defenseFormula", changes[flag]);
+      if (`flags.${MODULE}.-=defenseFormula` in changes) tracked.delete("defenseFormula");
+    }
+  };
+  globalThis.game = { i18n: { lang: "en" } };
+  try {
+    await syncDefense(actor);
+    assert.deepEqual(ac.formulas.map(entry => entry.armored), [false, true]);
+    assert.match(ac.formulas[1].formula, /clamped.dex \+ 1$/);
+    ac.formulas[1].formula = "17 + 2";
+    await syncDefense(actor);
+    assert.equal(ac.formulas[1].formula, "17 + 2");
+    actor.itemTypes.feat = [];
+    await syncDefense(actor);
+    assert.deepEqual(ac.formulas, [custom]);
+  } finally {
+    delete globalThis.game;
+  }
 });

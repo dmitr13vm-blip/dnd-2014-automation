@@ -15,9 +15,9 @@
       "system": {
         "changes": [
           {
-            "key": "system.attributes.hp.bonuses.overall",
+            "key": "system.attributes.hp.bonuses.level",
             "type": "add",
-            "value": "2 * @details.level"
+            "value": "2"
           }
         ]
       }

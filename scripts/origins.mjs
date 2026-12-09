@@ -1,5 +1,6 @@
 import { availableUses, escape, form, local, readDocument, select, spendUses } from "./paladin/foundry.mjs";
 import { MODULE } from "./paladin/rules.mjs";
+import { registerTough } from "./tough.mjs";
 import { registerHalfElf } from "./half-elf.mjs";
 import { registerBackgrounds } from "./backgrounds.mjs";
 
@@ -84,6 +85,7 @@ function installLucky(supported) {
 
 export function registerOrigins(supported) {
   registerHalfElf(supported);
+  registerTough(supported);
   registerBackgrounds(supported);
   registerBackgroundMagic(supported);
   registerBackgroundCombat(supported);

@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 
 import { MODULE } from "../scripts/paladin/rules.mjs";
-import { registerVampireHooks, vampireRegeneration } from "../scripts/vampire-spawn.mjs";
+import { canRegenerate, registerVampireHooks } from "../scripts/vampire-spawn.mjs";
 
 function harness() {
   const events = new Map();
@@ -12,6 +12,7 @@ function harness() {
   const gm = { id: "gm", isActiveGM: true, active: true };
   const globals = {
     game: { user: gm, users: { activeGM: gm }, time: { worldTime: 0 }, combats: {}, messages: new Map() },
+    ChatMessage: { getSpeaker: () => ({}) },
     Hooks: {
       on(name, fn) { events.set(name, [...(events.get(name) ?? []), fn]); },
       onError(_scope, error) { throw error; }
@@ -22,7 +23,20 @@ function harness() {
   function actor({ vampire=false, current=40, maximum=82 }={}) {
     const attributes = { hp: { value: current, max: maximum, effectiveMax: maximum, tempmax: 0 } };
     const flags = new Map(vampire ? [["testEnemy", "vampire-spawn"]] : []);
+    const activity = (type, phase, value, damageType) => ({
+      type, activation: { type: phase },
+      async rollDamage() { return [{ options: { type: damageType }, total: value }]; }
+    });
+    const traits = vampire ? [
+      { system: { identifier: "regeneration",
+        activities: new Map([["pGwOWm6umxeSdbMO", activity("heal", "turnStart", 10, "healing")]]) } },
+      { system: { identifier: "vampire-weaknesses", activities: new Map([
+        ["3lO6XvaimPKCB5te", activity("damage", "turnStart", 20, "radiant")],
+        ["zTY3HiiTYj5yJ7Io", activity("damage", "turnEnd", 20, "acid")]
+      ]) } }
+    ] : [];
     return {
+      itemTypes: { feat: traits },
       uuid: vampire ? "Actor.vampire" : "Actor.target", isOwner: true, statuses: new Set(),
       system: { attributes }, getFlag: (_scope, key) => flags.get(key),
       async setFlag(_scope, key, value) { flags.set(key, value); },
@@ -53,13 +67,13 @@ function harness() {
   };
 }
 
-test("vampire regeneration caps at ten, requires surviving HP, and honors all suppression conditions", () => {
+test("vampire regeneration requires surviving HP, missing hit points, and no suppression", () => {
   const hp = { value: 75, max: 82 };
-  assert.equal(vampireRegeneration(hp, {}), 7);
-  assert.equal(vampireRegeneration({ ...hp, value: 1 }, {}), 10);
-  assert.equal(vampireRegeneration({ ...hp, value: 0 }, {}), 0);
+  assert.equal(canRegenerate(hp, {}), true);
+  assert.equal(canRegenerate({ ...hp, value: 82 }, {}), false);
+  assert.equal(canRegenerate({ ...hp, value: 0 }, {}), false);
   for (const key of ["dead", "sunlight", "water", "suppressed"]) {
-    assert.equal(vampireRegeneration(hp, { [key]: true }), 0);
+    assert.equal(canRegenerate(hp, { [key]: true }), false);
   }
 });
 
@@ -91,6 +105,15 @@ test("radiant damage disables only the next regeneration and scene areas apply t
     scene.regions = [{ name: "[running-water]", testPoint: () => true }];
     await change(start(3), { round: 3, combatantId: "other" });
     assert.equal(hp.value, 5);
+    scene.regions = [{ name: "[sunlight]", testPoint: () => true }];
+    const weaknesses = vampire.itemTypes.feat[1].system.activities;
+    const sun = weaknesses.get("3lO6XvaimPKCB5te");
+    sun.rollDamage = async () => [{ options: { type: "fire" }, total: 3 }];
+    await change(null, start(4));
+    assert.equal(hp.value, 2);
+    weaknesses.delete("3lO6XvaimPKCB5te");
+    await change(null, start(5));
+    assert.equal(hp.value, 2);
   } finally {
     cleanup();
   }

@@ -15,14 +15,6 @@ function oathEffect(actor, key, predicate) {
   });
 }
 
-export function syncDefense(actor) {
-  const item = styleItem(actor, "defense");
-  const effect = item?.effects.find(effect => effect.getFlag(MODULE, "defenseAC") || effect.id === "DlaDefenseAC0001");
-  if (!effect || !actor.isOwner) return;
-  const disable = !equipped(actor, ["light", "medium", "heavy"]);
-  if (effect.disabled !== disable) return effect.update({ disabled: disable });
-}
-
 export function updateWeaponDamage(process, roll) {
   const { actor, item } = process.subject ?? {};
   if (!actor || !roll.base || !item || paladinLevel(actor) < 2) return;

@@ -1,6 +1,7 @@
 import { registerHigherSpellHooks } from "./higher-spells.mjs";
 import { registerSpellAutomation } from "./spell-automation.mjs";
 import { registerSpellSummons } from "./spell-summons.mjs";
+import { registerDefense } from "./defense.mjs";
 import { registerDecisions } from "./decisions.mjs";
 import { permanentAlacrity, registerHighLevelHooks } from "./high-level.mjs";
 import { activePower, isPaladinSpell, lateActivation, lateFeature, restorePowerLight, syncLateProgression } from "./progression.mjs";
@@ -10,7 +11,7 @@ import { MODULE, PALADIN_PACK, paladinLevel } from "./rules.mjs";
 import { activeToken, form, local, noTotalCover, runOnce, select, targetTokens, warn } from "./foundry.mjs";
 import { approveHealing, chooseOath, chooseStyle, divineSense, extraAttack, layOnHands, updateSenses } from "./actions.mjs";
 import {
-  activateProtection, addSacredWeaponAttack, configureAttack, syncDefense, updateWeaponDamage
+  activateProtection, addSacredWeaponAttack, configureAttack, updateWeaponDamage
 } from "./combat.mjs";
 import {
   activeOathEffects, addEmissaryBonus, channelDivinity, maintainOathEffects, oathSaveBonus, oathSkillBonus,
@@ -66,7 +67,6 @@ async function hydrateFeatures(actor) {
   await permanentAlacrity(actor);
   await syncOathSpells(actor);
   await ensureHarness(actor);
-  await syncDefense(actor);
   syncedActors.add(actor.uuid);
 }
 
@@ -91,6 +91,7 @@ function button(html, label, key, callback) {
 
 export function registerPaladinHooks(supported) {
   registerDecisions(supported);
+  registerDefense(supported);
   registerHighLevelHooks(supported);
   registerHigherSpellHooks(supported);
   registerSpellAutomation(supported);
@@ -218,9 +219,6 @@ export function registerPaladinHooks(supported) {
           await syncLateProgression(actor);
           await permanentAlacrity(actor);
         });
-      }
-      if (["feat", "equipment"].includes(item.type)) {
-        void runOnce(`${actor.uuid}.defense`, () => syncDefense(actor));
       }
     });
   }

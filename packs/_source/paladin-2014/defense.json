@@ -23,26 +23,7 @@
       "level": 2
     }
   },
-  "effects": [
-    {
-      "_id": "DlaDefenseAC0001",
-      "_key": "!items.effects!DlaPalStyle00001.DlaDefenseAC0001",
-      "name": "Defense +1 AC",
-      "type": "base",
-      "img": "icons/svg/shield.svg",
-      "transfer": true,
-      "disabled": true,
-      "system": {
-        "changes": [
-          {
-            "key": "system.attributes.ac.bonus",
-            "type": "add",
-            "value": "+1"
-          }
-        ]
-      }
-    }
-  ],
+  "effects": [],
   "flags": {
     "dnd-2014-automation": {
       "paladinStyle": "defense",
@@ -51,7 +32,8 @@
         "description": "<p>Доспех даёт +1 к КД, пока он надет.</p>",
         "oldDescription": "a755a98b",
         "oldBook": "SRD 5.1"
-      }
+      },
+      "nativeDefense": true
     }
   }
 }

@@ -100,6 +100,7 @@
         "consecrated": "Consecrated presence",
         "desecrated": "Desecrated presence"
       },
+      "DefenseFormula": "Defense Fighting Style",
       "Style": {
         "defense": "Defense",
         "dueling": "Dueling",
