@@ -413,19 +413,8 @@
       "RestorationDisease": "Disease: {name}",
       "SmiteNoTarget": "No token was targeted. Use Divine Smite with its regular damage?",
       "DetectionTitle": "Detect Evil and Good",
-      "DetectionNone": "There are no detectable creatures, alignments, or sites within range.",
-      "DetectionKind": {
-        "aberration": "Aberration",
-        "celestial": "Celestial",
-        "elemental": "Elemental",
-        "fey": "Fey",
-        "fiend": "Fiend",
-        "undead": "Undead"
-      },
-      "DetectionSide": {
-        "good": "Good alignment",
-        "evil": "Evil alignment"
-      },
+      "DetectionYes": "Yes",
+      "DetectionNo": "No",
       "CastSilenced": "You cannot provide the verbal component while silenced.",
       "CastIncapacitated": "You cannot cast a spell while incapacitated.",
       "CastMissingMaterial": "Required material component missing: {component}.",

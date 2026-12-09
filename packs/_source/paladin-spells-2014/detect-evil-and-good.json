@@ -4,7 +4,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>For the duration, you know if there is an aberration, celestial, elemental, fey, fiend, or undead within 30 feet of you, as well as where the creature is located. Similarly, you know if there is a place or object within 30 feet of you that has been magically consecrated or desecrated.</p><p>The spell can penetrate most barriers, but it is blocked by 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt.</p>"
+      "value": "<p>For the duration, you know if there is an aberration, celestial, elemental, fey, fiend, or undead within 30 feet of you, as well as where the creature is located. Similarly, you know if there is a place or object within 30 feet of you that has been magically consecrated or desecrated.</p><p>The spell can penetrate most barriers, but it is blocked by 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt.</p><p><em>Module automation reports only Yes or No in chat.</em></p>"
     },
     "source": {
       "rules": "2014",
@@ -132,7 +132,7 @@
       "paladinSpell": true,
       "contentLocale": {
         "name": "Обнаружение зла и добра",
-        "description": "<p>Пока ты поддерживаешь концентрацию, ты знаешь, есть ли в пределах 30 футов аберрация, небожитель, элементаль, фея, исчадие или нежить, и знаешь её местоположение. Ты также узнаёшь, где в этих пределах есть магически освящённые или осквернённые предметы и места.</p><p>Восприятие проходит сквозь большинство преград. Его останавливают 1 фут камня, 1 дюйм обычного металла, тонкий лист свинца или 3 фута дерева либо земли.</p>",
+        "description": "<p>Пока ты поддерживаешь концентрацию, ты знаешь, есть ли в пределах 30 футов аберрация, небожитель, элементаль, фея, исчадие или нежить, и знаешь её местоположение. Ты также узнаёшь, где в этих пределах есть магически освящённые или осквернённые предметы и места.</p><p>Восприятие проходит сквозь большинство преград. Его останавливают 1 фут камня, 1 дюйм обычного металла, тонкий лист свинца или 3 фута дерева либо земли.</p><p><em>Автоматизация модуля сообщает в чате только «Да» или «Нет».</em></p>",
         "oldDescription": "6d3dc648",
         "oldBook": "SRD 5.1",
         "activities": {
@@ -140,7 +140,8 @@
         },
         "previousDescriptions": [
           "81406f63",
-          "138b3be2"
+          "138b3be2",
+          "926f0e7d"
         ],
         "previousNames": [
           "Обнаружение добра и зла"

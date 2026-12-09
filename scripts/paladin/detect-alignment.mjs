@@ -2,7 +2,6 @@ import { automationEnabled } from "../rule-config.mjs";
 import { measureWithin, toSceneDistance } from "../geometry.mjs";
 import { activeToken, escape, local, readDocument, runOnce, sendNotice } from "./foundry.mjs";
 import { creatureKind, MODULE } from "./rules.mjs";
-import { relativePosition } from "./actions.mjs";
 
 const KINDS = new Set(["aberration", "celestial", "elemental", "fey", "fiend", "undead"]);
 const reports = new Map();
@@ -27,49 +26,42 @@ function crossesBarrier(source, target) {
   });
 }
 
-function collect(source, radius) {
-  const rows = [...source.parent.tokens].flatMap(target => {
-    if (target === source || !target.actor || !measureWithin(source, target, radius) || crossesBarrier(source, target)) return [];
+function hasPresence(source, radius) {
+  for (const target of source.parent.tokens) {
+    if (target === source || !target.actor || !measureWithin(source, target, radius)) continue;
     const site = target.getFlag?.(MODULE, "divinePresence");
     const kind = creatureKind(target.actor);
     const raw = target.actor.system.details?.alignment;
-    const side = alignmentSide(raw?.value ?? raw);
-    const labels = [
-      KINDS.has(kind) && local(`DetectionKind.${kind}`),
-      ["consecrated", "desecrated"].includes(site) && local(`Presence.${site}`),
-      side && local(`DetectionSide.${side}`)
-    ].filter(Boolean);
-    return labels.length ? [`${labels.join(" · ")} · ${relativePosition(source, target)}`] : [];
-  });
+    const detected = KINDS.has(kind) || ["consecrated", "desecrated"].includes(site) || alignmentSide(raw?.value ?? raw);
+    if (detected && !crossesBarrier(source, target)) return true;
+  }
   const a = source.getCenterPoint();
   const grid = source.parent.grid;
   for (const region of source.parent.regions ?? []) {
-    const site = /\[(consecrated|desecrated)\]/i.exec(region.name)?.[1]?.toLowerCase();
     const bounds = region.bounds;
-    if (!site || !bounds || !(region.includedInLevel?.(source.level) ?? true)) continue;
+    if (!/\[(consecrated|desecrated)\]/i.test(region.name) || !bounds || !(region.includedInLevel?.(source.level) ?? true)) continue;
     const x = Math.max(bounds.x, Math.min(a.x, bounds.x + bounds.width));
     const y = Math.max(bounds.y, Math.min(a.y, bounds.y + bounds.height));
     const target = { x, y, elevation: source.elevation, parent: source.parent,
       getCenterPoint: () => ({ x, y }), getSize: () => ({ width: 0, height: 0 }) };
     if (grid.measurePath([a, { x, y }]).distance <= toSceneDistance(grid, radius)
-      && !crossesBarrier(source, target)) rows.push(`${local(`Presence.${site}`)} · ${relativePosition(source, target)}`);
+      && !crossesBarrier(source, target)) return true;
   }
-  return rows.sort();
+  return false;
 }
 
 async function announce(effect, data, force=false) {
   const source = readDocument(data.source) ?? activeToken(effect.parent);
   const item = readDocument(data.item);
   if (!source || effect.disabled || effect.isSuppressed || effect.duration?.expired || !automationEnabled("spells", item)) return;
-  const rows = collect(source, data.radius);
-  const last = JSON.stringify(rows);
-  if (!force && reports.get(effect.uuid) === last) return;
-  reports.set(effect.uuid, last);
+  const detected = hasPresence(source, data.radius);
+  if (!force && reports.get(effect.uuid) === detected) return;
+  reports.set(effect.uuid, detected);
   const users = [...game.users].filter(user => user.isGM || user.id === data.author);
   if (!users.length) return;
-  const content = rows.length ? `<ul>${rows.map(row => `<li>${escape(row)}</li>`).join("")}</ul>`
-    : `<p>${escape(local("DetectionNone"))}</p>`;
-  await sendNotice(source.actor, `<p><strong>${escape(local("DetectionTitle"))}</strong></p>${content}`, users.map(user => user.id));
+  const answer = local(detected ? "DetectionYes" : "DetectionNo");
+  await sendNotice(source.actor, `<p><strong>${escape(local("DetectionTitle"))}</strong></p><p>${escape(answer)}</p>`,
+    users.map(user => user.id));
 }
 
 export async function beginDetection(activity, message, concentration) {
