@@ -115,7 +115,7 @@ async function damageFromArea(token, area, combat) {
   }
   let item = activity.item;
   if (area.key === "spirit-guardians") {
-    const parts = activity.damage.toObject().parts.map(part => ({
+    const parts = activity.toObject().damage.parts.map(part => ({
       ...part, types: part.types.includes(area.damage) ? [area.damage] : part.types
     }));
     item = item.clone({

@@ -4,7 +4,7 @@ import { readFile, readdir } from "node:fs/promises";
 import { test } from "node:test";
 
 import { OATH_SPELLS, availablePaladinSpells } from "../scripts/paladin/spellbook.mjs";
-import { saveMultiplier } from "../scripts/paladin/spell-automation.mjs";
+import { registerSpellAutomation, saveMultiplier } from "../scripts/paladin/spell-automation.mjs";
 
 const moduleId = "dnd-2014-automation";
 const source = new URL("../packs/_source/", import.meta.url);
@@ -148,4 +148,26 @@ test("Foundry 14 spell regions use bounds, elevation, and levels without a measu
   assert.equal(tokenInTemplate({ ...token, elevation: 6 }, region), false);
   assert.equal(tokenInTemplate({ ...token, level: { id: "upper" } }, region), false);
   assert.equal(tokenInTemplate({ ...token, parent: {} }, region), false);
+});
+
+test("Divine Favor adds the chosen formula and damage type to the native damage prompt", () => {
+  const handlers = new Map();
+  globalThis.Hooks = { on: (key, fn) => handlers.set(key, fn), once() {} };
+  globalThis.game = { settings: { get: () => ({}) }, user: { targets: new Set() } };
+  const spell = { getFlag: () => ({ values: { "divine-favor.damage": "2d6", "divine-favor.damageType": "fire" } }) };
+  globalThis.fromUuidSync = uuid => uuid === "spell" ? spell : null;
+  const actor = {
+    effects: [{ getFlag: () => ({ key: "divine-favor", item: "spell" }) }],
+    getRollData: () => ({ prof: 3 }), getActiveTokens: () => []
+  };
+  globalThis.canvas = {};
+  registerSpellAutomation(() => true);
+  const config = {
+    subject: { type: "attack", actor, item: { type: "weapon", system: { identifier: "longsword" } } },
+    rolls: [{ parts: ["1d8"], data: {}, options: { type: "slashing" } }]
+  };
+  handlers.get("dnd5e.preRollDamageV2")(config);
+  assert.deepEqual(config.rolls[1].parts, ["2d6"]);
+  assert.equal(config.rolls[1].options.type, "fire");
+  assert.equal(config.rolls[1].data.prof, 3);
 });

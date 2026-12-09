@@ -1,4 +1,4 @@
-import { automationEnabled, passesRule, requirementMode } from "../rule-config.mjs";
+import { automationEnabled, passesRule, requirementMode, ruleValue } from "../rule-config.mjs";
 import { inheritedRollMode } from "../chat-mode.mjs";
 import { measureWithin } from "../geometry.mjs";
 import { attackHits } from "../weapon-combat.mjs";
