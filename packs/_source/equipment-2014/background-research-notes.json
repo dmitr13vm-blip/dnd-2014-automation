@@ -14,14 +14,23 @@
     "description": {
       "value": "<p>Research Notebook. This is part of the background’s starting equipment.</p>"
     },
-    "quantity": 1
+    "quantity": 1,
+    "weight": {
+      "value": 1.0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 5,
+      "denomination": "gp"
+    }
   },
   "flags": {
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Книга с исследовательскими заметками",
         "description": "<p>Книга с исследовательскими заметками. Предмет стартового снаряжения предыстории.</p>"
-      }
+      },
+      "gearDetails": true
     }
   }
 }

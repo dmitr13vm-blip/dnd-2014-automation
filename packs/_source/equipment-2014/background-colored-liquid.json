@@ -1,9 +1,9 @@
 {
   "_id": "DlaBgG2b44099a65",
   "_key": "!items!DlaBgG2b44099a65",
-  "type": "loot",
+  "type": "container",
   "name": "Bottle of Colored Liquid",
-  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "img": "icons/consumables/potions/bottle-bulb-empty-glass.webp",
   "effects": [],
   "system": {
     "identifier": "colored-liquid",
@@ -14,14 +14,41 @@
     "description": {
       "value": "<p>Bottle of Colored Liquid. This is part of the background’s starting equipment.</p>"
     },
-    "quantity": 1
+    "quantity": 1,
+    "weight": {
+      "value": 0.25,
+      "units": "lb"
+    },
+    "price": {
+      "value": 1,
+      "denomination": "sp"
+    },
+    "capacity": {
+      "weight": {
+        "value": 0.25,
+        "units": "lb"
+      },
+      "volume": {
+        "value": 0.00417,
+        "units": "cubicFoot"
+      }
+    },
+    "currency": {
+      "cp": 0,
+      "sp": 0,
+      "ep": 0,
+      "gp": 0,
+      "pp": 0
+    }
   },
   "flags": {
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Бутыль с подкрашенной жидкостью",
         "description": "<p>Бутыль с подкрашенной жидкостью. Предмет стартового снаряжения предыстории.</p>"
-      }
+      },
+      "limitedGearContainer": true,
+      "gearDetails": true
     }
   }
 }

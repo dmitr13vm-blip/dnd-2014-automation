@@ -14,14 +14,23 @@
     "description": {
       "value": "<p>Stone from Home. This is part of the background’s starting equipment.</p>"
     },
-    "quantity": 1
+    "quantity": 1,
+    "weight": {
+      "value": 0.2,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "cp"
+    }
   },
   "flags": {
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Камешек в память о доме",
         "description": "<p>Камешек в память о доме. Предмет стартового снаряжения предыстории.</p>"
-      }
+      },
+      "gearDetails": true
     }
   }
 }

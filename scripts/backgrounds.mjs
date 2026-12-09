@@ -144,19 +144,23 @@ export async function grantBackgroundEquipment(actor) {
   const items = [];
   let purse = false;
   for (const [i, spec] of picked.entries()) {
-    const receipt = String(i);
-    const data = equipmentData(spec, background.id, receipt);
-    if (!purse && spec.item.system.identifier === "pouch") {
-      data.system.currency = { ...data.system.currency, ...selection.currency };
-      purse = true;
-    }
-    const container = minted.get(receipt) ?? data._id;
-    if (!minted.has(receipt)) items.push(data);
-    for (const [j, content] of (spec.item.getFlag(MODULE, "backgroundContents") ?? []).entries()) {
-      if (minted.has(`${receipt}.${j}`)) continue;
-      const item = documents.find(doc => doc.id === content.id);
-      if (!item) return warn("GearUnavailable");
-      items.push(equipmentData({ item, quantity: content.quantity }, background.id, `${receipt}.${j}`, container));
+    const individual = spec.item.type === "container";
+    const count = individual ? spec.quantity : 1;
+    for (let copy=0; copy<count; copy++) {
+      const receipt = copy ? `${i}.copy-${copy}` : String(i);
+      const data = equipmentData({ ...spec, quantity: individual ? 1 : spec.quantity }, background.id, receipt);
+      if (!purse && spec.item.system.identifier === "pouch") {
+        data.system.currency = { ...data.system.currency, ...selection.currency };
+        purse = true;
+      }
+      const container = minted.get(receipt) ?? data._id;
+      if (!minted.has(receipt)) items.push(data);
+      for (const [j, content] of (spec.item.getFlag(MODULE, "backgroundContents") ?? []).entries()) {
+        if (minted.has(`${receipt}.${j}`)) continue;
+        const item = documents.find(doc => doc.id === content.id);
+        if (!item) return warn("GearUnavailable");
+        items.push(equipmentData({ item, quantity: content.quantity }, background.id, `${receipt}.${j}`, container));
+      }
     }
   }
   if (selection.coverFeature && !minted.has("cover")) {

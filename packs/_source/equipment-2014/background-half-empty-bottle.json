@@ -1,9 +1,9 @@
 {
   "_id": "DlaBgG7d1b2d28a2",
   "_key": "!items!DlaBgG7d1b2d28a2",
-  "type": "loot",
+  "type": "container",
   "name": "Half-empty Bottle",
-  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "img": "icons/consumables/potions/bottle-bulb-empty-glass.webp",
   "effects": [],
   "system": {
     "identifier": "half-empty-bottle",
@@ -14,14 +14,41 @@
     "description": {
       "value": "<p>Half-empty Bottle. This is part of the background’s starting equipment.</p>"
     },
-    "quantity": 1
+    "quantity": 1,
+    "weight": {
+      "value": 2.0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 2,
+      "denomination": "gp"
+    },
+    "capacity": {
+      "weight": {
+        "value": 1.5,
+        "units": "lb"
+      },
+      "volume": {
+        "value": 0.025,
+        "units": "cubicFoot"
+      }
+    },
+    "currency": {
+      "cp": 0,
+      "sp": 0,
+      "ep": 0,
+      "gp": 0,
+      "pp": 0
+    }
   },
   "flags": {
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Полупустая бутылка",
         "description": "<p>Полупустая бутылка. Предмет стартового снаряжения предыстории.</p>"
-      }
+      },
+      "limitedGearContainer": true,
+      "gearDetails": true
     }
   }
 }

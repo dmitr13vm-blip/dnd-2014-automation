@@ -14,14 +14,23 @@
     "description": {
       "value": "<p>Marked Cards. This is part of the background’s starting equipment.</p>"
     },
-    "quantity": 1
+    "quantity": 1,
+    "weight": {
+      "value": 0.2,
+      "units": "lb"
+    },
+    "price": {
+      "value": 5,
+      "denomination": "sp"
+    }
   },
   "flags": {
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Краплёные карты",
         "description": "<p>Краплёные карты. Предмет стартового снаряжения предыстории.</p>"
-      }
+      },
+      "gearDetails": true
     }
   }
 }

@@ -56,7 +56,13 @@
           "dc": {
             "calculation": "spellcasting"
           }
-        }
+        },
+        "effects": [
+          {
+            "_id": "DlaCrownMadness1",
+            "onSave": false
+          }
+        ]
       }
     }
   },
@@ -71,5 +77,20 @@
       }
     }
   },
-  "effects": []
+  "effects": [
+    {
+      "_id": "DlaCrownMadness1",
+      "_key": "!items.effects!DlaPalSpell00057.DlaCrownMadness1",
+      "name": "Crown of Madness",
+      "img": "systems/dnd5e/icons/svg/items/spell.svg",
+      "transfer": false,
+      "type": "base",
+      "statuses": [
+        "charmed"
+      ],
+      "system": {
+        "changes": []
+      }
+    }
+  ]
 }

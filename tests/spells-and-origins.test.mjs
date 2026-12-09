@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { tokenInTemplate } from "../scripts/paladin/spell-templates.mjs";
 import { readFile, readdir } from "node:fs/promises";
 import { test } from "node:test";
 
@@ -120,4 +121,31 @@ test("spell damage uses the activity's native successful-save multiplier", () =>
   assert.equal(saveMultiplier(true, "none"), 0);
   assert.equal(saveMultiplier(true, "half"), 0.5);
   assert.equal(saveMultiplier(true, "full"), 1);
+});
+
+
+test("the 2014 equipment has prices and weights, with native pouch and bottle capacities", async () => {
+  const equipment = await documents("equipment-2014");
+  for (const item of equipment) {
+    assert.ok(Number.isFinite(item.system.weight.value), item.name);
+    assert.ok(Number.isFinite(item.system.price.value), item.name);
+  }
+  for (const [name, maximum] of [["pouch", 6], ["glass-bottle", 1.5], ["half-empty-bottle", 1.5]]) {
+    const item = equipment.find(entry => entry.system.identifier === name);
+    assert.equal(item.type, "container");
+    assert.equal(item.system.capacity.weight.value, maximum);
+  }
+});
+
+test("Foundry 14 spell regions use bounds, elevation, and levels without a measured-template shape", () => {
+  const parent = {};
+  const level = { id: "lower" };
+  const token = { parent, level, elevation: 3, getCenterPoint: () => ({ x: 15, y: 20 }) };
+  const region = { parent, includedInLevel: candidate => candidate === level,
+    testPoint: point => point.x < 20 && point.y < 30 && point.elevation < 5
+  };
+  assert.equal(tokenInTemplate(token, region), true);
+  assert.equal(tokenInTemplate({ ...token, elevation: 6 }, region), false);
+  assert.equal(tokenInTemplate({ ...token, level: { id: "upper" } }, region), false);
+  assert.equal(tokenInTemplate({ ...token, parent: {} }, region), false);
 });

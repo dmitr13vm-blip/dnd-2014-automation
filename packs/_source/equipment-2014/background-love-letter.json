@@ -14,14 +14,23 @@
     "description": {
       "value": "<p>A personal letter received from an admirer. Decide with the GM who wrote it.</p>"
     },
-    "quantity": 1
+    "quantity": 1,
+    "weight": {
+      "value": 0.02,
+      "units": "lb"
+    },
+    "price": {
+      "value": 1,
+      "denomination": "sp"
+    }
   },
   "flags": {
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Любовное письмо от поклонницы",
         "description": "<p>Личное письмо от поклонницы. С ведущим можно определить, кто его написал.</p>"
-      }
+      },
+      "gearDetails": true
     }
   }
 }

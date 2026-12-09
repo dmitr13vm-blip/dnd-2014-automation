@@ -14,14 +14,23 @@
     "description": {
       "value": "<p>Oiled Wading Boots. This is part of the background’s starting equipment.</p>"
     },
-    "quantity": 1
+    "quantity": 1,
+    "weight": {
+      "value": 2.0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 2,
+      "denomination": "gp"
+    }
   },
   "flags": {
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Промасленные болотные сапоги",
         "description": "<p>Промасленные болотные сапоги. Предмет стартового снаряжения предыстории.</p>"
-      }
+      },
+      "gearDetails": true
     }
   }
 }

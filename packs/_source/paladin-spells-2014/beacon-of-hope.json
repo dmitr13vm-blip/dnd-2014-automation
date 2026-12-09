@@ -81,7 +81,12 @@
           "concentration": false,
           "override": false
         },
-        "effects": [],
+        "effects": [
+          {
+            "_id": "DlaBeaconOfHope1",
+            "onSave": false
+          }
+        ],
         "range": {
           "override": false,
           "units": "self"
@@ -147,6 +152,19 @@
     }
   },
   "img": "icons/magic/light/orb-hands-humanoid-yellow.webp",
-  "effects": [],
+  "effects": [
+    {
+      "_id": "DlaBeaconOfHope1",
+      "_key": "!items.effects!DlaPalSpell00207.DlaBeaconOfHope1",
+      "name": "Beacon of Hope",
+      "img": "icons/magic/light/orb-hands-humanoid-yellow.webp",
+      "transfer": false,
+      "type": "base",
+      "statuses": [],
+      "system": {
+        "changes": []
+      }
+    }
+  ],
   "_key": "!items!DlaPalSpell00207"
 }

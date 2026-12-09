@@ -14,14 +14,23 @@
     "description": {
       "value": "<p>Remains of a Failed Experiment. This is part of the background’s starting equipment.</p>"
     },
-    "quantity": 1
+    "quantity": 1,
+    "weight": {
+      "value": 0.5,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "cp"
+    }
   },
   "flags": {
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Остатки неудавшегося эксперимента",
         "description": "<p>Остатки неудавшегося эксперимента. Предмет стартового снаряжения предыстории.</p>"
-      }
+      },
+      "gearDetails": true
     }
   }
 }

@@ -3,7 +3,7 @@
   "_key": "!items!DlaBgGe0d85765f7",
   "type": "container",
   "name": "Tube with a Map of Ruins",
-  "img": "icons/sundries/documents/document-official-capital.webp",
+  "img": "icons/sundries/scrolls/scroll-bound-tan-brown.webp",
   "effects": [],
   "system": {
     "identifier": "ruin-map-tube",
@@ -14,14 +14,41 @@
     "description": {
       "value": "<p>Tube with a Map of Ruins. This is part of the background’s starting equipment.</p>"
     },
-    "quantity": 1
+    "quantity": 1,
+    "weight": {
+      "value": 1.0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 1,
+      "denomination": "gp"
+    },
+    "capacity": {
+      "weight": {
+        "value": 1,
+        "units": "lb"
+      },
+      "volume": {
+        "value": 0.02,
+        "units": "cubicFoot"
+      }
+    },
+    "currency": {
+      "cp": 0,
+      "sp": 0,
+      "ep": 0,
+      "gp": 0,
+      "pp": 0
+    }
   },
   "flags": {
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Тубус с картой руин",
         "description": "<p>Тубус с картой руин. Предмет стартового снаряжения предыстории.</p>"
-      }
+      },
+      "limitedGearContainer": true,
+      "gearDetails": true
     }
   }
 }

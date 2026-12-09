@@ -3,7 +3,7 @@
   "_key": "!items!DlaRewardGear006",
   "type": "container",
   "name": "Pouch",
-  "img": "icons/containers/bags/pouch-leather-brown.webp",
+  "img": "icons/containers/bags/pouch-rounded-leather-gold-tan.webp",
   "effects": [],
   "system": {
     "identifier": "pouch",
@@ -20,14 +20,25 @@
       "units": "lb"
     },
     "price": {
-      "value": 0.5,
-      "denomination": "gp"
+      "value": 5,
+      "denomination": "sp"
     },
     "currency": {
-      "gp": 0
+      "cp": 0,
+      "sp": 0,
+      "ep": 0,
+      "gp": 0,
+      "pp": 0
     },
     "capacity": {
-      "value": 6
+      "weight": {
+        "value": 6,
+        "units": "lb"
+      },
+      "volume": {
+        "value": 0.2,
+        "units": "cubicFoot"
+      }
     }
   },
   "flags": {
@@ -35,7 +46,9 @@
       "contentLocale": {
         "name": "Кошель",
         "description": "<p>Кошель для приключений и повседневных дел.</p>"
-      }
+      },
+      "limitedGearContainer": true,
+      "gearDetails": true
     }
   }
 }

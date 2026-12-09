@@ -1,9 +1,9 @@
 {
   "_id": "DlaBgG90b6987a8f",
   "_key": "!items!DlaBgG90b6987a8f",
-  "type": "loot",
+  "type": "container",
   "name": "Wineskin of Zzar",
-  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "img": "icons/sundries/survival/waterskin-leather-brown.webp",
   "effects": [],
   "system": {
     "identifier": "zzar-wineskin",
@@ -14,14 +14,41 @@
     "description": {
       "value": "<p>Wineskin of Zzar. This is part of the background’s starting equipment.</p>"
     },
-    "quantity": 1
+    "quantity": 1,
+    "weight": {
+      "value": 1.0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 2,
+      "denomination": "gp"
+    },
+    "capacity": {
+      "weight": {
+        "value": 4,
+        "units": "lb"
+      },
+      "volume": {
+        "value": 0.0625,
+        "units": "cubicFoot"
+      }
+    },
+    "currency": {
+      "cp": 0,
+      "sp": 0,
+      "ep": 0,
+      "gp": 0,
+      "pp": 0
+    }
   },
   "flags": {
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Бурдюк с ззаром",
         "description": "<p>Бурдюк с ззаром. Предмет стартового снаряжения предыстории.</p>"
-      }
+      },
+      "limitedGearContainer": true,
+      "gearDetails": true
     }
   }
 }

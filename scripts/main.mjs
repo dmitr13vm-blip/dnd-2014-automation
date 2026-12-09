@@ -1,3 +1,4 @@
+import { registerGearDetails } from "./gear-details.mjs";
 import { registerAppearanceHooks } from "./item-appearance.mjs";
 import { registerVampireHooks } from "./vampire-spawn.mjs";
 import { registerChatModeCompatibility } from "./chat-mode.mjs";
@@ -166,6 +167,7 @@ Hooks.once("init", () => {
   registerWeaponCombat(supported);
   registerVampireHooks(supported, waitForAttack);
   registerAppearanceHooks();
+  registerGearDetails();
 });
 
 Hooks.once("ready", () => {

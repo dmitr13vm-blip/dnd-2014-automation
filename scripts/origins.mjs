@@ -84,11 +84,12 @@ function installLucky(supported) {
 }
 
 export function registerOrigins(supported) {
-  registerHalfElf(supported);
-  registerTough(supported);
-  registerBackgrounds(supported);
-  registerBackgroundMagic(supported);
-  registerBackgroundCombat(supported);
+  const ownContent = () => game.system.id === "dnd5e";
+  registerHalfElf(ownContent);
+  registerTough(ownContent);
+  registerBackgrounds(ownContent);
+  registerBackgroundMagic(ownContent);
+  registerBackgroundCombat(ownContent);
   Hooks.once("setup", () => {
     CONFIG.DND5E.tools[ANTE] = { ability: "wis", id: `Compendium.${EQUIPMENT}.Item.DlaRewardGear010` };
     const custom = game.i18n.lang === "ru" ? ["Краульский", "Ведалкенский", "Локсодонский", "Минотаврский"]

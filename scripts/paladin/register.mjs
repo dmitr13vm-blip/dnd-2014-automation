@@ -65,7 +65,6 @@ async function hydrateFeatures(actor) {
   if (updates.length) await actor.updateEmbeddedDocuments("Item", updates);
   await syncLateProgression(actor);
   await permanentAlacrity(actor);
-  await syncOathSpells(actor);
   await ensureHarness(actor);
   syncedActors.add(actor.uuid);
 }
@@ -94,12 +93,19 @@ export function registerPaladinHooks(supported) {
   registerDefense(supported);
   registerHighLevelHooks(supported);
   registerHigherSpellHooks(supported);
-  registerSpellAutomation(supported);
+  registerSpellAutomation(() => game.system.id === "dnd5e");
   registerSpellSummons(supported);
   registerLateReactions(supported);
 
   Hooks.on("dnd5e.preUseActivity", (activity, usage, dialog, message) => {
-    if (!supported() || !activity.actor) return;
+    if (!activity.actor) return;
+    if (!supported()) {
+      if (activity.id === "DlaPalSpellPrep1" && activity.actor.isOwner && paladinLevel(activity.actor) > 1) {
+        void runOnce(`${activity.actor.uuid}.paladin-preparation`, () => preparePaladinSpells(activity.actor));
+        return false;
+      }
+      return;
+    }
     if (activity.activation?.type === "reaction" && (staggered(activity.actor) || activeOathEffects(activity.actor)
       .some(effect => effect.getFlag(MODULE, "oath").key === "turned"))) return warn("TurnedReaction");
     const late = activity.item.getFlag(MODULE, "paladinLate")?.key;
@@ -178,7 +184,9 @@ export function registerPaladinHooks(supported) {
 
   Hooks.on("renderCharacterActorSheet", (app, html) => {
     const actor = app.actor;
-    if (!supported() || !actor?.isOwner || !paladinLevel(actor)) return;
+    if (!actor?.isOwner || !paladinLevel(actor)) return;
+    void runOnce(`${actor.uuid}.paladin-spellbook`, () => syncOathSpells(actor));
+    if (!supported()) return;
     addEquipmentButton(app, html);
     if (!syncedActors.has(actor.uuid)) {
       void runOnce(`${actor.uuid}.paladin-hydrate`, () => hydrateFeatures(actor));
@@ -196,7 +204,7 @@ export function registerPaladinHooks(supported) {
   });
 
   Hooks.on("dnd5e.advancementManagerComplete", ({ actor }) => {
-    if (supported() && actor?.isOwner && paladinLevel(actor)) {
+    if (actor?.isOwner && paladinLevel(actor)) {
       void runOnce(`${actor.uuid}.paladin-spellbook`, () => syncOathSpells(actor));
     }
   });
@@ -204,17 +212,16 @@ export function registerPaladinHooks(supported) {
   for (const hook of ["createItem", "updateItem", "deleteItem"]) {
     Hooks.on(hook, (item, ...args) => {
       const actor = item.actor;
-      if (!supported() || !actor?.isOwner) return;
+      if (!actor?.isOwner) return;
       const initiated = args.at(-1) === game.user.id;
-      if (hook === "deleteItem" && initiated && item.type === "class" && item.system.identifier === "paladin") {
-        void runOnce(`${actor.uuid}.oath-spells`, () => syncOathSpells(actor));
-      }
-      if (!paladinLevel(actor)) return;
+      const affectsSpellbook = item.type === "class" && item.system.identifier === "paladin"
+        && item.system.source?.rules !== "2024" || item.type === "subclass" && paladinLevel(actor);
+      if (initiated && affectsSpellbook) void runOnce(`${actor.uuid}.paladin-spellbook`, () => syncOathSpells(actor));
+      if (!supported() || !paladinLevel(actor)) return;
       if (item.type === "class" && hook !== "deleteItem" && initiated) {
         void runOnce(`${actor.uuid}.paladin-options`, () => offerStartingOptions(actor));
       }
       if (initiated && ["class", "subclass"].includes(item.type)) {
-        void runOnce(`${actor.uuid}.oath-spells`, () => syncOathSpells(actor));
         void runOnce(`${actor.uuid}.paladin-progression`, async () => {
           await syncLateProgression(actor);
           await permanentAlacrity(actor);

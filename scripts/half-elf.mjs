@@ -28,7 +28,30 @@ export function halfElfData(item, heritage, trait) {
   return data;
 }
 
-async function chooseHalfElf(sheet, item, items, options) {
+const PACK = `${MODULE}.origins-2014`;
+const RACE = "DlaHalfElf000001";
+const lineage = item => item?.type === "race" && (item.system.identifier === "half-elf"
+  || item.system.identifier?.startsWith("half-elf-"));
+const catalogue = item => lineage(item) && item.getFlag(MODULE, "halfElfHeritages");
+const ownsLineage = item => lineage(item) && (item.getFlag(MODULE, "contentLocale")
+  || item._stats?.compendiumSource?.startsWith(`Compendium.${PACK}.`));
+
+export function heritageManager(actor, data, existing) {
+  const Manager = dnd5e.applications.advancement.AdvancementManager;
+  const manager = Manager.forNewItem(actor, data);
+  if (!existing) return manager;
+  const previous = manager.clone.items.get(existing.id);
+  if (!previous) return manager;
+  const level = Manager.currentLevel(previous, manager.clone);
+  const undo = Array.from({ length: level + 1 }, (_, step) => Manager.flowsForLevel(previous, step))
+    .flat().reverse().map(flow => ({ type: "reverse", flow, automatic: true }));
+  manager.steps.unshift(...undo, { type: "delete", item: previous, automatic: true });
+  return manager;
+}
+
+async function chooseHalfElf(actor, item, existing) {
+  item = catalogue(item) ? item : await game.packs.get(PACK)?.getDocument(RACE);
+  if (!item || (existing ? !actor.items.has(existing.id) : actor.itemTypes.race.length)) return;
   const choices = Object.keys(races).map(key => [key, local(`Heritage.${key}`)]);
   const response = await form(item.name, select("heritage", local("ChooseHeritage"), choices), { modal: true });
   const heritage = response?.get("heritage");
@@ -41,17 +64,57 @@ async function chooseHalfElf(sheet, item, items, options) {
     trait = decision?.get("trait");
     if (!races[heritage].includes(trait)) return;
   }
+  if (existing ? !actor.items.has(existing.id) : actor.itemTypes.race.length) return;
   const data = halfElfData(item, heritage, trait);
-  const selected = new CONFIG.Item.documentClass(data, { pack: item.pack, parent: item.parent });
-  return sheet._onDropCreateItems(options.event, items.map(entry => entry === item ? selected : entry), options);
+  data._stats = { compendiumSource: item.uuid };
+  heritageManager(actor, data, existing).render(true);
+}
+
+function showChoiceButton(html, race, actor) {
+  if (!ownsLineage(race) || !actor.isOwner || !html?.querySelector
+    || html.querySelector("[data-dla-heritage]")) return;
+  const header = html.querySelector(".sheet-header") ?? html.querySelector("header");
+  if (!header) return;
+  const button = document.createElement("button");
+  button.type = "button";
+  button.dataset.dlaHeritage = "";
+  button.textContent = local("ChooseHeritage");
+  button.addEventListener("click", () => void runOnce(`${actor.uuid}.half-elf`,
+    () => chooseHalfElf(actor, undefined, race)));
+  header.append(button);
 }
 
 export function registerHalfElf(supported) {
+  const eligible = actor => supported() && actor?.type === "character" && actor.isOwner;
+  const open = (actor, item, existing) => void runOnce(`${actor.uuid}.half-elf`,
+    () => chooseHalfElf(actor, item, existing));
   Hooks.on("dnd5e.dropCreateItems", (sheet, items, options) => {
-    if (!supported() || sheet.actor?.type !== "character" || !sheet.actor.isOwner || options.behavior === "move") return;
-    const item = items.find(entry => entry.type === "race" && entry.getFlag(MODULE, "halfElfHeritages"));
-    if (!item || sheet.actor.itemTypes.race.length) return;
-    void runOnce(`${sheet.actor.uuid}.half-elf`, () => chooseHalfElf(sheet, item, items, options));
+    const actor = sheet.actor ?? sheet.inventorySource;
+    if (!eligible(actor) || options?.behavior === "move") return;
+    const item = items.find(catalogue);
+    const existing = actor.itemTypes.race[0];
+    if (!item || (existing && !ownsLineage(existing))) return;
+    open(actor, item, existing);
     return false;
+  });
+  Hooks.on("dnd5e.preAdvancementManagerRender", manager => {
+    const actor = manager.actor;
+    if (!eligible(actor) || actor.itemTypes.race.length) return;
+    const item = manager.clone.itemTypes.race.find(catalogue);
+    if (!item) return;
+    open(actor);
+    return false;
+  });
+  Hooks.on("preCreateItem", (item, _data, _options, userId) => {
+    if (userId !== game.user.id || !eligible(item.actor) || item.actor.itemTypes.race.length || !catalogue(item)) return;
+    open(item.actor);
+    return false;
+  });
+  Hooks.on("renderCharacterActorSheet", (sheet, html) => {
+    if (eligible(sheet.actor)) showChoiceButton(html, sheet.actor.itemTypes.race[0], sheet.actor);
+  });
+  Hooks.on("renderItemSheet5e", (sheet, html) => {
+    const race = sheet.item ?? sheet.document;
+    if (eligible(race?.actor)) showChoiceButton(html, race, race.actor);
   });
 }

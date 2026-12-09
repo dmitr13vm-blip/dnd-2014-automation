@@ -20,6 +20,11 @@
             "value": "2"
           }
         ]
+      },
+      "flags": {
+        "dnd-2014-automation": {
+          "toughInHitPoints": true
+        }
       }
     }
   ],

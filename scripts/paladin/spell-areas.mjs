@@ -3,8 +3,9 @@ import { activeToken, enqueue, escape, form, local, noTotalCover, readDocument, 
   targetTokens } from "./foundry.mjs";
 import { MODULE } from "./rules.mjs";
 import { rollSpellSave } from "./spell-saves.mjs";
+import { tokenInTemplate } from "./spell-templates.mjs";
 
-const AREAS = new Set(["spirit-guardians", "moonbeam", "cloudkill"]);
+const AREAS = new Set(["spirit-guardians", "moonbeam", "cloudkill", "zone-of-truth"]);
 const queues = new Map();
 
 export function areaSpell(item) {
@@ -21,15 +22,10 @@ function inArea(data, token, position) {
   if (!source || source.parent !== token.parent || !noTotalCover(source, token)) return false;
   if (data.spared?.includes(token.uuid) || source === token && data.key === "spirit-guardians") return false;
   if (data.key === "spirit-guardians" && !position) return measureWithin(source, token, 15);
-  const template = data.key === "spirit-guardians" ? source : readDocument(data.template);
-  if (!template || template.parent !== token.parent) return false;
-  const point = position ? token.getMovementOrigin(position) : token.getCenterPoint();
-  const origin = data.key === "spirit-guardians" ? source.getCenterPoint() : template;
-  const distance = data.key === "moonbeam" ? 5 : data.key === "cloudkill" ? 20 : 15;
-  if (data.key === "moonbeam" && Math.abs((position?.elevation ?? token.elevation) - (template.elevation ?? 0)) > 40) {
-    return false;
-  }
-  const pixels = distance * token.parent.grid.size / token.parent.grid.distance;
+  if (data.key !== "spirit-guardians") return tokenInTemplate(token, readDocument(data.template), position);
+  const point = token.getMovementOrigin(position);
+  const origin = source.getCenterPoint();
+  const pixels = 15 * token.parent.grid.size / token.parent.grid.distance;
   return Math.hypot(point.x - origin.x, point.y - origin.y) <= pixels;
 }
 
@@ -65,17 +61,22 @@ export async function markSpellArea(activity, results, targets) {
     if (old?.isOwner && old.uuid !== template.uuid) await old.delete();
     return true;
   }
-  if (!concentration) return true;
+  if (!concentration && key !== "zone-of-truth") return true;
   const source = message.getAssociatedToken?.();
   if (!source) return true;
   if (!template && key !== "spirit-guardians") return true;
   const refs = activity.item.system.activities.filter(entry => entry.type === "save");
-  const rule = refs.find(entry => entry.damage.parts.length);
+  const rule = key === "zone-of-truth" ? refs[0] : refs.find(entry => entry.damage.parts.length);
   if (!rule) return true;
   const [damage, ...spared] = targets ?? [];
   const data = { cast: message.id, activity: rule.uuid, source: source.uuid, key, template: template?.uuid,
     damage: damage === "necrotic" ? "necrotic" : "radiant", spared, scaling: Number(message.system.scaling) || 0 };
-  await concentration.setFlag(MODULE, "spellArea", data);
+  if (concentration) await concentration.setFlag(MODULE, "spellArea", data);
+  else await activity.actor.createEmbeddedDocuments("ActiveEffect", [{
+    type: "base", name: activity.item.name, img: activity.item.img, transfer: false, origin: activity.item.uuid,
+    duration: { value: Number(activity.duration.value) || 10, units: "minutes" },
+    system: { changes: [] }, flags: { [MODULE]: { spellArea: data } }
+  }]);
   return true;
 }
 
@@ -95,10 +96,19 @@ async function damageFromArea(token, area, combat) {
   const activity = readDocument(area.activity);
   if (!activity) return;
   const cast = game.messages.get(area.cast);
-  const units = area.key === "moonbeam" ? "con" : area.key === "cloudkill" ? "con" : "wis";
+  const abilities = activity.save.ability;
   const dc = activity.save.dc.value;
-  const save = await rollSpellSave(token, { ability: units, dc, origin: cast, activity, phase: turn });
+  const save = await rollSpellSave(token, { ability: abilities.first(), dc, origin: cast, activity, phase: turn });
   if (!save) return;
+  if (area.key === "zone-of-truth") {
+    const caster = readDocument(area.source)?.actor;
+    const users = [...game.users].filter(user => user.isGM || caster?.testUserPermission(user, "OWNER")
+      || actor.testUserPermission(user, "OWNER"));
+    await ChatMessage.create({ content: `<p>${escape(local(save.total < dc ? "TruthFailed" : "TruthSaved", { actor: token.name }))}</p>`,
+      whisper: users.map(user => user.id) });
+    await actor.setFlag(MODULE, `areaTurns.${area.cast}`, turn);
+    return;
+  }
   const base = area.key === "moonbeam" ? [2, 10, "radiant"]
     : area.key === "cloudkill" ? [5, 8, "poison"] : [3, 8, area.damage];
   const [dice, sides, type] = base;

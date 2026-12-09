@@ -1,9 +1,9 @@
 {
   "_id": "DlaBgG05855bef29",
   "_key": "!items!DlaBgG05855bef29",
-  "type": "loot",
+  "type": "container",
   "name": "Octopus Ink",
-  "img": "icons/commodities/treasure/medal-ribbon-blue.webp",
+  "img": "icons/consumables/potions/bottle-bulb-empty-glass.webp",
   "effects": [],
   "system": {
     "identifier": "octopus-ink",
@@ -14,14 +14,41 @@
     "description": {
       "value": "<p>Octopus Ink. This is part of the background’s starting equipment.</p>"
     },
-    "quantity": 1
+    "quantity": 1,
+    "weight": {
+      "value": 0.1,
+      "units": "lb"
+    },
+    "price": {
+      "value": 10,
+      "denomination": "gp"
+    },
+    "capacity": {
+      "weight": {
+        "value": 0.25,
+        "units": "lb"
+      },
+      "volume": {
+        "value": 0.00417,
+        "units": "cubicFoot"
+      }
+    },
+    "currency": {
+      "cp": 0,
+      "sp": 0,
+      "ep": 0,
+      "gp": 0,
+      "pp": 0
+    }
   },
   "flags": {
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Чернила осьминога",
         "description": "<p>Чернила осьминога. Предмет стартового снаряжения предыстории.</p>"
-      }
+      },
+      "limitedGearContainer": true,
+      "gearDetails": true
     }
   }
 }

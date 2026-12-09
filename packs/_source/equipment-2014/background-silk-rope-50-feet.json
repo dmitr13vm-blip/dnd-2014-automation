@@ -14,14 +14,23 @@
     "description": {
       "value": "<p>Silk Rope (50 Feet). This is part of the background’s starting equipment.</p>"
     },
-    "quantity": 1
+    "quantity": 1,
+    "weight": {
+      "value": 5.0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 10,
+      "denomination": "gp"
+    }
   },
   "flags": {
     "dnd-2014-automation": {
       "contentLocale": {
         "name": "Шёлковая верёвка (50 фт.)",
         "description": "<p>Шёлковая верёвка (50 фт.). Предмет стартового снаряжения предыстории.</p>"
-      }
+      },
+      "gearDetails": true
     }
   }
 }

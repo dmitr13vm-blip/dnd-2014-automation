@@ -1,0 +1,54 @@
+{
+  "_id": "DlaGlassBottle01",
+  "_key": "!items!DlaGlassBottle01",
+  "type": "container",
+  "name": "Glass Bottle",
+  "img": "icons/consumables/potions/bottle-bulb-empty-glass.webp",
+  "effects": [],
+  "system": {
+    "identifier": "glass-bottle",
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "description": {
+      "value": "<p>An empty glass container that holds 1½ pints of liquid.</p>"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 2.0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 2,
+      "denomination": "gp"
+    },
+    "capacity": {
+      "weight": {
+        "value": 1.5,
+        "units": "lb"
+      },
+      "volume": {
+        "value": 0.025,
+        "units": "cubicFoot"
+      }
+    },
+    "currency": {
+      "cp": 0,
+      "sp": 0,
+      "ep": 0,
+      "gp": 0,
+      "pp": 0
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Стеклянная бутылка",
+        "description": "<p>Пустая стеклянная ёмкость на 1½ пинты жидкости.</p>"
+      },
+      "limitedGearContainer": true,
+      "gearDetails": true
+    }
+  }
+}

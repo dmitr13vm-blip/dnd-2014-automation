@@ -1,9 +1,9 @@
 {
   "_id": "DlaRewardGear001",
   "_key": "!items!DlaRewardGear001",
-  "type": "loot",
+  "type": "container",
   "name": "Ink Bottle",
-  "img": "icons/consumables/potions/potion-bottle-corked-labeled-blue.webp",
+  "img": "icons/consumables/potions/bottle-bulb-empty-glass.webp",
   "effects": [],
   "system": {
     "identifier": "ink-bottle",
@@ -16,12 +16,29 @@
     },
     "quantity": 1,
     "weight": {
-      "value": 0,
+      "value": 0.1,
       "units": "lb"
     },
     "price": {
       "value": 10,
       "denomination": "gp"
+    },
+    "capacity": {
+      "weight": {
+        "value": 0.25,
+        "units": "lb"
+      },
+      "volume": {
+        "value": 0.00417,
+        "units": "cubicFoot"
+      }
+    },
+    "currency": {
+      "cp": 0,
+      "sp": 0,
+      "ep": 0,
+      "gp": 0,
+      "pp": 0
     }
   },
   "flags": {
@@ -29,7 +46,9 @@
       "contentLocale": {
         "name": "Флакон чёрных чернил",
         "description": "<p>Флакон чёрных чернил для приключений и повседневных дел.</p>"
-      }
+      },
+      "limitedGearContainer": true,
+      "gearDetails": true
     }
   }
 }

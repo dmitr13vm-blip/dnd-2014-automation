@@ -9,11 +9,18 @@ import { areaSpell, chooseAreaOptions, markSpellArea, registerAreaSpells } from 
 import { assignSpellChoice, offerCounterspell, registerRites, resolveCeremony, resolveCounterspell } from "./spell-choices.mjs";
 import { resolveCompelledDuel } from "./spell-effects.mjs";
 import { registerSpellSaves, rollSpellSave } from "./spell-saves.mjs";
+import { registerBeaconOfHope } from "./spell-beacon.mjs";
+import { tokenInTemplate } from "./spell-templates.mjs";
 import { attachWardingBond, registerWardingBond } from "./warding-bond.mjs";
 
 const PACK = `${MODULE}.paladin-spells-2014`;
 const toSeconds = { round: 6, minute: 60, hour: 3600, day: 86400, week: 604800, month: 2592000 };
 const SLEEP = new Set(["sleep", "unconscious"]);
+const targetTypes = new Set(["ally", "creature", "enemy", "monster"]);
+const askTarget = new Set(["bless", "shield-of-faith", "sanctuary", "command", "warding-bond", "cure-wounds",
+  "compelled-duel", "healing-word", "aid", "heroism", "beacon-of-hope", "prayer-of-healing", "death-ward",
+  "haste", "protection-from-energy", "lesser-restoration", "greater-restoration", "remove-curse",
+  "protection-from-poison", "protection-from-evil-and-good", "revivify", "raise-dead", "healing-touch"]);
 const effectChoices = new Set(["bestow-curse", "blindness-deafness", "calm-emotions", "enhance-ability",
   "protection-from-energy"]);
 const repeatSaves = new Map([
@@ -92,7 +99,7 @@ function layoutTargets(message, ready) {
       byActor.set(target.actor.uuid, target);
     }
   }
-  for (const record of message.system.targets ?? []) {
+  for (const record of ready?.placedTemplate ? [] : message.system.targets ?? []) {
     const token = getToken(record);
     if (token && applyToSpellTarget(message, token)) byActor.set(token.actor.uuid, token);
   }
@@ -212,7 +219,7 @@ async function resolveUsage(message) {
   if (!ready || message.getFlag(MODULE, "spellResolved")) return;
   const source = message.getAssociatedActor();
   const activity = message.getAssociatedActivity({ scaled: true });
-  if (!moduleSpell(activity?.item) || activity.actor.uuid !== source.uuid) return;
+  if (!moduleSpell(activity?.item) || activity.actor?.uuid !== source.uuid) return;
   const key = activity.item.system.identifier;
   const choice = message.getFlag(MODULE, "spellChoice");
   if (!timedRule(key, activity)) return;
@@ -308,13 +315,44 @@ async function resolveUsage(message) {
 function areaTargets(templates) {
   return templates.flatMap(template => {
     const doc = template.document ?? template;
-    const shape = doc.object?.shape;
-    if (!shape?.contains || !doc.parent?.tokens) return [];
-    return [...doc.parent.tokens].filter(token => {
-      const point = token.getCenterPoint();
-      return shape.contains(point.x - doc.x, point.y - doc.y);
-    }).map(token => token.uuid);
+    return [...(doc.parent?.tokens ?? [])].filter(token => tokenInTemplate(token, doc)).map(token => token.uuid);
   });
+}
+
+function targetPrompt(activity, usage, dialog, message) {
+  const key = activity.item.system.identifier;
+  const affects = activity.target.affects;
+  if (!(askTarget.has(key) || ["save", "heal", "attack"].includes(activity.type))
+    || !targetTypes.has(affects?.type) || activity.target.template?.type) return;
+  const source = activeToken(activity.actor);
+  const range = activity.range;
+  const limit = range?.units === "touch" ? 5 : Number(range?.value) || Infinity;
+  const valid = target => (key !== "warding-bond" || target.actor.uuid !== activity.actor.uuid)
+    && (!source || (!target.hidden || game.user.isGM) && noTotalCover(source, target))
+    && validSpellTarget(key, target.actor);
+  const records = message.data?.system?.targets ?? [];
+  if (records.length) {
+    if (key !== "warding-bond" || !source) return;
+    if (records.length === 1 && targetTokens(source, limit, valid).some(t => t.uuid === records[0].token)) return;
+    return warn("WardingBondTarget");
+  }
+  if (!source || usage.dlaSelectedSpellTargets) return;
+  const targets = targetTokens(source, limit, valid);
+  if (!targets.length) return warn(key === "warding-bond" ? "WardingBondTarget" : "InvalidTarget");
+  const cap = Number(affects.count) || (key === "beacon-of-hope" || String(affects.count).includes("@") ? Infinity : 1);
+  void runOnce(`${activity.uuid}.spell-targets`, async () => {
+    const opts = targets.map(token => [token.uuid, token.name]);
+    const fields = cap === 1 ? select("target", local("Target"), opts)
+      : targets.map(token => `<label class="form-group"><span>${escape(token.name)}</span><input type="checkbox"
+        name="target" value="${escape(token.uuid)}"></label>`).join("");
+    const response = await form(activity.item.name, fields, { modal: true });
+    const picked = new Set(response?.getAll("target") ?? []);
+    if (!picked.size) return;
+    if (picked.size > cap) return warn("SpellTooManyTargets");
+    foundry.utils.setProperty(message.data, "system.targets", targets.filter(t => picked.has(t.uuid)).map(targetDescriptor));
+    await activity.use({ ...usage, dlaSelectedSpellTargets: true }, dialog, message);
+  });
+  return false;
 }
 
 async function markReady(activity, results) {
@@ -325,20 +363,45 @@ async function markReady(activity, results) {
   const affects = activity.target?.affects?.type;
   const handlesDamage = ["damage", "heal"].includes(activity.type)
     || activity.type === "save" && activity.damage.parts.length;
+  const placedTemplate = Boolean(results.templates?.length);
   const area = areaTargets(results.templates ?? []);
   const chosen = key === "spirit-shroud" ? [...message.system.targets].map(target => target.token) : undefined;
-  const candidates = layoutTargets(message, { area });
-  let roll;
+  const candidates = layoutTargets(message, { area, placedTemplate });
+  if (activity.target.template?.type && !placedTemplate && !candidates.length) {
+    await message.setFlag(MODULE, "spellNeedsTemplate", true);
+    return;
+  }
+  const concentration = message.system.concentration
+    ?? results.effects?.find(effect => effect.statuses.has(CONFIG.specialStatusEffects.CONCENTRATING))?.id;
+  const ready = { area, placedTemplate, chosen, concentration };
   if (handlesDamage && (candidates.length || affects === "self") && !["heroism", "aid"].includes(key)) {
+    await message.setFlag(MODULE, "spellDamagePending", ready);
     const targets = candidates.map(targetDescriptor);
     const rolls = await activity.rollDamage({}, { configure: true }, {
       rollMode: mode(message), data: { system: { origin: message.id, targets } }
     });
-    if (!rolls?.length) return;
-    roll = rolls[0].parent?.id;
+    const roll = rolls?.[0]?.parent;
+    if (roll?.id) await recordSpellRoll(roll);
+    return;
   }
-  const concentration = results.effects?.find(effect => effect.statuses.has(CONFIG.specialStatusEffects.CONCENTRATING))?.id;
-  await message.setFlag(MODULE, "spellReady", { roll, area, chosen, concentration });
+  await markCast(message, ready);
+}
+
+async function markCast(message, ready) {
+  if (message.getFlag(MODULE, "spellReady") || message.getFlag(MODULE, "spellResolved")) return;
+  await message.setFlag(MODULE, "spellReady", ready);
+  // Apply on the casting client if it is the active GM. Other clients still use the chat update.
+  if (responsible(message)) void runOnce(`${message.id}.spell-resolve`, () => resolveUsage(message));
+}
+
+async function recordSpellRoll(roll) {
+  if (!["damage", "healing"].includes(roll?.type) || roll.author?.id !== game.user.id) return;
+  const cast = roll.getOriginatingMessage();
+  const ready = cast?.getFlag(MODULE, "spellDamagePending");
+  const source = cast?.getAssociatedActivity();
+  if (!ready || cast?.type !== "usage" || !moduleSpell(source?.item) || !cast.isOwner
+    || cast.author?.id !== roll.author.id || roll.getAssociatedActivity()?.uuid !== source.uuid) return;
+  await runOnce(`${cast.id}.spell-record-roll`, () => markCast(cast, { ...ready, roll: roll.id }));
 }
 
 async function pickOption(activity, usage, dialog, message) {
@@ -643,6 +706,7 @@ export function registerSpellAutomation(supported) {
   };
   registerSpellSaves(supported, resume);
   registerWardingBond(supported);
+  registerBeaconOfHope(supported, actor => spellEffects(actor, "beacon-of-hope").length > 0);
   registerAreaSpells(supported);
   registerRites(supported);
   Hooks.once("setup", () => {
@@ -653,6 +717,7 @@ export function registerSpellAutomation(supported) {
     if (supported() && stoppedByCommand(activity.actor)) return warn("CommandNoAction");
     if (!supported() || !moduleSpell(activity.item) || !activity.actor) return;
     const key = activity.item.system.identifier;
+    if (targetPrompt(activity, usage, dialog, message) === false) return false;
     if (assignSpellChoice(activity, usage, dialog, message) === false) return false;
     if (key === "spirit-guardians" && activity.type === "utility" && !usage.dlaAreaChoice) {
       void runOnce(`${activity.uuid}.area-choice`, () => chooseAreaOptions(activity, usage, dialog, message));
@@ -673,15 +738,35 @@ export function registerSpellAutomation(supported) {
   Hooks.on("dnd5e.postUseActivity", (activity, usage, results) => {
     if (!supported() || !moduleSpell(activity.item) || !activity.actor?.isOwner) return;
     if (areaSpell(activity.item) && activity.type === "utility" && results.message?.id) {
-      void runOnce(`${results.message.id}.spell-area`, () => markSpellArea(activity, results, usage.dlaAreaChoice));
+      void runOnce(`${results.message.id}.spell-area`, async () => {
+        if (!results.templates?.length && activity.item.system.identifier !== "spirit-guardians") {
+          await results.message.setFlag(MODULE, "spellNeedsTemplate", true);
+        } else await markSpellArea(activity, results, usage.dlaAreaChoice);
+      });
       return;
     }
     if (!timedRule(activity.item.system.identifier, activity)) return;
-    if (["damage", "heal"].includes(activity.type)) usage.subsequentActions = false;
+    if (["damage", "heal", "save"].includes(activity.type)) usage.subsequentActions = false;
     void runOnce(`${results.message?.id}.spell-ready`, () => markReady(activity, results));
   });
+  Hooks.on("createRegion", (region, _options, userId) => {
+    if (!supported() || userId !== game.user.id) return;
+    const activityId = region.getFlag("dnd5e", "activity");
+    if (!activityId) return;
+    const cast = [...game.messages].reverse().find(message => message.type === "usage" && message.author?.id === userId
+      && message.getFlag(MODULE, "spellNeedsTemplate") && message.getAssociatedActivity()?.uuid === activityId);
+    if (!cast) return;
+    const activity = cast.getAssociatedActivity({ scaled: true });
+    if (!moduleSpell(activity?.item)) return;
+    void runOnce(`${cast.id}.spell-late-template`, async () => {
+      await cast.setFlag(MODULE, "spellNeedsTemplate", false);
+      const results = { message: cast, templates: [region] };
+      if (areaSpell(activity.item) && activity.type === "utility") await markSpellArea(activity, results);
+      else await markReady(activity, results);
+    });
+  });
   Hooks.on("updateChatMessage", (message, changes) => {
-    if (supported() && changes.flags?.[MODULE]?.spellReady) resume(message);
+    if (supported() && (changes.flags?.[MODULE]?.spellReady || changes[`flags.${MODULE}.spellReady`])) resume(message);
   });
   Hooks.on("dnd5e.preRollDamageV2", (...args) => { if (supported()) attackRiders(...args); });
   Hooks.on("dnd5e.preRollAttackV2", (config, ...args) => {
@@ -711,7 +796,9 @@ export function registerSpellAutomation(supported) {
     }
   });
   Hooks.on("createChatMessage", message => {
-    if (!supported() || message.type !== "attack" || !responsible(message)) return;
+    if (!supported()) return;
+    if (["damage", "healing"].includes(message.type)) void recordSpellRoll(message);
+    if (message.type !== "attack" || !responsible(message)) return;
     const actor = message.getAssociatedActor();
     if (actor?.isOwner) void runOnce(`${message.id}.sanctuary-end`, () => endSanctuary(actor));
     const guidedTarget = readDocument(message.getFlag(MODULE, "guidingBoltUsed"));

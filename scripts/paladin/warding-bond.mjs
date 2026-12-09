@@ -1,5 +1,5 @@
 import { measureWithin } from "../geometry.mjs";
-import { activeToken, enqueue, readDocument, runOnce } from "./foundry.mjs";
+import { activeToken, enqueue, escape, local, readDocument, runOnce } from "./foundry.mjs";
 import { MODULE } from "./rules.mjs";
 
 const KEY = "warding-bond";
@@ -41,24 +41,50 @@ export async function attachWardingBond(caster, target, sourceToken, apply) {
   }]);
 }
 
-function damageReceipt(actor, amount, changes, options) {
-  if (options[TRANSFER]) {
-    const id = options[TRANSFER];
-    if (actor.getFlag(MODULE, `bondApplied.${id}`)) return false;
-    changes[`flags.${MODULE}.bondApplied.${id}`] = true;
-    return;
+const PREFIX = `flags.${MODULE}.bondDamage`;
+
+function receipts(changes) {
+  const values = { ...(changes.flags?.[MODULE]?.bondDamage ?? {}), ...(changes[PREFIX] ?? {}) };
+  for (const [path, value] of Object.entries(changes)) {
+    if (!path.startsWith(`${PREFIX}.`)) continue;
+    const [id, key] = path.slice(PREFIX.length + 1).split(".");
+    if (key) (values[id] ??= {})[key] = value;
+    else if (typeof value === "object") values[id] = value;
   }
-  if (!(amount > 0)) return;
+  return values;
+}
+
+function recordWardDamage(actor, amount, changes) {
+  if (!(amount > 0) || Object.keys(receipts(changes)).length) return;
   const effect = ward(actor);
   if (!effect) return;
   const data = effect.getFlag(MODULE, "spellEffect");
   const caster = readDocument(data.source);
-  const bound = link(caster);
-  const tokens = bound?.getFlag(MODULE, "bondTokens");
+  const tokens = link(caster)?.getFlag(MODULE, "bondTokens");
   if (!caster || caster.system.attributes.hp.value <= 0
     || !inRange(readDocument(tokens?.source) ?? activeToken(caster), readDocument(tokens?.target) ?? activeToken(actor))) return;
   const id = foundry.utils.randomID();
-  changes[`flags.${MODULE}.bondDamage.${id}`] = { ward: effect.id, caster: caster.uuid, amount };
+  changes[`${PREFIX}.${id}`] = { ward: effect.id, caster: caster.uuid, amount: Math.trunc(amount) };
+}
+
+function damageReceipt(actor, amount, changes, options) {
+  if (!options[TRANSFER]) return recordWardDamage(actor, amount, changes);
+  const id = options[TRANSFER];
+  if (actor.getFlag(MODULE, `bondApplied.${id}`)) return false;
+  changes[`flags.${MODULE}.bondApplied.${id}`] = true;
+}
+
+function directHPDamage(actor, changes) {
+  if (!ward(actor)) return;
+  const hp = actor.system.attributes.hp;
+  const updates = foundry.utils.flattenObject(changes);
+  const hpFields = Object.keys(updates).filter(key => key !== "_id");
+  if (!hpFields.length || hpFields.some(key => !["system.attributes.hp.value", "system.attributes.hp.temp"].includes(key))) return;
+  const loss = ["value", "temp"].reduce((total, key) => {
+    const next = updates[`system.attributes.hp.${key}`];
+    return total + (Number.isFinite(next) ? Math.max(0, hp[key] - next) : 0);
+  }, 0);
+  recordWardDamage(actor, loss, changes);
 }
 
 async function transfer(target, id, receipt) {
@@ -70,6 +96,12 @@ async function transfer(target, id, receipt) {
   if (!caster.getFlag(MODULE, `bondApplied.${id}`)) {
     // The target has already applied its own resistances. Copy the resulting amount once.
     await caster.applyDamage(receipt.amount, { isDelta: true, [TRANSFER]: id });
+    if (caster.getFlag(MODULE, `bondApplied.${id}`) && typeof ChatMessage.create === "function") {
+      const content = escape(local("WardingBondDamage", { caster: caster.name, target: target.name, amount: receipt.amount }));
+      const cast = game.messages.get(effect.getFlag(MODULE, "spellEffect").cast);
+      await ChatMessage.create({ content: `<p>${content}</p>`, speaker: ChatMessage.getSpeaker({ actor: caster }),
+        whisper: cast?.whisper, blind: cast?.blind });
+    }
   }
   if (caster.system.attributes.hp.value === 0) await clear(caster);
 }
@@ -80,24 +112,35 @@ function authority(userId) {
 
 export function registerWardingBond(supported) {
   Hooks.on("dnd5e.preApplyDamage", (...args) => { if (supported()) return damageReceipt(...args); });
+  Hooks.on("preUpdateActor", (actor, changes) => { if (supported()) directHPDamage(actor, changes); });
   Hooks.on("updateActor", (actor, changes, _options, userId) => {
     if (!supported() || !authority(userId)) return;
-    for (const [id, data] of Object.entries(changes.flags?.[MODULE]?.bondDamage ?? {})) {
+    for (const [id, data] of Object.entries(receipts(changes))) {
       if (data?.caster) void enqueue(queues, data.caster,
         () => runOnce(`${actor.uuid}.${id}.bond-transfer`, () => transfer(actor, id, data)));
     }
-    if (actor.isOwner && link(actor) && actor.system.attributes.hp.value === 0) {
+    if (actor.isOwner && link(actor) && actor.system.attributes.hp.value === 0
+      && !Object.keys(receipts(changes)).length) {
       void runOnce(`${actor.uuid}.bond-break`, () => clear(actor));
     }
   });
-  Hooks.on("deleteActiveEffect", (effect, _options, userId) => {
-    if (!supported() || !authority(userId)) return;
+  const partner = effect => {
     const target = readDocument(effect.getFlag(MODULE, "bondSource"));
+    if (target) return target;
     const mark = effect.getFlag(MODULE, "spellEffect");
     const caster = mark?.key === KEY ? readDocument(mark.source) : null;
-    const casterEffect = caster?.effects.find(entry => entry.getFlag(MODULE, "bondSource") === effect.uuid);
-    for (const related of [target, casterEffect]) {
-      if (related?.isOwner) void runOnce(`${related.uuid}.bond-delete`, () => related.delete());
+    return caster?.effects.find(entry => entry.getFlag(MODULE, "bondSource") === effect.uuid);
+  };
+  Hooks.on("deleteActiveEffect", (effect, _options, userId) => {
+    if (!supported() || !authority(userId)) return;
+    const related = partner(effect);
+    if (related?.isOwner) void runOnce(`${related.uuid}.bond-delete`, () => related.delete());
+  });
+  Hooks.on("updateActiveEffect", (effect, changed, _options, userId) => {
+    if (!supported() || !authority(userId) || typeof changed.disabled !== "boolean") return;
+    const related = partner(effect);
+    if (related?.isOwner && related.disabled !== changed.disabled) {
+      void runOnce(`${related.uuid}.bond-toggle`, () => related.update({ disabled: changed.disabled }));
     }
   });
   Hooks.on("updateToken", (token, changed, _options, userId) => {

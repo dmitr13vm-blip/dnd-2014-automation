@@ -85,26 +85,32 @@ export async function rollSpellSave(token, { ability, dc, origin, activity, phas
   return result;
 }
 
+async function performRequest(message, request, button) {
+  const context = verifyRequest(message, request);
+  if (!context) return;
+  const { token, origin } = context;
+  await runOnce(`${request.key}.player-save`, async () => {
+    if (game.messages.some(card => matchedRoll(card, request, token))) return;
+    const activity = origin?.getAssociatedActivity?.() ?? readDocument(request.activity);
+    if (button) button.disabled = true;
+    try {
+      await rollFor(token, request.ability, request.dc, origin, activity?.messageSources ?? {}, request.key, request.advantage);
+    } finally {
+      if (button) button.disabled = game.messages.some(card => matchedRoll(card, request, token));
+    }
+  });
+}
+
 function addButton(message, html, request) {
   const context = verifyRequest(message, request);
   if (!context || !html?.querySelector || html.querySelector("[data-dla-saving-throw]")) return;
-  const { token, origin } = context;
-  if (game.messages.some(card => matchedRoll(card, request, token))) return;
+  if (game.messages.some(card => matchedRoll(card, request, context.token))) return;
   const button = document.createElement("button");
   button.type = "button";
   button.dataset.dlaSavingThrow = request.key;
   const ability = CONFIG.DND5E.abilities[request.ability].label;
   button.textContent = local("SpellSaveButton", { ability, dc: request.dc });
-  button.addEventListener("click", () => void runOnce(`${request.key}.player-save`, async () => {
-    if (game.messages.some(card => matchedRoll(card, request, token))) return;
-    const activity = origin?.getAssociatedActivity?.() ?? readDocument(request.activity);
-    button.disabled = true;
-    try {
-      await rollFor(token, request.ability, request.dc, origin, activity?.messageSources ?? {}, request.key, request.advantage);
-    } finally {
-      button.disabled = game.messages.some(card => matchedRoll(card, request, token));
-    }
-  }));
+  button.addEventListener("click", () => void performRequest(message, request, button));
   (html.querySelector(".message-content") ?? html).append(button);
 }
 
@@ -115,6 +121,8 @@ export function registerSpellSaves(supported, resume) {
   });
   Hooks.on("createChatMessage", message => {
     if (!supported()) return;
+    const incoming = message.getFlag(MODULE, "spellSaveRequest");
+    if (incoming?.recipient === game.user.id) void performRequest(message, incoming);
     const key = message.getFlag(MODULE, "spellSaveReceipt");
     if (!key) return;
     const entry = pending.get(key);

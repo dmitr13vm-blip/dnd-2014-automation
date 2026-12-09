@@ -28,8 +28,14 @@
     "rarity": "",
     "identified": true,
     "capacity": {
-      "type": "weight",
-      "value": 30
+      "weight": {
+        "value": 30,
+        "units": "lb"
+      },
+      "volume": {
+        "value": 1,
+        "units": "cubicFoot"
+      }
     },
     "currency": {
       "cp": 0,

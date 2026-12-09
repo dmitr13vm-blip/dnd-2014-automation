@@ -3,7 +3,7 @@
   "_key": "!items!DlaBgG934975fd5e",
   "type": "container",
   "name": "Monster Hunter’s Pack",
-  "img": "icons/containers/bags/pouch-leather-brown.webp",
+  "img": "icons/containers/bags/pack-leather-white-tan.webp",
   "effects": [],
   "system": {
     "identifier": "monster-hunters-pack",
@@ -14,7 +14,32 @@
     "description": {
       "value": "<p>A chest containing a crowbar, a hammer, three wooden stakes, a holy symbol, holy water, manacles, a steel mirror, an oil flask, a tinderbox, and three torches.</p>"
     },
-    "quantity": 1
+    "quantity": 1,
+    "weight": {
+      "value": 5.0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 2,
+      "denomination": "gp"
+    },
+    "capacity": {
+      "weight": {
+        "value": 30,
+        "units": "lb"
+      },
+      "volume": {
+        "value": 1,
+        "units": "cubicFoot"
+      }
+    },
+    "currency": {
+      "cp": 0,
+      "sp": 0,
+      "ep": 0,
+      "gp": 0,
+      "pp": 0
+    }
   },
   "flags": {
     "dnd-2014-automation": {
@@ -63,7 +88,9 @@
           "id": "DlaBag0200000007",
           "quantity": 3
         }
-      ]
+      ],
+      "limitedGearContainer": true,
+      "gearDetails": true
     }
   }
 }

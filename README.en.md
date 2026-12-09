@@ -1,4 +1,4 @@
-# D&D 2014 Automation 0.0.14
+# D&D 2014 Automation 0.0.15
 
 This first prototype targets Foundry VTT 14.369 and D&D 5e 6.1.2 with the 2014 (Legacy) rules. It ships its own 2014 Paladin class and shows Aura of Protection in the standard saving throw workflow and character sheet. English and Russian UI translations are provided.
 
@@ -18,9 +18,9 @@ Open **Game Settings → Configure Settings → D&D 2014 Automation → Module c
 
 Starting at paladin level 2, the character sheet receives all spells of eligible levels from the 2014 class list and its XGE and TCE additions. Use **Prepare Paladin Spells** to choose the spells to prepare. Oath spells unlock at their class levels and are always prepared.
 
-Target creatures before casting. If a cast calls for a save, the player who controls the target gets a request and rolls through the native Foundry dialog. The GM rolls for unassigned targets. Damage and healing use the native dialogs. Place persistent spell templates on the scene. Warding Bond copies the ward’s final damage, after its resistance, to the caster. The GM adjudicates the details of orders, divination and choices that depend on the scene.
+Target creatures before casting or select them from the cast prompt. The native saving throw dialog opens for the player who controls the target. The GM rolls for unassigned targets. Damage and healing use the native dialogs. Spell templates use Foundry 14 scene regions and can be placed after casting. Warding Bond copies the ward’s final damage, after resistance, to the caster. Direct HP decreases on a ward are also copied. The GM adjudicates the details of orders, divination and choices that depend on the scene.
 
-Drop the single **Half-Elf** entry onto the character sheet, choose a heritage, then choose its optional features and complete advancement. The same compendium offers 89 backgrounds. Complete the background’s choices to receive gear and coins automatically. **Rewarded** prompts for one language, one gaming set and one of three feats. The item you receive matches the gaming set selected for proficiency. Background-granted spells are tracked separately on the sheet. [Background index](https://dnd.su/backgrounds/)
+Drop the single **Half-Elf** entry onto the character sheet, choose a heritage, then choose its optional features and complete advancement. An existing Half-Elf can reopen the heritage choices from its character sheet. The same compendium offers 89 backgrounds. Complete the background’s choices to receive gear and coins automatically. **Rewarded** prompts for one language, one gaming set and one of three feats. The item you receive matches the gaming set selected for proficiency. Background-granted spells are tracked separately on the sheet. [Background index](https://dnd.su/backgrounds/)
 
 ## Paladin levels 1–6
 
@@ -32,7 +32,9 @@ The paladin, oath options, level 1–2 spells and Find Steed profiles come from 
 
 ## Edit rules on the native sheets
 
-Open the gear next to AC to edit the **Defense Fighting Style** formula in **Armor Class**. The formula applies with armor equipped, and the system adds the shield separately. **Tough** contributes an additive +2 per character level, attributed to the feat in the **Hit Points** dialog.
+Open the gear next to AC to edit the **Defense Fighting Style** formula in **Armor Class**. The formula applies with armor equipped, and the system adds the shield separately. **Tough** contributes an additive +2 per character level in **Hit Points**. Its description appears under **Features**.
+
+Pouches and glass bottles have native capacities and icons. Imported bottles are converted on opening an actor sheet. Unique story items with no published price or weight have estimates for play.
 
 Edit the damage or damage type of the **Sunlight Hypersensitivity** activity under **Vampire Weaknesses**. Deleting the activity disables its automatic damage and disadvantage. Running Water Damage and Regeneration also use their native activity formulas.
 
