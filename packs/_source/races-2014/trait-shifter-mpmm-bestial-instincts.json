@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR0ca71fa39508",
+  "_key": "!items!DlaR0ca71fa39508",
+  "name": "Bestial Instincts",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/29.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-shifter-mpmm-bestial-instincts",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Choose proficiency in Acrobatics, Athletics, Intimidation or Survival.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Звериные инстинкты",
+        "description": "<p>Выберите владение Акробатикой, Атлетикой, Запугиванием или Выживанием.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "shifter"
+    }
+  }
+}

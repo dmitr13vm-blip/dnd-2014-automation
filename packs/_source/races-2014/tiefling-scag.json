@@ -1,0 +1,1051 @@
+{
+  "_id": "DlaRdd570e45a278",
+  "_key": "!items!DlaRdd570e45a278",
+  "name": "Tiefling (SCAG)",
+  "img": "modules/dnd-2014-automation/assets/races/07.webp",
+  "type": "race",
+  "system": {
+    "identifier": "tiefling-scag",
+    "type": {
+      "value": "humanoid",
+      "subtype": "tiefling"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "SCAG",
+      "page": 118,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRea07e832a467": {
+        "_id": "DlaRea07e832a467",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgS58faaad885",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "cha"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 3,
+        "title": ""
+      },
+      "DlaR1d2e712c7b23": {
+        "_id": "DlaR1d2e712c7b23",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF5a8348585612",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "cha"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 5,
+        "title": ""
+      },
+      "DlaR6b6dbf632651": {
+        "_id": "DlaR6b6dbf632651",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgS2c099fb1ea",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "cha"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR4b8ae4c0ecd5": {
+        "_id": "DlaR4b8ae4c0ecd5",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 1,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 2,
+          "locked": [
+            "str",
+            "con",
+            "int",
+            "wis"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRf6db6a6881c1": {
+        "_id": "DlaRf6db6a6881c1",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR071826121c37": {
+        "_id": "DlaR071826121c37",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common",
+            "languages:exotic:infernal"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRa56404a8d71a": {
+        "_id": "DlaRa56404a8d71a",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR72da176af60e",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR9e8675a2b9a0",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Choose the ancestry or heritage for this book when adding the race.</p><h3>Devil&#x27;s Tongue</h3><p>Choose Devil&#x27;s Tongue, Hellfire, Infernal Legacy or Wings, with an independent Feral ability option. Wings replace the spell package.</p><p>Selected: Devil&#x27;s Tongue</p><p>Ability scores: INT +1, 1 choice(s) at +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Infernal.</p><p>Racial spellcasting: Charm Person (level 3), Enthrall (level 5), Vicious Mockery (level 1).</p><ul><li><strong>Hellish Resistance</strong> You resist fire damage.</li><li><strong>Devil&#x27;s Tongue</strong> You gain Vicious Mockery, Charm Person at level 3 and Enthrall at level 5 using Charisma.</li></ul><h3>Hellfire</h3><p>Choose Devil&#x27;s Tongue, Hellfire, Infernal Legacy or Wings, with an independent Feral ability option. Wings replace the spell package.</p><p>Selected: Hellfire</p><p>Ability scores: INT +1, 1 choice(s) at +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Infernal.</p><p>Racial spellcasting: Burning Hands (level 3), Darkness (level 5), Thaumaturgy (level 1).</p><ul><li><strong>Hellish Resistance</strong> You resist fire damage.</li><li><strong>Hellfire</strong> Burning Hands replaces Hellish Rebuke in your legacy spell list.</li></ul><h3>Infernal Legacy</h3><p>Choose Devil&#x27;s Tongue, Hellfire, Infernal Legacy or Wings, with an independent Feral ability option. Wings replace the spell package.</p><p>Selected: Infernal Legacy</p><p>Ability scores: INT +1, 1 choice(s) at +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Infernal.</p><p>Racial spellcasting: Hellish Rebuke (level 3), Darkness (level 5), Thaumaturgy (level 1).</p><ul><li><strong>Hellish Resistance</strong> You resist fire damage.</li></ul><h3>Winged</h3><p>Choose Devil&#x27;s Tongue, Hellfire, Infernal Legacy or Wings, with an independent Feral ability option. Wings replace the spell package.</p><p>Selected: Winged</p><p>Ability scores: INT +1, 1 choice(s) at +2.</p><p>Movement: walk 30 ft, fly 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Infernal.</p><ul><li><strong>Hellish Resistance</strong> You resist fire damage.</li><li><strong>Winged</strong> You have 30-foot flight, which you cannot use in heavy armor.</li></ul>"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaR523229e1602e",
+      "_key": "!items.effects!DlaRdd570e45a278.DlaR523229e1602e",
+      "name": "Tiefling",
+      "img": "modules/dnd-2014-automation/assets/races/07.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "fire"
+          }
+        ]
+      }
+    }
+  ],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "tiefling",
+        "book": "SCAG",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "feral": true
+        },
+        "spells": {
+          "charm-person": {
+            "level": 2
+          }
+        },
+        "expanded": {},
+        "sourcePage": 118
+      },
+      "contentLocale": {
+        "name": "Тифлинг (SCAG)",
+        "description": "<p>При добавлении расы выберите наследие или подрасу из этой книги.</p><h3>Дьявольский язык</h3><p>Выберите Дьявольский язык, Адское пламя, Инфернальное наследие или Крылья. Прибавки дикого тифлинга выбираются отдельно. Крылья заменяют пакет заклинаний.</p><p>Выбрано: Дьявольский язык</p><p>Характеристики: ИНТ +1, выбор 1 на +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Инфернальный.</p><p>Расовые заклинания: Очарование личности (уровень 3), Заворожить (уровень 5), Злая насмешка (уровень 1).</p><ul><li><strong>Адское сопротивление</strong> Сопротивление урону огнём.</li><li><strong>Дьявольский язык</strong> Получите «Злую насмешку», «Очарование личности» с 3-го и «Заворожить» с 5-го уровня, используя Харизму.</li></ul><h3>Адское пламя</h3><p>Выберите Дьявольский язык, Адское пламя, Инфернальное наследие или Крылья. Прибавки дикого тифлинга выбираются отдельно. Крылья заменяют пакет заклинаний.</p><p>Выбрано: Адское пламя</p><p>Характеристики: ИНТ +1, выбор 1 на +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Инфернальный.</p><p>Расовые заклинания: Огненные ладони (уровень 3), Тьма (уровень 5), Чудотворство (уровень 1).</p><ul><li><strong>Адское сопротивление</strong> Сопротивление урону огнём.</li><li><strong>Адское пламя</strong> «Огненные ладони» заменяют «Адское возмездие» в списке наследия.</li></ul><h3>Инфернальное наследие</h3><p>Выберите Дьявольский язык, Адское пламя, Инфернальное наследие или Крылья. Прибавки дикого тифлинга выбираются отдельно. Крылья заменяют пакет заклинаний.</p><p>Выбрано: Инфернальное наследие</p><p>Характеристики: ИНТ +1, выбор 1 на +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Инфернальный.</p><p>Расовые заклинания: Адское возмездие (уровень 3), Тьма (уровень 5), Чудотворство (уровень 1).</p><ul><li><strong>Адское сопротивление</strong> Сопротивление урону огнём.</li></ul><h3>Крылатый</h3><p>Выберите Дьявольский язык, Адское пламя, Инфернальное наследие или Крылья. Прибавки дикого тифлинга выбираются отдельно. Крылья заменяют пакет заклинаний.</p><p>Выбрано: Крылатый</p><p>Характеристики: ИНТ +1, выбор 1 на +2.</p><p>Скорости: ходьба 30 футов, полёт 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Инфернальный.</p><ul><li><strong>Адское сопротивление</strong> Сопротивление урону огнём.</li><li><strong>Крылатый</strong> Полёт на 30 футов, который недоступен в тяжёлом доспехе.</li></ul>"
+      },
+      "speciesVariants": {
+        "devil-s-tongue": {
+          "system": {
+            "identifier": "tiefling-scag",
+            "type": {
+              "value": "humanoid",
+              "subtype": "tiefling"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "SCAG",
+              "page": 118,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaRea07e832a467": {
+                "_id": "DlaRea07e832a467",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgS58faaad885",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 3,
+                "title": ""
+              },
+              "DlaR1d2e712c7b23": {
+                "_id": "DlaR1d2e712c7b23",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF5a8348585612",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 5,
+                "title": ""
+              },
+              "DlaR6b6dbf632651": {
+                "_id": "DlaR6b6dbf632651",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgS2c099fb1ea",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR4b8ae4c0ecd5": {
+                "_id": "DlaR4b8ae4c0ecd5",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 1,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 2,
+                  "points": 2,
+                  "locked": [
+                    "str",
+                    "con",
+                    "int",
+                    "wis"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRf6db6a6881c1": {
+                "_id": "DlaRf6db6a6881c1",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR071826121c37": {
+                "_id": "DlaR071826121c37",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common",
+                    "languages:exotic:infernal"
+                  ],
+                  "choices": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRa56404a8d71a": {
+                "_id": "DlaRa56404a8d71a",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR72da176af60e",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR9e8675a2b9a0",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Choose Devil&#x27;s Tongue, Hellfire, Infernal Legacy or Wings, with an independent Feral ability option. Wings replace the spell package.</p><p>Selected: Devil&#x27;s Tongue</p><p>Ability scores: INT +1, 1 choice(s) at +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Infernal.</p><p>Racial spellcasting: Charm Person (level 3), Enthrall (level 5), Vicious Mockery (level 1).</p><ul><li><strong>Hellish Resistance</strong> You resist fire damage.</li><li><strong>Devil&#x27;s Tongue</strong> You gain Vicious Mockery, Charm Person at level 3 and Enthrall at level 5 using Charisma.</li></ul>"
+            }
+          },
+          "effects": [
+            {
+              "_id": "DlaR523229e1602e",
+              "_key": "!items.effects!DlaRdd570e45a278.DlaR523229e1602e",
+              "name": "Tiefling",
+              "img": "modules/dnd-2014-automation/assets/races/07.webp",
+              "type": "base",
+              "transfer": true,
+              "system": {
+                "changes": [
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "fire"
+                  }
+                ]
+              }
+            }
+          ],
+          "flags": {
+            "speciesEdition": {
+              "family": "tiefling",
+              "book": "SCAG",
+              "option": "devil-s-tongue",
+              "label": "Devil's Tongue",
+              "labelRu": "Дьявольский язык",
+              "traits": {
+                "feral": true
+              },
+              "spells": {
+                "charm-person": {
+                  "level": 2
+                }
+              },
+              "expanded": {},
+              "sourcePage": 118
+            },
+            "contentLocale": {
+              "name": "Тифлинг (SCAG)",
+              "description": "<p>Выберите Дьявольский язык, Адское пламя, Инфернальное наследие или Крылья. Прибавки дикого тифлинга выбираются отдельно. Крылья заменяют пакет заклинаний.</p><p>Выбрано: Дьявольский язык</p><p>Характеристики: ИНТ +1, выбор 1 на +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Инфернальный.</p><p>Расовые заклинания: Очарование личности (уровень 3), Заворожить (уровень 5), Злая насмешка (уровень 1).</p><ul><li><strong>Адское сопротивление</strong> Сопротивление урону огнём.</li><li><strong>Дьявольский язык</strong> Получите «Злую насмешку», «Очарование личности» с 3-го и «Заворожить» с 5-го уровня, используя Харизму.</li></ul>"
+            }
+          }
+        },
+        "hellfire": {
+          "system": {
+            "identifier": "tiefling-scag",
+            "type": {
+              "value": "humanoid",
+              "subtype": "tiefling"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "SCAG",
+              "page": 118,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR9793aec3592d": {
+                "_id": "DlaR9793aec3592d",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgSf40c6d96c8",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 3,
+                "title": ""
+              },
+              "DlaR5f26d5bc915d": {
+                "_id": "DlaR5f26d5bc915d",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00030",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 5,
+                "title": ""
+              },
+              "DlaR628c969405a3": {
+                "_id": "DlaR628c969405a3",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00106",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRc976ddaa547b": {
+                "_id": "DlaRc976ddaa547b",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 1,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 2,
+                  "points": 2,
+                  "locked": [
+                    "str",
+                    "con",
+                    "int",
+                    "wis"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRb0c4cee2d9b8": {
+                "_id": "DlaRb0c4cee2d9b8",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR838831666150": {
+                "_id": "DlaR838831666150",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common",
+                    "languages:exotic:infernal"
+                  ],
+                  "choices": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRa33bc96ee8a2": {
+                "_id": "DlaRa33bc96ee8a2",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR72da176af60e",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR5f8e912d6402",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Choose Devil&#x27;s Tongue, Hellfire, Infernal Legacy or Wings, with an independent Feral ability option. Wings replace the spell package.</p><p>Selected: Hellfire</p><p>Ability scores: INT +1, 1 choice(s) at +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Infernal.</p><p>Racial spellcasting: Burning Hands (level 3), Darkness (level 5), Thaumaturgy (level 1).</p><ul><li><strong>Hellish Resistance</strong> You resist fire damage.</li><li><strong>Hellfire</strong> Burning Hands replaces Hellish Rebuke in your legacy spell list.</li></ul>"
+            }
+          },
+          "effects": [
+            {
+              "_id": "DlaR4f68b4e76813",
+              "_key": "!items.effects!DlaRdd570e45a278.DlaR4f68b4e76813",
+              "name": "Tiefling",
+              "img": "modules/dnd-2014-automation/assets/races/07.webp",
+              "type": "base",
+              "transfer": true,
+              "system": {
+                "changes": [
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "fire"
+                  }
+                ]
+              }
+            }
+          ],
+          "flags": {
+            "speciesEdition": {
+              "family": "tiefling",
+              "book": "SCAG",
+              "option": "hellfire",
+              "label": "Hellfire",
+              "labelRu": "Адское пламя",
+              "traits": {
+                "feral": true
+              },
+              "spells": {
+                "burning-hands": {
+                  "level": 2
+                }
+              },
+              "expanded": {},
+              "sourcePage": 118
+            },
+            "contentLocale": {
+              "name": "Тифлинг (SCAG)",
+              "description": "<p>Выберите Дьявольский язык, Адское пламя, Инфернальное наследие или Крылья. Прибавки дикого тифлинга выбираются отдельно. Крылья заменяют пакет заклинаний.</p><p>Выбрано: Адское пламя</p><p>Характеристики: ИНТ +1, выбор 1 на +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Инфернальный.</p><p>Расовые заклинания: Огненные ладони (уровень 3), Тьма (уровень 5), Чудотворство (уровень 1).</p><ul><li><strong>Адское сопротивление</strong> Сопротивление урону огнём.</li><li><strong>Адское пламя</strong> «Огненные ладони» заменяют «Адское возмездие» в списке наследия.</li></ul>"
+            }
+          }
+        },
+        "infernal-legacy": {
+          "system": {
+            "identifier": "tiefling-scag",
+            "type": {
+              "value": "humanoid",
+              "subtype": "tiefling"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "SCAG",
+              "page": 118,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR6921b1cbaec7": {
+                "_id": "DlaR6921b1cbaec7",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00028",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 3,
+                "title": ""
+              },
+              "DlaR5405698172fa": {
+                "_id": "DlaR5405698172fa",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00030",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 5,
+                "title": ""
+              },
+              "DlaR2debe0f47548": {
+                "_id": "DlaR2debe0f47548",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00106",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR8ad12e74c97b": {
+                "_id": "DlaR8ad12e74c97b",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 1,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 2,
+                  "points": 2,
+                  "locked": [
+                    "str",
+                    "con",
+                    "int",
+                    "wis"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRec94a3daa2e9": {
+                "_id": "DlaRec94a3daa2e9",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR32f1f07abbba": {
+                "_id": "DlaR32f1f07abbba",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common",
+                    "languages:exotic:infernal"
+                  ],
+                  "choices": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR6d15ff9009c1": {
+                "_id": "DlaR6d15ff9009c1",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR72da176af60e",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Choose Devil&#x27;s Tongue, Hellfire, Infernal Legacy or Wings, with an independent Feral ability option. Wings replace the spell package.</p><p>Selected: Infernal Legacy</p><p>Ability scores: INT +1, 1 choice(s) at +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Infernal.</p><p>Racial spellcasting: Hellish Rebuke (level 3), Darkness (level 5), Thaumaturgy (level 1).</p><ul><li><strong>Hellish Resistance</strong> You resist fire damage.</li></ul>"
+            }
+          },
+          "effects": [
+            {
+              "_id": "DlaRc6faaab88942",
+              "_key": "!items.effects!DlaRdd570e45a278.DlaRc6faaab88942",
+              "name": "Tiefling",
+              "img": "modules/dnd-2014-automation/assets/races/07.webp",
+              "type": "base",
+              "transfer": true,
+              "system": {
+                "changes": [
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "fire"
+                  }
+                ]
+              }
+            }
+          ],
+          "flags": {
+            "speciesEdition": {
+              "family": "tiefling",
+              "book": "SCAG",
+              "option": "infernal-legacy",
+              "label": "Infernal Legacy",
+              "labelRu": "Инфернальное наследие",
+              "traits": {
+                "feral": true
+              },
+              "spells": {
+                "hellish-rebuke": {
+                  "level": 2
+                }
+              },
+              "expanded": {},
+              "sourcePage": 118
+            },
+            "contentLocale": {
+              "name": "Тифлинг (SCAG)",
+              "description": "<p>Выберите Дьявольский язык, Адское пламя, Инфернальное наследие или Крылья. Прибавки дикого тифлинга выбираются отдельно. Крылья заменяют пакет заклинаний.</p><p>Выбрано: Инфернальное наследие</p><p>Характеристики: ИНТ +1, выбор 1 на +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Инфернальный.</p><p>Расовые заклинания: Адское возмездие (уровень 3), Тьма (уровень 5), Чудотворство (уровень 1).</p><ul><li><strong>Адское сопротивление</strong> Сопротивление урону огнём.</li></ul>"
+            }
+          }
+        },
+        "winged": {
+          "system": {
+            "identifier": "tiefling-scag",
+            "type": {
+              "value": "humanoid",
+              "subtype": "tiefling"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30,
+              "fly": 30
+            },
+            "source": {
+              "book": "SCAG",
+              "page": 118,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR7c7af9174533": {
+                "_id": "DlaR7c7af9174533",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 1,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 2,
+                  "points": 2,
+                  "locked": [
+                    "str",
+                    "con",
+                    "int",
+                    "wis"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR66518f5ba909": {
+                "_id": "DlaR66518f5ba909",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR482d2cbdb5be": {
+                "_id": "DlaR482d2cbdb5be",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common",
+                    "languages:exotic:infernal"
+                  ],
+                  "choices": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRe2fdbf781208": {
+                "_id": "DlaRe2fdbf781208",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR72da176af60e",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRcaef333eeab4",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Choose Devil&#x27;s Tongue, Hellfire, Infernal Legacy or Wings, with an independent Feral ability option. Wings replace the spell package.</p><p>Selected: Winged</p><p>Ability scores: INT +1, 1 choice(s) at +2.</p><p>Movement: walk 30 ft, fly 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Infernal.</p><ul><li><strong>Hellish Resistance</strong> You resist fire damage.</li><li><strong>Winged</strong> You have 30-foot flight, which you cannot use in heavy armor.</li></ul>"
+            }
+          },
+          "effects": [
+            {
+              "_id": "DlaRb5ace6544bd0",
+              "_key": "!items.effects!DlaRdd570e45a278.DlaRb5ace6544bd0",
+              "name": "Tiefling",
+              "img": "modules/dnd-2014-automation/assets/races/07.webp",
+              "type": "base",
+              "transfer": true,
+              "system": {
+                "changes": [
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "fire"
+                  }
+                ]
+              }
+            }
+          ],
+          "flags": {
+            "speciesEdition": {
+              "family": "tiefling",
+              "book": "SCAG",
+              "option": "winged",
+              "label": "Winged",
+              "labelRu": "Крылатый",
+              "traits": {
+                "flightArmor": [
+                  "heavy"
+                ],
+                "feral": true
+              },
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 118
+            },
+            "contentLocale": {
+              "name": "Тифлинг (SCAG)",
+              "description": "<p>Выберите Дьявольский язык, Адское пламя, Инфернальное наследие или Крылья. Прибавки дикого тифлинга выбираются отдельно. Крылья заменяют пакет заклинаний.</p><p>Выбрано: Крылатый</p><p>Характеристики: ИНТ +1, выбор 1 на +2.</p><p>Скорости: ходьба 30 футов, полёт 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Инфернальный.</p><ul><li><strong>Адское сопротивление</strong> Сопротивление урону огнём.</li><li><strong>Крылатый</strong> Полёт на 30 футов, который недоступен в тяжёлом доспехе.</li></ul>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR8eb20f9e4a17",
+  "_key": "!items!DlaR8eb20f9e4a17",
+  "name": "Duergar Magic",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/01.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-duergar-mpmm-duergar-magic",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>At level 3 enlarge yourself; at level 5 turn invisible. The recharge and spellcasting ability follow this book&#x27;s rules.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Магия двергаров",
+        "description": "<p>С 3-го уровня можно увеличить себя, с 5-го стать невидимым. Восстановление и характеристика зависят от версии книги.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "duergar"
+    }
+  }
+}

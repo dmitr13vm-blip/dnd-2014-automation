@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRe99dba3d799c",
+  "_key": "!items!DlaRe99dba3d799c",
+  "name": "Hex Magic",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/26.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-hexblood-vrgr-hex-magic",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Learn Disguise Self and Hex with a chosen mental spellcasting ability. Each has a free casting per long rest and can use spell slots.</p>"
+    },
+    "source": {
+      "book": "VRGR",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Ведьмовская магия",
+        "description": "<p>Изучите «Маскировку» и «Сглаз» с ментальной характеристикой на выбор. Каждое можно сотворить бесплатно раз за продолжительный отдых и с ячейкой.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "hexblood"
+    }
+  }
+}

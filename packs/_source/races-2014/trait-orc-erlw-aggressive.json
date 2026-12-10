@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR2d980d3c4b21",
+  "_key": "!items!DlaR2d980d3c4b21",
+  "name": "Aggressive",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/20.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-orc-erlw-aggressive",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>As a bonus action move up to your speed toward a visible or audible enemy, ending closer to it.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Агрессивность",
+        "description": "<p>Бонусным действием переместитесь на свою скорость к видимому или слышимому противнику и закончите ближе к нему.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "orc"
+    }
+  }
+}

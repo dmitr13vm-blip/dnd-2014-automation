@@ -1,0 +1,162 @@
+{
+  "_id": "DlaR52ee14096175",
+  "_key": "!items!DlaR52ee14096175",
+  "name": "Shadar-kai (MPMM)",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "type": "race",
+  "system": {
+    "identifier": "shadar-kai-mpmm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "shadar-kai"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "MPMM",
+      "page": 31,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRf3334274223e": {
+        "_id": "DlaRf3334274223e",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR7c157ec95216": {
+        "_id": "DlaR7c157ec95216",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRb6fcafdedc88": {
+        "_id": "DlaRb6fcafdedc88",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:prc",
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRa3a3664fde68": {
+        "_id": "DlaRa3a3664fde68",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRb4371d38d378",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR9b9e371a3a4f",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR44704bc62236",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRcb6ca1725e79",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRafbcd0f26bfd",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Flexible increases. Blessing has proficiency bonus uses per long rest and inherits updated Trance choices.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><ul><li><strong>Blessing of the Raven Queen</strong> As a bonus action teleport up to 30 feet to a visible empty space. Starting at level 3 you resist all damage until the start of your next turn after teleporting.</li><li><strong>Fey Ancestry</strong> You have advantage on saving throws against charm. The ability to resist magical sleep applies when the printing grants it.</li><li><strong>Keen Senses</strong> You are proficient in Perception.</li><li><strong>Necrotic Resistance</strong> You resist necrotic damage.</li><li><strong>Trance</strong> Meditate for four hours instead of sleeping. Later printings may also grant temporary weapon or tool proficiencies.</li></ul>"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaRa2d2c96af2bb",
+      "_key": "!items.effects!DlaR52ee14096175.DlaRa2d2c96af2bb",
+      "name": "Shadar-kai",
+      "img": "modules/dnd-2014-automation/assets/races/02.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "necrotic"
+          }
+        ]
+      }
+    }
+  ],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "shadar-kai",
+        "book": "MPMM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 31
+      },
+      "contentLocale": {
+        "name": "Шадар-кай (MPMM)",
+        "description": "<p>Гибкие прибавки. Применений благословения за продолжительный отдых по бонусу владения. Транс включает обновлённый выбор владений.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><ul><li><strong>Благословение Королевы Воронов</strong> Бонусным действием телепортируйтесь на 30 футов в видимое свободное место. С 3-го уровня после телепортации сопротивляйтесь всему урону до начала следующего хода.</li><li><strong>Наследие фей</strong> Преимущество против очарования. Защита от магического сна действует в версиях, где она указана.</li><li><strong>Обострённые чувства</strong> Вы владеете Восприятием.</li><li><strong>Некротическое сопротивление</strong> Сопротивление некротическому урону.</li><li><strong>Транс</strong> Медитируйте четыре часа вместо сна. Поздние версии также могут давать временные владения оружием и инструментами.</li></ul>"
+      }
+    }
+  }
+}

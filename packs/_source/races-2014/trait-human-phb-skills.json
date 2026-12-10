@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRcf121e968bc8",
+  "_key": "!items!DlaRcf121e968bc8",
+  "name": "Skills",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/00.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-human-phb-skills",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Choose one skill proficiency.</p>"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Навыки",
+        "description": "<p>Выберите владение одним навыком.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "human"
+    }
+  }
+}

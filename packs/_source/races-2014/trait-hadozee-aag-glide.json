@@ -1,0 +1,46 @@
+{
+  "_id": "DlaR81cca0d95a6e",
+  "_key": "!items!DlaR81cca0d95a6e",
+  "name": "Glide",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/29.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-hadozee-aag-glide",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>On falling at least 10 feet, spend your reaction to move up to your walking speed horizontally and take no damage from the fall.</p>"
+    },
+    "source": {
+      "book": "AAG",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaR033731ea4cc2": {
+        "_id": "DlaR033731ea4cc2",
+        "type": "utility",
+        "name": "Glide",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Планирование",
+        "description": "<p>При падении минимум на 10 футов реакцией переместитесь горизонтально на скорость ходьбы и избегите урона от падения.</p>",
+        "activities": {
+          "DlaR033731ea4cc2": "Планирование"
+        }
+      },
+      "speciesFamily": "hadozee",
+      "speciesTrait": "glide"
+    }
+  }
+}

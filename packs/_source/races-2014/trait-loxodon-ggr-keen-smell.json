@@ -1,0 +1,33 @@
+{
+  "_id": "DlaR1806533b5813",
+  "_key": "!items!DlaR1806533b5813",
+  "name": "Keen Smell",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/25.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-loxodon-ggr-keen-smell",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Advantage on Perception, Survival and Investigation checks that rely on smell.</p>"
+    },
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Острый нюх",
+        "description": "<p>Преимущество на Восприятие, Выживание и Расследование, если они опираются на обоняние.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "loxodon",
+      "speciesTrait": "keen-smell"
+    }
+  }
+}

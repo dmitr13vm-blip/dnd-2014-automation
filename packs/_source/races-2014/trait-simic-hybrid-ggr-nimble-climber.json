@@ -1,0 +1,50 @@
+{
+  "_id": "DlaR843091c1ae64",
+  "_key": "!items!DlaR843091c1ae64",
+  "name": "Nimble Climber",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "effects": [
+    {
+      "_id": "DlaR82076cb06b4d",
+      "_key": "!items.effects!DlaR843091c1ae64.DlaR82076cb06b4d",
+      "name": "Ловкий древолаз",
+      "img": "modules/dnd-2014-automation/assets/races/31.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.climb",
+            "type": "override",
+            "value": "@attributes.movement.walk"
+          }
+        ]
+      }
+    }
+  ],
+  "system": {
+    "identifier": "trait-simic-hybrid-ggr-nimble-climber",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Gain a climbing speed equal to your walking speed.</p>"
+    },
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Ловкий древолаз",
+        "description": "<p>Скорость лазания равна ходьбе.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "simic-hybrid"
+    }
+  }
+}

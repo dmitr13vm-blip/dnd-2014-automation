@@ -1,0 +1,133 @@
+{
+  "_id": "DlaR9f90b65a14fd",
+  "_key": "!items!DlaR9f90b65a14fd",
+  "name": "Tabaxi (VGM)",
+  "img": "modules/dnd-2014-automation/assets/races/22.webp",
+  "type": "race",
+  "system": {
+    "identifier": "tabaxi-vgm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "tabaxi"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30,
+      "climb": 20
+    },
+    "source": {
+      "book": "VGM",
+      "page": 113,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRea8ddb11088c": {
+        "_id": "DlaRea8ddb11088c",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 2,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 1
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR40b1b2cdb645": {
+        "_id": "DlaR40b1b2cdb645",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR30bc94692871": {
+        "_id": "DlaR30bc94692871",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:prc",
+            "skills:ste",
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:standard:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR2e11f08ef9b2": {
+        "_id": "DlaR2e11f08ef9b2",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR0923fe796137",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR406f6b4cfc29",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR7a94d939edd2",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Dexterity +2 and Charisma +1, fixed 20-ft climb and d4 claws.</p><p>Ability scores: DEX +2, CHA +1.</p><p>Movement: walk 30 ft, climb 20 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><ul><li><strong>Feline Agility</strong> Double speed for this turn. To use it again, spend one turn moving zero feet.</li><li><strong>Cat&#x27;s Claws</strong> Your claws can make slashing unarmed strikes.</li><li><strong>Cat&#x27;s Talents</strong> You gain proficiency in Perception and Stealth.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "tabaxi",
+        "book": "VGM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 113
+      },
+      "contentLocale": {
+        "name": "Табакси (VGM)",
+        "description": "<p>Ловкость +2 и Харизма +1, лазание 20 футов и когти к4.</p><p>Характеристики: ЛОВ +2, ХАР +1.</p><p>Скорости: ходьба 30 футов, лазание 20 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><ul><li><strong>Кошачья подвижность</strong> Удвойте скорость на этот ход. Для повторного применения проведите ход, не перемещаясь.</li><li><strong>Кошачьи когти</strong> Когтями можно наносить рубящие безоружные удары.</li><li><strong>Кошачьи таланты</strong> Вы владеете Восприятием и Скрытностью.</li></ul>"
+      }
+    }
+  }
+}

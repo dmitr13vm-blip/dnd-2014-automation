@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR97c369722397",
+  "_key": "!items!DlaR97c369722397",
+  "name": "Fire Resistance",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-genasi-mpmm-fire-resistance",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You resist fire damage.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Сопротивление огню",
+        "description": "<p>Сопротивление урону огнём.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "genasi"
+    }
+  }
+}

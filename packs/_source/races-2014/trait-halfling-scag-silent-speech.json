@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR8e97f930924b",
+  "_key": "!items!DlaR8e97f930924b",
+  "name": "Silent Speech",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/03.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-halfling-scag-silent-speech",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Speak telepathically with one creature within 30 feet if you share a language.</p>"
+    },
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Безмолвная речь",
+        "description": "<p>Говорите телепатически с одним существом в 30 футах, если у вас есть общий язык.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "halfling"
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "_id": "DlaR75af9a226828",
+  "name": "Greater Invisibility",
+  "type": "spell",
+  "system": {
+    "description": {
+      "value": "<p>The touched creature and its gear are invisible while you concentrate, even when it attacks or casts spells.</p>"
+    },
+    "source": {
+      "custom": "",
+      "book": "PHB",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2014"
+    },
+    "activation": {
+      "type": "action",
+      "condition": "",
+      "value": 1
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "",
+        "contiguous": false,
+        "type": ""
+      }
+    },
+    "range": {
+      "units": "touch",
+      "special": ""
+    },
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "level": 4,
+    "school": "ill",
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "preparation": {
+      "mode": "prepared",
+      "prepared": false
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "concentration"
+    ],
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "effects": [
+          {
+            "_id": "lhYVl4DD9jyS5gcn"
+          }
+        ],
+        "range": {
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "sort": 0
+      }
+    },
+    "identifier": "greater-invisibility"
+  },
+  "sort": 0,
+  "flags": {
+    "dnd-2014-automation": {
+      "originSpell": true,
+      "contentLocale": {
+        "name": "Высшая невидимость",
+        "description": "<p>Существо и его снаряжение невидимы, пока вы концентрируетесь, в том числе при атаке и сотворении заклинаний.</p>"
+      }
+    }
+  },
+  "img": "icons/creatures/magical/spirit-undead-ghost-purple.webp",
+  "effects": [
+    {
+      "name": "Greater Invisibility",
+      "origin": "Compendium.dnd5e.spells.Item.tEpDmYZNGc9f5OhJ",
+      "duration": {
+        "value": 1,
+        "units": "minutes",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "disabled": true,
+      "_id": "lhYVl4DD9jyS5gcn",
+      "description": "<p>You become &amp;reference[Invisible apply=false] until the spell ends. Anything you are wearing or carrying is invisible as long as it is on your person.</p>",
+      "transfer": false,
+      "statuses": [
+        "invisible"
+      ],
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "tint": "#ffffff",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.361",
+        "systemId": "dnd5e",
+        "systemVersion": "6.0.0",
+        "createdTime": 1781379000294,
+        "modifiedTime": 1781379000294,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "exportSource": null
+      },
+      "img": "icons/creatures/magical/spirit-undead-ghost-purple.webp",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "sort": 0,
+      "showIcon": 2,
+      "start": null,
+      "folder": null,
+      "_key": "!items.effects!DlaR75af9a226828.lhYVl4DD9jyS5gcn"
+    }
+  ],
+  "_key": "!items!DlaR75af9a226828"
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "DlaRd3c502ccb1e9",
+  "_key": "!items!DlaRd3c502ccb1e9",
+  "name": "Hunter's Intuition",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/05.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-half-orc-erlw-hunter-s-intuition",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Add d4 to Perception and Survival checks.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Интуиция охотника",
+        "description": "<p>Добавьте к4 к Восприятию и Выживанию.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "half-orc",
+      "speciesTrait": "hunter-s-intuition"
+    }
+  }
+}

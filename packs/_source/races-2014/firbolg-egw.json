@@ -1,0 +1,185 @@
+{
+  "_id": "DlaR28fff333687b",
+  "_key": "!items!DlaR28fff333687b",
+  "name": "Firbolg (EGW)",
+  "img": "modules/dnd-2014-automation/assets/races/25.webp",
+  "type": "race",
+  "system": {
+    "identifier": "firbolg-egw",
+    "type": {
+      "value": "humanoid",
+      "subtype": "firbolg"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "EGW",
+      "page": 169,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR78eb8aaa1ae2": {
+        "_id": "DlaR78eb8aaa1ae2",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00005",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "wis"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "sr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR449e30a47fef": {
+        "_id": "DlaR449e30a47fef",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgS8d0ed0cf3a",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "wis"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "sr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRdd44cec8c406": {
+        "_id": "DlaRdd44cec8c406",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 1,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 2,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRd2644c0ea8cf": {
+        "_id": "DlaRd2644c0ea8cf",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRa97d3c7dfe9e": {
+        "_id": "DlaRa97d3c7dfe9e",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common",
+            "languages:standard:elvish",
+            "languages:standard:giant"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRf57009701d14": {
+        "_id": "DlaRf57009701d14",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR9e01271e9c68",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR2d6e9c832bcb",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRdb8978924c51",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR8c5989c5897e",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>This printing uses the species features from VGM.</p><p>Ability scores: STR +1, WIS +2.</p><p>Movement: walk 30 ft.</p><p>Languages: Common, Elvish, Giant.</p><p>Racial spellcasting: Detect Magic (level 1), Disguise Self (level 1).</p><ul><li><strong>Firbolg Magic</strong> Cast Detect Magic and Disguise Self with your racial casting ability. Your disguise can make you appear shorter than the spell normally allows.</li><li><strong>Hidden Step</strong> As a bonus action become invisible until your next turn starts or until you attack, deal damage or force a save.</li><li><strong>Powerful Build</strong> Count one size larger for carrying capacity and the weight you can push, drag or lift.</li><li><strong>Speech of Beast and Leaf</strong> Beasts and plants can understand your simple meanings, and you have advantage on Charisma checks to influence them.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "firbolg",
+        "book": "EGW",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 169
+      },
+      "contentLocale": {
+        "name": "Фирболг (EGW)",
+        "description": "<p>В этой публикации действуют особенности расы из VGM.</p><p>Характеристики: СИЛ +1, МДР +2.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий, Эльфийский, Великаний.</p><p>Расовые заклинания: Обнаружение магии (уровень 1), Маскировка (уровень 1).</p><ul><li><strong>Магия фирболгов</strong> Применяйте «Обнаружение магии» и «Маскировку» с расовой характеристикой. В облике можно выглядеть ниже, чем обычно позволяет заклинание.</li><li><strong>Скрытый шаг</strong> Бонусным действием станьте невидимым до начала следующего хода, атаки, нанесения урона или вынужденного спасброска.</li><li><strong>Могучее телосложение</strong> Для переноски, толкания, перетаскивания и подъёма груза считайтесь на категорию крупнее.</li><li><strong>Речь зверя и листа</strong> Звери и растения понимают ваши простые мысли. Преимущество на проверки Харизмы для влияния на них.</li></ul>"
+      }
+    }
+  }
+}

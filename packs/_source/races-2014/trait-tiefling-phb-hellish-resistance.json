@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR7c7a2ed8d6ae",
+  "_key": "!items!DlaR7c7a2ed8d6ae",
+  "name": "Hellish Resistance",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/07.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-tiefling-phb-hellish-resistance",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You resist fire damage.</p>"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Адское сопротивление",
+        "description": "<p>Сопротивление урону огнём.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "tiefling"
+    }
+  }
+}

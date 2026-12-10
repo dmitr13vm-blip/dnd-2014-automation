@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR5bcbad3f0313",
+  "_key": "!items!DlaR5bcbad3f0313",
+  "name": "Cantrip",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-elf-phb-cantrip",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Choose one Wizard cantrip. Intelligence is its spellcasting ability.</p>"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Заговор",
+        "description": "<p>Выберите один заговор волшебника с Интеллектом.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "elf"
+    }
+  }
+}

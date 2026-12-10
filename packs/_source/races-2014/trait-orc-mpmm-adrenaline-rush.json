@@ -1,0 +1,65 @@
+{
+  "_id": "DlaR4e4742c71a51",
+  "_key": "!items!DlaR4e4742c71a51",
+  "name": "Adrenaline Rush",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/20.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-orc-mpmm-adrenaline-rush",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Dash as a bonus action and gain temporary HP equal to proficiency. Proficiency uses per long rest.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaR3e0ca13e75d3": {
+        "_id": "DlaR3e0ca13e75d3",
+        "type": "utility",
+        "name": "Adrenaline Rush",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Прилив адреналина",
+        "description": "<p>Рывок бонусным действием даёт временные хиты по бонусу владения. Число применений равно владению за продолжительный отдых.</p>",
+        "activities": {
+          "DlaR3e0ca13e75d3": "Прилив адреналина"
+        }
+      },
+      "speciesFamily": "orc",
+      "speciesTrait": "adrenaline-rush"
+    }
+  }
+}

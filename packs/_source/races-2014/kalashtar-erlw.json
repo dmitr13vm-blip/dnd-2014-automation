@@ -1,0 +1,153 @@
+{
+  "_id": "DlaRbef1f694d122",
+  "_key": "!items!DlaRbef1f694d122",
+  "name": "Kalashtar (ERLW)",
+  "img": "modules/dnd-2014-automation/assets/races/00.webp",
+  "type": "race",
+  "system": {
+    "identifier": "kalashtar-erlw",
+    "type": {
+      "value": "humanoid",
+      "subtype": "kalashtar"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "ERLW",
+      "page": 29,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR3b07aa0dfaf1": {
+        "_id": "DlaR3b07aa0dfaf1",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 2,
+            "cha": 1
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRaf67d797fc8c": {
+        "_id": "DlaRaf67d797fc8c",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR9a6cef6a76e5": {
+        "_id": "DlaR9a6cef6a76e5",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common",
+            "languages:exotic:quori"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:standard:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR88cb37ccc095": {
+        "_id": "DlaR88cb37ccc095",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR876b608fde6f",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR8e0208c8e657",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRd4812c52bf6e",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRf008660a20c8",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Ability scores: WIS +2, CHA +1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common, Quori.</p><ul><li><strong>Dual Mind</strong> You have advantage on Wisdom saving throws.</li><li><strong>Mental Discipline</strong> Advantage against charm and fear.</li><li><strong>Mind Link</strong> Speak telepathically within a distance based on character level; use an action to let a creature reply for a limited time.</li><li><strong>Severed from Dreams</strong> You are immune to magical spells and effects requiring you to dream.</li></ul>"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaRc5d25cbba2af",
+      "_key": "!items.effects!DlaRbef1f694d122.DlaRc5d25cbba2af",
+      "name": "Kalashtar",
+      "img": "modules/dnd-2014-automation/assets/races/00.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "psychic"
+          }
+        ]
+      }
+    }
+  ],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "kalashtar",
+        "book": "ERLW",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 29
+      },
+      "contentLocale": {
+        "name": "Калаштар (ERLW)",
+        "description": "<p>Характеристики: МДР +2, ХАР +1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий, Куори.</p><ul><li><strong>Двойной разум</strong> Преимущество на спасброски Мудрости.</li><li><strong>Ментальная дисциплина</strong> Преимущество против очарования и испуга.</li><li><strong>Связь разумов</strong> Говорите телепатически на расстоянии от уровня персонажа. Действием можно временно позволить собеседнику отвечать.</li><li><strong>Отрезанный от снов</strong> Иммунитет к заклинаниям и эффектам, которым нужно, чтобы вы видели сны.</li></ul>"
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "_id": "DlaRe6fab6b73529",
+  "_key": "!items!DlaRe6fab6b73529",
+  "name": "Mental Discipline",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/28.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-gith-mtf-mental-discipline",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Advantage against charm and fear.</p>"
+    },
+    "source": {
+      "book": "MTF",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Ментальная дисциплина",
+        "description": "<p>Преимущество против очарования и испуга.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "gith",
+      "speciesSave": {
+        "statuses": [
+          "charmed",
+          "frightened"
+        ]
+      }
+    }
+  }
+}

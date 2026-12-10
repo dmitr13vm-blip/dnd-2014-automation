@@ -1,0 +1,142 @@
+{
+  "_id": "DlaR6ef047cf4fc5",
+  "_key": "!items!DlaR6ef047cf4fc5",
+  "name": "Changeling (MPMM)",
+  "img": "modules/dnd-2014-automation/assets/races/13.webp",
+  "type": "race",
+  "system": {
+    "identifier": "changeling-mpmm",
+    "type": {
+      "value": "fey",
+      "subtype": ""
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "MPMM",
+      "page": 10,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR3ef1a6796bf3": {
+        "_id": "DlaR3ef1a6796bf3",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR5723a31faecc": {
+        "_id": "DlaR5723a31faecc",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm",
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRd704a3c5198c": {
+        "_id": "DlaRd704a3c5198c",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "skills:dec",
+                "skills:ins",
+                "skills:itm",
+                "skills:prf",
+                "skills:per"
+              ]
+            },
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR03e3d54799ea": {
+        "_id": "DlaR03e3d54799ea",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR9ba614250b68",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR50f3cda84964",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Fey with a Small or Medium starting size. Shapechanger may switch between those sizes, and the skill list includes Performance.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common.</p><ul><li><strong>Changeling Instincts</strong> Choose two proficiencies from the skills in the advancement step.</li><li><strong>Shapechanger</strong> Use an action to change appearance and voice. The rules for changing size follow the chosen printing.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "changeling",
+        "book": "MPMM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 10
+      },
+      "contentLocale": {
+        "name": "Подменыш (MPMM)",
+        "description": "<p>Фея Маленького или Среднего размера. При смене облика можно переключаться между ними. В списке навыков есть Выступление.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий.</p><ul><li><strong>Инстинкты подменыша</strong> Выберите два владения из списка навыков в окне развития.</li><li><strong>Меняющий облик</strong> Действием меняйте внешность и голос. Правила смены размера зависят от книги.</li></ul>"
+      }
+    }
+  }
+}

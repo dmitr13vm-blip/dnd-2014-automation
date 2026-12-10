@@ -1,0 +1,107 @@
+{
+  "_id": "DlaR4db385f3c06b",
+  "_key": "!items!DlaR4db385f3c06b",
+  "name": "Black Draconic Ancestry",
+  "img": "modules/dnd-2014-automation/assets/races/08.webp",
+  "type": "feat",
+  "effects": [],
+  "system": {
+    "identifier": "breath-wildemount-black",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Exhale acid damage in a 30-foot line. The save DC is 8 + Constitution modifier + proficiency, for half damage on a success. The initial 2d6 increases at higher levels.</p><p>Use an action. Recover on a short or long rest.</p>"
+    },
+    "source": {
+      "book": "EGW",
+      "rules": "2014"
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "activities": {
+      "DlaR781500b656e4": {
+        "_id": "DlaR781500b656e4",
+        "name": "Breath Weapon",
+        "type": "save",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "8 + @abilities.con.mod + @prof"
+          }
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        },
+        "range": {
+          "units": "self",
+          "override": true
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "type": "creature"
+          },
+          "template": {
+            "type": "line",
+            "size": "30",
+            "width": "5",
+            "units": "ft"
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(2 + floor(max(@details.level - 1, 0) / 5))d6"
+              },
+              "types": [
+                "acid"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Чёрный драконий предок",
+        "description": "<p>Дыхание наносит урон типа «кислота» в линии 30 футов. Сл равна 8 + Телосложение + владение. Успешный спасбросок уменьшает урон вдвое. Базовый урон 2к6 растёт с уровнем.</p><p>Дыхание занимает действие и восстанавливается за короткий или продолжительный отдых.</p>",
+        "activities": {
+          "DlaR781500b656e4": "Дыхание"
+        }
+      },
+      "speciesActivity": "breath",
+      "speciesBreath": {
+        "damage": "acid",
+        "group": "wildemount"
+      }
+    }
+  }
+}

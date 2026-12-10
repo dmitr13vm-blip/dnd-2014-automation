@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRf5409c3806da",
+  "_key": "!items!DlaRf5409c3806da",
+  "name": "Spider Climb",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/07.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-dhampir-vrgr-spider-climb",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Climb at a speed equal to walking. At level 3 move across walls and ceilings without using your hands.</p>"
+    },
+    "source": {
+      "book": "VRGR",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Паучье лазание",
+        "description": "<p>Лазайте со скоростью ходьбы. С 3-го уровня двигайтесь по стенам и потолкам без помощи рук.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "dhampir"
+    }
+  }
+}

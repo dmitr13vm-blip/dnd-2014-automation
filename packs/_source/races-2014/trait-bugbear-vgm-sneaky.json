@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR8851901f0d9d",
+  "_key": "!items!DlaR8851901f0d9d",
+  "name": "Sneaky",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/11.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-bugbear-vgm-sneaky",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You are proficient in Stealth; in MPMM your body can fit through a Small creature&#x27;s space.</p>"
+    },
+    "source": {
+      "book": "VGM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Скрытный",
+        "description": "<p>Владение Скрытностью. В MPMM вы также проходите через проёмы для Маленьких существ.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "bugbear"
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "_id": "DlaRadc2ab23cf77",
+  "_key": "!items!DlaRadc2ab23cf77",
+  "name": "Eladrin (MPMM)",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "type": "race",
+  "system": {
+    "identifier": "eladrin-mpmm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "eladrin"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "MPMM",
+      "page": 13,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR6816215d7ba9": {
+        "_id": "DlaR6816215d7ba9",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR6bdb9954bc35": {
+        "_id": "DlaR6bdb9954bc35",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRe4e300672f05": {
+        "_id": "DlaRe4e300672f05",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:prc",
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRf9b362abea50": {
+        "_id": "DlaRf9b362abea50",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR9e3ac459621f",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRbe2c9828827c",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR8820d0ecb92f",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR5acea9abd75b",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Fey Step has proficiency bonus uses per long rest. The season still changes its rider at level 3, with a choice of mental ability for its DC.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><ul><li><strong>Fey Ancestry</strong> You have advantage on saving throws against charm. The ability to resist magical sleep applies when the printing grants it.</li><li><strong>Fey Step</strong> Teleport 30 feet to a visible vacant space. In seasonal printings, level 3 unlocks the selected season&#x27;s rider.</li><li><strong>Keen Senses</strong> You are proficient in Perception.</li><li><strong>Trance</strong> Meditate for four hours instead of sleeping. Later printings may also grant temporary weapon or tool proficiencies.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "eladrin",
+        "book": "MPMM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ],
+          "season": true
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 13
+      },
+      "contentLocale": {
+        "name": "Эладрин (MPMM)",
+        "description": "<p>Число применений «Шага феи» за продолжительный отдых равно бонусу владения. С 3-го уровня эффект зависит от сезона. Характеристику для Сл можно выбрать.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><ul><li><strong>Наследие фей</strong> Преимущество против очарования. Защита от магического сна действует в версиях, где она указана.</li><li><strong>Шаг феи</strong> Телепортируйтесь на 30 футов в видимое свободное место. У сезонных эладринов с 3-го уровня действует эффект выбранного сезона.</li><li><strong>Обострённые чувства</strong> Вы владеете Восприятием.</li><li><strong>Транс</strong> Медитируйте четыре часа вместо сна. Поздние версии также могут давать временные владения оружием и инструментами.</li></ul>"
+      }
+    }
+  }
+}

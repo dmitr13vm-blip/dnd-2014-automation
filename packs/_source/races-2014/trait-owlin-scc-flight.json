@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR8627519c5123",
+  "_key": "!items!DlaR8627519c5123",
+  "name": "Flight",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/33.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-owlin-scc-flight",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Your species grants flight. The speed and armor restrictions follow the selected book.</p>"
+    },
+    "source": {
+      "book": "SCC",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Полёт",
+        "description": "<p>Раса даёт полёт. Скорость и ограничения доспехов зависят от выбранной книги.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "owlin"
+    }
+  }
+}

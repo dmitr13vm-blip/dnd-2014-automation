@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR2b1425c26cd8",
+  "_key": "!items!DlaR2b1425c26cd8",
+  "name": "Natural Illusionist",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/04.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-gnome-phb-natural-illusionist",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Use Intelligence to cast Minor Illusion.</p>"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Природный иллюзионист",
+        "description": "<p>Сотворяйте «Малую иллюзию» с Интеллектом.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "gnome"
+    }
+  }
+}

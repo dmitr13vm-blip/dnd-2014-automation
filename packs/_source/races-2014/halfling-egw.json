@@ -1,0 +1,216 @@
+{
+  "_id": "DlaR4ce7a35f7e9b",
+  "_key": "!items!DlaR4ce7a35f7e9b",
+  "name": "Halfling (EGW)",
+  "img": "modules/dnd-2014-automation/assets/races/03.webp",
+  "type": "race",
+  "system": {
+    "identifier": "halfling-egw",
+    "type": {
+      "value": "humanoid",
+      "subtype": "halfling"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 25
+    },
+    "source": {
+      "book": "EGW",
+      "page": 164,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR363a41173ede": {
+        "_id": "DlaR363a41173ede",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgS5843de1181",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "wis"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 3,
+        "title": ""
+      },
+      "DlaRed430771af72": {
+        "_id": "DlaRed430771af72",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFe25bc20f75ac",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "wis"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 5,
+        "title": ""
+      },
+      "DlaR4d83f9dde842": {
+        "_id": "DlaR4d83f9dde842",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgSf974177565",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "wis"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR48edb2b6d528": {
+        "_id": "DlaR48edb2b6d528",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 2,
+            "con": 0,
+            "int": 0,
+            "wis": 1,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRb090985c6a8d": {
+        "_id": "DlaRb090985c6a8d",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR05f4a1bfa95d": {
+        "_id": "DlaR05f4a1bfa95d",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common",
+            "languages:standard:halfling"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR1a356f3415ac": {
+        "_id": "DlaR1a356f3415ac",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR4fb86a3e4d88",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR499758a0bd63",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR5b2aa7b48789",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR078dc81fbeae",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRe0352ee1d6ac",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Lotusden, a character option from EGW.</p><p>Selected: Lotusden</p><p>Ability scores: DEX +2, WIS +1.</p><p>Movement: walk 25 ft.</p><p>Languages: Common, Halfling.</p><p>Racial spellcasting: Entangle (level 3), Spike Growth (level 5), Druidcraft (level 1).</p><ul><li><strong>Lucky</strong> Reroll a natural 1 on an attack, check or save and use the new result.</li><li><strong>Brave</strong> You have advantage on saves against being frightened.</li><li><strong>Halfling Nimbleness</strong> Move through the space of a creature larger than you.</li><li><strong>Child of the Wood</strong> Learn Druidcraft, Entangle at level 3 and Spike Growth at level 5 using Wisdom.</li><li><strong>Timberwalk</strong> Moving through nonmagical plants costs no extra movement, and tracking you is harder.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "halfling",
+        "book": "EGW",
+        "option": "lotusden",
+        "label": "Lotusden",
+        "labelRu": "Лотосовый",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 164
+      },
+      "contentLocale": {
+        "name": "Полурослик (EGW)",
+        "description": "<p>Лотосовый, вариант из EGW.</p><p>Выбрано: Лотосовый</p><p>Характеристики: ЛОВ +2, МДР +1.</p><p>Скорости: ходьба 25 футов.</p><p>Языки: Общий, Полуросликов.</p><p>Расовые заклинания: Опутывание (уровень 3), Шипы (уровень 5), Искусство друидов (уровень 1).</p><ul><li><strong>Везучий</strong> Перебросьте натуральную 1 на атаке, проверке или спасброске и используйте новый итог.</li><li><strong>Храбрый</strong> Преимущество на спасброски против испуга.</li><li><strong>Проворство полурослика</strong> Вы можете проходить через пространство более крупного существа.</li><li><strong>Дитя леса</strong> Изучите «Искусство друидов», «Опутывание» с 3-го и «Шипы» с 5-го уровня с Мудростью.</li><li><strong>Лесная поступь</strong> Немагические растения не замедляют вас, вас труднее выследить.</li></ul>"
+      }
+    }
+  }
+}

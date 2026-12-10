@@ -1,0 +1,65 @@
+{
+  "_id": "DlaR02cf0dbd55a2",
+  "_key": "!items!DlaR02cf0dbd55a2",
+  "name": "Radiant Consumption",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/10.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-aasimar-vgm-radiant-consumption",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>From level 3 transform and emit radiant heat. It can harm you and nearby creatures, and adds radiant damage once per turn.</p>"
+    },
+    "source": {
+      "book": "VGM",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaR8c23906d3641": {
+        "_id": "DlaR8c23906d3641",
+        "type": "utility",
+        "name": "Radiant Consumption",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Сияющее поглощение",
+        "description": "<p>С 3-го уровня преобразитесь и излучайте жар. Он может ранить вас и существ рядом и добавляет урон излучением раз за ход.</p>",
+        "activities": {
+          "DlaR8c23906d3641": "Сияющее поглощение"
+        }
+      },
+      "speciesFamily": "aasimar",
+      "speciesTrait": "radiant-consumption"
+    }
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "_id": "DlaR0208ef4b6961",
+  "_key": "!items!DlaR0208ef4b6961",
+  "name": "Triton (MPMM)",
+  "img": "modules/dnd-2014-automation/assets/races/24.webp",
+  "type": "race",
+  "system": {
+    "identifier": "triton-mpmm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "triton"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30,
+      "swim": "@attributes.movement.walk"
+    },
+    "source": {
+      "book": "MPMM",
+      "page": 35,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR0c0f9424f22d": {
+        "_id": "DlaR0c0f9424f22d",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgS057918b943",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR78bca1b62cae": {
+        "_id": "DlaR78bca1b62cae",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0023",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 3,
+        "title": ""
+      },
+      "DlaRc6fe8c943429": {
+        "_id": "DlaRc6fe8c943429",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR8a869013ef53",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 5,
+        "title": ""
+      },
+      "DlaR9abbe1864b73": {
+        "_id": "DlaR9abbe1864b73",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR7421b09dd3ef": {
+        "_id": "DlaR7421b09dd3ef",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRa0e050e790c9": {
+        "_id": "DlaRa0e050e790c9",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRbf4532bafa4f": {
+        "_id": "DlaRbf4532bafa4f",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR6849f2264495",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaReffbecbc1a76",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR52b486ca3166",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR351ace040a6d",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Flexible increases and casting ability, Swim matches walking, Water Walk replaces the level-5 Wall of Water and spells can use slots.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft, swim matches walking. Darkvision 60 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Fog Cloud (level 1), Gust of Wind (level 3), Water Walk (level 5).</p><ul><li><strong>Amphibious</strong> You can breathe both air and water.</li><li><strong>Control Air and Water</strong> You learn the three innate spells listed on the race sheet for this printing.</li><li><strong>Emissary of the Sea</strong> Aquatic creatures can understand simple ideas from you within the limits of this printing.</li><li><strong>Guardian of the Depths</strong> Resist cold damage and handle the pressure of deep water.</li></ul>"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaR3145f0dc3190",
+      "_key": "!items.effects!DlaR0208ef4b6961.DlaR3145f0dc3190",
+      "name": "Triton",
+      "img": "modules/dnd-2014-automation/assets/races/24.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "cold"
+          }
+        ]
+      }
+    }
+  ],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "triton",
+        "book": "MPMM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "castingAbility": [
+            "int",
+            "wis",
+            "cha"
+          ],
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {
+          "fog-cloud": {
+            "slots": true
+          },
+          "gust-of-wind": {
+            "slots": true
+          },
+          "water-walk": {
+            "slots": true
+          }
+        },
+        "expanded": {},
+        "sourcePage": 35
+      },
+      "contentLocale": {
+        "name": "Тритон (MPMM)",
+        "description": "<p>Гибкие прибавки и выбор характеристики заклинаний. Плавание равно ходьбе. На 5-м уровне «Хождение по воде» вместо «Стены воды», можно тратить ячейки.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов, плавание равно ходьбе. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Туманное облако (уровень 1), Порыв ветра (уровень 3), Хождение по воде (уровень 5).</p><ul><li><strong>Земноводный</strong> Вы можете дышать воздухом и водой.</li><li><strong>Управление воздухом и водой</strong> Вы получаете три врождённых заклинания, указанных на листе этой версии расы.</li><li><strong>Посланник моря</strong> Водные существа понимают простые идеи, которые вы передаёте, в пределах правил этой версии.</li><li><strong>Страж глубин</strong> Сопротивление холоду и переносимость давления глубин.</li></ul>"
+      }
+    }
+  }
+}

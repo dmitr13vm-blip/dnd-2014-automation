@@ -1,0 +1,37 @@
+{
+  "_id": "DlaR243bcbd6f980",
+  "_key": "!items!DlaR243bcbd6f980",
+  "name": "Brave",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/03.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-halfling-scag-brave",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You have advantage on saves against being frightened.</p>"
+    },
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Храбрый",
+        "description": "<p>Преимущество на спасброски против испуга.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "halfling",
+      "speciesSave": {
+        "statuses": [
+          "frightened"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRb63074793ba6",
+  "_key": "!items!DlaRb63074793ba6",
+  "name": "Psychic Resilience",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/28.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-githyanki-mpmm-psychic-resilience",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You resist psychic damage.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Психическая стойкость",
+        "description": "<p>Сопротивление психическому урону.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "githyanki"
+    }
+  }
+}

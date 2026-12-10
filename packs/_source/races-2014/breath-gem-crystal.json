@@ -1,0 +1,125 @@
+{
+  "_id": "DlaRe81cc8233846",
+  "_key": "!items!DlaRe81cc8233846",
+  "name": "Crystal Draconic Ancestry",
+  "img": "modules/dnd-2014-automation/assets/races/08.webp",
+  "type": "feat",
+  "effects": [
+    {
+      "_id": "DlaRa4cd26b3644d",
+      "_key": "!items.effects!DlaRe81cc8233846.DlaRa4cd26b3644d",
+      "name": "Хрустальный драконий предок",
+      "img": "modules/dnd-2014-automation/assets/races/08.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "radiant"
+          }
+        ]
+      }
+    }
+  ],
+  "system": {
+    "identifier": "breath-gem-crystal",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Exhale radiant damage in a 15-foot cone. The save DC is 8 + Constitution modifier + proficiency, for half damage on a success. The initial 1d10 increases at higher levels.</p><p>Replace one attack. Uses equal proficiency per long rest.</p><p>Resistance to radiant damage.</p>"
+    },
+    "source": {
+      "book": "FTD",
+      "rules": "2014"
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "activities": {
+      "DlaR1734ad01327f": {
+        "_id": "DlaR1734ad01327f",
+        "name": "Breath Weapon",
+        "type": "save",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "8 + @abilities.con.mod + @prof"
+          }
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        },
+        "range": {
+          "units": "self",
+          "override": true
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "type": "creature"
+          },
+          "template": {
+            "type": "cone",
+            "size": "15",
+            "width": "",
+            "units": "ft"
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(1 + floor((@details.level + 1) / 6))d10"
+              },
+              "types": [
+                "radiant"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Хрустальный драконий предок",
+        "description": "<p>Дыхание наносит урон типа «излучение» в конусе 15 футов. Сл равна 8 + Телосложение + владение. Успешный спасбросок уменьшает урон вдвое. Базовый урон 1к10 растёт с уровнем.</p><p>Дыхание заменяет одну атаку. Число применений за продолжительный отдых равно владению.</p><p>Сопротивление урону типа «излучение».</p>",
+        "activities": {
+          "DlaR1734ad01327f": "Дыхание"
+        }
+      },
+      "speciesActivity": "breath",
+      "speciesBreath": {
+        "damage": "radiant",
+        "group": "gem"
+      }
+    }
+  }
+}

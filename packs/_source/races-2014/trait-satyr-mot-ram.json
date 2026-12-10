@@ -1,0 +1,77 @@
+{
+  "_id": "DlaR98043fee91c9",
+  "_key": "!items!DlaR98043fee91c9",
+  "name": "Ram",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/21.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-satyr-mot-ram",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>A natural weapon using Strength. On a hit, it deals 1d4 + the modifier in bludgeoning damage.</p>"
+    },
+    "source": {
+      "book": "MOT",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaRd2bda6cb1d87": {
+        "_id": "DlaRd2bda6cb1d87",
+        "name": "Ram",
+        "type": "attack",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "attack": {
+          "ability": "str",
+          "type": {
+            "value": "melee",
+            "classification": "weapon"
+          }
+        },
+        "range": {
+          "units": "touch",
+          "override": true
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "type": "creature",
+            "count": "1"
+          }
+        },
+        "damage": {
+          "includeBase": false,
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 4,
+              "types": [
+                "bludgeoning"
+              ],
+              "bonus": "@mod"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Удар рогами",
+        "description": "<p>Природное оружие использует Силу. При попадании наносит 1к4 + модификатор урона типа «дробящий».</p>",
+        "activities": {
+          "DlaRd2bda6cb1d87": "Удар рогами"
+        }
+      },
+      "speciesFamily": "satyr",
+      "speciesActivity": "natural"
+    }
+  }
+}

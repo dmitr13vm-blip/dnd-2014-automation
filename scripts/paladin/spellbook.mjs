@@ -1,3 +1,4 @@
+import { extraRacialSpells } from "../species/spells.mjs";
 import { automationEnabled } from "../rule-config.mjs";
 import { MODULE, paladinLevel, preparationLimit } from "./rules.mjs";
 import { confirmRule, enqueue, escape, form, local, warn } from "./foundry.mjs";
@@ -47,7 +48,11 @@ const spellbooks = new Map();
 async function getCatalogue() {
   const pack = game.packs.get(`${MODULE}.paladin-spells-2014`);
   if (!pack) return [];
-  catalogue ??= pack.getDocuments().catch(error => {
+  catalogue ??= Promise.all([pack.getDocuments(), extraRacialSpells()]).then(([moduleSpells, racial]) => {
+    const registered = new Map(racial.map(spell => [spell.system.identifier, spell]));
+    for (const spell of moduleSpells) registered.set(spell.system.identifier, spell);
+    return [...registered.values()];
+  }).catch(error => {
     catalogue = undefined;
     throw error;
   });
@@ -72,10 +77,12 @@ export function availablePaladinSpells(documents, actor) {
   const subclass = actor.itemTypes.subclass.find(item => item.system.classIdentifier === "paladin");
   const oath = OATH_SPELLS[subclass?.system.identifier];
   const oathKeys = new Set((oath ?? []).flatMap((tier, i) => level >= [3, 5, 9, 13, 17][i] ? tier : []));
+  const marks = actor.itemTypes.race?.[0]?.getFlag(MODULE, "speciesEdition")?.expanded;
+  const expanded = new Set(Object.values(marks ?? {}).flat());
   return new Map(documents.flatMap(spell => {
     const key = spell.system.identifier;
     if (oathKeys.has(key)) return [[key, { spell, always: true }]];
-    if (spell.getFlag(MODULE, "paladinSpell") && spell.system.level > 0 && spell.system.level <= maxLevel
+    if ((spell.getFlag(MODULE, "paladinSpell") || expanded.has(key)) && spell.system.level > 0 && spell.system.level <= maxLevel
       && !(spell.getFlag(MODULE, "paladinTceSpell") && actor.getFlag?.(MODULE, "tashaExpandedSpells") === false)) {
       return [[key, { spell, always: false }]];
     }

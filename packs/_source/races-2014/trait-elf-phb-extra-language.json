@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR1fbf6cdf016f",
+  "_key": "!items!DlaR1fbf6cdf016f",
+  "name": "Extra Language",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-elf-phb-extra-language",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Choose one additional language in the advancement step.</p>"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Дополнительный язык",
+        "description": "<p>Выберите один дополнительный язык в окне развития.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "elf"
+    }
+  }
+}

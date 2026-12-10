@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR7237ca6942fa",
+  "_key": "!items!DlaR7237ca6942fa",
+  "name": "Githzerai Psionics",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/28.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-githzerai-mpmm-githzerai-psionics",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Mage Hand immediately, Shield at 3 and Detect Thoughts at 5. Mage Hand is invisible.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Псионика гитцераев",
+        "description": "<p>«Волшебная рука» сразу, «Щит» на 3-м, «Обнаружение мыслей» на 5-м уровне. Рука невидима.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "githzerai"
+    }
+  }
+}

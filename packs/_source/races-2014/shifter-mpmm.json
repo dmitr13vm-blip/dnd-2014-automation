@@ -1,0 +1,679 @@
+{
+  "_id": "DlaRd0785256b791",
+  "_key": "!items!DlaRd0785256b791",
+  "name": "Shifter (MPMM)",
+  "img": "modules/dnd-2014-automation/assets/races/29.webp",
+  "type": "race",
+  "system": {
+    "identifier": "shifter-mpmm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "shifter"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "MPMM",
+      "page": 32,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR449a315cfda5": {
+        "_id": "DlaR449a315cfda5",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRf8551625b865": {
+        "_id": "DlaRf8551625b865",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR048e31df4d16": {
+        "_id": "DlaR048e31df4d16",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "skills:acr",
+                "skills:ath",
+                "skills:itm",
+                "skills:sur"
+              ]
+            },
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRb52008bb1b83": {
+        "_id": "DlaRb52008bb1b83",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR0ca71fa39508",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR24cf4d76bd91",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Choose the ancestry or heritage for this book when adding the race.</p><h3>Beasthide</h3><p>The same four forms have flexible increases, a common skill choice and proficiency uses of Shifting per long rest. Temporary HP is twice proficiency.</p><p>Selected: Beasthide</p><p>On shifting, gain an additional d6 temporary HP and +1 AC until it ends.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><ul><li><strong>Bestial Instincts</strong> Choose proficiency in Acrobatics, Athletics, Intimidation or Survival.</li><li><strong>Shifting</strong> As a bonus action shift for one minute to gain temporary HP and your form&#x27;s benefits. Frequency and temporary HP follow the book.</li></ul><h3>Longtooth</h3><p>The same four forms have flexible increases, a common skill choice and proficiency uses of Shifting per long rest. Temporary HP is twice proficiency.</p><p>Selected: Longtooth</p><p>While shifted, use elongated fangs for a bonus-action bite. MPMM also permits the bite as part of the bonus action used to shift.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><ul><li><strong>Bestial Instincts</strong> Choose proficiency in Acrobatics, Athletics, Intimidation or Survival.</li><li><strong>Shifting</strong> As a bonus action shift for one minute to gain temporary HP and your form&#x27;s benefits. Frequency and temporary HP follow the book.</li></ul><h3>Swiftstride</h3><p>The same four forms have flexible increases, a common skill choice and proficiency uses of Shifting per long rest. Temporary HP is twice proficiency.</p><p>Selected: Swiftstride</p><p>While shifted, walking speed increases by 10 feet. You can move up to 10 feet without provoking as a reaction when an adjacent creature ends its turn.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><ul><li><strong>Bestial Instincts</strong> Choose proficiency in Acrobatics, Athletics, Intimidation or Survival.</li><li><strong>Shifting</strong> As a bonus action shift for one minute to gain temporary HP and your form&#x27;s benefits. Frequency and temporary HP follow the book.</li></ul><h3>Wildhunt</h3><p>The same four forms have flexible increases, a common skill choice and proficiency uses of Shifting per long rest. Temporary HP is twice proficiency.</p><p>Selected: Wildhunt</p><p>While shifted, have advantage on Wisdom checks. Nearby creatures cannot attack you with advantage while you are conscious.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><ul><li><strong>Bestial Instincts</strong> Choose proficiency in Acrobatics, Athletics, Intimidation or Survival.</li><li><strong>Shifting</strong> As a bonus action shift for one minute to gain temporary HP and your form&#x27;s benefits. Frequency and temporary HP follow the book.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "shifter",
+        "book": "MPMM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ],
+          "shifting": "beasthide"
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 32
+      },
+      "contentLocale": {
+        "name": "Перевёртыш (MPMM)",
+        "description": "<p>При добавлении расы выберите наследие или подрасу из этой книги.</p><h3>Зверошкурый</h3><p>Четыре формы с гибкими прибавками, общим выбором навыка и применениями превращения по владению за продолжительный отдых. Временные хиты равны удвоенному владению.</p><p>Выбрано: Зверошкурый</p><p>При превращении получите дополнительно к6 временных хитов и +1 КД на время превращения.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><ul><li><strong>Звериные инстинкты</strong> Выберите владение Акробатикой, Атлетикой, Запугиванием или Выживанием.</li><li><strong>Превращение</strong> Бонусным действием превратитесь на минуту, получив временные хиты и свойства формы. Хиты и частота зависят от книги.</li></ul><h3>Длиннозубый</h3><p>Четыре формы с гибкими прибавками, общим выбором навыка и применениями превращения по владению за продолжительный отдых. Временные хиты равны удвоенному владению.</p><p>Выбрано: Длиннозубый</p><p>Пока превращены, кусайте клыками бонусным действием. В MPMM укус также доступен как часть бонусного действия превращения.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><ul><li><strong>Звериные инстинкты</strong> Выберите владение Акробатикой, Атлетикой, Запугиванием или Выживанием.</li><li><strong>Превращение</strong> Бонусным действием превратитесь на минуту, получив временные хиты и свойства формы. Хиты и частота зависят от книги.</li></ul><h3>Быстроногий</h3><p>Четыре формы с гибкими прибавками, общим выбором навыка и применениями превращения по владению за продолжительный отдых. Временные хиты равны удвоенному владению.</p><p>Выбрано: Быстроногий</p><p>На время превращения скорость ходьбы +10 футов. Реакцией можете отойти на 10 футов без провокаций, когда соседнее существо заканчивает ход.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><ul><li><strong>Звериные инстинкты</strong> Выберите владение Акробатикой, Атлетикой, Запугиванием или Выживанием.</li><li><strong>Превращение</strong> Бонусным действием превратитесь на минуту, получив временные хиты и свойства формы. Хиты и частота зависят от книги.</li></ul><h3>Дикий охотник</h3><p>Четыре формы с гибкими прибавками, общим выбором навыка и применениями превращения по владению за продолжительный отдых. Временные хиты равны удвоенному владению.</p><p>Выбрано: Дикий охотник</p><p>На время превращения преимущество на проверки Мудрости. Ближайшие существа не могут атаковать вас с преимуществом, пока вы в сознании.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><ul><li><strong>Звериные инстинкты</strong> Выберите владение Акробатикой, Атлетикой, Запугиванием или Выживанием.</li><li><strong>Превращение</strong> Бонусным действием превратитесь на минуту, получив временные хиты и свойства формы. Хиты и частота зависят от книги.</li></ul>"
+      },
+      "speciesVariants": {
+        "beasthide": {
+          "system": {
+            "identifier": "shifter-mpmm",
+            "type": {
+              "value": "humanoid",
+              "subtype": "shifter"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "MPMM",
+              "page": 32,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR449a315cfda5": {
+                "_id": "DlaR449a315cfda5",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 1,
+                  "points": 2,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRf8551625b865": {
+                "_id": "DlaRf8551625b865",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR048e31df4d16": {
+                "_id": "DlaR048e31df4d16",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common"
+                  ],
+                  "choices": [
+                    {
+                      "count": 1,
+                      "pool": [
+                        "skills:acr",
+                        "skills:ath",
+                        "skills:itm",
+                        "skills:sur"
+                      ]
+                    },
+                    {
+                      "count": 1,
+                      "pool": [
+                        "languages:*"
+                      ]
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRb52008bb1b83": {
+                "_id": "DlaRb52008bb1b83",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR0ca71fa39508",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR24cf4d76bd91",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>The same four forms have flexible increases, a common skill choice and proficiency uses of Shifting per long rest. Temporary HP is twice proficiency.</p><p>Selected: Beasthide</p><p>On shifting, gain an additional d6 temporary HP and +1 AC until it ends.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><ul><li><strong>Bestial Instincts</strong> Choose proficiency in Acrobatics, Athletics, Intimidation or Survival.</li><li><strong>Shifting</strong> As a bonus action shift for one minute to gain temporary HP and your form&#x27;s benefits. Frequency and temporary HP follow the book.</li></ul>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "shifter",
+              "book": "MPMM",
+              "option": "beasthide",
+              "label": "Beasthide",
+              "labelRu": "Зверошкурый",
+              "traits": {
+                "abilityPatterns": [
+                  "2-1",
+                  "1-1-1"
+                ],
+                "shifting": "beasthide"
+              },
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 32
+            },
+            "contentLocale": {
+              "name": "Перевёртыш (MPMM)",
+              "description": "<p>Четыре формы с гибкими прибавками, общим выбором навыка и применениями превращения по владению за продолжительный отдых. Временные хиты равны удвоенному владению.</p><p>Выбрано: Зверошкурый</p><p>При превращении получите дополнительно к6 временных хитов и +1 КД на время превращения.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><ul><li><strong>Звериные инстинкты</strong> Выберите владение Акробатикой, Атлетикой, Запугиванием или Выживанием.</li><li><strong>Превращение</strong> Бонусным действием превратитесь на минуту, получив временные хиты и свойства формы. Хиты и частота зависят от книги.</li></ul>"
+            }
+          }
+        },
+        "longtooth": {
+          "system": {
+            "identifier": "shifter-mpmm",
+            "type": {
+              "value": "humanoid",
+              "subtype": "shifter"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "MPMM",
+              "page": 32,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR0d9d5bd4e1b9": {
+                "_id": "DlaR0d9d5bd4e1b9",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 1,
+                  "points": 2,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaReed3b39601fd": {
+                "_id": "DlaReed3b39601fd",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR4ed457e2ae1b": {
+                "_id": "DlaR4ed457e2ae1b",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common"
+                  ],
+                  "choices": [
+                    {
+                      "count": 1,
+                      "pool": [
+                        "skills:acr",
+                        "skills:ath",
+                        "skills:itm",
+                        "skills:sur"
+                      ]
+                    },
+                    {
+                      "count": 1,
+                      "pool": [
+                        "languages:*"
+                      ]
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR1beea6e47fec": {
+                "_id": "DlaR1beea6e47fec",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR0ca71fa39508",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR24cf4d76bd91",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>The same four forms have flexible increases, a common skill choice and proficiency uses of Shifting per long rest. Temporary HP is twice proficiency.</p><p>Selected: Longtooth</p><p>While shifted, use elongated fangs for a bonus-action bite. MPMM also permits the bite as part of the bonus action used to shift.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><ul><li><strong>Bestial Instincts</strong> Choose proficiency in Acrobatics, Athletics, Intimidation or Survival.</li><li><strong>Shifting</strong> As a bonus action shift for one minute to gain temporary HP and your form&#x27;s benefits. Frequency and temporary HP follow the book.</li></ul>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "shifter",
+              "book": "MPMM",
+              "option": "longtooth",
+              "label": "Longtooth",
+              "labelRu": "Длиннозубый",
+              "traits": {
+                "abilityPatterns": [
+                  "2-1",
+                  "1-1-1"
+                ],
+                "shifting": "longtooth"
+              },
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 32
+            },
+            "contentLocale": {
+              "name": "Перевёртыш (MPMM)",
+              "description": "<p>Четыре формы с гибкими прибавками, общим выбором навыка и применениями превращения по владению за продолжительный отдых. Временные хиты равны удвоенному владению.</p><p>Выбрано: Длиннозубый</p><p>Пока превращены, кусайте клыками бонусным действием. В MPMM укус также доступен как часть бонусного действия превращения.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><ul><li><strong>Звериные инстинкты</strong> Выберите владение Акробатикой, Атлетикой, Запугиванием или Выживанием.</li><li><strong>Превращение</strong> Бонусным действием превратитесь на минуту, получив временные хиты и свойства формы. Хиты и частота зависят от книги.</li></ul>"
+            }
+          }
+        },
+        "swiftstride": {
+          "system": {
+            "identifier": "shifter-mpmm",
+            "type": {
+              "value": "humanoid",
+              "subtype": "shifter"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "MPMM",
+              "page": 32,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR22df922945c5": {
+                "_id": "DlaR22df922945c5",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 1,
+                  "points": 2,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR1bd06a74eac8": {
+                "_id": "DlaR1bd06a74eac8",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRab5a71b642f9": {
+                "_id": "DlaRab5a71b642f9",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common"
+                  ],
+                  "choices": [
+                    {
+                      "count": 1,
+                      "pool": [
+                        "skills:acr",
+                        "skills:ath",
+                        "skills:itm",
+                        "skills:sur"
+                      ]
+                    },
+                    {
+                      "count": 1,
+                      "pool": [
+                        "languages:*"
+                      ]
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR02645ae62503": {
+                "_id": "DlaR02645ae62503",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR0ca71fa39508",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR24cf4d76bd91",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>The same four forms have flexible increases, a common skill choice and proficiency uses of Shifting per long rest. Temporary HP is twice proficiency.</p><p>Selected: Swiftstride</p><p>While shifted, walking speed increases by 10 feet. You can move up to 10 feet without provoking as a reaction when an adjacent creature ends its turn.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><ul><li><strong>Bestial Instincts</strong> Choose proficiency in Acrobatics, Athletics, Intimidation or Survival.</li><li><strong>Shifting</strong> As a bonus action shift for one minute to gain temporary HP and your form&#x27;s benefits. Frequency and temporary HP follow the book.</li></ul>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "shifter",
+              "book": "MPMM",
+              "option": "swiftstride",
+              "label": "Swiftstride",
+              "labelRu": "Быстроногий",
+              "traits": {
+                "abilityPatterns": [
+                  "2-1",
+                  "1-1-1"
+                ],
+                "shifting": "swiftstride"
+              },
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 32
+            },
+            "contentLocale": {
+              "name": "Перевёртыш (MPMM)",
+              "description": "<p>Четыре формы с гибкими прибавками, общим выбором навыка и применениями превращения по владению за продолжительный отдых. Временные хиты равны удвоенному владению.</p><p>Выбрано: Быстроногий</p><p>На время превращения скорость ходьбы +10 футов. Реакцией можете отойти на 10 футов без провокаций, когда соседнее существо заканчивает ход.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><ul><li><strong>Звериные инстинкты</strong> Выберите владение Акробатикой, Атлетикой, Запугиванием или Выживанием.</li><li><strong>Превращение</strong> Бонусным действием превратитесь на минуту, получив временные хиты и свойства формы. Хиты и частота зависят от книги.</li></ul>"
+            }
+          }
+        },
+        "wildhunt": {
+          "system": {
+            "identifier": "shifter-mpmm",
+            "type": {
+              "value": "humanoid",
+              "subtype": "shifter"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "MPMM",
+              "page": 32,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaRc73f9e8ac17c": {
+                "_id": "DlaRc73f9e8ac17c",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 1,
+                  "points": 2,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR6f5f675f4c49": {
+                "_id": "DlaR6f5f675f4c49",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR77583a8f96ee": {
+                "_id": "DlaR77583a8f96ee",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common"
+                  ],
+                  "choices": [
+                    {
+                      "count": 1,
+                      "pool": [
+                        "skills:acr",
+                        "skills:ath",
+                        "skills:itm",
+                        "skills:sur"
+                      ]
+                    },
+                    {
+                      "count": 1,
+                      "pool": [
+                        "languages:*"
+                      ]
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR57ef79866d45": {
+                "_id": "DlaR57ef79866d45",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR0ca71fa39508",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR24cf4d76bd91",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>The same four forms have flexible increases, a common skill choice and proficiency uses of Shifting per long rest. Temporary HP is twice proficiency.</p><p>Selected: Wildhunt</p><p>While shifted, have advantage on Wisdom checks. Nearby creatures cannot attack you with advantage while you are conscious.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><ul><li><strong>Bestial Instincts</strong> Choose proficiency in Acrobatics, Athletics, Intimidation or Survival.</li><li><strong>Shifting</strong> As a bonus action shift for one minute to gain temporary HP and your form&#x27;s benefits. Frequency and temporary HP follow the book.</li></ul>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "shifter",
+              "book": "MPMM",
+              "option": "wildhunt",
+              "label": "Wildhunt",
+              "labelRu": "Дикий охотник",
+              "traits": {
+                "abilityPatterns": [
+                  "2-1",
+                  "1-1-1"
+                ],
+                "shifting": "wildhunt"
+              },
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 32
+            },
+            "contentLocale": {
+              "name": "Перевёртыш (MPMM)",
+              "description": "<p>Четыре формы с гибкими прибавками, общим выбором навыка и применениями превращения по владению за продолжительный отдых. Временные хиты равны удвоенному владению.</p><p>Выбрано: Дикий охотник</p><p>На время превращения преимущество на проверки Мудрости. Ближайшие существа не могут атаковать вас с преимуществом, пока вы в сознании.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><ul><li><strong>Звериные инстинкты</strong> Выберите владение Акробатикой, Атлетикой, Запугиванием или Выживанием.</li><li><strong>Превращение</strong> Бонусным действием превратитесь на минуту, получив временные хиты и свойства формы. Хиты и частота зависят от книги.</li></ul>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

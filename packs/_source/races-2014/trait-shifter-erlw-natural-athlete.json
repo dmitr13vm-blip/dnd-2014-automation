@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR490b18f4261d",
+  "_key": "!items!DlaR490b18f4261d",
+  "name": "Natural Athlete",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/29.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-shifter-erlw-natural-athlete",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You are proficient in Athletics.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Природный атлет",
+        "description": "<p>Вы владеете Атлетикой.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "shifter"
+    }
+  }
+}

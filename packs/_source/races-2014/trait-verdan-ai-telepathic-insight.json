@@ -1,0 +1,38 @@
+{
+  "_id": "DlaRe98f1ae06421",
+  "_key": "!items!DlaRe98f1ae06421",
+  "name": "Telepathic Insight",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/14.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-verdan-ai-telepathic-insight",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Advantage on Wisdom and Charisma saves.</p>"
+    },
+    "source": {
+      "book": "AI",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Телепатическая проницательность",
+        "description": "<p>Преимущество на спасброски Мудрости и Харизмы.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "verdan",
+      "speciesSave": {
+        "abilities": [
+          "wis",
+          "cha"
+        ]
+      }
+    }
+  }
+}

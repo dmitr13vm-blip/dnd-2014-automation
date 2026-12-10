@@ -1,0 +1,65 @@
+{
+  "_id": "DlaR2d6e9c832bcb",
+  "_key": "!items!DlaR2d6e9c832bcb",
+  "name": "Hidden Step",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/25.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-firbolg-egw-hidden-step",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>As a bonus action become invisible until your next turn starts or until you attack, deal damage or force a save.</p>"
+    },
+    "source": {
+      "book": "EGW",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaR87dc4c4eed0f": {
+        "_id": "DlaR87dc4c4eed0f",
+        "type": "utility",
+        "name": "Hidden Step",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Скрытый шаг",
+        "description": "<p>Бонусным действием станьте невидимым до начала следующего хода, атаки, нанесения урона или вынужденного спасброска.</p>",
+        "activities": {
+          "DlaR87dc4c4eed0f": "Скрытый шаг"
+        }
+      },
+      "speciesFamily": "firbolg",
+      "speciesTrait": "hidden-step"
+    }
+  }
+}

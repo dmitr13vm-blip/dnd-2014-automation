@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR663bd9c374f6",
+  "_key": "!items!DlaR663bd9c374f6",
+  "name": "Magical Detection",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/06.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-half-elf-erlw-magical-detection",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Cast Detect Magic and Detect Poison and Disease, with See Invisibility added at level 3. Use Intelligence.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Магическое обнаружение",
+        "description": "<p>«Обнаружение магии», «Обнаружение болезней и яда», а с 3-го уровня «Видение невидимого». Используйте Интеллект.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "half-elf"
+    }
+  }
+}

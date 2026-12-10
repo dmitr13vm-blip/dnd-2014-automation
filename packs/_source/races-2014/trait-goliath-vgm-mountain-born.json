@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR7c168bfc3532",
+  "_key": "!items!DlaR7c168bfc3532",
+  "name": "Mountain Born",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/15.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-goliath-vgm-mountain-born",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You are adapted to high altitude. Cold resistance applies in the printings that list it.</p>"
+    },
+    "source": {
+      "book": "VGM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Рождённый в горах",
+        "description": "<p>Вы приспособлены к большой высоте. Сопротивление холоду действует в версиях, где оно указано.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "goliath"
+    }
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "_id": "DlaR84bc21bd1d3d",
+  "_key": "!items!DlaR84bc21bd1d3d",
+  "name": "Duergar (MPMM)",
+  "img": "modules/dnd-2014-automation/assets/races/01.webp",
+  "type": "race",
+  "system": {
+    "identifier": "duergar-mpmm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "duergar"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 120
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "MPMM",
+      "page": 12,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR2132f5113365": {
+        "_id": "DlaR2132f5113365",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF7fb627fa2907",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 3,
+        "title": ""
+      },
+      "DlaRcbb4ae8845e8": {
+        "_id": "DlaRcbb4ae8845e8",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF48fce45f4035",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 5,
+        "title": ""
+      },
+      "DlaR3c4669e7c0ac": {
+        "_id": "DlaR3c4669e7c0ac",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRa7208b42ee33": {
+        "_id": "DlaRa7208b42ee33",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR823049ee0182": {
+        "_id": "DlaR823049ee0182",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRdecafaa279c4": {
+        "_id": "DlaRdecafaa279c4",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR8eb20f9e4a17",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR47cc7213f13e",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR4c90bd05e62b",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>30-ft speed and 120-ft darkvision. Psionic Fortitude replaces sunlight sensitivity with defenses against charm and stun. Choose the spellcasting ability.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 120 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Enlarge/Reduce (level 3), Invisibility (level 5).</p><ul><li><strong>Duergar Magic</strong> At level 3 enlarge yourself; at level 5 turn invisible. The recharge and spellcasting ability follow this book&#x27;s rules.</li><li><strong>Dwarven Resilience</strong> Resistance to poison damage and advantage on saving throws against poison.</li><li><strong>Psionic Fortitude</strong> Advantage on saving throws against charm and stun.</li></ul>"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaRf8819ca621b5",
+      "_key": "!items.effects!DlaR84bc21bd1d3d.DlaRf8819ca621b5",
+      "name": "Duergar",
+      "img": "modules/dnd-2014-automation/assets/races/01.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "poisoned"
+          }
+        ]
+      }
+    }
+  ],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "duergar",
+        "book": "MPMM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "castingAbility": [
+            "int",
+            "wis",
+            "cha"
+          ],
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {
+          "enlarge-reduce": {
+            "self": true,
+            "enlargeOnly": true,
+            "slots": true
+          },
+          "invisibility": {
+            "slots": true
+          }
+        },
+        "expanded": {},
+        "sourcePage": 12
+      },
+      "contentLocale": {
+        "name": "Двергар (MPMM)",
+        "description": "<p>Скорость 30 футов, тёмное зрение 120. Вместо чувствительности к солнцу «Псионическая стойкость» даёт защиту от очарования и ошеломления. Характеристика заклинаний на выбор.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 120 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Увеличение/уменьшение (уровень 3), Невидимость (уровень 5).</p><ul><li><strong>Магия двергаров</strong> С 3-го уровня можно увеличить себя, с 5-го стать невидимым. Восстановление и характеристика зависят от версии книги.</li><li><strong>Дварфья стойкость</strong> Сопротивление яду и преимущество на спасброски против него.</li><li><strong>Псионическая стойкость</strong> Преимущество против очарования и ошеломления.</li></ul>"
+      }
+    }
+  }
+}

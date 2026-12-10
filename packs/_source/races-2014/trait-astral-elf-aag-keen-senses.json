@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR95a6a3e264c6",
+  "_key": "!items!DlaR95a6a3e264c6",
+  "name": "Keen Senses",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-astral-elf-aag-keen-senses",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You are proficient in Perception.</p>"
+    },
+    "source": {
+      "book": "AAG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Обострённые чувства",
+        "description": "<p>Вы владеете Восприятием.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "astral-elf"
+    }
+  }
+}

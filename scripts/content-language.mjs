@@ -10,6 +10,7 @@ const packNames = {
   "paladin-steeds-2014": { en: "Paladin Summons (2014)", ru: "Призываемые существа паладина (2014)" },
   "feats-2014": { en: "Feats (2014)", ru: "Черты (2014)" },
   "equipment-2014": { en: "Weapons & Equipment (2014)", ru: "Оружие и снаряжение (2014)" },
+  "races-2014": { en: "Species (2014)", ru: "Расы (2014)" },
   "origins-2014": { en: "Species & Backgrounds (2014)", ru: "Расы и предыстории (2014)" },
   "enemies-2014": { en: "Enemies (2014)", ru: "Противники (2014)" }
 };
@@ -75,7 +76,10 @@ function entryFor(doc) {
     ?? entryFromUuid(doc._stats?.compendiumSource)
     ?? entryFromUuid(doc._stats?.duplicateSource)
     ?? entryFromUuid(doc.flags?.core?.sourceId);
-  if (direct) return direct;
+  if (direct) {
+    const choice = flags?.speciesLocale;
+    return choice ? { ...direct, descriptions: { en: choice.en, ru: choice.ru } } : direct;
+  }
   if (doc.parent?.documentName === "Actor") {
     const embedded = entryFor(doc.parent)?.items?.[doc.id];
     if (embedded) return embedded;

@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR552df8b977ff",
+  "_key": "!items!DlaR552df8b977ff",
+  "name": "Fire Resistance",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-genasi-egw-fire-resistance",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You resist fire damage.</p>"
+    },
+    "source": {
+      "book": "EGW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Сопротивление огню",
+        "description": "<p>Сопротивление урону огнём.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "genasi"
+    }
+  }
+}

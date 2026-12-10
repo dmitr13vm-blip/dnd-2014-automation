@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR73aa515813ea",
+  "_key": "!items!DlaR73aa515813ea",
+  "name": "Storm's Boon",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/06.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-half-elf-erlw-storm-s-boon",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You resist lightning damage.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Благословение бури",
+        "description": "<p>Сопротивление урону электричеством.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "half-elf"
+    }
+  }
+}

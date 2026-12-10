@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR5b6afcb5e9e2",
+  "_key": "!items!DlaR5b6afcb5e9e2",
+  "name": "Merge with Stone",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-genasi-mpmm-merge-with-stone",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Cast Pass without Trace; the modernized legacy printing also supplies Blade Ward, including limited bonus-action castings.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Слияние с камнем",
+        "description": "<p>Применяйте «Бесследное передвижение». Обновлённая версия также даёт «Защиту от оружия», которую ограниченно можно накладывать бонусным действием.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "genasi"
+    }
+  }
+}

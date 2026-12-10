@@ -1,4 +1,5 @@
 export const AUTOMATION_RULES = {
+  ancestry: { teleportDistance: { type: "number", min: 0, max: 120, default: 30 } },
   "elemental-adept": {
     minimum: { type: "number", min: 1, max: 12, default: 2 },
     ignoreResistance: { type: "boolean", default: true }

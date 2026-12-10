@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRd681338f7e62",
+  "_key": "!items!DlaRd681338f7e62",
+  "name": "Mimicry",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/16.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-kenku-egw-mimicry",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Imitate sounds and voices you heard. A listener can identify the imitation with Insight under the rules of the book.</p>"
+    },
+    "source": {
+      "book": "EGW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Подражание",
+        "description": "<p>Подражайте услышанным голосам и звукам. Слушатель может распознать подражание проверкой Проницательности.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "kenku"
+    }
+  }
+}

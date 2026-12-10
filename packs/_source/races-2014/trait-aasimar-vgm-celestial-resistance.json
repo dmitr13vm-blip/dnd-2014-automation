@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR4fe4bab968bd",
+  "_key": "!items!DlaR4fe4bab968bd",
+  "name": "Celestial Resistance",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/10.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-aasimar-vgm-celestial-resistance",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You resist necrotic and radiant damage.</p>"
+    },
+    "source": {
+      "book": "VGM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Небесное сопротивление",
+        "description": "<p>Сопротивление некротическому урону и излучению.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "aasimar"
+    }
+  }
+}

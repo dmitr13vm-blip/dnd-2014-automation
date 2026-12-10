@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR0ce097e2243d",
+  "_key": "!items!DlaR0ce097e2243d",
+  "name": "Persuasive",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/14.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-verdan-ai-persuasive",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Proficiency in Persuasion.</p>"
+    },
+    "source": {
+      "book": "AI",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Убедительность",
+        "description": "<p>Владение Убеждением.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "verdan"
+    }
+  }
+}

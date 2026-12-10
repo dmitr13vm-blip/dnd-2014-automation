@@ -1,0 +1,32 @@
+{
+  "_id": "DlaReffbecbc1a76",
+  "_key": "!items!DlaReffbecbc1a76",
+  "name": "Control Air and Water",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/24.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-triton-mpmm-control-air-and-water",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You learn the three innate spells listed on the race sheet for this printing.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Управление воздухом и водой",
+        "description": "<p>Вы получаете три врождённых заклинания, указанных на листе этой версии расы.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "triton"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR81c13df6b733",
+  "_key": "!items!DlaR81c13df6b733",
+  "name": "Survival Instinct",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/23.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-tortle-ttp-survival-instinct",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You have Survival proficiency.</p>"
+    },
+    "source": {
+      "book": "TTP",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Инстинкт выживания",
+        "description": "<p>Вы владеете Выживанием.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "tortle"
+    }
+  }
+}

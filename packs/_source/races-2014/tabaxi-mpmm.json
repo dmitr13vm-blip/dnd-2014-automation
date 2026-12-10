@@ -1,0 +1,139 @@
+{
+  "_id": "DlaR302bdff438e2",
+  "_key": "!items!DlaR302bdff438e2",
+  "name": "Tabaxi (MPMM)",
+  "img": "modules/dnd-2014-automation/assets/races/22.webp",
+  "type": "race",
+  "system": {
+    "identifier": "tabaxi-mpmm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "tabaxi"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30,
+      "climb": "@attributes.movement.walk"
+    },
+    "source": {
+      "book": "MPMM",
+      "page": 33,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRcc1969fd86fb": {
+        "_id": "DlaRcc1969fd86fb",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR2b67697aebb5": {
+        "_id": "DlaR2b67697aebb5",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm",
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR27ca8ce4b0ea": {
+        "_id": "DlaR27ca8ce4b0ea",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:prc",
+            "skills:ste",
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR81797f4b6ee2": {
+        "_id": "DlaR81797f4b6ee2",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR4504e616a5ae",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR5398c2efcd34",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRe1fb10b172e0",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Flexible increases and Small or Medium size, climb matches walking, claws deal d6.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft, climb matches walking. Darkvision 60 ft.</p><p>Languages: Common.</p><ul><li><strong>Cat&#x27;s Claws</strong> Your claws can make slashing unarmed strikes.</li><li><strong>Cat&#x27;s Talent</strong> You gain proficiency in Perception and Stealth.</li><li><strong>Feline Agility</strong> Double speed for this turn. To use it again, spend one turn moving zero feet.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "tabaxi",
+        "book": "MPMM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 33
+      },
+      "contentLocale": {
+        "name": "Табакси (MPMM)",
+        "description": "<p>Гибкие прибавки и Маленький или Средний размер, лазание равно ходьбе, когти к6.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов, лазание равно ходьбе. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><ul><li><strong>Кошачьи когти</strong> Когтями можно наносить рубящие безоружные удары.</li><li><strong>Кошачьи таланты</strong> Вы владеете Восприятием и Скрытностью.</li><li><strong>Кошачья подвижность</strong> Удвойте скорость на этот ход. Для повторного применения проведите ход, не перемещаясь.</li></ul>"
+      }
+    }
+  }
+}

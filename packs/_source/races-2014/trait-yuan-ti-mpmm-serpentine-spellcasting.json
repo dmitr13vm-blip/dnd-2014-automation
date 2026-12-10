@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRaeb772dbbd04",
+  "_key": "!items!DlaRaeb772dbbd04",
+  "name": "Serpentine Spellcasting",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/18.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-yuan-ti-mpmm-serpentine-spellcasting",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You know Poison Spray and can use Animal Friendship on snakes; Suggestion is added at level 3.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Змеиные заклинания",
+        "description": "<p>Вы знаете «Ядовитые брызги», применяете «Дружбу с животными» к змеям и получаете «Внушение» с 3-го уровня.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "yuan-ti"
+    }
+  }
+}

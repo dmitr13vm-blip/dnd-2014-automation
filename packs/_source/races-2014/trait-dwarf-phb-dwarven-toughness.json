@@ -1,0 +1,50 @@
+{
+  "_id": "DlaRc444ef444b83",
+  "_key": "!items!DlaRc444ef444b83",
+  "name": "Dwarven Toughness",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/01.webp",
+  "effects": [
+    {
+      "_id": "DlaR234819308120",
+      "_key": "!items.effects!DlaRc444ef444b83.DlaR234819308120",
+      "name": "Дварфья выносливость",
+      "img": "modules/dnd-2014-automation/assets/races/01.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.hp.bonuses.level",
+            "type": "add",
+            "value": "2"
+          }
+        ]
+      }
+    }
+  ],
+  "system": {
+    "identifier": "trait-dwarf-phb-dwarven-toughness",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Maximum hit points increase by one per level.</p>"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Дварфья выносливость",
+        "description": "<p>Максимум хитов растёт на один за каждый уровень.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "dwarf"
+    }
+  }
+}

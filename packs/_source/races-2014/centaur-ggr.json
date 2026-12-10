@@ -1,0 +1,138 @@
+{
+  "_id": "DlaReeb8d12de60c",
+  "_key": "!items!DlaReeb8d12de60c",
+  "name": "Centaur (GGR)",
+  "img": "modules/dnd-2014-automation/assets/races/12.webp",
+  "type": "race",
+  "system": {
+    "identifier": "centaur-ggr",
+    "type": {
+      "value": "fey",
+      "subtype": ""
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 40
+    },
+    "source": {
+      "book": "GGR",
+      "page": 15,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR7238d93084de": {
+        "_id": "DlaR7238d93084de",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 2,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 1,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRc055597d53c7": {
+        "_id": "DlaRc055597d53c7",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR8153b1d66db4": {
+        "_id": "DlaR8153b1d66db4",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common",
+            "languages:exotic:sylvan"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "skills:ani",
+                "skills:med",
+                "skills:nat",
+                "skills:sur"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR0b96c97f5e6d": {
+        "_id": "DlaR0b96c97f5e6d",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaReceaac94504f",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR6d57379580b6",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR9b7cd4966c87",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR4425f295f57e",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Fey with Strength +2 and Wisdom +1, fixed Common and Sylvan, d4 hooves, and a choice of a nature skill.</p><p>Ability scores: STR +2, WIS +1.</p><p>Movement: walk 40 ft.</p><p>Languages: Common, Sylvan.</p><ul><li><strong>Charge</strong> Move at least 30 feet straight to a target, hit with a melee weapon on the same turn and optionally make a hoof strike as a bonus action.</li><li><strong>Hooves</strong> Your hooves are natural bludgeoning weapons.</li><li><strong>Equine Build</strong> Count one size larger for carrying and moving loads. Climbing using hands and feet costs extra movement.</li><li><strong>Survivor</strong> Choose Animal Handling, Medicine, Nature or Survival proficiency.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "centaur",
+        "book": "GGR",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 15
+      },
+      "contentLocale": {
+        "name": "Кентавр (GGR)",
+        "description": "<p>Фея, Сила +2 и Мудрость +1, Общий и Сильван, копыта к4 и природный навык на выбор.</p><p>Характеристики: СИЛ +2, МДР +1.</p><p>Скорости: ходьба 40 футов.</p><p>Языки: Общий, Сильван.</p><ul><li><strong>Наскок</strong> Переместитесь к цели по прямой минимум на 30 футов, попадите в тот же ход рукопашным оружием и при желании ударьте копытами бонусным действием.</li><li><strong>Копыта</strong> Копыта служат природным дробящим оружием.</li><li><strong>Лошадиное телосложение</strong> Для переноски и перемещения груза считайтесь на категорию крупнее. Лазание на руках и ногах требует дополнительного перемещения.</li><li><strong>Выживший</strong> Выберите владение Уходом за животными, Медициной, Природой или Выживанием.</li></ul>"
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR1d205a2af74d",
+  "_key": "!items!DlaR1d205a2af74d",
+  "name": "Cunning Artisan",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/18.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-lizardfolk-vgm-cunning-artisan",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>During a short rest, with a blade and suitable remains, fashion simple weapons, a shield or ammunition from bone and hide.</p>"
+    },
+    "source": {
+      "book": "VGM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Хитрый ремесленник",
+        "description": "<p>За короткий отдых с клинком и подходящими останками сделайте простое оружие, щит или боеприпасы из кости и шкуры.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "lizardfolk"
+    }
+  }
+}

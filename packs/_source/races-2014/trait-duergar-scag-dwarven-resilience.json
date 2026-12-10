@@ -1,0 +1,37 @@
+{
+  "_id": "DlaR0df1842e6161",
+  "_key": "!items!DlaR0df1842e6161",
+  "name": "Dwarven Resilience",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/01.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-duergar-scag-dwarven-resilience",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Resistance to poison damage and advantage on saving throws against poison.</p>"
+    },
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Дварфья стойкость",
+        "description": "<p>Сопротивление яду и преимущество на спасброски против него.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "duergar",
+      "speciesSave": {
+        "statuses": [
+          "poisoned"
+        ]
+      }
+    }
+  }
+}

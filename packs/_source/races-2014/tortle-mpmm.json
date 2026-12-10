@@ -1,0 +1,156 @@
+{
+  "_id": "DlaR4672c192930d",
+  "_key": "!items!DlaR4672c192930d",
+  "name": "Tortle (MPMM)",
+  "img": "modules/dnd-2014-automation/assets/races/23.webp",
+  "type": "race",
+  "system": {
+    "identifier": "tortle-mpmm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "tortle"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "MPMM",
+      "page": 34,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR753e529bc675": {
+        "_id": "DlaR753e529bc675",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR45970b402a03": {
+        "_id": "DlaR45970b402a03",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm",
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRb4ba83e6d56c": {
+        "_id": "DlaRb4ba83e6d56c",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "skills:ani",
+                "skills:med",
+                "skills:nat",
+                "skills:prc",
+                "skills:ste",
+                "skills:sur"
+              ]
+            },
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRedc68f23cb99": {
+        "_id": "DlaRedc68f23cb99",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRb7c728fffa50",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR2deda014f594",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR3681f5325e63",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR1ada1f50359d",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRb715512d9a45",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Flexible increases, Small or Medium and a choice of nature skill. Claws deal d6 and natural AC remains 17.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common.</p><ul><li><strong>Claws</strong> Your claws deal slashing damage as natural weapons.</li><li><strong>Hold Breath</strong> You can hold your breath for an extended time. Use the printed duration for this creature.</li><li><strong>Natural Armor</strong> Your race supplies a native AC formula. Check the armor and shield conditions on the character sheet.</li><li><strong>Nature&#x27;s Intuition</strong> Choose a nature skill from the options in this printing.</li><li><strong>Shell Defense</strong> Withdraw into your shell as an action for +4 AC and physical save advantages. You become prone, speed is 0, and a bonus action lets you emerge.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "tortle",
+        "book": "MPMM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ],
+          "armorRestriction": "tortle"
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 34
+      },
+      "contentLocale": {
+        "name": "Тортл (MPMM)",
+        "description": "<p>Гибкие прибавки, Маленький или Средний размер и природный навык на выбор. Когти к6, природный КД 17.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий.</p><ul><li><strong>Когти</strong> Когти наносят рубящий урон как природное оружие.</li><li><strong>Задержка дыхания</strong> Вы можете задерживать дыхание дольше обычного. Длительность указана для выбранной версии существа.</li><li><strong>Природный доспех</strong> Раса даёт формулу КД. Условия брони и щита указаны в настройках КД на листе.</li><li><strong>Природная интуиция</strong> Выберите природный навык из вариантов этой книги.</li><li><strong>Защита панцирем</strong> Действием укройтесь в панцире, получив +4 КД и преимущества на физические спасброски по правилам. Вы падаете ничком, скорость 0, выход занимает бонусное действие.</li></ul>"
+      }
+    }
+  }
+}

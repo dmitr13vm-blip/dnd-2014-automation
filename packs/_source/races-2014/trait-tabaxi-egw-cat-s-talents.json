@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR974835d0a67c",
+  "_key": "!items!DlaR974835d0a67c",
+  "name": "Cat's Talents",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/22.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-tabaxi-egw-cat-s-talents",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You gain proficiency in Perception and Stealth.</p>"
+    },
+    "source": {
+      "book": "EGW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Кошачьи таланты",
+        "description": "<p>Вы владеете Восприятием и Скрытностью.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "tabaxi"
+    }
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "_id": "DlaRaa93075786f0",
+  "_key": "!items!DlaRaa93075786f0",
+  "name": "Simic Hybrid (GGR)",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "type": "race",
+  "system": {
+    "identifier": "simic-hybrid-ggr",
+    "type": {
+      "value": "humanoid",
+      "subtype": "simic-hybrid"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "GGR",
+      "page": 20,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR928b308d21c7": {
+        "_id": "DlaR928b308d21c7",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 2,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 1,
+          "locked": [
+            "con"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR49c05804829c": {
+        "_id": "DlaR49c05804829c",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRfcdd8a53ae86": {
+        "_id": "DlaRfcdd8a53ae86",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:standard:elvish",
+                "languages:exotic:quori"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRd22f64ef764f": {
+        "_id": "DlaRd22f64ef764f",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR7492e8861c23",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRcd270f7b4a89": {
+        "_id": "DlaRcd270f7b4a89",
+        "type": "ItemChoice",
+        "configuration": {
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "allowDrops": false,
+          "type": "feat",
+          "pool": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR7ced71ab7ba2"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR843091c1ae64"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR920447d64f94"
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": "Animal Enhancement"
+      },
+      "DlaR19aac5875c88": {
+        "_id": "DlaR19aac5875c88",
+        "type": "ItemChoice",
+        "configuration": {
+          "choices": {
+            "5": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "allowDrops": false,
+          "type": "feat",
+          "pool": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR8e0c038101d2"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR6d85a5766e1a"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR15b323bb19fc"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR7ced71ab7ba2"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR843091c1ae64"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR920447d64f94"
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": "Animal Enhancement"
+      }
+    },
+    "description": {
+      "value": "<p>Ability scores: CON +2, 1 choice(s) at +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><ul><li><strong>Animal Enhancement</strong> Choose one adaptation at level 1 and another at level 5. The grafts grant new ways to move, breathe, attack or protect yourself.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "simic-hybrid",
+        "book": "GGR",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 20
+      },
+      "contentLocale": {
+        "name": "Гибрид Симиков (GGR)",
+        "description": "<p>Характеристики: ТЕЛ +2, выбор 1 на +1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><ul><li><strong>Животное улучшение</strong> Выберите одну адаптацию на 1-м уровне и ещё одну на 5-м. Приспособления меняют движение, дыхание, атаки и защиту.</li></ul>"
+      }
+    }
+  }
+}

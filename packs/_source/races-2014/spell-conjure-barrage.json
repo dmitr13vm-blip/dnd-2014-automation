@@ -1,0 +1,88 @@
+{
+  "name": "Conjure Barrage",
+  "type": "spell",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "effects": [],
+  "system": {
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "level": 3,
+    "school": "con",
+    "properties": [
+      "vocal",
+      "somatic",
+      "material"
+    ],
+    "target": {
+      "affects": {
+        "type": "creature"
+      },
+      "template": {
+        "type": "cone",
+        "size": "60",
+        "units": "ft"
+      }
+    },
+    "range": {
+      "units": "self"
+    },
+    "duration": {
+      "units": "inst"
+    },
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "activities": {
+      "DlaR49d6c76446c9": {
+        "_id": "DlaR49d6c76446c9",
+        "type": "save",
+        "consumption": {
+          "spellSlot": true,
+          "targets": []
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting"
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "number": 3,
+              "denomination": 8,
+              "types": [
+                "piercing"
+              ],
+              "scaling": {
+                "mode": "whole",
+                "number": 1
+              }
+            }
+          ]
+        }
+      }
+    },
+    "identifier": "conjure-barrage",
+    "description": {
+      "value": "<p>Throw a weapon or ammunition and conjure a 60-foot cone of copies. Creatures make a Dexterity save for half of 3d8 damage of the source weapon type.</p>"
+    }
+  },
+  "_id": "DlaR835e7af61a6a",
+  "_key": "!items!DlaR835e7af61a6a",
+  "flags": {
+    "dnd-2014-automation": {
+      "originSpell": true,
+      "contentLocale": {
+        "name": "Призыв заграждения",
+        "description": "<p>Метните оружие или боеприпас и создайте 60-футовый конус копий. Спасбросок Ловкости уменьшает 3к8 урона типа предмета вдвое.</p>"
+      }
+    }
+  }
+}

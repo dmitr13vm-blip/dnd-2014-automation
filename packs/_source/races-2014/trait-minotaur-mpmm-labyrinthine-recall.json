@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR02c53c56a37f",
+  "_key": "!items!DlaR02c53c56a37f",
+  "name": "Labyrinthine Recall",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/19.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-minotaur-mpmm-labyrinthine-recall",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Know north and gain advantage on Survival checks to navigate or track.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Память лабиринта",
+        "description": "<p>Знайте направление на север и получайте преимущество на ориентирование и выслеживание через Выживание.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "minotaur"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR078dc81fbeae",
+  "_key": "!items!DlaR078dc81fbeae",
+  "name": "Child of the Wood",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/03.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-halfling-egw-child-of-the-wood",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Learn Druidcraft, Entangle at level 3 and Spike Growth at level 5 using Wisdom.</p>"
+    },
+    "source": {
+      "book": "EGW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Дитя леса",
+        "description": "<p>Изучите «Искусство друидов», «Опутывание» с 3-го и «Шипы» с 5-го уровня с Мудростью.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "halfling"
+    }
+  }
+}

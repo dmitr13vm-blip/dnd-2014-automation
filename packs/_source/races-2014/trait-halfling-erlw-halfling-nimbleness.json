@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRbb67535aa7cc",
+  "_key": "!items!DlaRbb67535aa7cc",
+  "name": "Halfling Nimbleness",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/03.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-halfling-erlw-halfling-nimbleness",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Move through the space of a creature larger than you.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Проворство полурослика",
+        "description": "<p>Вы можете проходить через пространство более крупного существа.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "halfling"
+    }
+  }
+}

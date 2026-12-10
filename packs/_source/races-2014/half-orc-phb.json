@@ -1,0 +1,125 @@
+{
+  "_id": "DlaR862b21567de0",
+  "_key": "!items!DlaR862b21567de0",
+  "name": "Half-Orc (PHB)",
+  "img": "modules/dnd-2014-automation/assets/races/05.webp",
+  "type": "race",
+  "system": {
+    "identifier": "half-orc-phb",
+    "type": {
+      "value": "humanoid",
+      "subtype": "half-orc"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "PHB",
+      "page": 40,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRf14e413933e8": {
+        "_id": "DlaRf14e413933e8",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 2,
+            "dex": 0,
+            "con": 1,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR066590e84a69": {
+        "_id": "DlaR066590e84a69",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR47f647be2739": {
+        "_id": "DlaR47f647be2739",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:itm",
+            "languages:standard:common",
+            "languages:standard:orc"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR0ef8ab73711e": {
+        "_id": "DlaR0ef8ab73711e",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRdd808f019f96",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRdeef04b0db6b",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR8bc30c10dfd6",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Ability scores: STR +2, CON +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Orc.</p><ul><li><strong>Menacing</strong> Proficiency in Intimidation.</li><li><strong>Relentless Endurance</strong> When reduced to 0 HP without being killed outright, optionally drop to 1 HP instead. Once per long rest.</li><li><strong>Savage Attacks</strong> When you score a critical hit with a melee weapon, add one of its damage dice.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "half-orc",
+        "book": "PHB",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 40
+      },
+      "contentLocale": {
+        "name": "Полуорк (PHB)",
+        "description": "<p>Характеристики: СИЛ +2, ТЕЛ +1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Орочий.</p><ul><li><strong>Угрожающий</strong> Владение Запугиванием.</li><li><strong>Непоколебимая стойкость</strong> Когда хиты падают до 0 без мгновенной смерти, можно остаться с 1 хитом. Раз за продолжительный отдых.</li><li><strong>Свирепые атаки</strong> На критическом попадании рукопашным оружием добавьте одну его кость урона.</li></ul>"
+      }
+    }
+  }
+}

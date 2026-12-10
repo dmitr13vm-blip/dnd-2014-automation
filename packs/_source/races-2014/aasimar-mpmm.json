@@ -1,0 +1,817 @@
+{
+  "_id": "DlaR82e40d930bb4",
+  "_key": "!items!DlaR82e40d930bb4",
+  "name": "Aasimar (MPMM)",
+  "img": "modules/dnd-2014-automation/assets/races/10.webp",
+  "type": "race",
+  "system": {
+    "identifier": "aasimar-mpmm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "aasimar"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "MPMM",
+      "page": 7,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR8ff44ab5a4dd": {
+        "_id": "DlaR8ff44ab5a4dd",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00101",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR15fc00e7315d": {
+        "_id": "DlaR15fc00e7315d",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRb253210462b8": {
+        "_id": "DlaRb253210462b8",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm",
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR5f1e19dff5ac": {
+        "_id": "DlaR5f1e19dff5ac",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRecf6c70d6a41": {
+        "_id": "DlaRecf6c70d6a41",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR5c7d657e0c21",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRde73a8e05daf",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR4a8a14a2c2ff",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRd163858e651c": {
+        "_id": "DlaRd163858e651c",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR3d34125d368a",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 3,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Choose the ancestry or heritage for this book when adding the race.</p><h3>Radiant Soul</h3><p>Small or Medium, selectable ability increases, Healing Hands rolls a number of d4s equal to proficiency, and level-3 Celestial Revelation uses a bonus action with bonus damage tied to proficiency.</p><p>Selected: Radiant Soul</p><p>The transformation grants flying speed equal to walking speed and deals radiant bonus damage.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Light (level 1).</p><ul><li><strong>Celestial Resistance</strong> You resist necrotic and radiant damage.</li><li><strong>Healing Hands</strong> As an action touch a creature and restore HP by rolling proficiency bonus d4s. Once per long rest.</li><li><strong>Light Bearer</strong> You know the Light cantrip.</li><li><strong>Celestial Revelation</strong> At level 3 gain a one-minute transformation as a bonus action. Your chosen form provides a unique rider and once-per-turn damage equal to proficiency. Recover on a long rest.</li></ul><h3>Radiant Consumption</h3><p>Small or Medium, selectable ability increases, Healing Hands rolls a number of d4s equal to proficiency, and level-3 Celestial Revelation uses a bonus action with bonus damage tied to proficiency.</p><p>Selected: Radiant Consumption</p><p>The transformation sheds light and burns nearby creatures at the end of your turns. The extra damage is radiant.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Light (level 1).</p><ul><li><strong>Celestial Resistance</strong> You resist necrotic and radiant damage.</li><li><strong>Healing Hands</strong> As an action touch a creature and restore HP by rolling proficiency bonus d4s. Once per long rest.</li><li><strong>Light Bearer</strong> You know the Light cantrip.</li><li><strong>Celestial Revelation</strong> At level 3 gain a one-minute transformation as a bonus action. Your chosen form provides a unique rider and once-per-turn damage equal to proficiency. Recover on a long rest.</li></ul><h3>Necrotic Shroud</h3><p>Small or Medium, selectable ability increases, Healing Hands rolls a number of d4s equal to proficiency, and level-3 Celestial Revelation uses a bonus action with bonus damage tied to proficiency.</p><p>Selected: Necrotic Shroud</p><p>The transformation can frighten nearby creatures other than your allies and adds necrotic damage.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Light (level 1).</p><ul><li><strong>Celestial Resistance</strong> You resist necrotic and radiant damage.</li><li><strong>Healing Hands</strong> As an action touch a creature and restore HP by rolling proficiency bonus d4s. Once per long rest.</li><li><strong>Light Bearer</strong> You know the Light cantrip.</li><li><strong>Celestial Revelation</strong> At level 3 gain a one-minute transformation as a bonus action. Your chosen form provides a unique rider and once-per-turn damage equal to proficiency. Recover on a long rest.</li></ul>"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaR890c3bcd7ee7",
+      "_key": "!items.effects!DlaR82e40d930bb4.DlaR890c3bcd7ee7",
+      "name": "Aasimar",
+      "img": "modules/dnd-2014-automation/assets/races/10.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "necrotic"
+          },
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "radiant"
+          }
+        ]
+      }
+    }
+  ],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "aasimar",
+        "book": "MPMM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "castingAbility": [
+            "int",
+            "wis",
+            "cha"
+          ],
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ],
+          "revelation": "radiant-soul"
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 7
+      },
+      "contentLocale": {
+        "name": "Аасимар (MPMM)",
+        "description": "<p>При добавлении расы выберите наследие или подрасу из этой книги.</p><h3>Сияющая душа</h3><p>Маленький или Средний размер, прибавки на выбор. «Исцеляющие руки» бросают число к4 по бонусу владения. «Небесное откровение» с 3-го уровня занимает бонусное действие и использует бонус владения для дополнительного урона.</p><p>Выбрано: Сияющая душа</p><p>Облик даёт полёт со скоростью ходьбы и дополнительный урон излучением.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Свет (уровень 1).</p><ul><li><strong>Небесное сопротивление</strong> Сопротивление некротическому урону и излучению.</li><li><strong>Исцеляющие руки</strong> Действием коснитесь существа и восстановите хиты, бросив по к4 за каждую единицу владения. Раз за продолжительный отдых.</li><li><strong>Несущий свет</strong> Вы знаете заговор «Свет».</li><li><strong>Небесное откровение</strong> С 3-го уровня бонусным действием примите выбранный облик на минуту. Его дополнительный урон равен владению раз за ход. Восстанавливается за продолжительный отдых.</li></ul><h3>Сияющее поглощение</h3><p>Маленький или Средний размер, прибавки на выбор. «Исцеляющие руки» бросают число к4 по бонусу владения. «Небесное откровение» с 3-го уровня занимает бонусное действие и использует бонус владения для дополнительного урона.</p><p>Выбрано: Сияющее поглощение</p><p>Облик излучает свет и обжигает стоящих рядом в конце вашего хода. Дополнительный урон излучением.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Свет (уровень 1).</p><ul><li><strong>Небесное сопротивление</strong> Сопротивление некротическому урону и излучению.</li><li><strong>Исцеляющие руки</strong> Действием коснитесь существа и восстановите хиты, бросив по к4 за каждую единицу владения. Раз за продолжительный отдых.</li><li><strong>Несущий свет</strong> Вы знаете заговор «Свет».</li><li><strong>Небесное откровение</strong> С 3-го уровня бонусным действием примите выбранный облик на минуту. Его дополнительный урон равен владению раз за ход. Восстанавливается за продолжительный отдых.</li></ul><h3>Некротический саван</h3><p>Маленький или Средний размер, прибавки на выбор. «Исцеляющие руки» бросают число к4 по бонусу владения. «Небесное откровение» с 3-го уровня занимает бонусное действие и использует бонус владения для дополнительного урона.</p><p>Выбрано: Некротический саван</p><p>Облик может испугать существ рядом, кроме союзников. Дополнительный урон некротический.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Свет (уровень 1).</p><ul><li><strong>Небесное сопротивление</strong> Сопротивление некротическому урону и излучению.</li><li><strong>Исцеляющие руки</strong> Действием коснитесь существа и восстановите хиты, бросив по к4 за каждую единицу владения. Раз за продолжительный отдых.</li><li><strong>Несущий свет</strong> Вы знаете заговор «Свет».</li><li><strong>Небесное откровение</strong> С 3-го уровня бонусным действием примите выбранный облик на минуту. Его дополнительный урон равен владению раз за ход. Восстанавливается за продолжительный отдых.</li></ul>"
+      },
+      "speciesVariants": {
+        "radiant-soul": {
+          "system": {
+            "identifier": "aasimar-mpmm",
+            "type": {
+              "value": "humanoid",
+              "subtype": "aasimar"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "MPMM",
+              "page": 7,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR8ff44ab5a4dd": {
+                "_id": "DlaR8ff44ab5a4dd",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00101",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "int"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR15fc00e7315d": {
+                "_id": "DlaR15fc00e7315d",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 1,
+                  "points": 2,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRb253210462b8": {
+                "_id": "DlaRb253210462b8",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "sm",
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR5f1e19dff5ac": {
+                "_id": "DlaR5f1e19dff5ac",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common"
+                  ],
+                  "choices": [
+                    {
+                      "count": 1,
+                      "pool": [
+                        "languages:*"
+                      ]
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRecf6c70d6a41": {
+                "_id": "DlaRecf6c70d6a41",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR5c7d657e0c21",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRde73a8e05daf",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR4a8a14a2c2ff",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRd163858e651c": {
+                "_id": "DlaRd163858e651c",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR3d34125d368a",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 3,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Small or Medium, selectable ability increases, Healing Hands rolls a number of d4s equal to proficiency, and level-3 Celestial Revelation uses a bonus action with bonus damage tied to proficiency.</p><p>Selected: Radiant Soul</p><p>The transformation grants flying speed equal to walking speed and deals radiant bonus damage.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Light (level 1).</p><ul><li><strong>Celestial Resistance</strong> You resist necrotic and radiant damage.</li><li><strong>Healing Hands</strong> As an action touch a creature and restore HP by rolling proficiency bonus d4s. Once per long rest.</li><li><strong>Light Bearer</strong> You know the Light cantrip.</li><li><strong>Celestial Revelation</strong> At level 3 gain a one-minute transformation as a bonus action. Your chosen form provides a unique rider and once-per-turn damage equal to proficiency. Recover on a long rest.</li></ul>"
+            }
+          },
+          "effects": [
+            {
+              "_id": "DlaR890c3bcd7ee7",
+              "_key": "!items.effects!DlaR82e40d930bb4.DlaR890c3bcd7ee7",
+              "name": "Aasimar",
+              "img": "modules/dnd-2014-automation/assets/races/10.webp",
+              "type": "base",
+              "transfer": true,
+              "system": {
+                "changes": [
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "necrotic"
+                  },
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "radiant"
+                  }
+                ]
+              }
+            }
+          ],
+          "flags": {
+            "speciesEdition": {
+              "family": "aasimar",
+              "book": "MPMM",
+              "option": "radiant-soul",
+              "label": "Radiant Soul",
+              "labelRu": "Сияющая душа",
+              "traits": {
+                "castingAbility": [
+                  "int",
+                  "wis",
+                  "cha"
+                ],
+                "abilityPatterns": [
+                  "2-1",
+                  "1-1-1"
+                ],
+                "revelation": "radiant-soul"
+              },
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 7
+            },
+            "contentLocale": {
+              "name": "Аасимар (MPMM)",
+              "description": "<p>Маленький или Средний размер, прибавки на выбор. «Исцеляющие руки» бросают число к4 по бонусу владения. «Небесное откровение» с 3-го уровня занимает бонусное действие и использует бонус владения для дополнительного урона.</p><p>Выбрано: Сияющая душа</p><p>Облик даёт полёт со скоростью ходьбы и дополнительный урон излучением.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Свет (уровень 1).</p><ul><li><strong>Небесное сопротивление</strong> Сопротивление некротическому урону и излучению.</li><li><strong>Исцеляющие руки</strong> Действием коснитесь существа и восстановите хиты, бросив по к4 за каждую единицу владения. Раз за продолжительный отдых.</li><li><strong>Несущий свет</strong> Вы знаете заговор «Свет».</li><li><strong>Небесное откровение</strong> С 3-го уровня бонусным действием примите выбранный облик на минуту. Его дополнительный урон равен владению раз за ход. Восстанавливается за продолжительный отдых.</li></ul>"
+            }
+          }
+        },
+        "radiant-consumption": {
+          "system": {
+            "identifier": "aasimar-mpmm",
+            "type": {
+              "value": "humanoid",
+              "subtype": "aasimar"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "MPMM",
+              "page": 7,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR622c138eb854": {
+                "_id": "DlaR622c138eb854",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00101",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "int"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR6e1df150d481": {
+                "_id": "DlaR6e1df150d481",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 1,
+                  "points": 2,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR8ffd4784ea4e": {
+                "_id": "DlaR8ffd4784ea4e",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "sm",
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR740bf0e7531a": {
+                "_id": "DlaR740bf0e7531a",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common"
+                  ],
+                  "choices": [
+                    {
+                      "count": 1,
+                      "pool": [
+                        "languages:*"
+                      ]
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRb2017c21f203": {
+                "_id": "DlaRb2017c21f203",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR5c7d657e0c21",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRde73a8e05daf",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR4a8a14a2c2ff",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR6a96d1cd3319": {
+                "_id": "DlaR6a96d1cd3319",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR3d34125d368a",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 3,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Small or Medium, selectable ability increases, Healing Hands rolls a number of d4s equal to proficiency, and level-3 Celestial Revelation uses a bonus action with bonus damage tied to proficiency.</p><p>Selected: Radiant Consumption</p><p>The transformation sheds light and burns nearby creatures at the end of your turns. The extra damage is radiant.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Light (level 1).</p><ul><li><strong>Celestial Resistance</strong> You resist necrotic and radiant damage.</li><li><strong>Healing Hands</strong> As an action touch a creature and restore HP by rolling proficiency bonus d4s. Once per long rest.</li><li><strong>Light Bearer</strong> You know the Light cantrip.</li><li><strong>Celestial Revelation</strong> At level 3 gain a one-minute transformation as a bonus action. Your chosen form provides a unique rider and once-per-turn damage equal to proficiency. Recover on a long rest.</li></ul>"
+            }
+          },
+          "effects": [
+            {
+              "_id": "DlaR2a0198153a94",
+              "_key": "!items.effects!DlaR82e40d930bb4.DlaR2a0198153a94",
+              "name": "Aasimar",
+              "img": "modules/dnd-2014-automation/assets/races/10.webp",
+              "type": "base",
+              "transfer": true,
+              "system": {
+                "changes": [
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "necrotic"
+                  },
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "radiant"
+                  }
+                ]
+              }
+            }
+          ],
+          "flags": {
+            "speciesEdition": {
+              "family": "aasimar",
+              "book": "MPMM",
+              "option": "radiant-consumption",
+              "label": "Radiant Consumption",
+              "labelRu": "Сияющее поглощение",
+              "traits": {
+                "castingAbility": [
+                  "int",
+                  "wis",
+                  "cha"
+                ],
+                "abilityPatterns": [
+                  "2-1",
+                  "1-1-1"
+                ],
+                "revelation": "radiant-consumption"
+              },
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 7
+            },
+            "contentLocale": {
+              "name": "Аасимар (MPMM)",
+              "description": "<p>Маленький или Средний размер, прибавки на выбор. «Исцеляющие руки» бросают число к4 по бонусу владения. «Небесное откровение» с 3-го уровня занимает бонусное действие и использует бонус владения для дополнительного урона.</p><p>Выбрано: Сияющее поглощение</p><p>Облик излучает свет и обжигает стоящих рядом в конце вашего хода. Дополнительный урон излучением.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Свет (уровень 1).</p><ul><li><strong>Небесное сопротивление</strong> Сопротивление некротическому урону и излучению.</li><li><strong>Исцеляющие руки</strong> Действием коснитесь существа и восстановите хиты, бросив по к4 за каждую единицу владения. Раз за продолжительный отдых.</li><li><strong>Несущий свет</strong> Вы знаете заговор «Свет».</li><li><strong>Небесное откровение</strong> С 3-го уровня бонусным действием примите выбранный облик на минуту. Его дополнительный урон равен владению раз за ход. Восстанавливается за продолжительный отдых.</li></ul>"
+            }
+          }
+        },
+        "necrotic-shroud": {
+          "system": {
+            "identifier": "aasimar-mpmm",
+            "type": {
+              "value": "humanoid",
+              "subtype": "aasimar"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "MPMM",
+              "page": 7,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR260f19ea064c": {
+                "_id": "DlaR260f19ea064c",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00101",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "int"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR97c14b8b359d": {
+                "_id": "DlaR97c14b8b359d",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 1,
+                  "points": 2,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR51d4a56b9cf8": {
+                "_id": "DlaR51d4a56b9cf8",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "sm",
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRde51777bac65": {
+                "_id": "DlaRde51777bac65",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common"
+                  ],
+                  "choices": [
+                    {
+                      "count": 1,
+                      "pool": [
+                        "languages:*"
+                      ]
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR251c62977829": {
+                "_id": "DlaR251c62977829",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR5c7d657e0c21",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRde73a8e05daf",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR4a8a14a2c2ff",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR405fc7bd9adc": {
+                "_id": "DlaR405fc7bd9adc",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR3d34125d368a",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 3,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Small or Medium, selectable ability increases, Healing Hands rolls a number of d4s equal to proficiency, and level-3 Celestial Revelation uses a bonus action with bonus damage tied to proficiency.</p><p>Selected: Necrotic Shroud</p><p>The transformation can frighten nearby creatures other than your allies and adds necrotic damage.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Light (level 1).</p><ul><li><strong>Celestial Resistance</strong> You resist necrotic and radiant damage.</li><li><strong>Healing Hands</strong> As an action touch a creature and restore HP by rolling proficiency bonus d4s. Once per long rest.</li><li><strong>Light Bearer</strong> You know the Light cantrip.</li><li><strong>Celestial Revelation</strong> At level 3 gain a one-minute transformation as a bonus action. Your chosen form provides a unique rider and once-per-turn damage equal to proficiency. Recover on a long rest.</li></ul>"
+            }
+          },
+          "effects": [
+            {
+              "_id": "DlaR782c8e2b5499",
+              "_key": "!items.effects!DlaR82e40d930bb4.DlaR782c8e2b5499",
+              "name": "Aasimar",
+              "img": "modules/dnd-2014-automation/assets/races/10.webp",
+              "type": "base",
+              "transfer": true,
+              "system": {
+                "changes": [
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "necrotic"
+                  },
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "radiant"
+                  }
+                ]
+              }
+            }
+          ],
+          "flags": {
+            "speciesEdition": {
+              "family": "aasimar",
+              "book": "MPMM",
+              "option": "necrotic-shroud",
+              "label": "Necrotic Shroud",
+              "labelRu": "Некротический саван",
+              "traits": {
+                "castingAbility": [
+                  "int",
+                  "wis",
+                  "cha"
+                ],
+                "abilityPatterns": [
+                  "2-1",
+                  "1-1-1"
+                ],
+                "revelation": "necrotic-shroud"
+              },
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 7
+            },
+            "contentLocale": {
+              "name": "Аасимар (MPMM)",
+              "description": "<p>Маленький или Средний размер, прибавки на выбор. «Исцеляющие руки» бросают число к4 по бонусу владения. «Небесное откровение» с 3-го уровня занимает бонусное действие и использует бонус владения для дополнительного урона.</p><p>Выбрано: Некротический саван</p><p>Облик может испугать существ рядом, кроме союзников. Дополнительный урон некротический.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Свет (уровень 1).</p><ul><li><strong>Небесное сопротивление</strong> Сопротивление некротическому урону и излучению.</li><li><strong>Исцеляющие руки</strong> Действием коснитесь существа и восстановите хиты, бросив по к4 за каждую единицу владения. Раз за продолжительный отдых.</li><li><strong>Несущий свет</strong> Вы знаете заговор «Свет».</li><li><strong>Небесное откровение</strong> С 3-го уровня бонусным действием примите выбранный облик на минуту. Его дополнительный урон равен владению раз за ход. Восстанавливается за продолжительный отдых.</li></ul>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

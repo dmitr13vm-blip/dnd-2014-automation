@@ -1,0 +1,77 @@
+{
+  "_id": "DlaRa6f9d52f2f35",
+  "_key": "!items!DlaRa6f9d52f2f35",
+  "name": "Hooves",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/12.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-centaur-mpmm-hooves",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>A natural weapon using Strength. On a hit, it deals 1d6 + the modifier in bludgeoning damage.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaR89ce417711ba": {
+        "_id": "DlaR89ce417711ba",
+        "name": "Hooves",
+        "type": "attack",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "attack": {
+          "ability": "str",
+          "type": {
+            "value": "melee",
+            "classification": "weapon"
+          }
+        },
+        "range": {
+          "units": "touch",
+          "override": true
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "type": "creature",
+            "count": "1"
+          }
+        },
+        "damage": {
+          "includeBase": false,
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 6,
+              "types": [
+                "bludgeoning"
+              ],
+              "bonus": "@mod"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Копыта",
+        "description": "<p>Природное оружие использует Силу. При попадании наносит 1к6 + модификатор урона типа «дробящий».</p>",
+        "activities": {
+          "DlaR89ce417711ba": "Копыта"
+        }
+      },
+      "speciesFamily": "centaur",
+      "speciesActivity": "natural"
+    }
+  }
+}

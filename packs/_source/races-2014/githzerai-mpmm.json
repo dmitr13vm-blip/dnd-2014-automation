@@ -1,0 +1,254 @@
+{
+  "_id": "DlaRa7abc8d88a73",
+  "_key": "!items!DlaRa7abc8d88a73",
+  "name": "Githzerai (MPMM)",
+  "img": "modules/dnd-2014-automation/assets/races/28.webp",
+  "type": "race",
+  "system": {
+    "identifier": "githzerai-mpmm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "githzerai"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "MPMM",
+      "page": 19,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR55d5c05b88f6": {
+        "_id": "DlaR55d5c05b88f6",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00031",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 3,
+        "title": ""
+      },
+      "DlaR57f4bd3a8fec": {
+        "_id": "DlaR57f4bd3a8fec",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00033",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 5,
+        "title": ""
+      },
+      "DlaR2b9bd10d15d1": {
+        "_id": "DlaR2b9bd10d15d1",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0008",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR30d1c9772172": {
+        "_id": "DlaR30d1c9772172",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR3a7739572a95": {
+        "_id": "DlaR3a7739572a95",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR21bc019bbedf": {
+        "_id": "DlaR21bc019bbedf",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR130fb0dc1abe": {
+        "_id": "DlaR130fb0dc1abe",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR7237ca6942fa",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR918b8d0a3254",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR337e26e46e6f",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Separate race, with psychic resistance and Mental Discipline. Choose the ability used by psionics, and their levelled spells can use spell slots.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Shield (level 3), Detect Thoughts (level 5), Mage Hand (level 1).</p><ul><li><strong>Githzerai Psionics</strong> Mage Hand immediately, Shield at 3 and Detect Thoughts at 5. Mage Hand is invisible.</li><li><strong>Mental Discipline</strong> Advantage against charm and fear.</li><li><strong>Psychic Resilience</strong> You resist psychic damage.</li></ul>"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaR3037736fc407",
+      "_key": "!items.effects!DlaRa7abc8d88a73.DlaR3037736fc407",
+      "name": "Githzerai",
+      "img": "modules/dnd-2014-automation/assets/races/28.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "psychic"
+          }
+        ]
+      }
+    }
+  ],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "githzerai",
+        "book": "MPMM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "castingAbility": [
+            "int",
+            "wis",
+            "cha"
+          ],
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {
+          "shield": {
+            "removeMaterial": true,
+            "slots": true
+          },
+          "detect-thoughts": {
+            "removeMaterial": true,
+            "slots": true
+          },
+          "mage-hand": {
+            "removeMaterial": true
+          }
+        },
+        "expanded": {},
+        "sourcePage": 19
+      },
+      "contentLocale": {
+        "name": "Гитцерай (MPMM)",
+        "description": "<p>Отдельная раса с сопротивлением психическому урону и ментальной дисциплиной. Характеристика псионики на выбор. Заклинания с кругом можно творить за ячейки.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Щит (уровень 3), Обнаружение мыслей (уровень 5), Волшебная рука (уровень 1).</p><ul><li><strong>Псионика гитцераев</strong> «Волшебная рука» сразу, «Щит» на 3-м, «Обнаружение мыслей» на 5-м уровне. Рука невидима.</li><li><strong>Ментальная дисциплина</strong> Преимущество против очарования и испуга.</li><li><strong>Психическая стойкость</strong> Сопротивление психическому урону.</li></ul>"
+      }
+    }
+  }
+}

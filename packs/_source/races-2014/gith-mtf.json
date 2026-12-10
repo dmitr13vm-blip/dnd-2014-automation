@@ -1,0 +1,654 @@
+{
+  "_id": "DlaR3ea87db23683",
+  "_key": "!items!DlaR3ea87db23683",
+  "name": "Gith (MTF)",
+  "img": "modules/dnd-2014-automation/assets/races/28.webp",
+  "type": "race",
+  "system": {
+    "identifier": "gith-mtf",
+    "type": {
+      "value": "humanoid",
+      "subtype": "gith"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "MTF",
+      "page": 96,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRddd020fd1790": {
+        "_id": "DlaRddd020fd1790",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgS6bdaf554e4",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 3,
+        "title": ""
+      },
+      "DlaRbf3ff0846435": {
+        "_id": "DlaRbf3ff0846435",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00023",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 5,
+        "title": ""
+      },
+      "DlaR5085db6bca9d": {
+        "_id": "DlaR5085db6bca9d",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0008",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRc731de68bd0d": {
+        "_id": "DlaRc731de68bd0d",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 2,
+            "dex": 0,
+            "con": 0,
+            "int": 1,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRd5c08d1b725c": {
+        "_id": "DlaRd5c08d1b725c",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR9147ae180522": {
+        "_id": "DlaR9147ae180522",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common",
+            "languages:exotic:gith"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "skills:*",
+                "tool:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR3d3a2de55ae1": {
+        "_id": "DlaR3d3a2de55ae1",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR979424d5019a",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR7055b84e75af",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR1dc64c6bd7ab",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Choose the ancestry or heritage for this book when adding the race.</p><h3>Githyanki</h3><p>Githyanki and Githzerai share Intelligence +1. Githyanki gain Strength +2 and martial training, Githzerai gain Wisdom +2 and Mental Discipline. Their fixed psionics use Intelligence and Wisdom respectively.</p><p>Selected: Githyanki</p><p>Ability scores: INT +1, STR +2.</p><p>Movement: walk 30 ft.</p><p>Languages: Common, Gith.</p><p>Racial spellcasting: Jump (level 3), Misty Step (level 5), Mage Hand (level 1).</p><ul><li><strong>Decadent Mastery</strong> Choose an extra language and a skill or tool proficiency.</li><li><strong>Martial Prodigy</strong> Proficiency with light and medium armor and with shortswords, longswords and greatswords.</li><li><strong>Githyanki Psionics</strong> Mage Hand immediately, Jump at 3 and Misty Step at 5. Mage Hand is invisible.</li></ul><h3>Githzerai</h3><p>Githyanki and Githzerai share Intelligence +1. Githyanki gain Strength +2 and martial training, Githzerai gain Wisdom +2 and Mental Discipline. Their fixed psionics use Intelligence and Wisdom respectively.</p><p>Selected: Githzerai</p><p>Ability scores: INT +1, WIS +2.</p><p>Movement: walk 30 ft.</p><p>Languages: Common, Gith.</p><p>Racial spellcasting: Shield (level 3), Detect Thoughts (level 5), Mage Hand (level 1).</p><ul><li><strong>Mental Discipline</strong> Advantage against charm and fear.</li><li><strong>Githzerai Psionics</strong> Mage Hand immediately, Shield at 3 and Detect Thoughts at 5. Mage Hand is invisible.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "gith",
+        "book": "MTF",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {
+          "jump": {
+            "removeMaterial": true
+          },
+          "misty-step": {
+            "removeMaterial": true
+          },
+          "mage-hand": {
+            "removeMaterial": true
+          }
+        },
+        "expanded": {},
+        "sourcePage": 96
+      },
+      "contentLocale": {
+        "name": "Гит (MTF)",
+        "description": "<p>При добавлении расы выберите наследие или подрасу из этой книги.</p><h3>Гитьянки</h3><p>Гитьянки и гитцераи получают Интеллект +1. Гитьянки добавляют Силу +2 и воинское обучение, гитцераи Мудрость +2 и ментальную дисциплину. Псионика использует Интеллект и Мудрость соответственно.</p><p>Выбрано: Гитьянки</p><p>Характеристики: ИНТ +1, СИЛ +2.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий, Гит.</p><p>Расовые заклинания: Прыжок (уровень 3), Туманный шаг (уровень 5), Волшебная рука (уровень 1).</p><ul><li><strong>Утончённое мастерство</strong> Выберите дополнительный язык и владение навыком или инструментом.</li><li><strong>Военный талант</strong> Владение лёгкими и средними доспехами, коротким, длинным и двуручным мечом.</li><li><strong>Псионика гитьянки</strong> «Волшебная рука» сразу, «Прыжок» на 3-м, «Туманный шаг» на 5-м уровне. Рука невидима.</li></ul><h3>Гитцерай</h3><p>Гитьянки и гитцераи получают Интеллект +1. Гитьянки добавляют Силу +2 и воинское обучение, гитцераи Мудрость +2 и ментальную дисциплину. Псионика использует Интеллект и Мудрость соответственно.</p><p>Выбрано: Гитцерай</p><p>Характеристики: ИНТ +1, МДР +2.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий, Гит.</p><p>Расовые заклинания: Щит (уровень 3), Обнаружение мыслей (уровень 5), Волшебная рука (уровень 1).</p><ul><li><strong>Ментальная дисциплина</strong> Преимущество против очарования и испуга.</li><li><strong>Псионика гитцераев</strong> «Волшебная рука» сразу, «Щит» на 3-м, «Обнаружение мыслей» на 5-м уровне. Рука невидима.</li></ul>"
+      },
+      "speciesVariants": {
+        "githyanki": {
+          "system": {
+            "identifier": "gith-mtf",
+            "type": {
+              "value": "humanoid",
+              "subtype": "gith"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": null
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "MTF",
+              "page": 96,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaRddd020fd1790": {
+                "_id": "DlaRddd020fd1790",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgS6bdaf554e4",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "int"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 3,
+                "title": ""
+              },
+              "DlaRbf3ff0846435": {
+                "_id": "DlaRbf3ff0846435",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00023",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "int"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 5,
+                "title": ""
+              },
+              "DlaR5085db6bca9d": {
+                "_id": "DlaR5085db6bca9d",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0008",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "int"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRc731de68bd0d": {
+                "_id": "DlaRc731de68bd0d",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 2,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 1,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRd5c08d1b725c": {
+                "_id": "DlaRd5c08d1b725c",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR9147ae180522": {
+                "_id": "DlaR9147ae180522",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common",
+                    "languages:exotic:gith"
+                  ],
+                  "choices": [
+                    {
+                      "count": 1,
+                      "pool": [
+                        "skills:*",
+                        "tool:*"
+                      ]
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR3d3a2de55ae1": {
+                "_id": "DlaR3d3a2de55ae1",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR979424d5019a",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR7055b84e75af",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR1dc64c6bd7ab",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Githyanki and Githzerai share Intelligence +1. Githyanki gain Strength +2 and martial training, Githzerai gain Wisdom +2 and Mental Discipline. Their fixed psionics use Intelligence and Wisdom respectively.</p><p>Selected: Githyanki</p><p>Ability scores: INT +1, STR +2.</p><p>Movement: walk 30 ft.</p><p>Languages: Common, Gith.</p><p>Racial spellcasting: Jump (level 3), Misty Step (level 5), Mage Hand (level 1).</p><ul><li><strong>Decadent Mastery</strong> Choose an extra language and a skill or tool proficiency.</li><li><strong>Martial Prodigy</strong> Proficiency with light and medium armor and with shortswords, longswords and greatswords.</li><li><strong>Githyanki Psionics</strong> Mage Hand immediately, Jump at 3 and Misty Step at 5. Mage Hand is invisible.</li></ul>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "gith",
+              "book": "MTF",
+              "option": "githyanki",
+              "label": "Githyanki",
+              "labelRu": "Гитьянки",
+              "traits": {},
+              "spells": {
+                "jump": {
+                  "removeMaterial": true
+                },
+                "misty-step": {
+                  "removeMaterial": true
+                },
+                "mage-hand": {
+                  "removeMaterial": true
+                }
+              },
+              "expanded": {},
+              "sourcePage": 96
+            },
+            "contentLocale": {
+              "name": "Гит (MTF)",
+              "description": "<p>Гитьянки и гитцераи получают Интеллект +1. Гитьянки добавляют Силу +2 и воинское обучение, гитцераи Мудрость +2 и ментальную дисциплину. Псионика использует Интеллект и Мудрость соответственно.</p><p>Выбрано: Гитьянки</p><p>Характеристики: ИНТ +1, СИЛ +2.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий, Гит.</p><p>Расовые заклинания: Прыжок (уровень 3), Туманный шаг (уровень 5), Волшебная рука (уровень 1).</p><ul><li><strong>Утончённое мастерство</strong> Выберите дополнительный язык и владение навыком или инструментом.</li><li><strong>Военный талант</strong> Владение лёгкими и средними доспехами, коротким, длинным и двуручным мечом.</li><li><strong>Псионика гитьянки</strong> «Волшебная рука» сразу, «Прыжок» на 3-м, «Туманный шаг» на 5-м уровне. Рука невидима.</li></ul>"
+            }
+          }
+        },
+        "githzerai": {
+          "system": {
+            "identifier": "gith-mtf",
+            "type": {
+              "value": "humanoid",
+              "subtype": "gith"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": null
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "MTF",
+              "page": 96,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR1cde3a6c7727": {
+                "_id": "DlaR1cde3a6c7727",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00031",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "wis"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 3,
+                "title": ""
+              },
+              "DlaRaa7174b3d2bf": {
+                "_id": "DlaRaa7174b3d2bf",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00033",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "wis"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 5,
+                "title": ""
+              },
+              "DlaRf211c199c888": {
+                "_id": "DlaRf211c199c888",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0008",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "wis"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRf0e6a2999f39": {
+                "_id": "DlaRf0e6a2999f39",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 1,
+                    "wis": 2,
+                    "cha": 0
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaReab53727efe3": {
+                "_id": "DlaReab53727efe3",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRfec403c37dcc": {
+                "_id": "DlaRfec403c37dcc",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common",
+                    "languages:exotic:gith"
+                  ],
+                  "choices": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR55179357d5cc": {
+                "_id": "DlaR55179357d5cc",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRe6fab6b73529",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRd2e0d7247471",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Githyanki and Githzerai share Intelligence +1. Githyanki gain Strength +2 and martial training, Githzerai gain Wisdom +2 and Mental Discipline. Their fixed psionics use Intelligence and Wisdom respectively.</p><p>Selected: Githzerai</p><p>Ability scores: INT +1, WIS +2.</p><p>Movement: walk 30 ft.</p><p>Languages: Common, Gith.</p><p>Racial spellcasting: Shield (level 3), Detect Thoughts (level 5), Mage Hand (level 1).</p><ul><li><strong>Mental Discipline</strong> Advantage against charm and fear.</li><li><strong>Githzerai Psionics</strong> Mage Hand immediately, Shield at 3 and Detect Thoughts at 5. Mage Hand is invisible.</li></ul>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "gith",
+              "book": "MTF",
+              "option": "githzerai",
+              "label": "Githzerai",
+              "labelRu": "Гитцерай",
+              "traits": {},
+              "spells": {
+                "shield": {
+                  "removeMaterial": true
+                },
+                "detect-thoughts": {
+                  "removeMaterial": true
+                },
+                "mage-hand": {
+                  "removeMaterial": true
+                }
+              },
+              "expanded": {},
+              "sourcePage": 96
+            },
+            "contentLocale": {
+              "name": "Гит (MTF)",
+              "description": "<p>Гитьянки и гитцераи получают Интеллект +1. Гитьянки добавляют Силу +2 и воинское обучение, гитцераи Мудрость +2 и ментальную дисциплину. Псионика использует Интеллект и Мудрость соответственно.</p><p>Выбрано: Гитцерай</p><p>Характеристики: ИНТ +1, МДР +2.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий, Гит.</p><p>Расовые заклинания: Щит (уровень 3), Обнаружение мыслей (уровень 5), Волшебная рука (уровень 1).</p><ul><li><strong>Ментальная дисциплина</strong> Преимущество против очарования и испуга.</li><li><strong>Псионика гитцераев</strong> «Волшебная рука» сразу, «Щит» на 3-м, «Обнаружение мыслей» на 5-м уровне. Рука невидима.</li></ul>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

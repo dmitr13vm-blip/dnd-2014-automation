@@ -1,0 +1,33 @@
+{
+  "_id": "DlaR58c499aef20c",
+  "_key": "!items!DlaR58c499aef20c",
+  "name": "Wild Intuition",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/00.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-human-erlw-wild-intuition",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Add d4 to Animal Handling and Nature checks.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Дикая интуиция",
+        "description": "<p>Добавьте к4 к Уходу за животными и Природе.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "human",
+      "speciesTrait": "wild-intuition"
+    }
+  }
+}

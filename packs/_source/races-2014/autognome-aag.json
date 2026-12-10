@@ -1,0 +1,176 @@
+{
+  "_id": "DlaR0b126519abbd",
+  "_key": "!items!DlaR0b126519abbd",
+  "name": "Autognome (AAG)",
+  "img": "modules/dnd-2014-automation/assets/races/30.webp",
+  "type": "race",
+  "system": {
+    "identifier": "autognome-aag",
+    "type": {
+      "value": "construct",
+      "subtype": ""
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "AAG",
+      "page": 11,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR718729fc2b94": {
+        "_id": "DlaR718729fc2b94",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRcc41add9b528": {
+        "_id": "DlaRcc41add9b528",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRdcfb607eab9a": {
+        "_id": "DlaRdcfb607eab9a",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "tool:*"
+              ]
+            },
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRe19387195c79": {
+        "_id": "DlaRe19387195c79",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR0d1795f05d2c",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR3bfcf4e7a1e0",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRde949e1fa9fb",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR833e160b96ef",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR5307eb05e962",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR0388325e9ca0",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common.</p><ul><li><strong>Armored Casing</strong> Unarmored AC is 13 + Dexterity.</li><li><strong>Built for Success</strong> After rolling an attack, ability check or save, add d4 before the outcome is resolved. Proficiency uses per long rest.</li><li><strong>Healing Machine</strong> Mending can let you spend a Hit Die, and special healing spells can affect you despite being a Construct.</li><li><strong>Mechanical Nature</strong> Resist poison damage, have immunity to disease and advantage against paralysis or poison. You need no food, drink or air.</li><li><strong>Sentry&#x27;s Rest</strong> Spend at least six hours motionless while remaining aware during a long rest.</li><li><strong>Specialized Design</strong> Choose proficiencies in the skill and tool categories offered in advancement.</li></ul>"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaR46adea320344",
+      "_key": "!items.effects!DlaR0b126519abbd.DlaR46adea320344",
+      "name": "Autognome",
+      "img": "modules/dnd-2014-automation/assets/races/30.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "poisoned"
+          },
+          {
+            "key": "system.traits.ci.value",
+            "type": "add",
+            "value": "diseased"
+          }
+        ]
+      }
+    }
+  ],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "autognome",
+        "book": "AAG",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 11
+      },
+      "contentLocale": {
+        "name": "Автогном (AAG)",
+        "description": "<p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий.</p><ul><li><strong>Бронированный корпус</strong> КД без доспехов равен 13 + Ловкость.</li><li><strong>Созданный для успеха</strong> После броска атаки, проверки или спасброска добавьте к4 до объявления результата. Число применений равно владению за продолжительный отдых.</li><li><strong>Исцеляющийся механизм</strong> «Починка» позволяет потратить кость хитов. Указанные лечебные заклинания действуют на вас как на конструкта.</li><li><strong>Механическая природа</strong> Сопротивление урону ядом, иммунитет к болезням и преимущество против паралича и отравления. Еда, питьё и воздух не нужны.</li><li><strong>Часовой отдых</strong> Во время продолжительного отдыха проведите минимум шесть часов неподвижно, сохраняя сознание.</li><li><strong>Специализированная конструкция</strong> Выберите владения навыками или инструментами, предложенные в окне развития.</li></ul>"
+      }
+    }
+  }
+}

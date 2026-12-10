@@ -1,0 +1,160 @@
+{
+  "_id": "DlaR48146a69129a",
+  "_key": "!items!DlaR48146a69129a",
+  "name": "Grung (OGA)",
+  "img": "modules/dnd-2014-automation/assets/races/14.webp",
+  "type": "race",
+  "system": {
+    "identifier": "grung-oga",
+    "type": {
+      "value": "humanoid",
+      "subtype": "grung"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 25,
+      "climb": 25
+    },
+    "source": {
+      "book": "OGA",
+      "page": 4,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR846379ef73c6": {
+        "_id": "DlaR846379ef73c6",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 2,
+            "con": 1,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR56ede51a658b": {
+        "_id": "DlaR56ede51a658b",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR9e08782d5626": {
+        "_id": "DlaR9e08782d5626",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:prc",
+            "languages:exotic:quori"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR0a5430ac13dd": {
+        "_id": "DlaR0a5430ac13dd",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR14f00d977def",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR379b4e5d8e2c",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR4cf5f9c5d836",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR501887010c84",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRbe7b7d0d53df",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRa99b5cff0fde",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Ability scores: DEX +2, CON +1.</p><p>Movement: walk 25 ft, climb 25 ft.</p><p>Languages: Quori.</p><ul><li><strong>Arboreal Alertness</strong> You are proficient in Perception.</li><li><strong>Amphibious</strong> You can breathe both air and water.</li><li><strong>Poison Immunity</strong> Immune to poison damage and the poisoned condition.</li><li><strong>Poisonous Skin</strong> Direct physical contact may poison a creature. You can also apply venom to piercing weapons as described on this species sheet.</li><li><strong>Standing Leap</strong> Jump up to 25 feet horizontally or 15 feet vertically, with or without a running start.</li><li><strong>Water Dependency</strong> Submerge in water for at least one hour per day or gain exhaustion.</li></ul>"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaRdb2679ec58dc",
+      "_key": "!items.effects!DlaR48146a69129a.DlaRdb2679ec58dc",
+      "name": "Grung",
+      "img": "modules/dnd-2014-automation/assets/races/14.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.di.value",
+            "type": "add",
+            "value": "poisoned"
+          },
+          {
+            "key": "system.traits.ci.value",
+            "type": "add",
+            "value": "poisoned"
+          }
+        ]
+      }
+    }
+  ],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "grung",
+        "book": "OGA",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 4
+      },
+      "contentLocale": {
+        "name": "Грунг (OGA)",
+        "description": "<p>Характеристики: ЛОВ +2, ТЕЛ +1.</p><p>Скорости: ходьба 25 футов, лазание 25 футов.</p><p>Языки: Куори.</p><ul><li><strong>Древесная бдительность</strong> Вы владеете Восприятием.</li><li><strong>Земноводный</strong> Вы можете дышать воздухом и водой.</li><li><strong>Иммунитет к яду</strong> Иммунитет к урону ядом и отравлению.</li><li><strong>Ядовитая кожа</strong> При прямом касании кожи существо может отравиться. Яд можно наносить на колющее оружие по правилам расы.</li><li><strong>Прыжок с места</strong> Прыгайте горизонтально до 25 футов или вертикально до 15 без разбега или с ним.</li><li><strong>Зависимость от воды</strong> Погружайтесь в воду минимум на час в день, иначе получите истощение.</li></ul>"
+      }
+    }
+  }
+}

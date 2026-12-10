@@ -1,0 +1,1171 @@
+{
+  "_id": "DlaRdd97249ecf5a",
+  "_key": "!items!DlaRdd97249ecf5a",
+  "name": "Genasi (MPMM)",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "type": "race",
+  "system": {
+    "identifier": "genasi-mpmm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "genasi"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 35
+    },
+    "source": {
+      "book": "MPMM",
+      "page": 16,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRdec2090d950d": {
+        "_id": "DlaRdec2090d950d",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgS21206ccaaa",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 3,
+        "title": ""
+      },
+      "DlaRd6b98ae5d687": {
+        "_id": "DlaRd6b98ae5d687",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF2a57376b0e3e",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 5,
+        "title": ""
+      },
+      "DlaRf53fe45367b1": {
+        "_id": "DlaRf53fe45367b1",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0015",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR5cf9b7260348": {
+        "_id": "DlaR5cf9b7260348",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR55714e4fe682": {
+        "_id": "DlaR55714e4fe682",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm",
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR683d591e81d2": {
+        "_id": "DlaR683d591e81d2",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR1e2cec010cbd": {
+        "_id": "DlaR1e2cec010cbd",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR5ed462e48b61",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR2abadddea4a6",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR0eeae29d592e",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Choose the ancestry or heritage for this book when adding the race.</p><h3>Air</h3><p>Four elements with flexible ability increases and mental spellcasting selection. Each gets 60-ft darkvision, a cantrip, and later spells at levels 3 and 5, except Earth skips the level-3 spell.</p><p>Selected: Air</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 35 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Feather Fall (level 3), Levitate (level 5), Shocking Grasp (level 1).</p><ul><li><strong>Unending Breath</strong> You can hold your breath indefinitely while not incapacitated.</li><li><strong>Lightning Resistance</strong> You resist lightning damage.</li><li><strong>Mingle with the Wind</strong> Grants the air genasi spell list from the selected book. The early version grants Levitate immediately.</li></ul><h3>Earth</h3><p>Four elements with flexible ability increases and mental spellcasting selection. Each gets 60-ft darkvision, a cantrip, and later spells at levels 3 and 5, except Earth skips the level-3 spell.</p><p>Selected: Earth</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Pass without Trace (level 5), Blade Ward (level 1).</p><ul><li><strong>Earth Walk</strong> Earth-based difficult terrain is easier for you to cross under the movement rules of this book.</li><li><strong>Merge with Stone</strong> Cast Pass without Trace; the modernized legacy printing also supplies Blade Ward, including limited bonus-action castings.</li></ul><h3>Fire</h3><p>Four elements with flexible ability increases and mental spellcasting selection. Each gets 60-ft darkvision, a cantrip, and later spells at levels 3 and 5, except Earth skips the level-3 spell.</p><p>Selected: Fire</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Burning Hands (level 3), Flame Blade (level 5), Produce Flame (level 1).</p><ul><li><strong>Fire Resistance</strong> You resist fire damage.</li><li><strong>Reach to the Blaze</strong> Your fire ancestry grants the listed fire cantrip and levelled spells.</li></ul><h3>Water</h3><p>Four elements with flexible ability increases and mental spellcasting selection. Each gets 60-ft darkvision, a cantrip, and later spells at levels 3 and 5, except Earth skips the level-3 spell.</p><p>Selected: Water</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft, swim matches walking. Darkvision 60 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Create or Destroy Water (level 3), Water Walk (level 5), Acid Splash (level 1).</p><ul><li><strong>Acid Resistance</strong> You resist acid damage.</li><li><strong>Amphibious</strong> You can breathe both air and water.</li><li><strong>Call to the Wave</strong> Your ancestry grants water-themed innate spells. The list depends on the book.</li></ul>"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaR382617df779a",
+      "_key": "!items.effects!DlaRdd97249ecf5a.DlaR382617df779a",
+      "name": "Genasi",
+      "img": "modules/dnd-2014-automation/assets/races/31.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "lightning"
+          }
+        ]
+      }
+    }
+  ],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "genasi",
+        "book": "MPMM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "castingAbility": [
+            "int",
+            "wis",
+            "cha"
+          ],
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {
+          "feather-fall": {
+            "slots": true
+          },
+          "levitate": {
+            "slots": true
+          }
+        },
+        "expanded": {},
+        "sourcePage": 16
+      },
+      "contentLocale": {
+        "name": "Генази (MPMM)",
+        "description": "<p>При добавлении расы выберите наследие или подрасу из этой книги.</p><h3>Воздух</h3><p>Четыре стихии с гибкими прибавками и выбором ментальной характеристики для магии. Тёмное зрение 60 футов, заговор и заклинания на уровнях 3 и 5. Земля пропускает заклинание 3-го уровня.</p><p>Выбрано: Воздух</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 35 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Падение пёрышком (уровень 3), Левитация (уровень 5), Электрошок (уровень 1).</p><ul><li><strong>Бесконечное дыхание</strong> Можете задерживать дыхание без ограничения, пока дееспособны.</li><li><strong>Сопротивление электричеству</strong> Сопротивление урону электричеством.</li><li><strong>Слияние с ветром</strong> Даёт заклинания воздушного генази из выбранной книги. Ранняя версия сразу даёт «Левитацию».</li></ul><h3>Земля</h3><p>Четыре стихии с гибкими прибавками и выбором ментальной характеристики для магии. Тёмное зрение 60 футов, заговор и заклинания на уровнях 3 и 5. Земля пропускает заклинание 3-го уровня.</p><p>Выбрано: Земля</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Бесследное передвижение (уровень 5), Защита от оружия (уровень 1).</p><ul><li><strong>Хождение по земле</strong> Вам легче пересекать земляную и каменистую труднопроходимую местность по правилам этой книги.</li><li><strong>Слияние с камнем</strong> Применяйте «Бесследное передвижение». Обновлённая версия также даёт «Защиту от оружия», которую ограниченно можно накладывать бонусным действием.</li></ul><h3>Огонь</h3><p>Четыре стихии с гибкими прибавками и выбором ментальной характеристики для магии. Тёмное зрение 60 футов, заговор и заклинания на уровнях 3 и 5. Земля пропускает заклинание 3-го уровня.</p><p>Выбрано: Огонь</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Огненные ладони (уровень 3), Огненный клинок (уровень 5), Сотворение пламени (уровень 1).</p><ul><li><strong>Сопротивление огню</strong> Сопротивление урону огнём.</li><li><strong>Прикосновение к пламени</strong> Огненное наследие даёт указанный заговор и заклинания огня.</li></ul><h3>Вода</h3><p>Четыре стихии с гибкими прибавками и выбором ментальной характеристики для магии. Тёмное зрение 60 футов, заговор и заклинания на уровнях 3 и 5. Земля пропускает заклинание 3-го уровня.</p><p>Выбрано: Вода</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов, плавание равно ходьбе. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Сотворение или уничтожение воды (уровень 3), Хождение по воде (уровень 5), Брызги кислоты (уровень 1).</p><ul><li><strong>Сопротивление кислоте</strong> У вас сопротивление урону кислотой.</li><li><strong>Земноводный</strong> Вы можете дышать воздухом и водой.</li><li><strong>Зов волны</strong> Наследие даёт врождённую магию воды. Список зависит от выбранной книги.</li></ul>"
+      },
+      "speciesVariants": {
+        "air": {
+          "system": {
+            "identifier": "genasi-mpmm",
+            "type": {
+              "value": "humanoid",
+              "subtype": "genasi"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 35
+            },
+            "source": {
+              "book": "MPMM",
+              "page": 16,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaRdec2090d950d": {
+                "_id": "DlaRdec2090d950d",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgS21206ccaaa",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "int"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 3,
+                "title": ""
+              },
+              "DlaRd6b98ae5d687": {
+                "_id": "DlaRd6b98ae5d687",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF2a57376b0e3e",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "int"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 5,
+                "title": ""
+              },
+              "DlaRf53fe45367b1": {
+                "_id": "DlaRf53fe45367b1",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0015",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "int"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR5cf9b7260348": {
+                "_id": "DlaR5cf9b7260348",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 1,
+                  "points": 2,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR55714e4fe682": {
+                "_id": "DlaR55714e4fe682",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "sm",
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR683d591e81d2": {
+                "_id": "DlaR683d591e81d2",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common"
+                  ],
+                  "choices": [
+                    {
+                      "count": 1,
+                      "pool": [
+                        "languages:*"
+                      ]
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR1e2cec010cbd": {
+                "_id": "DlaR1e2cec010cbd",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR5ed462e48b61",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR2abadddea4a6",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR0eeae29d592e",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Four elements with flexible ability increases and mental spellcasting selection. Each gets 60-ft darkvision, a cantrip, and later spells at levels 3 and 5, except Earth skips the level-3 spell.</p><p>Selected: Air</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 35 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Feather Fall (level 3), Levitate (level 5), Shocking Grasp (level 1).</p><ul><li><strong>Unending Breath</strong> You can hold your breath indefinitely while not incapacitated.</li><li><strong>Lightning Resistance</strong> You resist lightning damage.</li><li><strong>Mingle with the Wind</strong> Grants the air genasi spell list from the selected book. The early version grants Levitate immediately.</li></ul>"
+            }
+          },
+          "effects": [
+            {
+              "_id": "DlaR382617df779a",
+              "_key": "!items.effects!DlaRdd97249ecf5a.DlaR382617df779a",
+              "name": "Genasi",
+              "img": "modules/dnd-2014-automation/assets/races/31.webp",
+              "type": "base",
+              "transfer": true,
+              "system": {
+                "changes": [
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "lightning"
+                  }
+                ]
+              }
+            }
+          ],
+          "flags": {
+            "speciesEdition": {
+              "family": "genasi",
+              "book": "MPMM",
+              "option": "air",
+              "label": "Air",
+              "labelRu": "Воздух",
+              "traits": {
+                "castingAbility": [
+                  "int",
+                  "wis",
+                  "cha"
+                ],
+                "abilityPatterns": [
+                  "2-1",
+                  "1-1-1"
+                ]
+              },
+              "spells": {
+                "feather-fall": {
+                  "slots": true
+                },
+                "levitate": {
+                  "slots": true
+                }
+              },
+              "expanded": {},
+              "sourcePage": 16
+            },
+            "contentLocale": {
+              "name": "Генази (MPMM)",
+              "description": "<p>Четыре стихии с гибкими прибавками и выбором ментальной характеристики для магии. Тёмное зрение 60 футов, заговор и заклинания на уровнях 3 и 5. Земля пропускает заклинание 3-го уровня.</p><p>Выбрано: Воздух</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 35 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Падение пёрышком (уровень 3), Левитация (уровень 5), Электрошок (уровень 1).</p><ul><li><strong>Бесконечное дыхание</strong> Можете задерживать дыхание без ограничения, пока дееспособны.</li><li><strong>Сопротивление электричеству</strong> Сопротивление урону электричеством.</li><li><strong>Слияние с ветром</strong> Даёт заклинания воздушного генази из выбранной книги. Ранняя версия сразу даёт «Левитацию».</li></ul>"
+            }
+          }
+        },
+        "earth": {
+          "system": {
+            "identifier": "genasi-mpmm",
+            "type": {
+              "value": "humanoid",
+              "subtype": "genasi"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "MPMM",
+              "page": 17,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR5222562e015f": {
+                "_id": "DlaR5222562e015f",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM084078f4aa03",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "int"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 5,
+                "title": ""
+              },
+              "DlaR9d75de4f4616": {
+                "_id": "DlaR9d75de4f4616",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0002",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "int"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRd17dc6c944af": {
+                "_id": "DlaRd17dc6c944af",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 1,
+                  "points": 2,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRc4fdcd4e7c32": {
+                "_id": "DlaRc4fdcd4e7c32",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "sm",
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRa5ef58266253": {
+                "_id": "DlaRa5ef58266253",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common"
+                  ],
+                  "choices": [
+                    {
+                      "count": 1,
+                      "pool": [
+                        "languages:*"
+                      ]
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR84b4f8f5f07f": {
+                "_id": "DlaR84b4f8f5f07f",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRd0cd31b27690",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR5b6afcb5e9e2",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Four elements with flexible ability increases and mental spellcasting selection. Each gets 60-ft darkvision, a cantrip, and later spells at levels 3 and 5, except Earth skips the level-3 spell.</p><p>Selected: Earth</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Pass without Trace (level 5), Blade Ward (level 1).</p><ul><li><strong>Earth Walk</strong> Earth-based difficult terrain is easier for you to cross under the movement rules of this book.</li><li><strong>Merge with Stone</strong> Cast Pass without Trace; the modernized legacy printing also supplies Blade Ward, including limited bonus-action castings.</li></ul>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "genasi",
+              "book": "MPMM",
+              "option": "earth",
+              "label": "Earth",
+              "labelRu": "Земля",
+              "traits": {
+                "castingAbility": [
+                  "int",
+                  "wis",
+                  "cha"
+                ],
+                "abilityPatterns": [
+                  "2-1",
+                  "1-1-1"
+                ]
+              },
+              "spells": {
+                "pass-without-trace": {
+                  "slots": true
+                },
+                "blade-ward": {
+                  "bonusUses": "@prof"
+                }
+              },
+              "expanded": {},
+              "sourcePage": 17
+            },
+            "contentLocale": {
+              "name": "Генази (MPMM)",
+              "description": "<p>Четыре стихии с гибкими прибавками и выбором ментальной характеристики для магии. Тёмное зрение 60 футов, заговор и заклинания на уровнях 3 и 5. Земля пропускает заклинание 3-го уровня.</p><p>Выбрано: Земля</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Бесследное передвижение (уровень 5), Защита от оружия (уровень 1).</p><ul><li><strong>Хождение по земле</strong> Вам легче пересекать земляную и каменистую труднопроходимую местность по правилам этой книги.</li><li><strong>Слияние с камнем</strong> Применяйте «Бесследное передвижение». Обновлённая версия также даёт «Защиту от оружия», которую ограниченно можно накладывать бонусным действием.</li></ul>"
+            }
+          }
+        },
+        "fire": {
+          "system": {
+            "identifier": "genasi-mpmm",
+            "type": {
+              "value": "humanoid",
+              "subtype": "genasi"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "MPMM",
+              "page": 17,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR16c182fd6e73": {
+                "_id": "DlaR16c182fd6e73",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgSf40c6d96c8",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "int"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 3,
+                "title": ""
+              },
+              "DlaR4c147997672c": {
+                "_id": "DlaR4c147997672c",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR59396add1261",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "int"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 5,
+                "title": ""
+              },
+              "DlaR941781f16d5b": {
+                "_id": "DlaR941781f16d5b",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgS056e9cad14",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "int"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRf5f142bc828d": {
+                "_id": "DlaRf5f142bc828d",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 1,
+                  "points": 2,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRef7c42fd5352": {
+                "_id": "DlaRef7c42fd5352",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "sm",
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRae6af63296bb": {
+                "_id": "DlaRae6af63296bb",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common"
+                  ],
+                  "choices": [
+                    {
+                      "count": 1,
+                      "pool": [
+                        "languages:*"
+                      ]
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR6bbcd70caf69": {
+                "_id": "DlaR6bbcd70caf69",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR97c369722397",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR0232c77d851a",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Four elements with flexible ability increases and mental spellcasting selection. Each gets 60-ft darkvision, a cantrip, and later spells at levels 3 and 5, except Earth skips the level-3 spell.</p><p>Selected: Fire</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Burning Hands (level 3), Flame Blade (level 5), Produce Flame (level 1).</p><ul><li><strong>Fire Resistance</strong> You resist fire damage.</li><li><strong>Reach to the Blaze</strong> Your fire ancestry grants the listed fire cantrip and levelled spells.</li></ul>"
+            }
+          },
+          "effects": [
+            {
+              "_id": "DlaR5f88779016b7",
+              "_key": "!items.effects!DlaRdd97249ecf5a.DlaR5f88779016b7",
+              "name": "Genasi",
+              "img": "modules/dnd-2014-automation/assets/races/31.webp",
+              "type": "base",
+              "transfer": true,
+              "system": {
+                "changes": [
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "fire"
+                  }
+                ]
+              }
+            }
+          ],
+          "flags": {
+            "speciesEdition": {
+              "family": "genasi",
+              "book": "MPMM",
+              "option": "fire",
+              "label": "Fire",
+              "labelRu": "Огонь",
+              "traits": {
+                "castingAbility": [
+                  "int",
+                  "wis",
+                  "cha"
+                ],
+                "abilityPatterns": [
+                  "2-1",
+                  "1-1-1"
+                ]
+              },
+              "spells": {
+                "burning-hands": {
+                  "slots": true
+                },
+                "flame-blade": {
+                  "slots": true
+                }
+              },
+              "expanded": {},
+              "sourcePage": 17
+            },
+            "contentLocale": {
+              "name": "Генази (MPMM)",
+              "description": "<p>Четыре стихии с гибкими прибавками и выбором ментальной характеристики для магии. Тёмное зрение 60 футов, заговор и заклинания на уровнях 3 и 5. Земля пропускает заклинание 3-го уровня.</p><p>Выбрано: Огонь</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Огненные ладони (уровень 3), Огненный клинок (уровень 5), Сотворение пламени (уровень 1).</p><ul><li><strong>Сопротивление огню</strong> Сопротивление урону огнём.</li><li><strong>Прикосновение к пламени</strong> Огненное наследие даёт указанный заговор и заклинания огня.</li></ul>"
+            }
+          }
+        },
+        "water": {
+          "system": {
+            "identifier": "genasi-mpmm",
+            "type": {
+              "value": "humanoid",
+              "subtype": "genasi"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30,
+              "swim": "@attributes.movement.walk"
+            },
+            "source": {
+              "book": "MPMM",
+              "page": 17,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaRd6edc72838ca": {
+                "_id": "DlaRd6edc72838ca",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgS6e0ea9795a",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "int"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 3,
+                "title": ""
+              },
+              "DlaR6dc00d708077": {
+                "_id": "DlaR6dc00d708077",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR8a869013ef53",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "int"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 5,
+                "title": ""
+              },
+              "DlaRe66c7202f6d3": {
+                "_id": "DlaRe66c7202f6d3",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0001",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "int"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR89a7ae7009e0": {
+                "_id": "DlaR89a7ae7009e0",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 1,
+                  "points": 2,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR8feaaf2cf647": {
+                "_id": "DlaR8feaaf2cf647",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "sm",
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRd36fdfb2fdf5": {
+                "_id": "DlaRd36fdfb2fdf5",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common"
+                  ],
+                  "choices": [
+                    {
+                      "count": 1,
+                      "pool": [
+                        "languages:*"
+                      ]
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR5d09ec4fd5d3": {
+                "_id": "DlaR5d09ec4fd5d3",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR49ac70dcc358",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR8d0756700d10",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRaa8051cf500a",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Four elements with flexible ability increases and mental spellcasting selection. Each gets 60-ft darkvision, a cantrip, and later spells at levels 3 and 5, except Earth skips the level-3 spell.</p><p>Selected: Water</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft, swim matches walking. Darkvision 60 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Create or Destroy Water (level 3), Water Walk (level 5), Acid Splash (level 1).</p><ul><li><strong>Acid Resistance</strong> You resist acid damage.</li><li><strong>Amphibious</strong> You can breathe both air and water.</li><li><strong>Call to the Wave</strong> Your ancestry grants water-themed innate spells. The list depends on the book.</li></ul>"
+            }
+          },
+          "effects": [
+            {
+              "_id": "DlaR615380441ced",
+              "_key": "!items.effects!DlaRdd97249ecf5a.DlaR615380441ced",
+              "name": "Genasi",
+              "img": "modules/dnd-2014-automation/assets/races/31.webp",
+              "type": "base",
+              "transfer": true,
+              "system": {
+                "changes": [
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "acid"
+                  }
+                ]
+              }
+            }
+          ],
+          "flags": {
+            "speciesEdition": {
+              "family": "genasi",
+              "book": "MPMM",
+              "option": "water",
+              "label": "Water",
+              "labelRu": "Вода",
+              "traits": {
+                "castingAbility": [
+                  "int",
+                  "wis",
+                  "cha"
+                ],
+                "abilityPatterns": [
+                  "2-1",
+                  "1-1-1"
+                ]
+              },
+              "spells": {
+                "create-or-destroy-water": {
+                  "slots": true
+                },
+                "water-walk": {
+                  "slots": true
+                }
+              },
+              "expanded": {},
+              "sourcePage": 17
+            },
+            "contentLocale": {
+              "name": "Генази (MPMM)",
+              "description": "<p>Четыре стихии с гибкими прибавками и выбором ментальной характеристики для магии. Тёмное зрение 60 футов, заговор и заклинания на уровнях 3 и 5. Земля пропускает заклинание 3-го уровня.</p><p>Выбрано: Вода</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов, плавание равно ходьбе. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Сотворение или уничтожение воды (уровень 3), Хождение по воде (уровень 5), Брызги кислоты (уровень 1).</p><ul><li><strong>Сопротивление кислоте</strong> У вас сопротивление урону кислотой.</li><li><strong>Земноводный</strong> Вы можете дышать воздухом и водой.</li><li><strong>Зов волны</strong> Наследие даёт врождённую магию воды. Список зависит от выбранной книги.</li></ul>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

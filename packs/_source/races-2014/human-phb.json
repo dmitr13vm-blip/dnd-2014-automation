@@ -1,0 +1,602 @@
+{
+  "_id": "DlaRe93ee0bb965f",
+  "_key": "!items!DlaRe93ee0bb965f",
+  "name": "Human (PHB)",
+  "img": "modules/dnd-2014-automation/assets/races/00.webp",
+  "type": "race",
+  "system": {
+    "identifier": "human-phb",
+    "type": {
+      "value": "humanoid",
+      "subtype": "human"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "PHB",
+      "page": 29,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR880bab9998cc": {
+        "_id": "DlaR880bab9998cc",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 1,
+            "dex": 1,
+            "con": 1,
+            "int": 1,
+            "wis": 1,
+            "cha": 1
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRec3d53246fc1": {
+        "_id": "DlaRec3d53246fc1",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR79eb4f4e051c": {
+        "_id": "DlaR79eb4f4e051c",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:standard:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Choose the ancestry or heritage for this book when adding the race.</p><h3>Classic</h3><p>Classic, a character option from PHB.</p><p>Selected: Classic</p><p>Ability scores: STR +1, DEX +1, CON +1, INT +1, WIS +1, CHA +1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common.</p><h3>Variant</h3><p>Variant, a character option from PHB.</p><p>Selected: Variant</p><p>Ability scores: 2 choice(s) at +1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common.</p><ul><li><strong>Skills</strong> Choose one skill proficiency.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "human",
+        "book": "PHB",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 29
+      },
+      "contentLocale": {
+        "name": "Человек (PHB)",
+        "description": "<p>При добавлении расы выберите наследие или подрасу из этой книги.</p><h3>Классический</h3><p>Классический, вариант из PHB.</p><p>Выбрано: Классический</p><p>Характеристики: СИЛ +1, ЛОВ +1, ТЕЛ +1, ИНТ +1, МДР +1, ХАР +1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий.</p><h3>Альтернативный</h3><p>Альтернативный, вариант из PHB.</p><p>Выбрано: Альтернативный</p><p>Характеристики: выбор 2 на +1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий.</p><ul><li><strong>Навыки</strong> Выберите владение одним навыком.</li></ul>"
+      },
+      "speciesVariants": {
+        "classic": {
+          "system": {
+            "identifier": "human-phb",
+            "type": {
+              "value": "humanoid",
+              "subtype": "human"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": null
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "PHB",
+              "page": 29,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR880bab9998cc": {
+                "_id": "DlaR880bab9998cc",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 1,
+                    "dex": 1,
+                    "con": 1,
+                    "int": 1,
+                    "wis": 1,
+                    "cha": 1
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRec3d53246fc1": {
+                "_id": "DlaRec3d53246fc1",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR79eb4f4e051c": {
+                "_id": "DlaR79eb4f4e051c",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common"
+                  ],
+                  "choices": [
+                    {
+                      "count": 1,
+                      "pool": [
+                        "languages:standard:*"
+                      ]
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Classic, a character option from PHB.</p><p>Selected: Classic</p><p>Ability scores: STR +1, DEX +1, CON +1, INT +1, WIS +1, CHA +1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common.</p>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "human",
+              "book": "PHB",
+              "option": "classic",
+              "label": "Classic",
+              "labelRu": "Классический",
+              "traits": {},
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 29
+            },
+            "contentLocale": {
+              "name": "Человек (PHB)",
+              "description": "<p>Классический, вариант из PHB.</p><p>Выбрано: Классический</p><p>Характеристики: СИЛ +1, ЛОВ +1, ТЕЛ +1, ИНТ +1, МДР +1, ХАР +1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий.</p>"
+            }
+          }
+        },
+        "variant": {
+          "system": {
+            "identifier": "human-phb",
+            "type": {
+              "value": "humanoid",
+              "subtype": "human"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": null
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "PHB",
+              "page": 31,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaRbbdd49058c6d": {
+                "_id": "DlaRbbdd49058c6d",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 1,
+                  "points": 2,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR9b5141247624": {
+                "_id": "DlaR9b5141247624",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRfb13f06f7920": {
+                "_id": "DlaRfb13f06f7920",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common"
+                  ],
+                  "choices": [
+                    {
+                      "count": 1,
+                      "pool": [
+                        "skills:*"
+                      ]
+                    },
+                    {
+                      "count": 1,
+                      "pool": [
+                        "languages:standard:*"
+                      ]
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR8751e405223c": {
+                "_id": "DlaR8751e405223c",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRcf121e968bc8",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR33d70428e183": {
+                "_id": "DlaR33d70428e183",
+                "type": "ItemChoice",
+                "configuration": {
+                  "choices": {
+                    "0": {
+                      "count": 1,
+                      "replacement": false
+                    }
+                  },
+                  "allowDrops": false,
+                  "type": "feat",
+                  "pool": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF6e0f381894f0"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF4ed3655ea94b"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF8f1dba76b561"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFa349caeb6615"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF282257114254"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF6ee02f5641a8"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFe2faa9211ea1"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFd5f2e5c77054"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF80411755bb21"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF83e07eacf53c"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF51b575be4f69"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF8cc8ebe3dea7"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF79eacdb2f9b3"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFfdc0855d6965"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF24290459ec3b"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF26021628db9f"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF6802cb5d70b4"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFf6cda28ebe75"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFa6f443d2f9f7"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF67c8cf26a277"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF087b3f696ed6"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFc97ac2c15e77"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF08910a786e0b"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF684902822bc9"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF6b118828c56c"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF512d7baa0c4c"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFdf52a5424bc1"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFcb7f6911cd1b"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF597e99f6ee88"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFf7932291ca38"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF85d2312498a9"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFf9a3bf509df0"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF8cc32a04d00f"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFcd576548245f"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFa4e3580c41cf"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF09bfd993012d"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF428dd17a7580"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFaba7abf23542"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF793afdbe3567"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFea79e85881bd"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF8f82f8f470b5"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF1ce141634707"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFa8a6e1427b45"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF439fc425d75b"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF8a03a095c654"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF70825c6f5446"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFe13666f3ba6b"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF83d6311e87d4"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFc2187c05655c"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF8d128be0696b"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF954ab07f2b4a"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF192e8fc1a7cd"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFd690cb13668f"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF9b8db4409741"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFb0b56a5fd93d"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFcdb5acda31d9"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFd1964f12ff03"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFb4f5825939b4"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF774af2dd7965"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFd87ace60010a"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFf02b5dcdbc36"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF68bc45617f67"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF28ea21d89bc4"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFdff2bb5279f7"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF0dfcb119016f"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFa489377b9136"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF3a075450a3fb"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF23b9846269a8"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFd15dd1949172"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF67de5105a833"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF671c21a2518b"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF1a1b8c0a906f"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF7630b05f64b2"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF83473cf2d673"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF18dde2537e69"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF259c4c3a3dc2"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF468f03e93647"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFfc02e637edcb"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF967527f0cf8f"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFf2d8bd52bfb8"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFc1f0cd9eff02"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF00636205e6f2"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF604f5ee1f71a"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaFbcc209dc42c1"
+                    }
+                  ],
+                  "restriction": {
+                    "type": "feat"
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": "Feat"
+              }
+            },
+            "description": {
+              "value": "<p>Variant, a character option from PHB.</p><p>Selected: Variant</p><p>Ability scores: 2 choice(s) at +1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common.</p><ul><li><strong>Skills</strong> Choose one skill proficiency.</li></ul>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "human",
+              "book": "PHB",
+              "option": "variant",
+              "label": "Variant",
+              "labelRu": "Альтернативный",
+              "traits": {},
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 31
+            },
+            "contentLocale": {
+              "name": "Человек (PHB)",
+              "description": "<p>Альтернативный, вариант из PHB.</p><p>Выбрано: Альтернативный</p><p>Характеристики: выбор 2 на +1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий.</p><ul><li><strong>Навыки</strong> Выберите владение одним навыком.</li></ul>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

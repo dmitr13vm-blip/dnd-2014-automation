@@ -1,0 +1,703 @@
+{
+  "_id": "DlaR9fd6ccab6beb",
+  "_key": "!items!DlaR9fd6ccab6beb",
+  "name": "Half-Elf (ERLW)",
+  "img": "modules/dnd-2014-automation/assets/races/06.webp",
+  "type": "race",
+  "system": {
+    "identifier": "half-elf",
+    "type": {
+      "value": "humanoid",
+      "subtype": "half-elf"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "ERLW",
+      "page": 40,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR042919f4fd58": {
+        "_id": "DlaR042919f4fd58",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00005",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR9f4a09ed35d9": {
+        "_id": "DlaR9f4a09ed35d9",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00006",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR7c6f6cd38198": {
+        "_id": "DlaR7c6f6cd38198",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00037",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 3,
+        "title": ""
+      },
+      "DlaR34648d30956c": {
+        "_id": "DlaR34648d30956c",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 2,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 1,
+          "locked": [
+            "wis"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRc06ead75b11d": {
+        "_id": "DlaRc06ead75b11d",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRe858b4e0bc3f": {
+        "_id": "DlaRe858b4e0bc3f",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common",
+            "languages:standard:elvish"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:standard:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRbac5d84bb855": {
+        "_id": "DlaRbac5d84bb855",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR678d1c4ab2d1",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR4f1a8bab0335",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRcea58b436a90",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR663bd9c374f6",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Choose the ancestry or heritage for this book when adding the race.</p><h3>Mark of Detection</h3><p>Eberron half-elves choose Mark of Detection or Mark of Storm. Each replaces Skill Versatility and sets its own increases, magic and expanded list.</p><p>Selected: Mark of Detection</p><p>Ability scores: WIS +2, 1 choice(s) at +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Elvish.</p><p>Racial spellcasting: Detect Magic (level 1), Detect Poison and Disease (level 1), See Invisibility (level 3).</p><p><strong>Spells of the Mark</strong></p><p>Level 1: Detect Evil and Good, Detect Poison and Disease.</p><p>Level 2: Detect Thoughts, Find Traps.</p><p>Level 3: Clairvoyance, Nondetection.</p><p>Level 4: Arcane Eye, Divination.</p><p>Level 5: Legend Lore.</p><ul><li><strong>Fey Ancestry</strong> You have advantage on saving throws against charm. The ability to resist magical sleep applies when the printing grants it.</li><li><strong>Skill Versatility</strong> Choose two skills to gain proficiency in.</li><li><strong>Deductive Intuition</strong> Add d4 to Investigation and Insight checks.</li><li><strong>Magical Detection</strong> Cast Detect Magic and Detect Poison and Disease, with See Invisibility added at level 3. Use Intelligence.</li></ul><h3>Mark of Storm</h3><p>Eberron half-elves choose Mark of Detection or Mark of Storm. Each replaces Skill Versatility and sets its own increases, magic and expanded list.</p><p>Selected: Mark of Storm</p><p>Ability scores: DEX +1, CHA +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Elvish.</p><p>Racial spellcasting: Gust of Wind (level 3), Gust (level 1).</p><p><strong>Spells of the Mark</strong></p><p>Level 1: Feather Fall, Fog Cloud.</p><p>Level 2: Gust of Wind, Levitate.</p><p>Level 3: Sleet Storm, Wind Wall.</p><p>Level 4: Conjure Minor Elementals, Control Water.</p><p>Level 5: Conjure Elemental.</p><ul><li><strong>Fey Ancestry</strong> You have advantage on saving throws against charm. The ability to resist magical sleep applies when the printing grants it.</li><li><strong>Skill Versatility</strong> Choose two skills to gain proficiency in.</li><li><strong>Windwright&#x27;s Intuition</strong> Add d4 to Acrobatics and checks with navigator&#x27;s tools.</li><li><strong>Storm&#x27;s Boon</strong> You resist lightning damage.</li><li><strong>Headwinds</strong> Gain Gust and, at level 3, Gust of Wind with Charisma.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "half-elf",
+        "book": "ERLW",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {
+          "s1": [
+            "detect-evil-and-good",
+            "detect-poison-and-disease"
+          ],
+          "s2": [
+            "detect-thoughts",
+            "find-traps"
+          ],
+          "s3": [
+            "clairvoyance",
+            "nondetection"
+          ],
+          "s4": [
+            "arcane-eye",
+            "divination"
+          ],
+          "s5": [
+            "legend-lore"
+          ]
+        },
+        "sourcePage": 40
+      },
+      "contentLocale": {
+        "name": "Полуэльф (ERLW)",
+        "description": "<p>При добавлении расы выберите наследие или подрасу из этой книги.</p><h3>Метка Обнаружения</h3><p>Эберронский полуэльф выбирает Метку обнаружения или бури. Метка заменяет универсальность навыков и определяет прибавки, магию и расширенный список заклинаний.</p><p>Выбрано: Метка Обнаружения</p><p>Характеристики: МДР +2, выбор 1 на +1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Эльфийский.</p><p>Расовые заклинания: Обнаружение магии (уровень 1), Обнаружение болезней и яда (уровень 1), Видение невидимого (уровень 3).</p><p><strong>Заклинания метки</strong></p><p>1-й круг: Обнаружение зла и добра, Обнаружение болезней и яда.</p><p>2-й круг: Обнаружение мыслей, Поиск ловушек.</p><p>3-й круг: Подсматривание, Необнаружимость.</p><p>4-й круг: Магический глаз, Прорицание.</p><p>5-й круг: Знание легенд.</p><ul><li><strong>Наследие фей</strong> Преимущество против очарования. Защита от магического сна действует в версиях, где она указана.</li><li><strong>Универсальность навыков</strong> Выберите два навыка для владения.</li><li><strong>Дедуктивная интуиция</strong> Добавьте к4 к Расследованию и Проницательности.</li><li><strong>Магическое обнаружение</strong> «Обнаружение магии», «Обнаружение болезней и яда», а с 3-го уровня «Видение невидимого». Используйте Интеллект.</li></ul><h3>Метка Бури</h3><p>Эберронский полуэльф выбирает Метку обнаружения или бури. Метка заменяет универсальность навыков и определяет прибавки, магию и расширенный список заклинаний.</p><p>Выбрано: Метка Бури</p><p>Характеристики: ЛОВ +1, ХАР +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Эльфийский.</p><p>Расовые заклинания: Порыв ветра (уровень 3), Шквал (уровень 1).</p><p><strong>Заклинания метки</strong></p><p>1-й круг: Падение пёрышком, Туманное облако.</p><p>2-й круг: Порыв ветра, Левитация.</p><p>3-й круг: Мокрый снег, Стена ветра.</p><p>4-й круг: Призыв малых элементалей, Власть над водами.</p><p>5-й круг: Призыв элементаля.</p><ul><li><strong>Наследие фей</strong> Преимущество против очарования. Защита от магического сна действует в версиях, где она указана.</li><li><strong>Универсальность навыков</strong> Выберите два навыка для владения.</li><li><strong>Интуиция ветрохода</strong> Добавьте к4 к Акробатике и проверкам инструментов навигатора.</li><li><strong>Благословение бури</strong> Сопротивление урону электричеством.</li><li><strong>Встречный ветер</strong> Получите «Порыв», а на 3-м уровне «Порыв ветра», с Харизмой.</li></ul>"
+      },
+      "speciesVariants": {
+        "mark-of-detection": {
+          "system": {
+            "identifier": "half-elf",
+            "type": {
+              "value": "humanoid",
+              "subtype": "half-elf"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "ERLW",
+              "page": 40,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR042919f4fd58": {
+                "_id": "DlaR042919f4fd58",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00005",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "int"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR9f4a09ed35d9": {
+                "_id": "DlaR9f4a09ed35d9",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00006",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "int"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR7c6f6cd38198": {
+                "_id": "DlaR7c6f6cd38198",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00037",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "int"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 3,
+                "title": ""
+              },
+              "DlaR34648d30956c": {
+                "_id": "DlaR34648d30956c",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 2,
+                    "cha": 0
+                  },
+                  "cap": 1,
+                  "points": 1,
+                  "locked": [
+                    "wis"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRc06ead75b11d": {
+                "_id": "DlaRc06ead75b11d",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRe858b4e0bc3f": {
+                "_id": "DlaRe858b4e0bc3f",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common",
+                    "languages:standard:elvish"
+                  ],
+                  "choices": [
+                    {
+                      "count": 1,
+                      "pool": [
+                        "languages:standard:*"
+                      ]
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRbac5d84bb855": {
+                "_id": "DlaRbac5d84bb855",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR678d1c4ab2d1",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR4f1a8bab0335",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRcea58b436a90",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR663bd9c374f6",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Eberron half-elves choose Mark of Detection or Mark of Storm. Each replaces Skill Versatility and sets its own increases, magic and expanded list.</p><p>Selected: Mark of Detection</p><p>Ability scores: WIS +2, 1 choice(s) at +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Elvish.</p><p>Racial spellcasting: Detect Magic (level 1), Detect Poison and Disease (level 1), See Invisibility (level 3).</p><p><strong>Spells of the Mark</strong></p><p>Level 1: Detect Evil and Good, Detect Poison and Disease.</p><p>Level 2: Detect Thoughts, Find Traps.</p><p>Level 3: Clairvoyance, Nondetection.</p><p>Level 4: Arcane Eye, Divination.</p><p>Level 5: Legend Lore.</p><ul><li><strong>Fey Ancestry</strong> You have advantage on saving throws against charm. The ability to resist magical sleep applies when the printing grants it.</li><li><strong>Skill Versatility</strong> Choose two skills to gain proficiency in.</li><li><strong>Deductive Intuition</strong> Add d4 to Investigation and Insight checks.</li><li><strong>Magical Detection</strong> Cast Detect Magic and Detect Poison and Disease, with See Invisibility added at level 3. Use Intelligence.</li></ul>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "half-elf",
+              "book": "ERLW",
+              "option": "mark-of-detection",
+              "label": "Mark of Detection",
+              "labelRu": "Метка Обнаружения",
+              "traits": {},
+              "spells": {},
+              "expanded": {
+                "s1": [
+                  "detect-evil-and-good",
+                  "detect-poison-and-disease"
+                ],
+                "s2": [
+                  "detect-thoughts",
+                  "find-traps"
+                ],
+                "s3": [
+                  "clairvoyance",
+                  "nondetection"
+                ],
+                "s4": [
+                  "arcane-eye",
+                  "divination"
+                ],
+                "s5": [
+                  "legend-lore"
+                ]
+              },
+              "sourcePage": 40
+            },
+            "contentLocale": {
+              "name": "Полуэльф (ERLW)",
+              "description": "<p>Эберронский полуэльф выбирает Метку обнаружения или бури. Метка заменяет универсальность навыков и определяет прибавки, магию и расширенный список заклинаний.</p><p>Выбрано: Метка Обнаружения</p><p>Характеристики: МДР +2, выбор 1 на +1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Эльфийский.</p><p>Расовые заклинания: Обнаружение магии (уровень 1), Обнаружение болезней и яда (уровень 1), Видение невидимого (уровень 3).</p><p><strong>Заклинания метки</strong></p><p>1-й круг: Обнаружение зла и добра, Обнаружение болезней и яда.</p><p>2-й круг: Обнаружение мыслей, Поиск ловушек.</p><p>3-й круг: Подсматривание, Необнаружимость.</p><p>4-й круг: Магический глаз, Прорицание.</p><p>5-й круг: Знание легенд.</p><ul><li><strong>Наследие фей</strong> Преимущество против очарования. Защита от магического сна действует в версиях, где она указана.</li><li><strong>Универсальность навыков</strong> Выберите два навыка для владения.</li><li><strong>Дедуктивная интуиция</strong> Добавьте к4 к Расследованию и Проницательности.</li><li><strong>Магическое обнаружение</strong> «Обнаружение магии», «Обнаружение болезней и яда», а с 3-го уровня «Видение невидимого». Используйте Интеллект.</li></ul>"
+            }
+          }
+        },
+        "mark-of-storm": {
+          "system": {
+            "identifier": "half-elf",
+            "type": {
+              "value": "humanoid",
+              "subtype": "half-elf"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "ERLW",
+              "page": 50,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR895ea7c3c912": {
+                "_id": "DlaR895ea7c3c912",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0023",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 3,
+                "title": ""
+              },
+              "DlaRb48f228872a6": {
+                "_id": "DlaRb48f228872a6",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0022",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR14808d22e65e": {
+                "_id": "DlaR14808d22e65e",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 1,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 2
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR04774caab8b2": {
+                "_id": "DlaR04774caab8b2",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRd68aec27b2ff": {
+                "_id": "DlaRd68aec27b2ff",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common",
+                    "languages:standard:elvish"
+                  ],
+                  "choices": [
+                    {
+                      "count": 1,
+                      "pool": [
+                        "languages:standard:*"
+                      ]
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR88e3fab13fdf": {
+                "_id": "DlaR88e3fab13fdf",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR678d1c4ab2d1",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR4f1a8bab0335",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR68ed24bd1327",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR73aa515813ea",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR70913cf95fd3",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Eberron half-elves choose Mark of Detection or Mark of Storm. Each replaces Skill Versatility and sets its own increases, magic and expanded list.</p><p>Selected: Mark of Storm</p><p>Ability scores: DEX +1, CHA +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Elvish.</p><p>Racial spellcasting: Gust of Wind (level 3), Gust (level 1).</p><p><strong>Spells of the Mark</strong></p><p>Level 1: Feather Fall, Fog Cloud.</p><p>Level 2: Gust of Wind, Levitate.</p><p>Level 3: Sleet Storm, Wind Wall.</p><p>Level 4: Conjure Minor Elementals, Control Water.</p><p>Level 5: Conjure Elemental.</p><ul><li><strong>Fey Ancestry</strong> You have advantage on saving throws against charm. The ability to resist magical sleep applies when the printing grants it.</li><li><strong>Skill Versatility</strong> Choose two skills to gain proficiency in.</li><li><strong>Windwright&#x27;s Intuition</strong> Add d4 to Acrobatics and checks with navigator&#x27;s tools.</li><li><strong>Storm&#x27;s Boon</strong> You resist lightning damage.</li><li><strong>Headwinds</strong> Gain Gust and, at level 3, Gust of Wind with Charisma.</li></ul>"
+            }
+          },
+          "effects": [
+            {
+              "_id": "DlaR1fc93fb00799",
+              "_key": "!items.effects!DlaR9fd6ccab6beb.DlaR1fc93fb00799",
+              "name": "Half-Elf",
+              "img": "modules/dnd-2014-automation/assets/races/06.webp",
+              "type": "base",
+              "transfer": true,
+              "system": {
+                "changes": [
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "lightning"
+                  }
+                ]
+              }
+            }
+          ],
+          "flags": {
+            "speciesEdition": {
+              "family": "half-elf",
+              "book": "ERLW",
+              "option": "mark-of-storm",
+              "label": "Mark of Storm",
+              "labelRu": "Метка Бури",
+              "traits": {},
+              "spells": {},
+              "expanded": {
+                "s1": [
+                  "feather-fall",
+                  "fog-cloud"
+                ],
+                "s2": [
+                  "gust-of-wind",
+                  "levitate"
+                ],
+                "s3": [
+                  "sleet-storm",
+                  "wind-wall"
+                ],
+                "s4": [
+                  "conjure-minor-elementals",
+                  "control-water"
+                ],
+                "s5": [
+                  "conjure-elemental"
+                ]
+              },
+              "sourcePage": 50
+            },
+            "contentLocale": {
+              "name": "Полуэльф (ERLW)",
+              "description": "<p>Эберронский полуэльф выбирает Метку обнаружения или бури. Метка заменяет универсальность навыков и определяет прибавки, магию и расширенный список заклинаний.</p><p>Выбрано: Метка Бури</p><p>Характеристики: ЛОВ +1, ХАР +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Эльфийский.</p><p>Расовые заклинания: Порыв ветра (уровень 3), Шквал (уровень 1).</p><p><strong>Заклинания метки</strong></p><p>1-й круг: Падение пёрышком, Туманное облако.</p><p>2-й круг: Порыв ветра, Левитация.</p><p>3-й круг: Мокрый снег, Стена ветра.</p><p>4-й круг: Призыв малых элементалей, Власть над водами.</p><p>5-й круг: Призыв элементаля.</p><ul><li><strong>Наследие фей</strong> Преимущество против очарования. Защита от магического сна действует в версиях, где она указана.</li><li><strong>Универсальность навыков</strong> Выберите два навыка для владения.</li><li><strong>Интуиция ветрохода</strong> Добавьте к4 к Акробатике и проверкам инструментов навигатора.</li><li><strong>Благословение бури</strong> Сопротивление урону электричеством.</li><li><strong>Встречный ветер</strong> Получите «Порыв», а на 3-м уровне «Порыв ветра», с Харизмой.</li></ul>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

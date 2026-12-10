@@ -1,0 +1,174 @@
+{
+  "_id": "DlaR09cff69817fd",
+  "_key": "!items!DlaR09cff69817fd",
+  "name": "Metallic Breath Weapon",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/08.webp",
+  "effects": [
+    {
+      "_id": "DlaR944df03897f4",
+      "_key": "!items.effects!DlaR09cff69817fd.DlaR944df03897f4",
+      "name": "Enervating Breath",
+      "type": "base",
+      "transfer": false,
+      "img": "modules/dnd-2014-automation/assets/races/08.webp",
+      "statuses": [
+        "incapacitated"
+      ],
+      "duration": {
+        "value": 6,
+        "units": "seconds"
+      }
+    },
+    {
+      "_id": "DlaR3392db6cffb0",
+      "_key": "!items.effects!DlaR09cff69817fd.DlaR3392db6cffb0",
+      "name": "Repulsion Breath",
+      "type": "base",
+      "transfer": false,
+      "img": "modules/dnd-2014-automation/assets/races/08.webp",
+      "statuses": [
+        "prone"
+      ],
+      "duration": {}
+    }
+  ],
+  "system": {
+    "identifier": "trait-dragonborn-ftd-metallic-breath-weapon",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>From level 5 choose a repelling or enervating cone in place of one attack, once per long rest.</p>"
+    },
+    "source": {
+      "book": "FTD",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaRf92f3002d3b1": {
+        "_id": "DlaRf92f3002d3b1",
+        "name": "Enervating Breath",
+        "type": "save",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        },
+        "range": {
+          "units": "self",
+          "override": true
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "type": "creature"
+          },
+          "template": {
+            "type": "cone",
+            "size": "15",
+            "units": "ft"
+          }
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "8 + @abilities.con.mod + @prof"
+          }
+        },
+        "effects": [
+          {
+            "_id": "DlaR944df03897f4",
+            "onSave": false
+          }
+        ]
+      },
+      "DlaRce4d182c2266": {
+        "_id": "DlaRce4d182c2266",
+        "name": "Repulsion Breath",
+        "type": "save",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        },
+        "range": {
+          "units": "self",
+          "override": true
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "type": "creature"
+          },
+          "template": {
+            "type": "cone",
+            "size": "15",
+            "units": "ft"
+          }
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "8 + @abilities.con.mod + @prof"
+          }
+        },
+        "effects": [
+          {
+            "_id": "DlaR3392db6cffb0",
+            "onSave": false
+          }
+        ]
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Металлическое дыхание",
+        "description": "<p>С 5-го уровня заменяйте атаку отталкивающим или ослабляющим конусом. Раз за продолжительный отдых.</p>",
+        "activities": {
+          "DlaRf92f3002d3b1": "Ослабляющее дыхание",
+          "DlaRce4d182c2266": "Отталкивающее дыхание"
+        }
+      },
+      "speciesFamily": "dragonborn",
+      "speciesTrait": "metallic-breath-weapon",
+      "speciesActivity": "breath"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR46cce978d677",
+  "_key": "!items!DlaR46cce978d677",
+  "name": "Partially Amphibious",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/32.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-vedalken-ggr-partially-amphibious",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Breathe under water for up to one hour, then recover the ability after a long rest.</p>"
+    },
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Частичная земноводность",
+        "description": "<p>Дышите под водой до часа, затем восстановите способность продолжительным отдыхом.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "vedalken"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRf2d849081f7a",
+  "_key": "!items!DlaRf2d849081f7a",
+  "name": "Grovel, Cower, and Beg",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/17.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-kobold-vgm-grovel-cower-and-beg",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>As an action distract enemies within 10 feet who see you, granting allies advantage on attacks against them until your next turn ends. Once per rest.</p>"
+    },
+    "source": {
+      "book": "VGM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Пресмыкайся, трусь и моли",
+        "description": "<p>Действием отвлеките видящих вас врагов в 10 футах. Союзники атакуют их с преимуществом до конца вашего следующего хода. Раз за отдых.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "kobold"
+    }
+  }
+}

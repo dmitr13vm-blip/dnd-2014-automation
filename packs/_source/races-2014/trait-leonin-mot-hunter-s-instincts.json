@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR447ebe842c4e",
+  "_key": "!items!DlaR447ebe842c4e",
+  "name": "Hunter's Instincts",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/22.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-leonin-mot-hunter-s-instincts",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Choose one appropriate hunting skill in the advancement step.</p>"
+    },
+    "source": {
+      "book": "MOT",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Инстинкты охотника",
+        "description": "<p>Выберите один охотничий навык в окне развития.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "leonin"
+    }
+  }
+}

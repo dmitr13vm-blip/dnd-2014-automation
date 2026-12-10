@@ -1,0 +1,642 @@
+{
+  "_id": "DlaRad248d13a905",
+  "_key": "!items!DlaRad248d13a905",
+  "name": "Dragonborn (FTD)",
+  "img": "modules/dnd-2014-automation/assets/races/08.webp",
+  "type": "race",
+  "system": {
+    "identifier": "dragonborn-ftd",
+    "type": {
+      "value": "humanoid",
+      "subtype": "dragonborn"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "FTD",
+      "page": 10,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR69c0bce77de1": {
+        "_id": "DlaR69c0bce77de1",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR4cf0abc9be53": {
+        "_id": "DlaR4cf0abc9be53",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRa4058076d2f9": {
+        "_id": "DlaRa4058076d2f9",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR43254f141f0a": {
+        "_id": "DlaR43254f141f0a",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRccb59ddca3fc",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 5,
+        "title": ""
+      },
+      "DlaR500bfdfa8018": {
+        "_id": "DlaR500bfdfa8018",
+        "type": "ItemChoice",
+        "configuration": {
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "allowDrops": false,
+          "type": "feat",
+          "pool": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRcb3b9b76c237"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR3d51f86e3bb9"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR9eb07091d63e"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR43fb3e4a627f"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRd86b7e370d3e"
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": "Draconic Ancestry"
+      }
+    },
+    "description": {
+      "value": "<p>Choose the ancestry or heritage for this book when adding the race.</p><h3>Chromatic</h3><p>Fizban&#x27;s Chromatic, Gem and Metallic families have separate ancestry pools. Breath replaces an attack, uses d10s and recharges proficiency uses on a long rest.</p><p>Selected: Chromatic</p><p>Five chromatic ancestors, each with a 30-foot line breath. Chromatic Warding grants one minute of ancestry damage immunity at level 5.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common.</p><ul><li><strong>Chromatic Warding</strong> From level 5, use an action to gain immunity to your ancestry&#x27;s damage type for one minute. One use per long rest.</li><li><strong>Breath Weapon</strong> Replace one attack with your breath. Damage increases at levels 5, 11 and 17. Proficiency uses per long rest.</li></ul><h3>Gem</h3><p>Fizban&#x27;s Chromatic, Gem and Metallic families have separate ancestry pools. Breath replaces an attack, uses d10s and recharges proficiency uses on a long rest.</p><p>Selected: Gem</p><p>Five gem ancestors with psychic, force, radiant, thunder or necrotic breath, plus telepathy and temporary flight at level 5.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common.</p><ul><li><strong>Psionic Mind</strong> Speak telepathically to a visible creature within 30 feet that understands a language.</li><li><strong>Gem Flight</strong> From level 5 use a bonus action for one minute of hovering flight at walking speed, once per long rest.</li><li><strong>Breath Weapon</strong> Replace one attack with your breath. Damage increases at levels 5, 11 and 17. Proficiency uses per long rest.</li></ul><h3>Metallic</h3><p>Fizban&#x27;s Chromatic, Gem and Metallic families have separate ancestry pools. Breath replaces an attack, uses d10s and recharges proficiency uses on a long rest.</p><p>Selected: Metallic</p><p>Five metallic ancestors, each with a 15-foot cone breath. At level 5 gain a second breath with a choice of pushing or incapacitating.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common.</p><ul><li><strong>Metallic Breath Weapon</strong> From level 5 choose a repelling or enervating cone in place of one attack, once per long rest.</li><li><strong>Breath Weapon</strong> Replace one attack with your breath. Damage increases at levels 5, 11 and 17. Proficiency uses per long rest.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "dragonborn",
+        "book": "FTD",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 10
+      },
+      "contentLocale": {
+        "name": "Драконорождённый (FTD)",
+        "description": "<p>При добавлении расы выберите наследие или подрасу из этой книги.</p><h3>Цветной</h3><p>Виды из Физбана имеют отдельные списки цветных, самоцветных и металлических предков. Дыхание заменяет атаку, использует к10 и восстанавливает число применений по владению за продолжительный отдых.</p><p>Выбрано: Цветной</p><p>Пять цветных предков с дыханием по линии 30 футов. С 5-го уровня «Цветная защита» на минуту даёт иммунитет к урону вашего предка.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий.</p><ul><li><strong>Цветная защита</strong> С 5-го уровня действием получите иммунитет к урону предка на минуту. Раз за продолжительный отдых.</li><li><strong>Дыхание Физбана</strong> Замените одну атаку дыханием. Урон растёт на уровнях 5, 11 и 17. Число применений равно бонусу владения за продолжительный отдых.</li></ul><h3>Самоцветный</h3><p>Виды из Физбана имеют отдельные списки цветных, самоцветных и металлических предков. Дыхание заменяет атаку, использует к10 и восстанавливает число применений по владению за продолжительный отдых.</p><p>Выбрано: Самоцветный</p><p>Пять самоцветных предков с психическим, силовым, лучистым, звуковым или некротическим дыханием. Телепатия и временный полёт с 5-го уровня.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий.</p><ul><li><strong>Псионический разум</strong> Говорите телепатически с видимым существом в 30 футах, если оно знает язык.</li><li><strong>Самоцветный полёт</strong> С 5-го уровня бонусным действием получите полёт со скоростью ходьбы и зависанием на минуту. Раз за продолжительный отдых.</li><li><strong>Дыхание Физбана</strong> Замените одну атаку дыханием. Урон растёт на уровнях 5, 11 и 17. Число применений равно бонусу владения за продолжительный отдых.</li></ul><h3>Металлический</h3><p>Виды из Физбана имеют отдельные списки цветных, самоцветных и металлических предков. Дыхание заменяет атаку, использует к10 и восстанавливает число применений по владению за продолжительный отдых.</p><p>Выбрано: Металлический</p><p>Пять металлических предков с дыханием в конусе 15 футов. С 5-го уровня второе дыхание на выбор толкает или делает цели недееспособными.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий.</p><ul><li><strong>Металлическое дыхание</strong> С 5-го уровня заменяйте атаку отталкивающим или ослабляющим конусом. Раз за продолжительный отдых.</li><li><strong>Дыхание Физбана</strong> Замените одну атаку дыханием. Урон растёт на уровнях 5, 11 и 17. Число применений равно бонусу владения за продолжительный отдых.</li></ul>"
+      },
+      "speciesVariants": {
+        "chromatic": {
+          "system": {
+            "identifier": "dragonborn-ftd",
+            "type": {
+              "value": "humanoid",
+              "subtype": "dragonborn"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": null
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "FTD",
+              "page": 10,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR69c0bce77de1": {
+                "_id": "DlaR69c0bce77de1",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 1,
+                  "points": 2,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR4cf0abc9be53": {
+                "_id": "DlaR4cf0abc9be53",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRa4058076d2f9": {
+                "_id": "DlaRa4058076d2f9",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common"
+                  ],
+                  "choices": [
+                    {
+                      "count": 1,
+                      "pool": [
+                        "languages:*"
+                      ]
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR43254f141f0a": {
+                "_id": "DlaR43254f141f0a",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRccb59ddca3fc",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 5,
+                "title": ""
+              },
+              "DlaR500bfdfa8018": {
+                "_id": "DlaR500bfdfa8018",
+                "type": "ItemChoice",
+                "configuration": {
+                  "choices": {
+                    "0": {
+                      "count": 1,
+                      "replacement": false
+                    }
+                  },
+                  "allowDrops": false,
+                  "type": "feat",
+                  "pool": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRcb3b9b76c237"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR3d51f86e3bb9"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR9eb07091d63e"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR43fb3e4a627f"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRd86b7e370d3e"
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": "Draconic Ancestry"
+              }
+            },
+            "description": {
+              "value": "<p>Fizban&#x27;s Chromatic, Gem and Metallic families have separate ancestry pools. Breath replaces an attack, uses d10s and recharges proficiency uses on a long rest.</p><p>Selected: Chromatic</p><p>Five chromatic ancestors, each with a 30-foot line breath. Chromatic Warding grants one minute of ancestry damage immunity at level 5.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common.</p><ul><li><strong>Chromatic Warding</strong> From level 5, use an action to gain immunity to your ancestry&#x27;s damage type for one minute. One use per long rest.</li><li><strong>Breath Weapon</strong> Replace one attack with your breath. Damage increases at levels 5, 11 and 17. Proficiency uses per long rest.</li></ul>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "dragonborn",
+              "book": "FTD",
+              "option": "chromatic",
+              "label": "Chromatic",
+              "labelRu": "Цветной",
+              "traits": {
+                "abilityPatterns": [
+                  "2-1",
+                  "1-1-1"
+                ]
+              },
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 10
+            },
+            "contentLocale": {
+              "name": "Драконорождённый (FTD)",
+              "description": "<p>Виды из Физбана имеют отдельные списки цветных, самоцветных и металлических предков. Дыхание заменяет атаку, использует к10 и восстанавливает число применений по владению за продолжительный отдых.</p><p>Выбрано: Цветной</p><p>Пять цветных предков с дыханием по линии 30 футов. С 5-го уровня «Цветная защита» на минуту даёт иммунитет к урону вашего предка.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий.</p><ul><li><strong>Цветная защита</strong> С 5-го уровня действием получите иммунитет к урону предка на минуту. Раз за продолжительный отдых.</li><li><strong>Дыхание Физбана</strong> Замените одну атаку дыханием. Урон растёт на уровнях 5, 11 и 17. Число применений равно бонусу владения за продолжительный отдых.</li></ul>"
+            }
+          }
+        },
+        "gem": {
+          "system": {
+            "identifier": "dragonborn-ftd",
+            "type": {
+              "value": "humanoid",
+              "subtype": "dragonborn"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": null
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "FTD",
+              "page": 11,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaRa4ca3fb75049": {
+                "_id": "DlaRa4ca3fb75049",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 1,
+                  "points": 2,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRdb837e7d2a0f": {
+                "_id": "DlaRdb837e7d2a0f",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR3aa865eeed54": {
+                "_id": "DlaR3aa865eeed54",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common"
+                  ],
+                  "choices": [
+                    {
+                      "count": 1,
+                      "pool": [
+                        "languages:*"
+                      ]
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRbd769f38ebd1": {
+                "_id": "DlaRbd769f38ebd1",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR14bc33e07973",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR071c8fe64f0f": {
+                "_id": "DlaR071c8fe64f0f",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRcfc8a30648d0",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 5,
+                "title": ""
+              },
+              "DlaR32eb56f8b1cd": {
+                "_id": "DlaR32eb56f8b1cd",
+                "type": "ItemChoice",
+                "configuration": {
+                  "choices": {
+                    "0": {
+                      "count": 1,
+                      "replacement": false
+                    }
+                  },
+                  "allowDrops": false,
+                  "type": "feat",
+                  "pool": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRc216611f4a9d"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRe81cc8233846"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR69b33d036b6d"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR7765b8bf1511"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR87edcde59562"
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": "Draconic Ancestry"
+              }
+            },
+            "description": {
+              "value": "<p>Fizban&#x27;s Chromatic, Gem and Metallic families have separate ancestry pools. Breath replaces an attack, uses d10s and recharges proficiency uses on a long rest.</p><p>Selected: Gem</p><p>Five gem ancestors with psychic, force, radiant, thunder or necrotic breath, plus telepathy and temporary flight at level 5.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common.</p><ul><li><strong>Psionic Mind</strong> Speak telepathically to a visible creature within 30 feet that understands a language.</li><li><strong>Gem Flight</strong> From level 5 use a bonus action for one minute of hovering flight at walking speed, once per long rest.</li><li><strong>Breath Weapon</strong> Replace one attack with your breath. Damage increases at levels 5, 11 and 17. Proficiency uses per long rest.</li></ul>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "dragonborn",
+              "book": "FTD",
+              "option": "gem",
+              "label": "Gem",
+              "labelRu": "Самоцветный",
+              "traits": {
+                "abilityPatterns": [
+                  "2-1",
+                  "1-1-1"
+                ],
+                "gemWings": true
+              },
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 11
+            },
+            "contentLocale": {
+              "name": "Драконорождённый (FTD)",
+              "description": "<p>Виды из Физбана имеют отдельные списки цветных, самоцветных и металлических предков. Дыхание заменяет атаку, использует к10 и восстанавливает число применений по владению за продолжительный отдых.</p><p>Выбрано: Самоцветный</p><p>Пять самоцветных предков с психическим, силовым, лучистым, звуковым или некротическим дыханием. Телепатия и временный полёт с 5-го уровня.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий.</p><ul><li><strong>Псионический разум</strong> Говорите телепатически с видимым существом в 30 футах, если оно знает язык.</li><li><strong>Самоцветный полёт</strong> С 5-го уровня бонусным действием получите полёт со скоростью ходьбы и зависанием на минуту. Раз за продолжительный отдых.</li><li><strong>Дыхание Физбана</strong> Замените одну атаку дыханием. Урон растёт на уровнях 5, 11 и 17. Число применений равно бонусу владения за продолжительный отдых.</li></ul>"
+            }
+          }
+        },
+        "metallic": {
+          "system": {
+            "identifier": "dragonborn-ftd",
+            "type": {
+              "value": "humanoid",
+              "subtype": "dragonborn"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": null
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "FTD",
+              "page": 12,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaRbb452171c611": {
+                "_id": "DlaRbb452171c611",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 1,
+                  "points": 2,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRc55731e9a279": {
+                "_id": "DlaRc55731e9a279",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRd8414dd38fa4": {
+                "_id": "DlaRd8414dd38fa4",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common"
+                  ],
+                  "choices": [
+                    {
+                      "count": 1,
+                      "pool": [
+                        "languages:*"
+                      ]
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR24b76a39e9d1": {
+                "_id": "DlaR24b76a39e9d1",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR09cff69817fd",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 5,
+                "title": ""
+              },
+              "DlaR5e72cef725a7": {
+                "_id": "DlaR5e72cef725a7",
+                "type": "ItemChoice",
+                "configuration": {
+                  "choices": {
+                    "0": {
+                      "count": 1,
+                      "replacement": false
+                    }
+                  },
+                  "allowDrops": false,
+                  "type": "feat",
+                  "pool": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR08a4d45181c6"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR38488ac626bc"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR47b9d998544d"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR780e256e00d4"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR63d2ff47bd36"
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": "Draconic Ancestry"
+              }
+            },
+            "description": {
+              "value": "<p>Fizban&#x27;s Chromatic, Gem and Metallic families have separate ancestry pools. Breath replaces an attack, uses d10s and recharges proficiency uses on a long rest.</p><p>Selected: Metallic</p><p>Five metallic ancestors, each with a 15-foot cone breath. At level 5 gain a second breath with a choice of pushing or incapacitating.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common.</p><ul><li><strong>Metallic Breath Weapon</strong> From level 5 choose a repelling or enervating cone in place of one attack, once per long rest.</li><li><strong>Breath Weapon</strong> Replace one attack with your breath. Damage increases at levels 5, 11 and 17. Proficiency uses per long rest.</li></ul>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "dragonborn",
+              "book": "FTD",
+              "option": "metallic",
+              "label": "Metallic",
+              "labelRu": "Металлический",
+              "traits": {
+                "abilityPatterns": [
+                  "2-1",
+                  "1-1-1"
+                ]
+              },
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 12
+            },
+            "contentLocale": {
+              "name": "Драконорождённый (FTD)",
+              "description": "<p>Виды из Физбана имеют отдельные списки цветных, самоцветных и металлических предков. Дыхание заменяет атаку, использует к10 и восстанавливает число применений по владению за продолжительный отдых.</p><p>Выбрано: Металлический</p><p>Пять металлических предков с дыханием в конусе 15 футов. С 5-го уровня второе дыхание на выбор толкает или делает цели недееспособными.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий.</p><ul><li><strong>Металлическое дыхание</strong> С 5-го уровня заменяйте атаку отталкивающим или ослабляющим конусом. Раз за продолжительный отдых.</li><li><strong>Дыхание Физбана</strong> Замените одну атаку дыханием. Урон растёт на уровнях 5, 11 и 17. Число применений равно бонусу владения за продолжительный отдых.</li></ul>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

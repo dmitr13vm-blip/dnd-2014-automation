@@ -1,0 +1,125 @@
+{
+  "_id": "DlaR38488ac626bc",
+  "_key": "!items!DlaR38488ac626bc",
+  "name": "Bronze Draconic Ancestry",
+  "img": "modules/dnd-2014-automation/assets/races/08.webp",
+  "type": "feat",
+  "effects": [
+    {
+      "_id": "DlaR054b49670864",
+      "_key": "!items.effects!DlaR38488ac626bc.DlaR054b49670864",
+      "name": "Бронзовый драконий предок",
+      "img": "modules/dnd-2014-automation/assets/races/08.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "lightning"
+          }
+        ]
+      }
+    }
+  ],
+  "system": {
+    "identifier": "breath-metallic-bronze",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Exhale lightning damage in a 15-foot cone. The save DC is 8 + Constitution modifier + proficiency, for half damage on a success. The initial 1d10 increases at higher levels.</p><p>Replace one attack. Uses equal proficiency per long rest.</p><p>Resistance to lightning damage.</p>"
+    },
+    "source": {
+      "book": "FTD",
+      "rules": "2014"
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "activities": {
+      "DlaRb63a4cd938c7": {
+        "_id": "DlaRb63a4cd938c7",
+        "name": "Breath Weapon",
+        "type": "save",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "8 + @abilities.con.mod + @prof"
+          }
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        },
+        "range": {
+          "units": "self",
+          "override": true
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "type": "creature"
+          },
+          "template": {
+            "type": "cone",
+            "size": "15",
+            "width": "",
+            "units": "ft"
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(1 + floor((@details.level + 1) / 6))d10"
+              },
+              "types": [
+                "lightning"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Бронзовый драконий предок",
+        "description": "<p>Дыхание наносит урон типа «электричество» в конусе 15 футов. Сл равна 8 + Телосложение + владение. Успешный спасбросок уменьшает урон вдвое. Базовый урон 1к10 растёт с уровнем.</p><p>Дыхание заменяет одну атаку. Число применений за продолжительный отдых равно владению.</p><p>Сопротивление урону типа «электричество».</p>",
+        "activities": {
+          "DlaRb63a4cd938c7": "Дыхание"
+        }
+      },
+      "speciesActivity": "breath",
+      "speciesBreath": {
+        "damage": "lightning",
+        "group": "metallic"
+      }
+    }
+  }
+}

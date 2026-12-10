@@ -1,0 +1,154 @@
+{
+  "_id": "DlaR202f7a654e2e",
+  "_key": "!items!DlaR202f7a654e2e",
+  "name": "Goliath (MPMM)",
+  "img": "modules/dnd-2014-automation/assets/races/15.webp",
+  "type": "race",
+  "system": {
+    "identifier": "goliath-mpmm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "goliath"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "MPMM",
+      "page": 21,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR9b61aecfc190": {
+        "_id": "DlaR9b61aecfc190",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR50007174cf55": {
+        "_id": "DlaR50007174cf55",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRe822b331e74e": {
+        "_id": "DlaRe822b331e74e",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:ath",
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRa5c34e61477e": {
+        "_id": "DlaRa5c34e61477e",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR2904bef4211e",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR137b6aa326ac",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR18edd3ba7225",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Flexible increases, Athletics and cold resistance. Stone&#x27;s Endurance has proficiency bonus uses per long rest.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common.</p><ul><li><strong>Little Giant</strong> Gain Athletics proficiency and count one size larger for carrying and moving loads.</li><li><strong>Mountain Born</strong> You are adapted to high altitude. Cold resistance applies in the printings that list it.</li><li><strong>Stone&#x27;s Endurance</strong> React when damaged to reduce the damage by 1d12 + Constitution modifier. The recharge follows the book.</li></ul>"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaRe3fe082169ca",
+      "_key": "!items.effects!DlaR202f7a654e2e.DlaRe3fe082169ca",
+      "name": "Goliath",
+      "img": "modules/dnd-2014-automation/assets/races/15.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "cold"
+          }
+        ]
+      }
+    }
+  ],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "goliath",
+        "book": "MPMM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 21
+      },
+      "contentLocale": {
+        "name": "Голиаф (MPMM)",
+        "description": "<p>Гибкие прибавки, Атлетика и сопротивление холоду. Число применений «Выносливости камня» за продолжительный отдых равно владению.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий.</p><ul><li><strong>Маленький великан</strong> Владение Атлетикой. Для переноски и перемещения груза считайтесь на категорию крупнее.</li><li><strong>Рождённый в горах</strong> Вы приспособлены к большой высоте. Сопротивление холоду действует в версиях, где оно указано.</li><li><strong>Выносливость камня</strong> Реакцией уменьшите полученный урон на 1к12 + модификатор Телосложения. Восстановление зависит от книги.</li></ul>"
+      }
+    }
+  }
+}

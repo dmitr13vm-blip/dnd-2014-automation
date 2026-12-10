@@ -1,0 +1,37 @@
+{
+  "_id": "DlaR866f074ef517",
+  "_key": "!items!DlaR866f074ef517",
+  "name": "Natural Resilience",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/35.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-plasmoid-aag-natural-resilience",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Resistance to acid and poison damage, and advantage against being poisoned.</p>"
+    },
+    "source": {
+      "book": "AAG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Природная стойкость",
+        "description": "<p>Сопротивление кислоте и яду, преимущество против отравления.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "plasmoid",
+      "speciesSave": {
+        "statuses": [
+          "poisoned"
+        ]
+      }
+    }
+  }
+}

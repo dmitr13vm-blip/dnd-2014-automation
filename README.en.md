@@ -6,6 +6,10 @@ This first prototype targets Foundry VTT 14.369 and D&D 5e 6.1.2 with the 2014 (
 
 Add the class from the **Monk (2014)** compendium. The native advancement window offers traditions, disciplines, and optional features. Ki, Martial Arts attacks, and techniques are available on the sheet. Light, terrain, flight, and falls depend on scene data and may require GM adjudication.
 
+## Species (2014)
+
+Open **Species (2014)** and choose the source in parentheses after a name. On dropping a species into a character sheet, choose the ancestry or heritage and any applicable ability increases or spellcasting ability. Follow the native advancement screens for skills, spells and size. The **Ancestry choices** button is available for owned species that have choices. Classic half-elf and SCAG heritages remain in **Species & Backgrounds (2014)**. Eberron half-elves with dragonmarks have their own card. [Changelog](CHANGELOG.md)
+
 ## Feats (2014)
 
 During an Ability Score Improvement, select **Choose a 2014 feat** in the native advancement window. The world's D&D 5e settings must allow feats. Alternatively, open the **Feats (2014)** compendium. After acquiring a feat, open **Feat options** to edit its choices, and use its Effects and Activities tabs for the native bonuses and actions. The campaign source setting enables Planescape and Dragonlance premises with the codes PAM and SDQ. See the changelog for covered mechanics and manual cases. [Changelog](CHANGELOG.md)

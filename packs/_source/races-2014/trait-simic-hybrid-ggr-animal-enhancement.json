@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR7492e8861c23",
+  "_key": "!items!DlaR7492e8861c23",
+  "name": "Animal Enhancement",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-simic-hybrid-ggr-animal-enhancement",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Choose one adaptation at level 1 and another at level 5. The grafts grant new ways to move, breathe, attack or protect yourself.</p>"
+    },
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Животное улучшение",
+        "description": "<p>Выберите одну адаптацию на 1-м уровне и ещё одну на 5-м. Приспособления меняют движение, дыхание, атаки и защиту.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "simic-hybrid"
+    }
+  }
+}

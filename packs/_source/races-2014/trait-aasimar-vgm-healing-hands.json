@@ -1,0 +1,85 @@
+{
+  "_id": "DlaR287a270f7f3f",
+  "_key": "!items!DlaR287a270f7f3f",
+  "name": "Healing Hands",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/10.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-aasimar-vgm-healing-hands",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>As an action touch a creature to restore HP equal to your level. Once per long rest.</p>"
+    },
+    "source": {
+      "book": "VGM",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaR35007b12951b": {
+        "_id": "DlaR35007b12951b",
+        "type": "heal",
+        "name": "Healing Hands",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "range": {
+          "units": "touch",
+          "override": true
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "type": "creature",
+            "count": "1"
+          }
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        },
+        "healing": {
+          "custom": {
+            "enabled": true,
+            "formula": "@details.level"
+          },
+          "types": [
+            "healing"
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Исцеляющие руки",
+        "description": "<p>Действием коснитесь существа и восстановите ему хиты в размере вашего уровня. Раз за продолжительный отдых.</p>",
+        "activities": {
+          "DlaR35007b12951b": "Исцеляющие руки"
+        }
+      },
+      "speciesFamily": "aasimar",
+      "speciesActivity": "heal"
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "_id": "DlaR270f81f0bec2",
+  "_key": "!items!DlaR270f81f0bec2",
+  "name": "Hobgoblin (EGW)",
+  "img": "modules/dnd-2014-automation/assets/races/27.webp",
+  "type": "race",
+  "system": {
+    "identifier": "hobgoblin-egw",
+    "type": {
+      "value": "humanoid",
+      "subtype": "hobgoblin"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "EGW",
+      "page": 175,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR4b9303d724dc": {
+        "_id": "DlaR4b9303d724dc",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 2,
+            "int": 1,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR43c0a15de97e": {
+        "_id": "DlaR43c0a15de97e",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRd32bc6c0f7c7": {
+        "_id": "DlaRd32bc6c0f7c7",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common",
+            "languages:standard:goblin",
+            "armor:lgt"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRe612c1ea30af": {
+        "_id": "DlaRe612c1ea30af",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR7b02f1579696",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRfb0d5606209d",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>This printing uses the species features from VGM.</p><p>Ability scores: CON +2, INT +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Goblin.</p><ul><li><strong>Martial Training</strong> Choose two martial weapons and gain light armor proficiency.</li><li><strong>Saving Face</strong> On a failed attack, check, or save add the number of visible allies within 30 feet up to +5. Once per rest.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "hobgoblin",
+        "book": "EGW",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 175
+      },
+      "contentLocale": {
+        "name": "Хобгоблин (EGW)",
+        "description": "<p>В этой публикации действуют особенности расы из VGM.</p><p>Характеристики: ТЕЛ +2, ИНТ +1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Гоблинский.</p><ul><li><strong>Воинская подготовка</strong> Выберите два воинских оружия и получите владение лёгкими доспехами.</li><li><strong>Сохранить лицо</strong> На проваленной атаке, проверке или спасброске добавьте число видимых союзников в 30 футах, максимум +5. Раз за отдых.</li></ul>"
+      }
+    }
+  }
+}

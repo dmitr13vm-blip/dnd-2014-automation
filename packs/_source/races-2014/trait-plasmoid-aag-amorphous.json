@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR42ee650eae82",
+  "_key": "!items!DlaR42ee650eae82",
+  "name": "Amorphous",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/35.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-plasmoid-aag-amorphous",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Squeeze through an opening as narrow as one inch while carrying no equipment. You also have advantage on checks to escape or start grapples.</p>"
+    },
+    "source": {
+      "book": "AAG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Аморфность",
+        "description": "<p>Без снаряжения проходите через щель шириной в дюйм. Преимущество на попытки захвата и освобождения.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "plasmoid"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "_id": "DlaRaaad83dd6b38",
+  "_key": "!items!DlaRaaad83dd6b38",
+  "name": "Feline Agility",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/22.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-tabaxi-egw-feline-agility",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Double speed for this turn. To use it again, spend one turn moving zero feet.</p>"
+    },
+    "source": {
+      "book": "EGW",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaRe34c1cc87438": {
+        "_id": "DlaRe34c1cc87438",
+        "type": "utility",
+        "name": "Feline Agility",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Кошачья подвижность",
+        "description": "<p>Удвойте скорость на этот ход. Для повторного применения проведите ход, не перемещаясь.</p>",
+        "activities": {
+          "DlaRe34c1cc87438": "Кошачья подвижность"
+        }
+      },
+      "speciesFamily": "tabaxi",
+      "speciesTrait": "feline-agility"
+    }
+  }
+}

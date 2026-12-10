@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRd3bce2ae5e1e",
+  "_key": "!items!DlaRd3bce2ae5e1e",
+  "name": "Astral Fire",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-astral-elf-aag-astral-fire",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Choose Dancing Lights, Light or Sacred Flame with Intelligence, Wisdom or Charisma.</p>"
+    },
+    "source": {
+      "book": "AAG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Астральный огонь",
+        "description": "<p>Выберите «Пляшущие огоньки», «Свет» или «Священное пламя» с Интеллектом, Мудростью или Харизмой.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "astral-elf"
+    }
+  }
+}

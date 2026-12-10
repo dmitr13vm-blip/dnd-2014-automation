@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR42277b7e77f6",
+  "_key": "!items!DlaR42277b7e77f6",
+  "name": "Wards and Seals",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/01.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-dwarf-erlw-wards-and-seals",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Gain Alarm, Mage Armor and from level 3 Arcane Lock with Intelligence.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Охраны и печати",
+        "description": "<p>«Сигнал тревоги», «Доспехи мага» и с 3-го уровня «Волшебный замок» с Интеллектом.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "dwarf"
+    }
+  }
+}

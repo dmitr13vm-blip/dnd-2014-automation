@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR4c0bd19fc296",
+  "_key": "!items!DlaR4c0bd19fc296",
+  "name": "Limited Telepathy",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/14.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-verdan-ai-limited-telepathy",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Communicate simple ideas telepathically with a creature you see within 30 feet that understands a language.</p>"
+    },
+    "source": {
+      "book": "AI",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Ограниченная телепатия",
+        "description": "<p>Телепатически передавайте простые мысли видимому существу в 30 футах, знающему хотя бы один язык.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "verdan"
+    }
+  }
+}

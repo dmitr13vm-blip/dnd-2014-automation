@@ -1,0 +1,33 @@
+{
+  "_id": "DlaRbb3db8c72fe0",
+  "_key": "!items!DlaRbb3db8c72fe0",
+  "name": "Surprise Attack",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/11.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-bugbear-erlw-surprise-attack",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Add 2d6 to qualifying weapon hits. Early printings require a surprised target on your first turn; MPMM checks whether it has taken a turn in this combat.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Внезапная атака",
+        "description": "<p>Добавьте 2к6 к подходящему попаданию. Ранние версии требуют застигнутую врасплох цель в ваш первый ход. MPMM проверяет, ходила ли цель в этом бою.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "bugbear",
+      "speciesTrait": "surprise-attack"
+    }
+  }
+}

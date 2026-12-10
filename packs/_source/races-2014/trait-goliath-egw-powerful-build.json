@@ -1,0 +1,50 @@
+{
+  "_id": "DlaR98aa710315e0",
+  "_key": "!items!DlaR98aa710315e0",
+  "name": "Powerful Build",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/15.webp",
+  "effects": [
+    {
+      "_id": "DlaR93a34ab3e40d",
+      "_key": "!items.effects!DlaR98aa710315e0.DlaR93a34ab3e40d",
+      "name": "Могучее телосложение",
+      "img": "modules/dnd-2014-automation/assets/races/15.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "flags.dnd5e.powerfulBuild",
+            "type": "override",
+            "value": "true"
+          }
+        ]
+      }
+    }
+  ],
+  "system": {
+    "identifier": "trait-goliath-egw-powerful-build",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Count one size larger for carrying capacity and the weight you can push, drag or lift.</p>"
+    },
+    "source": {
+      "book": "EGW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Могучее телосложение",
+        "description": "<p>Для переноски, толкания, перетаскивания и подъёма груза считайтесь на категорию крупнее.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "goliath"
+    }
+  }
+}

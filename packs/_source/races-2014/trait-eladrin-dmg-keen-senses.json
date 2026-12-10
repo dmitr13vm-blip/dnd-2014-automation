@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRaf1d895eb8db",
+  "_key": "!items!DlaRaf1d895eb8db",
+  "name": "Keen Senses",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-eladrin-dmg-keen-senses",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You are proficient in Perception.</p>"
+    },
+    "source": {
+      "book": "DMG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Обострённые чувства",
+        "description": "<p>Вы владеете Восприятием.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "eladrin"
+    }
+  }
+}

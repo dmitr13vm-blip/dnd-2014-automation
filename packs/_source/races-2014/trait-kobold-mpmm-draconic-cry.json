@@ -1,0 +1,65 @@
+{
+  "_id": "DlaRa6c4672f2699",
+  "_key": "!items!DlaRa6c4672f2699",
+  "name": "Draconic Cry",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/17.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-kobold-mpmm-draconic-cry",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>As a bonus action cry at enemies within 10 feet that hear you. You and allies have advantage attacking those enemies until the start of your next turn. Proficiency uses per long rest.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaRcc1d590c1847": {
+        "_id": "DlaRcc1d590c1847",
+        "type": "utility",
+        "name": "Draconic Cry",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Драконий крик",
+        "description": "<p>Бонусным действием крикните на слышащих вас врагов в 10 футах. Союзники и вы атакуют этих врагов с преимуществом до начала вашего следующего хода. Число применений по владению за продолжительный отдых.</p>",
+        "activities": {
+          "DlaRcc1d590c1847": "Драконий крик"
+        }
+      },
+      "speciesFamily": "kobold",
+      "speciesTrait": "draconic-cry"
+    }
+  }
+}

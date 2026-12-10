@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRcaf56be48925",
+  "_key": "!items!DlaRcaf56be48925",
+  "name": "Expert Duplication",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/16.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-kenku-mpmm-expert-duplication",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You have advantage on checks to duplicate handwriting and craftwork.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Умелое копирование",
+        "description": "<p>Преимущество на проверки копирования почерка и предметов.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "kenku"
+    }
+  }
+}

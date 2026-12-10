@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRd84e69ad9413",
+  "_key": "!items!DlaRd84e69ad9413",
+  "name": "Hunter's Lore",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/18.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-lizardfolk-vgm-hunter-s-lore",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Choose two of Animal Handling, Nature, Perception, Stealth and Survival.</p>"
+    },
+    "source": {
+      "book": "VGM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Знания охотника",
+        "description": "<p>Выберите два владения из Ухода за животными, Природы, Восприятия, Скрытности и Выживания.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "lizardfolk"
+    }
+  }
+}

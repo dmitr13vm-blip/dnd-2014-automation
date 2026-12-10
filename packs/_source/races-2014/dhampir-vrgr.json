@@ -1,0 +1,160 @@
+{
+  "_id": "DlaR9b68bb0c90d0",
+  "_key": "!items!DlaR9b68bb0c90d0",
+  "name": "Dhampir (VRGR)",
+  "img": "modules/dnd-2014-automation/assets/races/07.webp",
+  "type": "race",
+  "system": {
+    "identifier": "dhampir-vrgr",
+    "type": {
+      "value": "humanoid",
+      "subtype": "dhampir"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 35,
+      "climb": "@attributes.movement.walk"
+    },
+    "source": {
+      "book": "VRGR",
+      "page": 16,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR58eef687b6ff": {
+        "_id": "DlaR58eef687b6ff",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRf6da9fdb7cef": {
+        "_id": "DlaRf6da9fdb7cef",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm",
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR54b4dbc48d52": {
+        "_id": "DlaR54b4dbc48d52",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            },
+            {
+              "count": 2,
+              "pool": [
+                "skills:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR606c7fe829a4": {
+        "_id": "DlaR606c7fe829a4",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR2d6b370b1a50",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRef7f9d6608e7",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRffb7bd954ef2",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR0d9303e4822d": {
+        "_id": "DlaR0d9303e4822d",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRf5409c3806da",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 3,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 35 ft, climb matches walking. Darkvision 60 ft.</p><p>Languages: Common.</p><ul><li><strong>Ancestral Legacy</strong> When changing lineage you can retain skill proficiencies and climbing, flying or swimming speeds from the previous race. Otherwise choose two skills.</li><li><strong>Deathless Nature</strong> Your lineage has reduced needs. Dhampirs do not need to breathe. Reborn need no food, drink, air or sleep and have protections listed on their sheet.</li><li><strong>Spider Climb</strong> Climb at a speed equal to walking. At level 3 move across walls and ceilings without using your hands.</li><li><strong>Vampiric Bite</strong> Bite with Constitution. When empowered against a valid living target, heal or add its piercing damage to your next ability check or attack.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "dhampir",
+        "book": "VRGR",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ],
+          "ancestralLegacy": true
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 16
+      },
+      "contentLocale": {
+        "name": "Дампир (VRGR)",
+        "description": "<p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 35 футов, лазание равно ходьбе. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><ul><li><strong>Наследие предков</strong> При смене происхождения можно сохранить владения навыками и скорости лазания, полёта и плавания. Иначе выберите два навыка.</li><li><strong>Бессмертная природа</strong> Потребности зависят от происхождения. Дампир не дышит. Возрождённый не нуждается в еде, питье, воздухе и сне и получает защиты со своего листа.</li><li><strong>Паучье лазание</strong> Лазайте со скоростью ходьбы. С 3-го уровня двигайтесь по стенам и потолкам без помощи рук.</li><li><strong>Вампирский укус</strong> Кусайте с Телосложением. Усиленный укус подходящей живой цели лечит или добавляет колющий урон к следующей проверке или атаке.</li></ul>"
+      }
+    }
+  }
+}

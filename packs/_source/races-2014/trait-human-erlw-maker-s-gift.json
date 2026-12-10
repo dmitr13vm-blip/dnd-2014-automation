@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR5566350a0e7e",
+  "_key": "!items!DlaR5566350a0e7e",
+  "name": "Maker's Gift",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/00.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-human-erlw-maker-s-gift",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Gain proficiency with one type of artisan&#x27;s tools.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Дар создателя",
+        "description": "<p>Владение одним ремесленным инструментом на выбор.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "human"
+    }
+  }
+}

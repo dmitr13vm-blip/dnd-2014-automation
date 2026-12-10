@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRfcbd47a840af",
+  "_key": "!items!DlaRfcbd47a840af",
+  "name": "Spellsmith",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/00.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-human-erlw-spellsmith",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Gain Mending and a free Magic Weapon spell that does not require concentration.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Кузнец заклинаний",
+        "description": "<p>«Починка» и бесплатное «Магическое оружие» без концентрации.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "human"
+    }
+  }
+}

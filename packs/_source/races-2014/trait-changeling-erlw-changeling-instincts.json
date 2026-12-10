@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR9634c3e85168",
+  "_key": "!items!DlaR9634c3e85168",
+  "name": "Changeling Instincts",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/13.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-changeling-erlw-changeling-instincts",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Choose two proficiencies from the skills in the advancement step.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Инстинкты подменыша",
+        "description": "<p>Выберите два владения из списка навыков в окне развития.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "changeling"
+    }
+  }
+}

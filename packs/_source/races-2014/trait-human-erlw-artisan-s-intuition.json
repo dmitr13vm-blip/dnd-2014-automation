@@ -1,0 +1,33 @@
+{
+  "_id": "DlaR5d6d4e7c392a",
+  "_key": "!items!DlaR5d6d4e7c392a",
+  "name": "Artisan's Intuition",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/00.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-human-erlw-artisan-s-intuition",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Add d4 to Arcana checks and checks using artisan&#x27;s tools.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Чутьё ремесленника",
+        "description": "<p>Добавьте к4 к проверкам Магии и ремесленных инструментов.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "human",
+      "speciesTrait": "artisan-s-intuition"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR501887010c84",
+  "_key": "!items!DlaR501887010c84",
+  "name": "Poisonous Skin",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/14.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-grung-oga-poisonous-skin",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Direct physical contact may poison a creature. You can also apply venom to piercing weapons as described on this species sheet.</p>"
+    },
+    "source": {
+      "book": "OGA",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Ядовитая кожа",
+        "description": "<p>При прямом касании кожи существо может отравиться. Яд можно наносить на колющее оружие по правилам расы.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "grung"
+    }
+  }
+}

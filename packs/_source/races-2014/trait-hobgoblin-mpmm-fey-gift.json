@@ -1,0 +1,65 @@
+{
+  "_id": "DlaRdd53513a1a8a",
+  "_key": "!items!DlaRdd53513a1a8a",
+  "name": "Fey Gift",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/27.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-hobgoblin-mpmm-fey-gift",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Use Help as a bonus action, proficiency times per long rest. Starting at level 3 choose hospitality, passage or spite for an extra effect.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaRb478fce445cb": {
+        "_id": "DlaRb478fce445cb",
+        "type": "utility",
+        "name": "Fey Gift",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Дар фей",
+        "description": "<p>Помощь бонусным действием, число применений по владению за продолжительный отдых. С 3-го уровня выберите гостеприимство, переход или злобу для дополнительного эффекта.</p>",
+        "activities": {
+          "DlaRb478fce445cb": "Дар фей"
+        }
+      },
+      "speciesFamily": "hobgoblin",
+      "speciesTrait": "fey-gift"
+    }
+  }
+}

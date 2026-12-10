@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR65205b2e36e2",
+  "_key": "!items!DlaR65205b2e36e2",
+  "name": "Reach to the Blaze",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-genasi-eepc-reach-to-the-blaze",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Your fire ancestry grants the listed fire cantrip and levelled spells.</p>"
+    },
+    "source": {
+      "book": "EEPC",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Прикосновение к пламени",
+        "description": "<p>Огненное наследие даёт указанный заговор и заклинания огня.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "genasi"
+    }
+  }
+}

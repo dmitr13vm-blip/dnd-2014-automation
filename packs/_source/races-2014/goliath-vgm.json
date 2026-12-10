@@ -1,0 +1,147 @@
+{
+  "_id": "DlaR877398c7588f",
+  "_key": "!items!DlaR877398c7588f",
+  "name": "Goliath (VGM)",
+  "img": "modules/dnd-2014-automation/assets/races/15.webp",
+  "type": "race",
+  "system": {
+    "identifier": "goliath-vgm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "goliath"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "VGM",
+      "page": 108,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRd330ab344df9": {
+        "_id": "DlaRd330ab344df9",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 2,
+            "dex": 0,
+            "con": 1,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR23cd131c85d5": {
+        "_id": "DlaR23cd131c85d5",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRc0d08c5d4d60": {
+        "_id": "DlaRc0d08c5d4d60",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:ath",
+            "languages:standard:common",
+            "languages:standard:giant"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR3a7c32d41251": {
+        "_id": "DlaR3a7c32d41251",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR64095fc35a9e",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRd24e7057ed6d",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR1c41a40ea57c",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR7c168bfc3532",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Fixed increases and rest-based Stone&#x27;s Endurance. This revised printing includes cold resistance.</p><p>Ability scores: STR +2, CON +1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common, Giant.</p><ul><li><strong>Natural Athlete</strong> You are proficient in Athletics.</li><li><strong>Stone&#x27;s Endurance</strong> React when damaged to reduce the damage by 1d12 + Constitution modifier. The recharge follows the book.</li><li><strong>Powerful Build</strong> Count one size larger for carrying capacity and the weight you can push, drag or lift.</li><li><strong>Mountain Born</strong> You are adapted to high altitude. Cold resistance applies in the printings that list it.</li></ul>"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaR77d4ebeba938",
+      "_key": "!items.effects!DlaR877398c7588f.DlaR77d4ebeba938",
+      "name": "Goliath",
+      "img": "modules/dnd-2014-automation/assets/races/15.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "cold"
+          }
+        ]
+      }
+    }
+  ],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "goliath",
+        "book": "VGM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 108
+      },
+      "contentLocale": {
+        "name": "Голиаф (VGM)",
+        "description": "<p>Фиксированные прибавки и «Выносливость камня» за отдых. С учётом исправлений книги есть сопротивление холоду.</p><p>Характеристики: СИЛ +2, ТЕЛ +1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий, Великаний.</p><ul><li><strong>Природный атлет</strong> Вы владеете Атлетикой.</li><li><strong>Выносливость камня</strong> Реакцией уменьшите полученный урон на 1к12 + модификатор Телосложения. Восстановление зависит от книги.</li><li><strong>Могучее телосложение</strong> Для переноски, толкания, перетаскивания и подъёма груза считайтесь на категорию крупнее.</li><li><strong>Рождённый в горах</strong> Вы приспособлены к большой высоте. Сопротивление холоду действует в версиях, где оно указано.</li></ul>"
+      }
+    }
+  }
+}

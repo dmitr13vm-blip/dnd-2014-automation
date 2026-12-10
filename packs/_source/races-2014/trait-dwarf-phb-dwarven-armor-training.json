@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR709751ffc48e",
+  "_key": "!items!DlaR709751ffc48e",
+  "name": "Dwarven Armor Training",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/01.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-dwarf-phb-dwarven-armor-training",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Proficiency with light and medium armor.</p>"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Дварфья подготовка в доспехах",
+        "description": "<p>Владение лёгкими и средними доспехами.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "dwarf"
+    }
+  }
+}

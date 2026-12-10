@@ -1,0 +1,177 @@
+{
+  "_id": "DlaRc96b5af70b2c",
+  "_key": "!items!DlaRc96b5af70b2c",
+  "name": "Aarakocra (MPMM)",
+  "img": "modules/dnd-2014-automation/assets/races/09.webp",
+  "type": "race",
+  "system": {
+    "identifier": "aarakocra-mpmm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "aarakocra"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30,
+      "fly": "@attributes.movement.walk"
+    },
+    "source": {
+      "book": "MPMM",
+      "page": 5,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR5030a047f7c3": {
+        "_id": "DlaR5030a047f7c3",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0023",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 3,
+        "title": ""
+      },
+      "DlaRfb2b0511645c": {
+        "_id": "DlaRfb2b0511645c",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR711e4032a566": {
+        "_id": "DlaR711e4032a566",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR17ad436a6dfb": {
+        "_id": "DlaR17ad436a6dfb",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR6adf39b59807": {
+        "_id": "DlaR6adf39b59807",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR137467051616",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR1ded9b6fa789",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRed3d01b6e048",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Walking 30 ft, flight matches walking speed, talons deal d6, and Gust of Wind unlocks at level 3. Ability increases and casting ability are chosen.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft, fly matches walking.</p><p>Languages: Common.</p><p>Racial spellcasting: Gust of Wind (level 3).</p><ul><li><strong>Flight</strong> Your species grants flight. The speed and armor restrictions follow the selected book.</li><li><strong>Talons</strong> Make unarmed slashing attacks with your talons.</li><li><strong>Wind Caller</strong> From level 3 cast Gust of Wind once per long rest without material components, also using your slots.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "aarakocra",
+        "book": "MPMM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "castingAbility": [
+            "int",
+            "wis",
+            "cha"
+          ],
+          "flightArmor": [
+            "heavy",
+            "medium"
+          ],
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {
+          "gust-of-wind": {
+            "slots": true
+          }
+        },
+        "expanded": {},
+        "sourcePage": 5
+      },
+      "contentLocale": {
+        "name": "Ааракокра (MPMM)",
+        "description": "<p>Ходьба 30 футов, полёт равен ходьбе, когти к6, «Порыв ветра» с 3-го уровня. Повышения характеристик и характеристика для заклинания выбираются.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов, полёт равно ходьбе.</p><p>Языки: Общий.</p><p>Расовые заклинания: Порыв ветра (уровень 3).</p><ul><li><strong>Полёт</strong> Раса даёт полёт. Скорость и ограничения доспехов зависят от выбранной книги.</li><li><strong>Когти</strong> Используйте когти для безоружных рубящих атак.</li><li><strong>Призывающий ветер</strong> С 3-го уровня применяйте «Порыв ветра» раз за продолжительный отдых без материалов, также за ячейки.</li></ul>"
+      }
+    }
+  }
+}

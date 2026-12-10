@@ -1,0 +1,50 @@
+{
+  "_id": "DlaR6d7066f219ef",
+  "_key": "!items!DlaR6d7066f219ef",
+  "name": "Hippo Build",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/15.webp",
+  "effects": [
+    {
+      "_id": "DlaR2a19c3a84415",
+      "_key": "!items.effects!DlaR6d7066f219ef.DlaR2a19c3a84415",
+      "name": "Телосложение бегемота",
+      "img": "modules/dnd-2014-automation/assets/races/15.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "flags.dnd5e.powerfulBuild",
+            "type": "override",
+            "value": "true"
+          }
+        ]
+      }
+    }
+  ],
+  "system": {
+    "identifier": "trait-giff-aag-hippo-build",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Advantage on Strength checks and saves. Count one size larger for carrying, pushing and dragging.</p>"
+    },
+    "source": {
+      "book": "AAG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Телосложение бегемота",
+        "description": "<p>Преимущество на проверки и спасброски Силы. Для переноски, толкания и перетаскивания считайтесь крупнее на категорию.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "giff"
+    }
+  }
+}

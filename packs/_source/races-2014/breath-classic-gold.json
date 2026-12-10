@@ -1,0 +1,125 @@
+{
+  "_id": "DlaR07a08ba1ee1b",
+  "_key": "!items!DlaR07a08ba1ee1b",
+  "name": "Gold Draconic Ancestry",
+  "img": "modules/dnd-2014-automation/assets/races/08.webp",
+  "type": "feat",
+  "effects": [
+    {
+      "_id": "DlaRfd61598d59d1",
+      "_key": "!items.effects!DlaR07a08ba1ee1b.DlaRfd61598d59d1",
+      "name": "Золотой драконий предок",
+      "img": "modules/dnd-2014-automation/assets/races/08.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "fire"
+          }
+        ]
+      }
+    }
+  ],
+  "system": {
+    "identifier": "breath-classic-gold",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Exhale fire damage in a 15-foot cone. The save DC is 8 + Constitution modifier + proficiency, for half damage on a success. The initial 2d6 increases at higher levels.</p><p>Use an action. Recover on a short or long rest.</p><p>Resistance to fire damage.</p>"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "activities": {
+      "DlaR6e2856ecf3d1": {
+        "_id": "DlaR6e2856ecf3d1",
+        "name": "Breath Weapon",
+        "type": "save",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "8 + @abilities.con.mod + @prof"
+          }
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        },
+        "range": {
+          "units": "self",
+          "override": true
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "type": "creature"
+          },
+          "template": {
+            "type": "cone",
+            "size": "15",
+            "width": "",
+            "units": "ft"
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(2 + floor(max(@details.level - 1, 0) / 5))d6"
+              },
+              "types": [
+                "fire"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Золотой драконий предок",
+        "description": "<p>Дыхание наносит урон типа «огонь» в конусе 15 футов. Сл равна 8 + Телосложение + владение. Успешный спасбросок уменьшает урон вдвое. Базовый урон 2к6 растёт с уровнем.</p><p>Дыхание занимает действие и восстанавливается за короткий или продолжительный отдых.</p><p>Сопротивление урону типа «огонь».</p>",
+        "activities": {
+          "DlaR6e2856ecf3d1": "Дыхание"
+        }
+      },
+      "speciesActivity": "breath",
+      "speciesBreath": {
+        "damage": "fire",
+        "group": "classic"
+      }
+    }
+  }
+}

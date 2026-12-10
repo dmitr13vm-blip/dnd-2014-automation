@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR1ada1f50359d",
+  "_key": "!items!DlaR1ada1f50359d",
+  "name": "Nature's Intuition",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/23.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-tortle-mpmm-nature-s-intuition",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Choose a nature skill from the options in this printing.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Природная интуиция",
+        "description": "<p>Выберите природный навык из вариантов этой книги.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "tortle"
+    }
+  }
+}

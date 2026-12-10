@@ -21,6 +21,7 @@ function groupsFor(document) {
   if (document.documentName === "Actor") return isVampireSpawn(document) ? ["vampire"] : [];
   if (document.type === "background") return ["background"];
   if (document.type === "race" && document.system.identifier?.startsWith("half-elf")) return ["half-elf"];
+  if (document.getFlag(MODULE, "speciesTrait") && ["fey-step", "starlight-step", "blessing-of-the-raven-queen"].includes(document.getFlag(MODULE, "speciesTrait"))) return ["ancestry"];
   const key = document.system.identifier;
   if (document.getFlag(MODULE, "barbarianFeature")) {
     if (rageRules.has(key)) return ["barbarian-rage"];

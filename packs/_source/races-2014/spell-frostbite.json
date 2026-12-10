@@ -1,0 +1,84 @@
+{
+  "name": "Frostbite",
+  "type": "spell",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "effects": [],
+  "system": {
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "level": 0,
+    "school": "evo",
+    "properties": [
+      "vocal",
+      "somatic"
+    ],
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      }
+    },
+    "range": {
+      "units": "ft",
+      "value": "60"
+    },
+    "duration": {
+      "units": "inst"
+    },
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "activities": {
+      "DlaRe3579bea2a07": {
+        "_id": "DlaRe3579bea2a07",
+        "type": "save",
+        "consumption": {
+          "spellSlot": true,
+          "targets": []
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting"
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 6,
+              "types": [
+                "cold"
+              ],
+              "scaling": {
+                "mode": "whole",
+                "number": 1
+              }
+            }
+          ]
+        }
+      }
+    },
+    "identifier": "frostbite",
+    "description": {
+      "value": "<p>A creature that fails its Constitution save takes cold damage and has disadvantage on its next weapon attack before its next turn ends.</p>"
+    }
+  },
+  "_id": "DlaR2944b8933aa3",
+  "_key": "!items!DlaR2944b8933aa3",
+  "flags": {
+    "dnd-2014-automation": {
+      "originSpell": true,
+      "contentLocale": {
+        "name": "Обморожение",
+        "description": "<p>Провал спасброска Телосложения даёт урон холодом и помеху следующей атаке оружием до конца следующего хода цели.</p>"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "DlaRfd6dd1c908a8",
+  "_key": "!items!DlaRfd6dd1c908a8",
+  "name": "Sleepless",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/18.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-thri-kreen-aag-sleepless",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You do not sleep, and can complete a long rest by remaining inactive.</p>"
+    },
+    "source": {
+      "book": "AAG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Без сна",
+        "description": "<p>Вы не спите и можете завершить продолжительный отдых, оставаясь бездеятельным.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "thri-kreen",
+      "speciesBlocksMagicSleep": true
+    }
+  }
+}

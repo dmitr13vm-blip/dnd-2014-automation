@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR7874101a8f48",
+  "_key": "!items!DlaR7874101a8f48",
+  "name": "Speak with Small Beasts",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/04.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-gnome-phb-speak-with-small-beasts",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Communicate simple ideas with Small or Tiny beasts using sounds and gestures.</p>"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Разговор с мелкими зверями",
+        "description": "<p>Передавайте простые идеи Маленьким и Крошечным зверям звуками и жестами.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "gnome"
+    }
+  }
+}

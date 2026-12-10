@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR63377da80a01",
+  "_key": "!items!DlaR63377da80a01",
+  "name": "Legacy of Minauros",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/07.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-tiefling-mtf-legacy-of-minauros",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Mage Hand, Floating Disk at level 3 and Arcane Lock at level 5, with Charisma.</p>"
+    },
+    "source": {
+      "book": "MTF",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Наследие Минауроса",
+        "description": "<p>«Волшебная рука», «Парящий диск» с 3-го и «Волшебный замок» с 5-го уровня, с Харизмой.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "tiefling"
+    }
+  }
+}

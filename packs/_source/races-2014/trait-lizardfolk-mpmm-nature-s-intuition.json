@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRadf1d1e5223c",
+  "_key": "!items!DlaRadf1d1e5223c",
+  "name": "Nature's Intuition",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/18.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-lizardfolk-mpmm-nature-s-intuition",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Choose a nature skill from the options in this printing.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Природная интуиция",
+        "description": "<p>Выберите природный навык из вариантов этой книги.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "lizardfolk"
+    }
+  }
+}

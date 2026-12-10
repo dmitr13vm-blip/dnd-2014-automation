@@ -1,0 +1,64 @@
+{
+  "_id": "DlaR1eb641d5b411",
+  "_key": "!items!DlaR1eb641d5b411",
+  "name": "Minotaur (MOT)",
+  "img": "modules/dnd-2014-automation/assets/races/19.webp",
+  "type": "race",
+  "system": {
+    "identifier": "minotaur-mot",
+    "type": {
+      "value": "humanoid",
+      "subtype": "minotaur"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "MOT",
+      "page": 22,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR89c1f1ff8cac": {
+        "_id": "DlaR89c1f1ff8cac",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>The Theros printing shares the Ravnica combat traits and ability increases, with a different setting and life span description.</p><p>Movement: walk 30 ft.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "minotaur",
+        "book": "MOT",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 22
+      },
+      "contentLocale": {
+        "name": "Минотавр (MOT)",
+        "description": "<p>Боевые особенности и прибавки как в Равнике. Отличаются сеттинг и описание возраста.</p><p>Скорости: ходьба 30 футов.</p>"
+      }
+    }
+  }
+}

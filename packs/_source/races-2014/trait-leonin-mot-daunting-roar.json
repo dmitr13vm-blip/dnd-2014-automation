@@ -1,0 +1,65 @@
+{
+  "_id": "DlaR874d37a1b5fc",
+  "_key": "!items!DlaR874d37a1b5fc",
+  "name": "Daunting Roar",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/22.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-leonin-mot-daunting-roar",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>As a bonus action chosen creatures within 10 feet that hear you make a Wisdom save or become frightened until the end of your next turn. DC uses Constitution. Once per rest.</p>"
+    },
+    "source": {
+      "book": "MOT",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaRa091a961dd71": {
+        "_id": "DlaRa091a961dd71",
+        "type": "utility",
+        "name": "Daunting Roar",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Устрашающий рык",
+        "description": "<p>Бонусным действием выбранные слышащие вас существа в 10 футах совершают спасбросок Мудрости против испуга до конца вашего следующего хода. Сл от Телосложения. Раз за отдых.</p>",
+        "activities": {
+          "DlaRa091a961dd71": "Устрашающий рык"
+        }
+      },
+      "speciesFamily": "leonin",
+      "speciesTrait": "daunting-roar"
+    }
+  }
+}

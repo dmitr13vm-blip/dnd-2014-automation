@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRaf01fb221f84",
+  "_key": "!items!DlaRaf01fb221f84",
+  "name": "Martial Training",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/27.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-hobgoblin-vgm-martial-training",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Choose two martial weapons and gain light armor proficiency.</p>"
+    },
+    "source": {
+      "book": "VGM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Воинская подготовка",
+        "description": "<p>Выберите два воинских оружия и получите владение лёгкими доспехами.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "hobgoblin"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "DlaR314548255094",
+  "_key": "!items!DlaR314548255094",
+  "name": "Sunlight Sensitivity",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/01.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-duergar-scag-sunlight-sensitivity",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Disadvantage on attacks and sight-based Perception when you, the target or what you look at is in direct sunlight, under the trait&#x27;s conditions.</p>"
+    },
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Чувствительность к солнечному свету",
+        "description": "<p>Помеха на атаки и Восприятие зрением при прямом солнечном свете на вас, цели или наблюдаемом объекте по условиям особенности.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "duergar",
+      "speciesTrait": "sunlight-sensitivity"
+    }
+  }
+}

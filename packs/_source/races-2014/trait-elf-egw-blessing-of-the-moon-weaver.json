@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR865a9c555eed",
+  "_key": "!items!DlaR865a9c555eed",
+  "name": "Blessing of the Moon Weaver",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-elf-egw-blessing-of-the-moon-weaver",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Learn Light, then Sleep at level 3 and Invisibility at level 5. The levelled spells use Wisdom and recover after a long rest.</p>"
+    },
+    "source": {
+      "book": "EGW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Благословение Лунной Ткачихи",
+        "description": "<p>Получите «Свет», с 3-го уровня «Сон», с 5-го «Невидимость». Заклинания с кругом используют Мудрость и восстанавливаются за продолжительный отдых.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "elf"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR2ac8792bc59b",
+  "_key": "!items!DlaR2ac8792bc59b",
+  "name": "Poison Immunity",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/18.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-yuan-ti-pureblood-vgm-poison-immunity",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Immune to poison damage and the poisoned condition.</p>"
+    },
+    "source": {
+      "book": "VGM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Иммунитет к яду",
+        "description": "<p>Иммунитет к урону ядом и отравлению.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "yuan-ti-pureblood"
+    }
+  }
+}

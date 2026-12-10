@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR67d7e6ecd4f9",
+  "_key": "!items!DlaR67d7e6ecd4f9",
+  "name": "Astral Knowledge",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/28.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-githyanki-mpmm-astral-knowledge",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>After a long rest choose one skill and one weapon or tool proficiency until your next long rest.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Астральное знание",
+        "description": "<p>После продолжительного отдыха выберите владение навыком и оружием или инструментом до следующего продолжительного отдыха.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "githyanki"
+    }
+  }
+}

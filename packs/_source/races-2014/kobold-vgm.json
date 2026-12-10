@@ -1,0 +1,124 @@
+{
+  "_id": "DlaR0b58e55ed571",
+  "_key": "!items!DlaR0b58e55ed571",
+  "name": "Kobold (VGM)",
+  "img": "modules/dnd-2014-automation/assets/races/17.webp",
+  "type": "race",
+  "system": {
+    "identifier": "kobold-vgm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "kobold"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "VGM",
+      "page": 119,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR8999ac1d015b": {
+        "_id": "DlaR8999ac1d015b",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 2,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR8fd26e75e139": {
+        "_id": "DlaR8fd26e75e139",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR3d377f9ca7bb": {
+        "_id": "DlaR3d377f9ca7bb",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common",
+            "languages:standard:draconic"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR65160fb98c32": {
+        "_id": "DlaR65160fb98c32",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRf2d849081f7a",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaReafd0b4c2237",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR8b9bc2361274",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Pack Tactics, Sunlight Sensitivity, and Grovel, Cower, and Beg. Uses the corrected printed ability increases.</p><p>Ability scores: DEX +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Draconic.</p><ul><li><strong>Grovel, Cower, and Beg</strong> As an action distract enemies within 10 feet who see you, granting allies advantage on attacks against them until your next turn ends. Once per rest.</li><li><strong>Pack Tactics</strong> Advantage on attacks against a creature if a capable ally is within 5 feet of it.</li><li><strong>Sunlight Sensitivity</strong> Disadvantage on attacks and sight-based Perception when you, the target or what you look at is in direct sunlight, under the trait&#x27;s conditions.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "kobold",
+        "book": "VGM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 119
+      },
+      "contentLocale": {
+        "name": "Кобольд (VGM)",
+        "description": "<p>Тактика стаи, чувствительность к солнечному свету и «Пресмыкайся, трусь и моли». Прибавки соответствуют исправлениям книги.</p><p>Характеристики: ЛОВ +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Драконий.</p><ul><li><strong>Пресмыкайся, трусь и моли</strong> Действием отвлеките видящих вас врагов в 10 футах. Союзники атакуют их с преимуществом до конца вашего следующего хода. Раз за отдых.</li><li><strong>Тактика стаи</strong> Преимущество на атаку по существу, если в 5 футах от него есть дееспособный союзник.</li><li><strong>Чувствительность к солнечному свету</strong> Помеха на атаки и Восприятие зрением при прямом солнечном свете на вас, цели или наблюдаемом объекте по условиям особенности.</li></ul>"
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRdd808f019f96",
+  "_key": "!items!DlaRdd808f019f96",
+  "name": "Menacing",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/05.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-half-orc-phb-menacing",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Proficiency in Intimidation.</p>"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Угрожающий",
+        "description": "<p>Владение Запугиванием.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "half-orc"
+    }
+  }
+}

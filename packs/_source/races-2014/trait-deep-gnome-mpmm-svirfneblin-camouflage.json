@@ -1,0 +1,65 @@
+{
+  "_id": "DlaR9f48e5f037cb",
+  "_key": "!items!DlaR9f48e5f037cb",
+  "name": "Svirfneblin Camouflage",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/04.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-deep-gnome-mpmm-svirfneblin-camouflage",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Apply advantage to a Stealth check, proficiency times per long rest.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaR62af367532ab": {
+        "_id": "DlaR62af367532ab",
+        "type": "utility",
+        "name": "Svirfneblin Camouflage",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Камуфляж свирфнеблина",
+        "description": "<p>Получите преимущество на проверку Скрытности число раз по владению за продолжительный отдых.</p>",
+        "activities": {
+          "DlaR62af367532ab": "Камуфляж свирфнеблина"
+        }
+      },
+      "speciesFamily": "deep-gnome",
+      "speciesTrait": "svirfneblin-camouflage"
+    }
+  }
+}

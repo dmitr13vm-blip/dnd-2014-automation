@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR50a041ad2813",
+  "_key": "!items!DlaR50a041ad2813",
+  "name": "Shape Self",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/35.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-plasmoid-aag-shape-self",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Use an action to shape your ooze body or form a small pseudopod to manipulate objects nearby.</p>"
+    },
+    "source": {
+      "book": "AAG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Смена формы",
+        "description": "<p>Действием измените форму тела или образуйте небольшой отросток, чтобы работать с предметами рядом.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "plasmoid"
+    }
+  }
+}

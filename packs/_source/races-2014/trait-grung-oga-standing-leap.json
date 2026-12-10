@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRbe7b7d0d53df",
+  "_key": "!items!DlaRbe7b7d0d53df",
+  "name": "Standing Leap",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/14.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-grung-oga-standing-leap",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Jump up to 25 feet horizontally or 15 feet vertically, with or without a running start.</p>"
+    },
+    "source": {
+      "book": "OGA",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Прыжок с места",
+        "description": "<p>Прыгайте горизонтально до 25 футов или вертикально до 15 без разбега или с ним.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "grung"
+    }
+  }
+}

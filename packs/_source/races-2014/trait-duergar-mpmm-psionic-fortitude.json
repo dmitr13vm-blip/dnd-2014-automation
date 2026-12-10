@@ -1,0 +1,38 @@
+{
+  "_id": "DlaR4c90bd05e62b",
+  "_key": "!items!DlaR4c90bd05e62b",
+  "name": "Psionic Fortitude",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/01.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-duergar-mpmm-psionic-fortitude",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Advantage on saving throws against charm and stun.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Псионическая стойкость",
+        "description": "<p>Преимущество против очарования и ошеломления.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "duergar",
+      "speciesSave": {
+        "statuses": [
+          "charmed",
+          "stunned"
+        ]
+      }
+    }
+  }
+}

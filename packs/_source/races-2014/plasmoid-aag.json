@@ -1,0 +1,163 @@
+{
+  "_id": "DlaR140828baa04b",
+  "_key": "!items!DlaR140828baa04b",
+  "name": "Plasmoid (AAG)",
+  "img": "modules/dnd-2014-automation/assets/races/35.webp",
+  "type": "race",
+  "system": {
+    "identifier": "plasmoid-aag",
+    "type": {
+      "value": "ooze",
+      "subtype": ""
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "AAG",
+      "page": 14,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR04d448c1f047": {
+        "_id": "DlaR04d448c1f047",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRd9d6a7425bbd": {
+        "_id": "DlaRd9d6a7425bbd",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm",
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR7c6c164754d7": {
+        "_id": "DlaR7c6c164754d7",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR965da8145523": {
+        "_id": "DlaR965da8145523",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR42ee650eae82",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRacef88f55d6b",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR866f074ef517",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR50a041ad2813",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><ul><li><strong>Amorphous</strong> Squeeze through an opening as narrow as one inch while carrying no equipment. You also have advantage on checks to escape or start grapples.</li><li><strong>Hold Breath</strong> You can hold your breath for an extended time. Use the printed duration for this creature.</li><li><strong>Natural Resilience</strong> Resistance to acid and poison damage, and advantage against being poisoned.</li><li><strong>Shape Self</strong> Use an action to shape your ooze body or form a small pseudopod to manipulate objects nearby.</li></ul>"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaRddb5a8222a79",
+      "_key": "!items.effects!DlaR140828baa04b.DlaRddb5a8222a79",
+      "name": "Plasmoid",
+      "img": "modules/dnd-2014-automation/assets/races/35.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "acid"
+          },
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "poisoned"
+          }
+        ]
+      }
+    }
+  ],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "plasmoid",
+        "book": "AAG",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 14
+      },
+      "contentLocale": {
+        "name": "Плазмоид (AAG)",
+        "description": "<p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><ul><li><strong>Аморфность</strong> Без снаряжения проходите через щель шириной в дюйм. Преимущество на попытки захвата и освобождения.</li><li><strong>Задержка дыхания</strong> Вы можете задерживать дыхание дольше обычного. Длительность указана для выбранной версии существа.</li><li><strong>Природная стойкость</strong> Сопротивление кислоте и яду, преимущество против отравления.</li><li><strong>Смена формы</strong> Действием измените форму тела или образуйте небольшой отросток, чтобы работать с предметами рядом.</li></ul>"
+      }
+    }
+  }
+}

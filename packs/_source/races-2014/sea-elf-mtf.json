@@ -1,0 +1,147 @@
+{
+  "_id": "DlaR49c967a8c432",
+  "_key": "!items!DlaR49c967a8c432",
+  "name": "Sea Elf (MTF)",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "type": "race",
+  "system": {
+    "identifier": "sea-elf-mtf",
+    "type": {
+      "value": "humanoid",
+      "subtype": "sea-elf"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30,
+      "swim": 30
+    },
+    "source": {
+      "book": "MTF",
+      "page": 62,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR74d8c554b189": {
+        "_id": "DlaR74d8c554b189",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 2,
+            "con": 1,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRc8ff359081f4": {
+        "_id": "DlaRc8ff359081f4",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR21f4f6023638": {
+        "_id": "DlaR21f4f6023638",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:prc",
+            "languages:standard:common",
+            "languages:standard:elvish",
+            "languages:exotic:primordial:aquan",
+            "weapon:sim:spear",
+            "weapon:mar:trident",
+            "weapon:sim:lightcrossbow",
+            "weapon:mar:net"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRdf5c07002e87": {
+        "_id": "DlaRdf5c07002e87",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR93bb209317e3",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR789b28f6f60e",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR8752c8d731c4",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRa114208f4c3b",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRec7b6dc260e9",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR91db65546c78",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR8a0d28dbc459",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Elf subrace with Dexterity +2 and Constitution +1, a fixed 30-ft swim speed, weapon training and Aquan.</p><p>Ability scores: DEX +2, CON +1.</p><p>Movement: walk 30 ft, swim 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Elvish, Aquan.</p><ul><li><strong>Keen Senses</strong> You are proficient in Perception.</li><li><strong>Fey Ancestry</strong> You have advantage on saving throws against charm. The ability to resist magical sleep applies when the printing grants it.</li><li><strong>Trance</strong> Meditate for four hours instead of sleeping. Later printings may also grant temporary weapon or tool proficiencies.</li><li><strong>Sea Elf Training</strong> Proficiency with spear, trident, light crossbow and net.</li><li><strong>Child of the Sea</strong> You breathe air and water. This version supplies the swimming speed and, where specified, cold resistance.</li><li><strong>Friend of the Sea</strong> You can communicate simple ideas to appropriate swimming creatures. It does not grant understanding of their replies.</li><li><strong>Extra Language</strong> Choose one additional language in the advancement step.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "sea-elf",
+        "book": "MTF",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 62
+      },
+      "contentLocale": {
+        "name": "Морской эльф (MTF)",
+        "description": "<p>Подраса эльфа с Ловкостью +2 и Телосложением +1, плаванием 30 футов, оружейным обучением и Акваном.</p><p>Характеристики: ЛОВ +2, ТЕЛ +1.</p><p>Скорости: ходьба 30 футов, плавание 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Эльфийский, Акван.</p><ul><li><strong>Обострённые чувства</strong> Вы владеете Восприятием.</li><li><strong>Наследие фей</strong> Преимущество против очарования. Защита от магического сна действует в версиях, где она указана.</li><li><strong>Транс</strong> Медитируйте четыре часа вместо сна. Поздние версии также могут давать временные владения оружием и инструментами.</li><li><strong>Подготовка морского эльфа</strong> Владение копьём, трезубцем, лёгким арбалетом и сетью.</li><li><strong>Дитя моря</strong> Вы дышите воздухом и водой. Выбранная версия определяет плавание и, если предусмотрено, сопротивление холоду.</li><li><strong>Друг моря</strong> Можно передавать простые идеи подходящим плавающим существам. Их ответы вы автоматически не понимаете.</li><li><strong>Дополнительный язык</strong> Выберите один дополнительный язык в окне развития.</li></ul>"
+      }
+    }
+  }
+}

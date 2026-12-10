@@ -1,0 +1,65 @@
+{
+  "_id": "DlaRcfc8a30648d0",
+  "_key": "!items!DlaRcfc8a30648d0",
+  "name": "Gem Flight",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/08.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-dragonborn-ftd-gem-flight",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>From level 5 use a bonus action for one minute of hovering flight at walking speed, once per long rest.</p>"
+    },
+    "source": {
+      "book": "FTD",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaRcbbb8ee6c359": {
+        "_id": "DlaRcbbb8ee6c359",
+        "type": "utility",
+        "name": "Gem Flight",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Самоцветный полёт",
+        "description": "<p>С 5-го уровня бонусным действием получите полёт со скоростью ходьбы и зависанием на минуту. Раз за продолжительный отдых.</p>",
+        "activities": {
+          "DlaRcbbb8ee6c359": "Самоцветный полёт"
+        }
+      },
+      "speciesFamily": "dragonborn",
+      "speciesTrait": "gem-flight"
+    }
+  }
+}

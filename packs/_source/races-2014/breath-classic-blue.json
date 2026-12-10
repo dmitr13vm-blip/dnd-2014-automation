@@ -1,0 +1,125 @@
+{
+  "_id": "DlaRe5230cfbfec4",
+  "_key": "!items!DlaRe5230cfbfec4",
+  "name": "Blue Draconic Ancestry",
+  "img": "modules/dnd-2014-automation/assets/races/08.webp",
+  "type": "feat",
+  "effects": [
+    {
+      "_id": "DlaR2b3a3091e178",
+      "_key": "!items.effects!DlaRe5230cfbfec4.DlaR2b3a3091e178",
+      "name": "Синий драконий предок",
+      "img": "modules/dnd-2014-automation/assets/races/08.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "lightning"
+          }
+        ]
+      }
+    }
+  ],
+  "system": {
+    "identifier": "breath-classic-blue",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Exhale lightning damage in a 30-foot line. The save DC is 8 + Constitution modifier + proficiency, for half damage on a success. The initial 2d6 increases at higher levels.</p><p>Use an action. Recover on a short or long rest.</p><p>Resistance to lightning damage.</p>"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "activities": {
+      "DlaRf06e677df8df": {
+        "_id": "DlaRf06e677df8df",
+        "name": "Breath Weapon",
+        "type": "save",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "8 + @abilities.con.mod + @prof"
+          }
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        },
+        "range": {
+          "units": "self",
+          "override": true
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "type": "creature"
+          },
+          "template": {
+            "type": "line",
+            "size": "30",
+            "width": "5",
+            "units": "ft"
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(2 + floor(max(@details.level - 1, 0) / 5))d6"
+              },
+              "types": [
+                "lightning"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Синий драконий предок",
+        "description": "<p>Дыхание наносит урон типа «электричество» в линии 30 футов. Сл равна 8 + Телосложение + владение. Успешный спасбросок уменьшает урон вдвое. Базовый урон 2к6 растёт с уровнем.</p><p>Дыхание занимает действие и восстанавливается за короткий или продолжительный отдых.</p><p>Сопротивление урону типа «электричество».</p>",
+        "activities": {
+          "DlaRf06e677df8df": "Дыхание"
+        }
+      },
+      "speciesActivity": "breath",
+      "speciesBreath": {
+        "damage": "lightning",
+        "group": "classic"
+      }
+    }
+  }
+}

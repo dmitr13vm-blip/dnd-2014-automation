@@ -1,0 +1,2187 @@
+{
+  "_id": "DlaRbfbdc74c9441",
+  "_key": "!items!DlaRbfbdc74c9441",
+  "name": "Tiefling (MTF)",
+  "img": "modules/dnd-2014-automation/assets/races/07.webp",
+  "type": "race",
+  "system": {
+    "identifier": "tiefling-mtf",
+    "type": {
+      "value": "humanoid",
+      "subtype": "tiefling"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "MTF",
+      "page": 21,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRf1f594ad9137": {
+        "_id": "DlaRf1f594ad9137",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00028",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "cha"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 3,
+        "title": ""
+      },
+      "DlaRef0b9170c838": {
+        "_id": "DlaRef0b9170c838",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00030",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "cha"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 5,
+        "title": ""
+      },
+      "DlaRf04c59bd35f0": {
+        "_id": "DlaRf04c59bd35f0",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00106",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "cha"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR8ad31d12e896": {
+        "_id": "DlaR8ad31d12e896",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 1,
+            "wis": 0,
+            "cha": 2
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRb1b45033ab1b": {
+        "_id": "DlaRb1b45033ab1b",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRb82ff62c57bb": {
+        "_id": "DlaRb82ff62c57bb",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common",
+            "languages:exotic:infernal"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR5e3b730875a6": {
+        "_id": "DlaR5e3b730875a6",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRaabc62ea144e",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR0da3fad908fc",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Choose the ancestry or heritage for this book when adding the race.</p><h3>Asmodeus</h3><p>Choose one of nine infernal bloodlines. Each sets the secondary ability increase and spell progression.</p><p>Selected: Asmodeus</p><p>Ability scores: INT +1, CHA +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Infernal.</p><p>Racial spellcasting: Hellish Rebuke (level 3), Darkness (level 5), Thaumaturgy (level 1).</p><ul><li><strong>Hellish Resistance</strong> You resist fire damage.</li><li><strong>Infernal Legacy</strong> You learn Thaumaturgy, Hellish Rebuke at level 3 and Darkness at level 5 with Charisma.</li></ul><h3>Baalzebul</h3><p>Choose one of nine infernal bloodlines. Each sets the secondary ability increase and spell progression.</p><p>Selected: Baalzebul</p><p>Ability scores: INT +1, CHA +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Infernal.</p><p>Racial spellcasting: Ray of Sickness (level 3), Crown of Madness (level 5), Thaumaturgy (level 1).</p><ul><li><strong>Hellish Resistance</strong> You resist fire damage.</li><li><strong>Legacy of Maladomini</strong> Thaumaturgy, Ray of Sickness at level 3 and Crown of Madness at level 5, with Charisma.</li></ul><h3>Dispater</h3><p>Choose one of nine infernal bloodlines. Each sets the secondary ability increase and spell progression.</p><p>Selected: Dispater</p><p>Ability scores: DEX +1, CHA +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Infernal.</p><p>Racial spellcasting: Disguise Self (level 3), Detect Thoughts (level 5), Thaumaturgy (level 1).</p><ul><li><strong>Hellish Resistance</strong> You resist fire damage.</li><li><strong>Legacy of Dis</strong> Thaumaturgy, Disguise Self at level 3 and Detect Thoughts at level 5, with Charisma.</li></ul><h3>Fierna</h3><p>Choose one of nine infernal bloodlines. Each sets the secondary ability increase and spell progression.</p><p>Selected: Fierna</p><p>Ability scores: WIS +1, CHA +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Infernal.</p><p>Racial spellcasting: Charm Person (level 3), Suggestion (level 5), Friends (level 1).</p><ul><li><strong>Hellish Resistance</strong> You resist fire damage.</li><li><strong>Legacy of Phlegethos</strong> Friends, Charm Person at level 3 and Suggestion at level 5, with Charisma.</li></ul><h3>Glasya</h3><p>Choose one of nine infernal bloodlines. Each sets the secondary ability increase and spell progression.</p><p>Selected: Glasya</p><p>Ability scores: DEX +1, CHA +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Infernal.</p><p>Racial spellcasting: Disguise Self (level 3), Invisibility (level 5), Minor Illusion (level 1).</p><ul><li><strong>Hellish Resistance</strong> You resist fire damage.</li><li><strong>Legacy of Malbolge</strong> Minor Illusion, Disguise Self at level 3 and Invisibility at level 5, with Charisma.</li></ul><h3>Levistus</h3><p>Choose one of nine infernal bloodlines. Each sets the secondary ability increase and spell progression.</p><p>Selected: Levistus</p><p>Ability scores: CON +1, CHA +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Infernal.</p><p>Racial spellcasting: Armor of Agathys (level 3), Darkness (level 5), Ray of Frost (level 1).</p><ul><li><strong>Hellish Resistance</strong> You resist fire damage.</li><li><strong>Legacy of Stygia</strong> Ray of Frost, Armor of Agathys at level 3 and Darkness at level 5, with Charisma.</li></ul><h3>Mammon</h3><p>Choose one of nine infernal bloodlines. Each sets the secondary ability increase and spell progression.</p><p>Selected: Mammon</p><p>Ability scores: INT +1, CHA +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Infernal.</p><p>Racial spellcasting: Floating Disk (level 3), Arcane Lock (level 5), Mage Hand (level 1).</p><ul><li><strong>Hellish Resistance</strong> You resist fire damage.</li><li><strong>Legacy of Minauros</strong> Mage Hand, Floating Disk at level 3 and Arcane Lock at level 5, with Charisma.</li></ul><h3>Mephistopheles</h3><p>Choose one of nine infernal bloodlines. Each sets the secondary ability increase and spell progression.</p><p>Selected: Mephistopheles</p><p>Ability scores: INT +1, CHA +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Infernal.</p><p>Racial spellcasting: Burning Hands (level 3), Flame Blade (level 5), Mage Hand (level 1).</p><ul><li><strong>Hellish Resistance</strong> You resist fire damage.</li><li><strong>Legacy of Cania</strong> Mage Hand, Burning Hands at level 3 and Flame Blade at level 5, with Charisma.</li></ul><h3>Zariel</h3><p>Choose one of nine infernal bloodlines. Each sets the secondary ability increase and spell progression.</p><p>Selected: Zariel</p><p>Ability scores: STR +1, CHA +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Infernal.</p><p>Racial spellcasting: Searing Smite (level 3), Branding Smite (level 5), Thaumaturgy (level 1).</p><ul><li><strong>Hellish Resistance</strong> You resist fire damage.</li><li><strong>Legacy of Avernus</strong> Thaumaturgy, Searing Smite at level 3 and Branding Smite at level 5, with Charisma.</li></ul>"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaR7d7beb1fae43",
+      "_key": "!items.effects!DlaRbfbdc74c9441.DlaR7d7beb1fae43",
+      "name": "Tiefling",
+      "img": "modules/dnd-2014-automation/assets/races/07.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "fire"
+          }
+        ]
+      }
+    }
+  ],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "tiefling",
+        "book": "MTF",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {
+          "hellish-rebuke": {
+            "level": 2
+          }
+        },
+        "expanded": {},
+        "sourcePage": 21
+      },
+      "contentLocale": {
+        "name": "Тифлинг (MTF)",
+        "description": "<p>При добавлении расы выберите наследие или подрасу из этой книги.</p><h3>Асмодей</h3><p>Выберите одну из девяти инфернальных линий. Она определяет вторую прибавку к характеристике и расовые заклинания.</p><p>Выбрано: Асмодей</p><p>Характеристики: ИНТ +1, ХАР +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Инфернальный.</p><p>Расовые заклинания: Адское возмездие (уровень 3), Тьма (уровень 5), Чудотворство (уровень 1).</p><ul><li><strong>Адское сопротивление</strong> Сопротивление урону огнём.</li><li><strong>Инфернальное наследие</strong> Вы знаете «Чудотворство», «Адское возмездие» с 3-го и «Тьму» с 5-го уровня с Харизмой.</li></ul><h3>Ваалзевул</h3><p>Выберите одну из девяти инфернальных линий. Она определяет вторую прибавку к характеристике и расовые заклинания.</p><p>Выбрано: Ваалзевул</p><p>Характеристики: ИНТ +1, ХАР +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Инфернальный.</p><p>Расовые заклинания: Луч болезни (уровень 3), Корона безумия (уровень 5), Чудотворство (уровень 1).</p><ul><li><strong>Адское сопротивление</strong> Сопротивление урону огнём.</li><li><strong>Наследие Маладомини</strong> «Чудотворство», «Луч болезни» с 3-го и «Корона безумия» с 5-го уровня, с Харизмой.</li></ul><h3>Диспатер</h3><p>Выберите одну из девяти инфернальных линий. Она определяет вторую прибавку к характеристике и расовые заклинания.</p><p>Выбрано: Диспатер</p><p>Характеристики: ЛОВ +1, ХАР +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Инфернальный.</p><p>Расовые заклинания: Маскировка (уровень 3), Обнаружение мыслей (уровень 5), Чудотворство (уровень 1).</p><ul><li><strong>Адское сопротивление</strong> Сопротивление урону огнём.</li><li><strong>Наследие Диса</strong> «Чудотворство», «Маскировка» с 3-го и «Обнаружение мыслей» с 5-го уровня, с Харизмой.</li></ul><h3>Фьерна</h3><p>Выберите одну из девяти инфернальных линий. Она определяет вторую прибавку к характеристике и расовые заклинания.</p><p>Выбрано: Фьерна</p><p>Характеристики: МДР +1, ХАР +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Инфернальный.</p><p>Расовые заклинания: Очарование личности (уровень 3), Внушение (уровень 5), Дружба (уровень 1).</p><ul><li><strong>Адское сопротивление</strong> Сопротивление урону огнём.</li><li><strong>Наследие Флегетоса</strong> «Дружба», «Очарование личности» с 3-го и «Внушение» с 5-го уровня, с Харизмой.</li></ul><h3>Гласия</h3><p>Выберите одну из девяти инфернальных линий. Она определяет вторую прибавку к характеристике и расовые заклинания.</p><p>Выбрано: Гласия</p><p>Характеристики: ЛОВ +1, ХАР +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Инфернальный.</p><p>Расовые заклинания: Маскировка (уровень 3), Невидимость (уровень 5), Малая иллюзия (уровень 1).</p><ul><li><strong>Адское сопротивление</strong> Сопротивление урону огнём.</li><li><strong>Наследие Малболджа</strong> «Малая иллюзия», «Маскировка» с 3-го и «Невидимость» с 5-го уровня, с Харизмой.</li></ul><h3>Левистус</h3><p>Выберите одну из девяти инфернальных линий. Она определяет вторую прибавку к характеристике и расовые заклинания.</p><p>Выбрано: Левистус</p><p>Характеристики: ТЕЛ +1, ХАР +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Инфернальный.</p><p>Расовые заклинания: Доспех Агатиса (уровень 3), Тьма (уровень 5), Луч холода (уровень 1).</p><ul><li><strong>Адское сопротивление</strong> Сопротивление урону огнём.</li><li><strong>Наследие Стигии</strong> «Луч холода», «Доспех Агатиса» с 3-го и «Тьма» с 5-го уровня, с Харизмой.</li></ul><h3>Маммон</h3><p>Выберите одну из девяти инфернальных линий. Она определяет вторую прибавку к характеристике и расовые заклинания.</p><p>Выбрано: Маммон</p><p>Характеристики: ИНТ +1, ХАР +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Инфернальный.</p><p>Расовые заклинания: Тензеров парящий диск (уровень 3), Волшебный замок (уровень 5), Волшебная рука (уровень 1).</p><ul><li><strong>Адское сопротивление</strong> Сопротивление урону огнём.</li><li><strong>Наследие Минауроса</strong> «Волшебная рука», «Парящий диск» с 3-го и «Волшебный замок» с 5-го уровня, с Харизмой.</li></ul><h3>Мефистофель</h3><p>Выберите одну из девяти инфернальных линий. Она определяет вторую прибавку к характеристике и расовые заклинания.</p><p>Выбрано: Мефистофель</p><p>Характеристики: ИНТ +1, ХАР +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Инфернальный.</p><p>Расовые заклинания: Огненные ладони (уровень 3), Огненный клинок (уровень 5), Волшебная рука (уровень 1).</p><ul><li><strong>Адское сопротивление</strong> Сопротивление урону огнём.</li><li><strong>Наследие Кании</strong> «Волшебная рука», «Огненные ладони» с 3-го и «Огненный клинок» с 5-го уровня, с Харизмой.</li></ul><h3>Зариэль</h3><p>Выберите одну из девяти инфернальных линий. Она определяет вторую прибавку к характеристике и расовые заклинания.</p><p>Выбрано: Зариэль</p><p>Характеристики: СИЛ +1, ХАР +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Инфернальный.</p><p>Расовые заклинания: Палящая кара (уровень 3), Клеймящая кара (уровень 5), Чудотворство (уровень 1).</p><ul><li><strong>Адское сопротивление</strong> Сопротивление урону огнём.</li><li><strong>Наследие Авернуса</strong> «Чудотворство», «Опаляющая кара» с 3-го и «Клеймящая кара» с 5-го уровня, с Харизмой.</li></ul>"
+      },
+      "speciesVariants": {
+        "asmodeus": {
+          "system": {
+            "identifier": "tiefling-mtf",
+            "type": {
+              "value": "humanoid",
+              "subtype": "tiefling"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "MTF",
+              "page": 21,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaRf1f594ad9137": {
+                "_id": "DlaRf1f594ad9137",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00028",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 3,
+                "title": ""
+              },
+              "DlaRef0b9170c838": {
+                "_id": "DlaRef0b9170c838",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00030",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 5,
+                "title": ""
+              },
+              "DlaRf04c59bd35f0": {
+                "_id": "DlaRf04c59bd35f0",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00106",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR8ad31d12e896": {
+                "_id": "DlaR8ad31d12e896",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 1,
+                    "wis": 0,
+                    "cha": 2
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRb1b45033ab1b": {
+                "_id": "DlaRb1b45033ab1b",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRb82ff62c57bb": {
+                "_id": "DlaRb82ff62c57bb",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common",
+                    "languages:exotic:infernal"
+                  ],
+                  "choices": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR5e3b730875a6": {
+                "_id": "DlaR5e3b730875a6",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRaabc62ea144e",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR0da3fad908fc",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Choose one of nine infernal bloodlines. Each sets the secondary ability increase and spell progression.</p><p>Selected: Asmodeus</p><p>Ability scores: INT +1, CHA +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Infernal.</p><p>Racial spellcasting: Hellish Rebuke (level 3), Darkness (level 5), Thaumaturgy (level 1).</p><ul><li><strong>Hellish Resistance</strong> You resist fire damage.</li><li><strong>Infernal Legacy</strong> You learn Thaumaturgy, Hellish Rebuke at level 3 and Darkness at level 5 with Charisma.</li></ul>"
+            }
+          },
+          "effects": [
+            {
+              "_id": "DlaR7d7beb1fae43",
+              "_key": "!items.effects!DlaRbfbdc74c9441.DlaR7d7beb1fae43",
+              "name": "Tiefling",
+              "img": "modules/dnd-2014-automation/assets/races/07.webp",
+              "type": "base",
+              "transfer": true,
+              "system": {
+                "changes": [
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "fire"
+                  }
+                ]
+              }
+            }
+          ],
+          "flags": {
+            "speciesEdition": {
+              "family": "tiefling",
+              "book": "MTF",
+              "option": "asmodeus",
+              "label": "Asmodeus",
+              "labelRu": "Асмодей",
+              "traits": {},
+              "spells": {
+                "hellish-rebuke": {
+                  "level": 2
+                }
+              },
+              "expanded": {},
+              "sourcePage": 21
+            },
+            "contentLocale": {
+              "name": "Тифлинг (MTF)",
+              "description": "<p>Выберите одну из девяти инфернальных линий. Она определяет вторую прибавку к характеристике и расовые заклинания.</p><p>Выбрано: Асмодей</p><p>Характеристики: ИНТ +1, ХАР +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Инфернальный.</p><p>Расовые заклинания: Адское возмездие (уровень 3), Тьма (уровень 5), Чудотворство (уровень 1).</p><ul><li><strong>Адское сопротивление</strong> Сопротивление урону огнём.</li><li><strong>Инфернальное наследие</strong> Вы знаете «Чудотворство», «Адское возмездие» с 3-го и «Тьму» с 5-го уровня с Харизмой.</li></ul>"
+            }
+          }
+        },
+        "baalzebul": {
+          "system": {
+            "identifier": "tiefling-mtf",
+            "type": {
+              "value": "humanoid",
+              "subtype": "tiefling"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "MTF",
+              "page": 21,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaRd28176d18cc3": {
+                "_id": "DlaRd28176d18cc3",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgS8c82f74aca",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 3,
+                "title": ""
+              },
+              "DlaR2f910bfbc75f": {
+                "_id": "DlaR2f910bfbc75f",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00057",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 5,
+                "title": ""
+              },
+              "DlaRc6bbc47e8e76": {
+                "_id": "DlaRc6bbc47e8e76",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00106",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRf912ca285e16": {
+                "_id": "DlaRf912ca285e16",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 1,
+                    "wis": 0,
+                    "cha": 2
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRa95643a454fd": {
+                "_id": "DlaRa95643a454fd",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRd4cf72294bf0": {
+                "_id": "DlaRd4cf72294bf0",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common",
+                    "languages:exotic:infernal"
+                  ],
+                  "choices": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR5fd330071372": {
+                "_id": "DlaR5fd330071372",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRaabc62ea144e",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR7562114db5f0",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Choose one of nine infernal bloodlines. Each sets the secondary ability increase and spell progression.</p><p>Selected: Baalzebul</p><p>Ability scores: INT +1, CHA +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Infernal.</p><p>Racial spellcasting: Ray of Sickness (level 3), Crown of Madness (level 5), Thaumaturgy (level 1).</p><ul><li><strong>Hellish Resistance</strong> You resist fire damage.</li><li><strong>Legacy of Maladomini</strong> Thaumaturgy, Ray of Sickness at level 3 and Crown of Madness at level 5, with Charisma.</li></ul>"
+            }
+          },
+          "effects": [
+            {
+              "_id": "DlaR702d75720769",
+              "_key": "!items.effects!DlaRbfbdc74c9441.DlaR702d75720769",
+              "name": "Tiefling",
+              "img": "modules/dnd-2014-automation/assets/races/07.webp",
+              "type": "base",
+              "transfer": true,
+              "system": {
+                "changes": [
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "fire"
+                  }
+                ]
+              }
+            }
+          ],
+          "flags": {
+            "speciesEdition": {
+              "family": "tiefling",
+              "book": "MTF",
+              "option": "baalzebul",
+              "label": "Baalzebul",
+              "labelRu": "Ваалзевул",
+              "traits": {},
+              "spells": {
+                "ray-of-sickness": {
+                  "level": 2
+                }
+              },
+              "expanded": {},
+              "sourcePage": 21
+            },
+            "contentLocale": {
+              "name": "Тифлинг (MTF)",
+              "description": "<p>Выберите одну из девяти инфернальных линий. Она определяет вторую прибавку к характеристике и расовые заклинания.</p><p>Выбрано: Ваалзевул</p><p>Характеристики: ИНТ +1, ХАР +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Инфернальный.</p><p>Расовые заклинания: Луч болезни (уровень 3), Корона безумия (уровень 5), Чудотворство (уровень 1).</p><ul><li><strong>Адское сопротивление</strong> Сопротивление урону огнём.</li><li><strong>Наследие Маладомини</strong> «Чудотворство», «Луч болезни» с 3-го и «Корона безумия» с 5-го уровня, с Харизмой.</li></ul>"
+            }
+          }
+        },
+        "dispater": {
+          "system": {
+            "identifier": "tiefling-mtf",
+            "type": {
+              "value": "humanoid",
+              "subtype": "tiefling"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "MTF",
+              "page": 21,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR92281d3870ce": {
+                "_id": "DlaR92281d3870ce",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgS8d0ed0cf3a",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 3,
+                "title": ""
+              },
+              "DlaR5f271166c261": {
+                "_id": "DlaR5f271166c261",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00033",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 5,
+                "title": ""
+              },
+              "DlaR591521ff3037": {
+                "_id": "DlaR591521ff3037",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00106",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRc3994b508fc8": {
+                "_id": "DlaRc3994b508fc8",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 1,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 2
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR2b8f3cb38f8a": {
+                "_id": "DlaR2b8f3cb38f8a",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR463034eb7ebd": {
+                "_id": "DlaR463034eb7ebd",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common",
+                    "languages:exotic:infernal"
+                  ],
+                  "choices": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR87cf84a2d882": {
+                "_id": "DlaR87cf84a2d882",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRaabc62ea144e",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRa1ae0fdb29d0",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Choose one of nine infernal bloodlines. Each sets the secondary ability increase and spell progression.</p><p>Selected: Dispater</p><p>Ability scores: DEX +1, CHA +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Infernal.</p><p>Racial spellcasting: Disguise Self (level 3), Detect Thoughts (level 5), Thaumaturgy (level 1).</p><ul><li><strong>Hellish Resistance</strong> You resist fire damage.</li><li><strong>Legacy of Dis</strong> Thaumaturgy, Disguise Self at level 3 and Detect Thoughts at level 5, with Charisma.</li></ul>"
+            }
+          },
+          "effects": [
+            {
+              "_id": "DlaRb52e14ab2c47",
+              "_key": "!items.effects!DlaRbfbdc74c9441.DlaRb52e14ab2c47",
+              "name": "Tiefling",
+              "img": "modules/dnd-2014-automation/assets/races/07.webp",
+              "type": "base",
+              "transfer": true,
+              "system": {
+                "changes": [
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "fire"
+                  }
+                ]
+              }
+            }
+          ],
+          "flags": {
+            "speciesEdition": {
+              "family": "tiefling",
+              "book": "MTF",
+              "option": "dispater",
+              "label": "Dispater",
+              "labelRu": "Диспатер",
+              "traits": {},
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 21
+            },
+            "contentLocale": {
+              "name": "Тифлинг (MTF)",
+              "description": "<p>Выберите одну из девяти инфернальных линий. Она определяет вторую прибавку к характеристике и расовые заклинания.</p><p>Выбрано: Диспатер</p><p>Характеристики: ЛОВ +1, ХАР +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Инфернальный.</p><p>Расовые заклинания: Маскировка (уровень 3), Обнаружение мыслей (уровень 5), Чудотворство (уровень 1).</p><ul><li><strong>Адское сопротивление</strong> Сопротивление урону огнём.</li><li><strong>Наследие Диса</strong> «Чудотворство», «Маскировка» с 3-го и «Обнаружение мыслей» с 5-го уровня, с Харизмой.</li></ul>"
+            }
+          }
+        },
+        "fierna": {
+          "system": {
+            "identifier": "tiefling-mtf",
+            "type": {
+              "value": "humanoid",
+              "subtype": "tiefling"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "MTF",
+              "page": 21,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR8192f86ba6b9": {
+                "_id": "DlaR8192f86ba6b9",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgS58faaad885",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 3,
+                "title": ""
+              },
+              "DlaRe8fecd1f914a": {
+                "_id": "DlaRe8fecd1f914a",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF1b9d379df19c",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 5,
+                "title": ""
+              },
+              "DlaR2cf86079c82c": {
+                "_id": "DlaR2cf86079c82c",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0006",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR5bc26806c342": {
+                "_id": "DlaR5bc26806c342",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 1,
+                    "cha": 2
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR4b30b9f0b823": {
+                "_id": "DlaR4b30b9f0b823",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR2f1c123cdbc9": {
+                "_id": "DlaR2f1c123cdbc9",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common",
+                    "languages:exotic:infernal"
+                  ],
+                  "choices": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRd7b404a8fe1a": {
+                "_id": "DlaRd7b404a8fe1a",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRaabc62ea144e",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR224236e72fb3",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Choose one of nine infernal bloodlines. Each sets the secondary ability increase and spell progression.</p><p>Selected: Fierna</p><p>Ability scores: WIS +1, CHA +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Infernal.</p><p>Racial spellcasting: Charm Person (level 3), Suggestion (level 5), Friends (level 1).</p><ul><li><strong>Hellish Resistance</strong> You resist fire damage.</li><li><strong>Legacy of Phlegethos</strong> Friends, Charm Person at level 3 and Suggestion at level 5, with Charisma.</li></ul>"
+            }
+          },
+          "effects": [
+            {
+              "_id": "DlaR966e26b04206",
+              "_key": "!items.effects!DlaRbfbdc74c9441.DlaR966e26b04206",
+              "name": "Tiefling",
+              "img": "modules/dnd-2014-automation/assets/races/07.webp",
+              "type": "base",
+              "transfer": true,
+              "system": {
+                "changes": [
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "fire"
+                  }
+                ]
+              }
+            }
+          ],
+          "flags": {
+            "speciesEdition": {
+              "family": "tiefling",
+              "book": "MTF",
+              "option": "fierna",
+              "label": "Fierna",
+              "labelRu": "Фьерна",
+              "traits": {},
+              "spells": {
+                "charm-person": {
+                  "level": 2
+                }
+              },
+              "expanded": {},
+              "sourcePage": 21
+            },
+            "contentLocale": {
+              "name": "Тифлинг (MTF)",
+              "description": "<p>Выберите одну из девяти инфернальных линий. Она определяет вторую прибавку к характеристике и расовые заклинания.</p><p>Выбрано: Фьерна</p><p>Характеристики: МДР +1, ХАР +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Инфернальный.</p><p>Расовые заклинания: Очарование личности (уровень 3), Внушение (уровень 5), Дружба (уровень 1).</p><ul><li><strong>Адское сопротивление</strong> Сопротивление урону огнём.</li><li><strong>Наследие Флегетоса</strong> «Дружба», «Очарование личности» с 3-го и «Внушение» с 5-го уровня, с Харизмой.</li></ul>"
+            }
+          }
+        },
+        "glasya": {
+          "system": {
+            "identifier": "tiefling-mtf",
+            "type": {
+              "value": "humanoid",
+              "subtype": "tiefling"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "MTF",
+              "page": 22,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR34340c8335b1": {
+                "_id": "DlaR34340c8335b1",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgS8d0ed0cf3a",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 3,
+                "title": ""
+              },
+              "DlaR5c5f290dbca0": {
+                "_id": "DlaR5c5f290dbca0",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF48fce45f4035",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 5,
+                "title": ""
+              },
+              "DlaR83a6c7b66bb7": {
+                "_id": "DlaR83a6c7b66bb7",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0011",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR13273e56dc50": {
+                "_id": "DlaR13273e56dc50",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 1,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 2
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR3e8d20e93ce7": {
+                "_id": "DlaR3e8d20e93ce7",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRa2c04d942d22": {
+                "_id": "DlaRa2c04d942d22",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common",
+                    "languages:exotic:infernal"
+                  ],
+                  "choices": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR100fe11b3c97": {
+                "_id": "DlaR100fe11b3c97",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRaabc62ea144e",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR32066a884829",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Choose one of nine infernal bloodlines. Each sets the secondary ability increase and spell progression.</p><p>Selected: Glasya</p><p>Ability scores: DEX +1, CHA +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Infernal.</p><p>Racial spellcasting: Disguise Self (level 3), Invisibility (level 5), Minor Illusion (level 1).</p><ul><li><strong>Hellish Resistance</strong> You resist fire damage.</li><li><strong>Legacy of Malbolge</strong> Minor Illusion, Disguise Self at level 3 and Invisibility at level 5, with Charisma.</li></ul>"
+            }
+          },
+          "effects": [
+            {
+              "_id": "DlaRa93cabe64ad1",
+              "_key": "!items.effects!DlaRbfbdc74c9441.DlaRa93cabe64ad1",
+              "name": "Tiefling",
+              "img": "modules/dnd-2014-automation/assets/races/07.webp",
+              "type": "base",
+              "transfer": true,
+              "system": {
+                "changes": [
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "fire"
+                  }
+                ]
+              }
+            }
+          ],
+          "flags": {
+            "speciesEdition": {
+              "family": "tiefling",
+              "book": "MTF",
+              "option": "glasya",
+              "label": "Glasya",
+              "labelRu": "Гласия",
+              "traits": {},
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 22
+            },
+            "contentLocale": {
+              "name": "Тифлинг (MTF)",
+              "description": "<p>Выберите одну из девяти инфернальных линий. Она определяет вторую прибавку к характеристике и расовые заклинания.</p><p>Выбрано: Гласия</p><p>Характеристики: ЛОВ +1, ХАР +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Инфернальный.</p><p>Расовые заклинания: Маскировка (уровень 3), Невидимость (уровень 5), Малая иллюзия (уровень 1).</p><ul><li><strong>Адское сопротивление</strong> Сопротивление урону огнём.</li><li><strong>Наследие Малболджа</strong> «Малая иллюзия», «Маскировка» с 3-го и «Невидимость» с 5-го уровня, с Харизмой.</li></ul>"
+            }
+          }
+        },
+        "levistus": {
+          "system": {
+            "identifier": "tiefling-mtf",
+            "type": {
+              "value": "humanoid",
+              "subtype": "tiefling"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "MTF",
+              "page": 22,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaRf5dca8dadc1b": {
+                "_id": "DlaRf5dca8dadc1b",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00056",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 3,
+                "title": ""
+              },
+              "DlaRe93bed66c6b4": {
+                "_id": "DlaRe93bed66c6b4",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00030",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 5,
+                "title": ""
+              },
+              "DlaRc52e13930465": {
+                "_id": "DlaRc52e13930465",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0014",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR1b8743c29b12": {
+                "_id": "DlaR1b8743c29b12",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 1,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 2
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR737a7494061f": {
+                "_id": "DlaR737a7494061f",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR5b239dff5ed9": {
+                "_id": "DlaR5b239dff5ed9",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common",
+                    "languages:exotic:infernal"
+                  ],
+                  "choices": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR45dfc74a6581": {
+                "_id": "DlaR45dfc74a6581",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRaabc62ea144e",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR9d9e68863c29",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Choose one of nine infernal bloodlines. Each sets the secondary ability increase and spell progression.</p><p>Selected: Levistus</p><p>Ability scores: CON +1, CHA +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Infernal.</p><p>Racial spellcasting: Armor of Agathys (level 3), Darkness (level 5), Ray of Frost (level 1).</p><ul><li><strong>Hellish Resistance</strong> You resist fire damage.</li><li><strong>Legacy of Stygia</strong> Ray of Frost, Armor of Agathys at level 3 and Darkness at level 5, with Charisma.</li></ul>"
+            }
+          },
+          "effects": [
+            {
+              "_id": "DlaR2091a8d63e60",
+              "_key": "!items.effects!DlaRbfbdc74c9441.DlaR2091a8d63e60",
+              "name": "Tiefling",
+              "img": "modules/dnd-2014-automation/assets/races/07.webp",
+              "type": "base",
+              "transfer": true,
+              "system": {
+                "changes": [
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "fire"
+                  }
+                ]
+              }
+            }
+          ],
+          "flags": {
+            "speciesEdition": {
+              "family": "tiefling",
+              "book": "MTF",
+              "option": "levistus",
+              "label": "Levistus",
+              "labelRu": "Левистус",
+              "traits": {},
+              "spells": {
+                "armor-of-agathys": {
+                  "level": 2
+                }
+              },
+              "expanded": {},
+              "sourcePage": 22
+            },
+            "contentLocale": {
+              "name": "Тифлинг (MTF)",
+              "description": "<p>Выберите одну из девяти инфернальных линий. Она определяет вторую прибавку к характеристике и расовые заклинания.</p><p>Выбрано: Левистус</p><p>Характеристики: ТЕЛ +1, ХАР +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Инфернальный.</p><p>Расовые заклинания: Доспех Агатиса (уровень 3), Тьма (уровень 5), Луч холода (уровень 1).</p><ul><li><strong>Адское сопротивление</strong> Сопротивление урону огнём.</li><li><strong>Наследие Стигии</strong> «Луч холода», «Доспех Агатиса» с 3-го и «Тьма» с 5-го уровня, с Харизмой.</li></ul>"
+            }
+          }
+        },
+        "mammon": {
+          "system": {
+            "identifier": "tiefling-mtf",
+            "type": {
+              "value": "humanoid",
+              "subtype": "tiefling"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "MTF",
+              "page": 22,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaRe7d3e22907ce": {
+                "_id": "DlaRe7d3e22907ce",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgSa1c7700c67",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 3,
+                "title": ""
+              },
+              "DlaRe896df7d813d": {
+                "_id": "DlaRe896df7d813d",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF171231d89d3d",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 5,
+                "title": ""
+              },
+              "DlaR21b6e7e68bee": {
+                "_id": "DlaR21b6e7e68bee",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0008",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRe02f35d0d2e4": {
+                "_id": "DlaRe02f35d0d2e4",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 1,
+                    "wis": 0,
+                    "cha": 2
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR42fa9859fcb8": {
+                "_id": "DlaR42fa9859fcb8",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR2beeb1d04a42": {
+                "_id": "DlaR2beeb1d04a42",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common",
+                    "languages:exotic:infernal"
+                  ],
+                  "choices": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR9e7114fb3be1": {
+                "_id": "DlaR9e7114fb3be1",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRaabc62ea144e",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR63377da80a01",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Choose one of nine infernal bloodlines. Each sets the secondary ability increase and spell progression.</p><p>Selected: Mammon</p><p>Ability scores: INT +1, CHA +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Infernal.</p><p>Racial spellcasting: Floating Disk (level 3), Arcane Lock (level 5), Mage Hand (level 1).</p><ul><li><strong>Hellish Resistance</strong> You resist fire damage.</li><li><strong>Legacy of Minauros</strong> Mage Hand, Floating Disk at level 3 and Arcane Lock at level 5, with Charisma.</li></ul>"
+            }
+          },
+          "effects": [
+            {
+              "_id": "DlaR48da71f47804",
+              "_key": "!items.effects!DlaRbfbdc74c9441.DlaR48da71f47804",
+              "name": "Tiefling",
+              "img": "modules/dnd-2014-automation/assets/races/07.webp",
+              "type": "base",
+              "transfer": true,
+              "system": {
+                "changes": [
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "fire"
+                  }
+                ]
+              }
+            }
+          ],
+          "flags": {
+            "speciesEdition": {
+              "family": "tiefling",
+              "book": "MTF",
+              "option": "mammon",
+              "label": "Mammon",
+              "labelRu": "Маммон",
+              "traits": {},
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 22
+            },
+            "contentLocale": {
+              "name": "Тифлинг (MTF)",
+              "description": "<p>Выберите одну из девяти инфернальных линий. Она определяет вторую прибавку к характеристике и расовые заклинания.</p><p>Выбрано: Маммон</p><p>Характеристики: ИНТ +1, ХАР +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Инфернальный.</p><p>Расовые заклинания: Тензеров парящий диск (уровень 3), Волшебный замок (уровень 5), Волшебная рука (уровень 1).</p><ul><li><strong>Адское сопротивление</strong> Сопротивление урону огнём.</li><li><strong>Наследие Минауроса</strong> «Волшебная рука», «Парящий диск» с 3-го и «Волшебный замок» с 5-го уровня, с Харизмой.</li></ul>"
+            }
+          }
+        },
+        "mephistopheles": {
+          "system": {
+            "identifier": "tiefling-mtf",
+            "type": {
+              "value": "humanoid",
+              "subtype": "tiefling"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "MTF",
+              "page": 23,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR08f1fef1f7ad": {
+                "_id": "DlaR08f1fef1f7ad",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgSf40c6d96c8",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 3,
+                "title": ""
+              },
+              "DlaR658e4c7850f3": {
+                "_id": "DlaR658e4c7850f3",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR59396add1261",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 5,
+                "title": ""
+              },
+              "DlaRe6215ba381d0": {
+                "_id": "DlaRe6215ba381d0",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0008",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR64c61b31ee32": {
+                "_id": "DlaR64c61b31ee32",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 1,
+                    "wis": 0,
+                    "cha": 2
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR322deb9af7d5": {
+                "_id": "DlaR322deb9af7d5",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR1f3973ff3410": {
+                "_id": "DlaR1f3973ff3410",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common",
+                    "languages:exotic:infernal"
+                  ],
+                  "choices": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRc94b85f13ad4": {
+                "_id": "DlaRc94b85f13ad4",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRaabc62ea144e",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRfcb657436e5e",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Choose one of nine infernal bloodlines. Each sets the secondary ability increase and spell progression.</p><p>Selected: Mephistopheles</p><p>Ability scores: INT +1, CHA +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Infernal.</p><p>Racial spellcasting: Burning Hands (level 3), Flame Blade (level 5), Mage Hand (level 1).</p><ul><li><strong>Hellish Resistance</strong> You resist fire damage.</li><li><strong>Legacy of Cania</strong> Mage Hand, Burning Hands at level 3 and Flame Blade at level 5, with Charisma.</li></ul>"
+            }
+          },
+          "effects": [
+            {
+              "_id": "DlaR254af52d7e38",
+              "_key": "!items.effects!DlaRbfbdc74c9441.DlaR254af52d7e38",
+              "name": "Tiefling",
+              "img": "modules/dnd-2014-automation/assets/races/07.webp",
+              "type": "base",
+              "transfer": true,
+              "system": {
+                "changes": [
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "fire"
+                  }
+                ]
+              }
+            }
+          ],
+          "flags": {
+            "speciesEdition": {
+              "family": "tiefling",
+              "book": "MTF",
+              "option": "mephistopheles",
+              "label": "Mephistopheles",
+              "labelRu": "Мефистофель",
+              "traits": {},
+              "spells": {
+                "burning-hands": {
+                  "level": 2
+                }
+              },
+              "expanded": {},
+              "sourcePage": 23
+            },
+            "contentLocale": {
+              "name": "Тифлинг (MTF)",
+              "description": "<p>Выберите одну из девяти инфернальных линий. Она определяет вторую прибавку к характеристике и расовые заклинания.</p><p>Выбрано: Мефистофель</p><p>Характеристики: ИНТ +1, ХАР +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Инфернальный.</p><p>Расовые заклинания: Огненные ладони (уровень 3), Огненный клинок (уровень 5), Волшебная рука (уровень 1).</p><ul><li><strong>Адское сопротивление</strong> Сопротивление урону огнём.</li><li><strong>Наследие Кании</strong> «Волшебная рука», «Огненные ладони» с 3-го и «Огненный клинок» с 5-го уровня, с Харизмой.</li></ul>"
+            }
+          }
+        },
+        "zariel": {
+          "system": {
+            "identifier": "tiefling-mtf",
+            "type": {
+              "value": "humanoid",
+              "subtype": "tiefling"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "MTF",
+              "page": 23,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR36de9123fabb": {
+                "_id": "DlaR36de9123fabb",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00051",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 3,
+                "title": ""
+              },
+              "DlaR9cb0e1cd812f": {
+                "_id": "DlaR9cb0e1cd812f",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00013",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 5,
+                "title": ""
+              },
+              "DlaR6beb104aecea": {
+                "_id": "DlaR6beb104aecea",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00106",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR2f0b395cb8f8": {
+                "_id": "DlaR2f0b395cb8f8",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 1,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 2
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR4879a640025c": {
+                "_id": "DlaR4879a640025c",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR87b94d050c1b": {
+                "_id": "DlaR87b94d050c1b",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common",
+                    "languages:exotic:infernal"
+                  ],
+                  "choices": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR8ff4b98deaac": {
+                "_id": "DlaR8ff4b98deaac",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRaabc62ea144e",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR01ea84ec7500",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Choose one of nine infernal bloodlines. Each sets the secondary ability increase and spell progression.</p><p>Selected: Zariel</p><p>Ability scores: STR +1, CHA +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Infernal.</p><p>Racial spellcasting: Searing Smite (level 3), Branding Smite (level 5), Thaumaturgy (level 1).</p><ul><li><strong>Hellish Resistance</strong> You resist fire damage.</li><li><strong>Legacy of Avernus</strong> Thaumaturgy, Searing Smite at level 3 and Branding Smite at level 5, with Charisma.</li></ul>"
+            }
+          },
+          "effects": [
+            {
+              "_id": "DlaR988e7f43defc",
+              "_key": "!items.effects!DlaRbfbdc74c9441.DlaR988e7f43defc",
+              "name": "Tiefling",
+              "img": "modules/dnd-2014-automation/assets/races/07.webp",
+              "type": "base",
+              "transfer": true,
+              "system": {
+                "changes": [
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "fire"
+                  }
+                ]
+              }
+            }
+          ],
+          "flags": {
+            "speciesEdition": {
+              "family": "tiefling",
+              "book": "MTF",
+              "option": "zariel",
+              "label": "Zariel",
+              "labelRu": "Зариэль",
+              "traits": {},
+              "spells": {
+                "searing-smite": {
+                  "level": 2
+                }
+              },
+              "expanded": {},
+              "sourcePage": 23
+            },
+            "contentLocale": {
+              "name": "Тифлинг (MTF)",
+              "description": "<p>Выберите одну из девяти инфернальных линий. Она определяет вторую прибавку к характеристике и расовые заклинания.</p><p>Выбрано: Зариэль</p><p>Характеристики: СИЛ +1, ХАР +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Инфернальный.</p><p>Расовые заклинания: Палящая кара (уровень 3), Клеймящая кара (уровень 5), Чудотворство (уровень 1).</p><ul><li><strong>Адское сопротивление</strong> Сопротивление урону огнём.</li><li><strong>Наследие Авернуса</strong> «Чудотворство», «Опаляющая кара» с 3-го и «Клеймящая кара» с 5-го уровня, с Харизмой.</li></ul>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

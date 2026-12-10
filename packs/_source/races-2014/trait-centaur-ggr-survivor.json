@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR4425f295f57e",
+  "_key": "!items!DlaR4425f295f57e",
+  "name": "Survivor",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/12.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-centaur-ggr-survivor",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Choose Animal Handling, Medicine, Nature or Survival proficiency.</p>"
+    },
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Выживший",
+        "description": "<p>Выберите владение Уходом за животными, Медициной, Природой или Выживанием.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "centaur"
+    }
+  }
+}

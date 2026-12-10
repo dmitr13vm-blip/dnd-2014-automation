@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR062cbab56e32",
+  "_key": "!items!DlaR062cbab56e32",
+  "name": "Artificer's Lore",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/04.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-gnome-phb-artificer-s-lore",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Use twice your proficiency bonus on History checks about magic items, alchemical objects and technological devices.</p>"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Знания изобретателя",
+        "description": "<p>К проверке Истории о магических и алхимических предметах и устройствах прибавляйте удвоенный бонус владения.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "gnome"
+    }
+  }
+}

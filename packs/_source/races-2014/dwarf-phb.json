@@ -1,0 +1,494 @@
+{
+  "_id": "DlaRb4e1369a5a98",
+  "_key": "!items!DlaRb4e1369a5a98",
+  "name": "Dwarf (PHB)",
+  "img": "modules/dnd-2014-automation/assets/races/01.webp",
+  "type": "race",
+  "system": {
+    "identifier": "dwarf-phb",
+    "type": {
+      "value": "humanoid",
+      "subtype": "dwarf"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 25
+    },
+    "source": {
+      "book": "PHB",
+      "page": 20,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR79d874dd9919": {
+        "_id": "DlaR79d874dd9919",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 2,
+            "int": 0,
+            "wis": 1,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR577d5e9d7e25": {
+        "_id": "DlaR577d5e9d7e25",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR2660988a44b2": {
+        "_id": "DlaR2660988a44b2",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common",
+            "languages:standard:dwarvish",
+            "weapon:mar:battleaxe",
+            "weapon:sim:handaxe",
+            "weapon:sim:lighthammer",
+            "weapon:mar:warhammer"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:art:smith-s-tools",
+                "tool:art:brewer-s-supplies",
+                "tool:art:mason-s-tools"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR5edd5f170563": {
+        "_id": "DlaR5edd5f170563",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR10d4c0dbe704",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR58c518963359",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR37cc54a04a7b",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRd099dd8b80aa",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRc444ef444b83",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Choose the ancestry or heritage for this book when adding the race.</p><h3>Hill</h3><p>Hill, a character option from PHB.</p><p>Selected: Hill</p><p>Ability scores: CON +2, WIS +1.</p><p>Movement: walk 25 ft. Darkvision 60 ft.</p><p>Languages: Common, Dwarvish.</p><ul><li><strong>Dwarven Resilience</strong> Resistance to poison damage and advantage on saving throws against poison.</li><li><strong>Dwarven Combat Training</strong> Proficiency with battleaxe, handaxe, light hammer and warhammer.</li><li><strong>Tool Proficiency</strong> Choose one of the eligible artisan proficiencies.</li><li><strong>Stonecunning</strong> Use twice proficiency on History checks related to stonework.</li><li><strong>Dwarven Toughness</strong> Maximum hit points increase by one per level.</li></ul><h3>Mountain</h3><p>Mountain, a character option from PHB.</p><p>Selected: Mountain</p><p>Ability scores: CON +2, STR +2.</p><p>Movement: walk 25 ft. Darkvision 60 ft.</p><p>Languages: Common, Dwarvish.</p><ul><li><strong>Dwarven Resilience</strong> Resistance to poison damage and advantage on saving throws against poison.</li><li><strong>Dwarven Combat Training</strong> Proficiency with battleaxe, handaxe, light hammer and warhammer.</li><li><strong>Tool Proficiency</strong> Choose one of the eligible artisan proficiencies.</li><li><strong>Stonecunning</strong> Use twice proficiency on History checks related to stonework.</li><li><strong>Dwarven Armor Training</strong> Proficiency with light and medium armor.</li></ul>"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaRf9ac760b35d5",
+      "_key": "!items.effects!DlaRb4e1369a5a98.DlaRf9ac760b35d5",
+      "name": "Dwarf",
+      "img": "modules/dnd-2014-automation/assets/races/01.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "poisoned"
+          },
+          {
+            "key": "flags.dnd5e.ignoreArmorSpeedReduction",
+            "type": "override",
+            "value": "true"
+          }
+        ]
+      }
+    }
+  ],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "dwarf",
+        "book": "PHB",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 20
+      },
+      "contentLocale": {
+        "name": "Дварф (PHB)",
+        "description": "<p>При добавлении расы выберите наследие или подрасу из этой книги.</p><h3>Холмовой</h3><p>Холмовой, вариант из PHB.</p><p>Выбрано: Холмовой</p><p>Характеристики: ТЕЛ +2, МДР +1.</p><p>Скорости: ходьба 25 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Дварфский.</p><ul><li><strong>Дварфья стойкость</strong> Сопротивление яду и преимущество на спасброски против него.</li><li><strong>Дварфья боевая подготовка</strong> Владение боевым и ручным топором, лёгким и боевым молотом.</li><li><strong>Владение инструментами</strong> Выберите одно подходящее ремесленное владение.</li><li><strong>Знание камня</strong> Используйте удвоенное владение на проверках Истории, связанных с каменной кладкой и обработкой камня.</li><li><strong>Дварфья выносливость</strong> Максимум хитов растёт на один за каждый уровень.</li></ul><h3>Горный</h3><p>Горный, вариант из PHB.</p><p>Выбрано: Горный</p><p>Характеристики: ТЕЛ +2, СИЛ +2.</p><p>Скорости: ходьба 25 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Дварфский.</p><ul><li><strong>Дварфья стойкость</strong> Сопротивление яду и преимущество на спасброски против него.</li><li><strong>Дварфья боевая подготовка</strong> Владение боевым и ручным топором, лёгким и боевым молотом.</li><li><strong>Владение инструментами</strong> Выберите одно подходящее ремесленное владение.</li><li><strong>Знание камня</strong> Используйте удвоенное владение на проверках Истории, связанных с каменной кладкой и обработкой камня.</li><li><strong>Дварфья подготовка в доспехах</strong> Владение лёгкими и средними доспехами.</li></ul>"
+      },
+      "speciesVariants": {
+        "hill": {
+          "system": {
+            "identifier": "hill-dwarf",
+            "type": {
+              "value": "humanoid",
+              "subtype": "dwarf"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 25
+            },
+            "source": {
+              "book": "PHB",
+              "page": 20,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR79d874dd9919": {
+                "_id": "DlaR79d874dd9919",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 2,
+                    "int": 0,
+                    "wis": 1,
+                    "cha": 0
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR577d5e9d7e25": {
+                "_id": "DlaR577d5e9d7e25",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR2660988a44b2": {
+                "_id": "DlaR2660988a44b2",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common",
+                    "languages:standard:dwarvish",
+                    "weapon:mar:battleaxe",
+                    "weapon:sim:handaxe",
+                    "weapon:sim:lighthammer",
+                    "weapon:mar:warhammer"
+                  ],
+                  "choices": [
+                    {
+                      "count": 1,
+                      "pool": [
+                        "tool:art:smith-s-tools",
+                        "tool:art:brewer-s-supplies",
+                        "tool:art:mason-s-tools"
+                      ]
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR5edd5f170563": {
+                "_id": "DlaR5edd5f170563",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR10d4c0dbe704",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR58c518963359",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR37cc54a04a7b",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRd099dd8b80aa",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRc444ef444b83",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Hill, a character option from PHB.</p><p>Selected: Hill</p><p>Ability scores: CON +2, WIS +1.</p><p>Movement: walk 25 ft. Darkvision 60 ft.</p><p>Languages: Common, Dwarvish.</p><ul><li><strong>Dwarven Resilience</strong> Resistance to poison damage and advantage on saving throws against poison.</li><li><strong>Dwarven Combat Training</strong> Proficiency with battleaxe, handaxe, light hammer and warhammer.</li><li><strong>Tool Proficiency</strong> Choose one of the eligible artisan proficiencies.</li><li><strong>Stonecunning</strong> Use twice proficiency on History checks related to stonework.</li><li><strong>Dwarven Toughness</strong> Maximum hit points increase by one per level.</li></ul>"
+            }
+          },
+          "effects": [
+            {
+              "_id": "DlaRf9ac760b35d5",
+              "_key": "!items.effects!DlaRb4e1369a5a98.DlaRf9ac760b35d5",
+              "name": "Dwarf",
+              "img": "modules/dnd-2014-automation/assets/races/01.webp",
+              "type": "base",
+              "transfer": true,
+              "system": {
+                "changes": [
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "poisoned"
+                  },
+                  {
+                    "key": "flags.dnd5e.ignoreArmorSpeedReduction",
+                    "type": "override",
+                    "value": "true"
+                  }
+                ]
+              }
+            }
+          ],
+          "flags": {
+            "speciesEdition": {
+              "family": "dwarf",
+              "book": "PHB",
+              "option": "hill",
+              "label": "Hill",
+              "labelRu": "Холмовой",
+              "traits": {},
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 20
+            },
+            "contentLocale": {
+              "name": "Дварф (PHB)",
+              "description": "<p>Холмовой, вариант из PHB.</p><p>Выбрано: Холмовой</p><p>Характеристики: ТЕЛ +2, МДР +1.</p><p>Скорости: ходьба 25 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Дварфский.</p><ul><li><strong>Дварфья стойкость</strong> Сопротивление яду и преимущество на спасброски против него.</li><li><strong>Дварфья боевая подготовка</strong> Владение боевым и ручным топором, лёгким и боевым молотом.</li><li><strong>Владение инструментами</strong> Выберите одно подходящее ремесленное владение.</li><li><strong>Знание камня</strong> Используйте удвоенное владение на проверках Истории, связанных с каменной кладкой и обработкой камня.</li><li><strong>Дварфья выносливость</strong> Максимум хитов растёт на один за каждый уровень.</li></ul>"
+            }
+          }
+        },
+        "mountain": {
+          "system": {
+            "identifier": "mountain-dwarf",
+            "type": {
+              "value": "humanoid",
+              "subtype": "dwarf"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 25
+            },
+            "source": {
+              "book": "PHB",
+              "page": 20,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR7be73f5b2dff": {
+                "_id": "DlaR7be73f5b2dff",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 2,
+                    "dex": 0,
+                    "con": 2,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR45782ebd68dc": {
+                "_id": "DlaR45782ebd68dc",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRdbe888e49657": {
+                "_id": "DlaRdbe888e49657",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common",
+                    "languages:standard:dwarvish",
+                    "weapon:mar:battleaxe",
+                    "weapon:sim:handaxe",
+                    "weapon:sim:lighthammer",
+                    "weapon:mar:warhammer",
+                    "armor:lgt",
+                    "armor:med"
+                  ],
+                  "choices": [
+                    {
+                      "count": 1,
+                      "pool": [
+                        "tool:art:smith-s-tools",
+                        "tool:art:brewer-s-supplies",
+                        "tool:art:mason-s-tools"
+                      ]
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRafeb133cb52a": {
+                "_id": "DlaRafeb133cb52a",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR10d4c0dbe704",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR58c518963359",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR37cc54a04a7b",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRd099dd8b80aa",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR709751ffc48e",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Mountain, a character option from PHB.</p><p>Selected: Mountain</p><p>Ability scores: CON +2, STR +2.</p><p>Movement: walk 25 ft. Darkvision 60 ft.</p><p>Languages: Common, Dwarvish.</p><ul><li><strong>Dwarven Resilience</strong> Resistance to poison damage and advantage on saving throws against poison.</li><li><strong>Dwarven Combat Training</strong> Proficiency with battleaxe, handaxe, light hammer and warhammer.</li><li><strong>Tool Proficiency</strong> Choose one of the eligible artisan proficiencies.</li><li><strong>Stonecunning</strong> Use twice proficiency on History checks related to stonework.</li><li><strong>Dwarven Armor Training</strong> Proficiency with light and medium armor.</li></ul>"
+            }
+          },
+          "effects": [
+            {
+              "_id": "DlaR8cd7dda4e66b",
+              "_key": "!items.effects!DlaRb4e1369a5a98.DlaR8cd7dda4e66b",
+              "name": "Dwarf",
+              "img": "modules/dnd-2014-automation/assets/races/01.webp",
+              "type": "base",
+              "transfer": true,
+              "system": {
+                "changes": [
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "poisoned"
+                  },
+                  {
+                    "key": "flags.dnd5e.ignoreArmorSpeedReduction",
+                    "type": "override",
+                    "value": "true"
+                  }
+                ]
+              }
+            }
+          ],
+          "flags": {
+            "speciesEdition": {
+              "family": "dwarf",
+              "book": "PHB",
+              "option": "mountain",
+              "label": "Mountain",
+              "labelRu": "Горный",
+              "traits": {},
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 20
+            },
+            "contentLocale": {
+              "name": "Дварф (PHB)",
+              "description": "<p>Горный, вариант из PHB.</p><p>Выбрано: Горный</p><p>Характеристики: ТЕЛ +2, СИЛ +2.</p><p>Скорости: ходьба 25 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Дварфский.</p><ul><li><strong>Дварфья стойкость</strong> Сопротивление яду и преимущество на спасброски против него.</li><li><strong>Дварфья боевая подготовка</strong> Владение боевым и ручным топором, лёгким и боевым молотом.</li><li><strong>Владение инструментами</strong> Выберите одно подходящее ремесленное владение.</li><li><strong>Знание камня</strong> Используйте удвоенное владение на проверках Истории, связанных с каменной кладкой и обработкой камня.</li><li><strong>Дварфья подготовка в доспехах</strong> Владение лёгкими и средними доспехами.</li></ul>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

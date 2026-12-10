@@ -1,0 +1,842 @@
+{
+  "_id": "DlaRa479fd1df5f9",
+  "_key": "!items!DlaRa479fd1df5f9",
+  "name": "Elf (PHB)",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "type": "race",
+  "system": {
+    "identifier": "elf-phb",
+    "type": {
+      "value": "humanoid",
+      "subtype": "elf"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 120
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "PHB",
+      "page": 24,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRb68e603621f4": {
+        "_id": "DlaRb68e603621f4",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0017",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "cha"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 3,
+        "title": ""
+      },
+      "DlaR4540eaedba40": {
+        "_id": "DlaR4540eaedba40",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00030",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "cha"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 5,
+        "title": ""
+      },
+      "DlaR8227a7324d6d": {
+        "_id": "DlaR8227a7324d6d",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0004",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "cha"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR35ead91146e9": {
+        "_id": "DlaR35ead91146e9",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 2,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 1
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR621b4e35fcd4": {
+        "_id": "DlaR621b4e35fcd4",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRce8569fc95a3": {
+        "_id": "DlaRce8569fc95a3",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:prc",
+            "languages:standard:common",
+            "languages:standard:elvish",
+            "weapon:mar:rapier",
+            "weapon:mar:shortsword",
+            "weapon:mar:handcrossbow"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR3a567dd74bc1": {
+        "_id": "DlaR3a567dd74bc1",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR06d3f5af6c18",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRaf6e1817fe34",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR9850840da321",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR813ac74da19f",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR757e7b215eb2",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR767d3533407b",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Choose the ancestry or heritage for this book when adding the race.</p><h3>Drow</h3><p>Drow, a character option from PHB.</p><p>Selected: Drow</p><p>Ability scores: DEX +2, CHA +1.</p><p>Movement: walk 30 ft. Darkvision 120 ft.</p><p>Languages: Common, Elvish.</p><p>Racial spellcasting: Faerie Fire (level 3), Darkness (level 5), Dancing Lights (level 1).</p><ul><li><strong>Keen Senses</strong> You are proficient in Perception.</li><li><strong>Fey Ancestry</strong> You have advantage on saving throws against charm. The ability to resist magical sleep applies when the printing grants it.</li><li><strong>Trance</strong> Meditate for four hours instead of sleeping. Later printings may also grant temporary weapon or tool proficiencies.</li><li><strong>Sunlight Sensitivity</strong> Disadvantage on attacks and sight-based Perception when you, the target or what you look at is in direct sunlight, under the trait&#x27;s conditions.</li><li><strong>Drow Magic</strong> You have Dancing Lights, Faerie Fire at level 3 and Darkness at level 5. Use Charisma.</li><li><strong>Drow Weapon Training</strong> Gain proficiency in rapiers, shortswords and hand crossbows.</li></ul><h3>High</h3><p>High, a character option from PHB.</p><p>Selected: High</p><p>Ability scores: DEX +2, INT +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Elvish.</p><p>Racial spellcasting: Cantrip of your choice (level 1).</p><ul><li><strong>Keen Senses</strong> You are proficient in Perception.</li><li><strong>Fey Ancestry</strong> You have advantage on saving throws against charm. The ability to resist magical sleep applies when the printing grants it.</li><li><strong>Trance</strong> Meditate for four hours instead of sleeping. Later printings may also grant temporary weapon or tool proficiencies.</li><li><strong>Elf Weapon Training</strong> Proficiency with longsword, shortsword, shortbow and longbow.</li><li><strong>Cantrip</strong> Choose one Wizard cantrip. Intelligence is its spellcasting ability.</li><li><strong>Extra Language</strong> Choose one additional language in the advancement step.</li></ul><h3>Wood</h3><p>Wood, a character option from PHB.</p><p>Selected: Wood</p><p>Ability scores: DEX +2, WIS +1.</p><p>Movement: walk 35 ft. Darkvision 60 ft.</p><p>Languages: Common, Elvish.</p><ul><li><strong>Keen Senses</strong> You are proficient in Perception.</li><li><strong>Fey Ancestry</strong> You have advantage on saving throws against charm. The ability to resist magical sleep applies when the printing grants it.</li><li><strong>Trance</strong> Meditate for four hours instead of sleeping. Later printings may also grant temporary weapon or tool proficiencies.</li><li><strong>Elf Weapon Training</strong> Proficiency with longsword, shortsword, shortbow and longbow.</li><li><strong>Fleet of Foot</strong> Your walking speed increases to 35 feet.</li><li><strong>Mask of the Wild</strong> You can attempt to hide when natural phenomena lightly obscure you.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "elf",
+        "book": "PHB",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 24
+      },
+      "contentLocale": {
+        "name": "Эльф (PHB)",
+        "description": "<p>При добавлении расы выберите наследие или подрасу из этой книги.</p><h3>Дроу</h3><p>Дроу, вариант из PHB.</p><p>Выбрано: Дроу</p><p>Характеристики: ЛОВ +2, ХАР +1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 120 футов.</p><p>Языки: Общий, Эльфийский.</p><p>Расовые заклинания: Огонь фей (уровень 3), Тьма (уровень 5), Пляшущие огоньки (уровень 1).</p><ul><li><strong>Обострённые чувства</strong> Вы владеете Восприятием.</li><li><strong>Наследие фей</strong> Преимущество против очарования. Защита от магического сна действует в версиях, где она указана.</li><li><strong>Транс</strong> Медитируйте четыре часа вместо сна. Поздние версии также могут давать временные владения оружием и инструментами.</li><li><strong>Чувствительность к солнечному свету</strong> Помеха на атаки и Восприятие зрением при прямом солнечном свете на вас, цели или наблюдаемом объекте по условиям особенности.</li><li><strong>Магия дроу</strong> У вас есть «Пляшущие огоньки», «Огонь фей» с 3-го и «Тьма» с 5-го уровня. Используйте Харизму.</li><li><strong>Оружейная подготовка дроу</strong> Владение рапирами, короткими мечами и ручными арбалетами.</li></ul><h3>Высший</h3><p>Высший, вариант из PHB.</p><p>Выбрано: Высший</p><p>Характеристики: ЛОВ +2, ИНТ +1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Эльфийский.</p><p>Расовые заклинания: Заговор на выбор (уровень 1).</p><ul><li><strong>Обострённые чувства</strong> Вы владеете Восприятием.</li><li><strong>Наследие фей</strong> Преимущество против очарования. Защита от магического сна действует в версиях, где она указана.</li><li><strong>Транс</strong> Медитируйте четыре часа вместо сна. Поздние версии также могут давать временные владения оружием и инструментами.</li><li><strong>Эльфийская оружейная подготовка</strong> Владение длинным и коротким мечом, коротким и длинным луком.</li><li><strong>Заговор</strong> Выберите один заговор волшебника с Интеллектом.</li><li><strong>Дополнительный язык</strong> Выберите один дополнительный язык в окне развития.</li></ul><h3>Лесной</h3><p>Лесной, вариант из PHB.</p><p>Выбрано: Лесной</p><p>Характеристики: ЛОВ +2, МДР +1.</p><p>Скорости: ходьба 35 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Эльфийский.</p><ul><li><strong>Обострённые чувства</strong> Вы владеете Восприятием.</li><li><strong>Наследие фей</strong> Преимущество против очарования. Защита от магического сна действует в версиях, где она указана.</li><li><strong>Транс</strong> Медитируйте четыре часа вместо сна. Поздние версии также могут давать временные владения оружием и инструментами.</li><li><strong>Эльфийская оружейная подготовка</strong> Владение длинным и коротким мечом, коротким и длинным луком.</li><li><strong>Быстрые ноги</strong> Скорость ходьбы 35 футов.</li><li><strong>Маска дикой природы</strong> Можете попытаться спрятаться при слабой заслонённости природными явлениями.</li></ul>"
+      },
+      "speciesVariants": {
+        "drow": {
+          "system": {
+            "identifier": "drow",
+            "type": {
+              "value": "humanoid",
+              "subtype": "elf"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 120
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "PHB",
+              "page": 24,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaRb68e603621f4": {
+                "_id": "DlaRb68e603621f4",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0017",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 3,
+                "title": ""
+              },
+              "DlaR4540eaedba40": {
+                "_id": "DlaR4540eaedba40",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00030",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 5,
+                "title": ""
+              },
+              "DlaR8227a7324d6d": {
+                "_id": "DlaR8227a7324d6d",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0004",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR35ead91146e9": {
+                "_id": "DlaR35ead91146e9",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 2,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 1
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR621b4e35fcd4": {
+                "_id": "DlaR621b4e35fcd4",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRce8569fc95a3": {
+                "_id": "DlaRce8569fc95a3",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "skills:prc",
+                    "languages:standard:common",
+                    "languages:standard:elvish",
+                    "weapon:mar:rapier",
+                    "weapon:mar:shortsword",
+                    "weapon:mar:handcrossbow"
+                  ],
+                  "choices": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR3a567dd74bc1": {
+                "_id": "DlaR3a567dd74bc1",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR06d3f5af6c18",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRaf6e1817fe34",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR9850840da321",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR813ac74da19f",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR757e7b215eb2",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR767d3533407b",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Drow, a character option from PHB.</p><p>Selected: Drow</p><p>Ability scores: DEX +2, CHA +1.</p><p>Movement: walk 30 ft. Darkvision 120 ft.</p><p>Languages: Common, Elvish.</p><p>Racial spellcasting: Faerie Fire (level 3), Darkness (level 5), Dancing Lights (level 1).</p><ul><li><strong>Keen Senses</strong> You are proficient in Perception.</li><li><strong>Fey Ancestry</strong> You have advantage on saving throws against charm. The ability to resist magical sleep applies when the printing grants it.</li><li><strong>Trance</strong> Meditate for four hours instead of sleeping. Later printings may also grant temporary weapon or tool proficiencies.</li><li><strong>Sunlight Sensitivity</strong> Disadvantage on attacks and sight-based Perception when you, the target or what you look at is in direct sunlight, under the trait&#x27;s conditions.</li><li><strong>Drow Magic</strong> You have Dancing Lights, Faerie Fire at level 3 and Darkness at level 5. Use Charisma.</li><li><strong>Drow Weapon Training</strong> Gain proficiency in rapiers, shortswords and hand crossbows.</li></ul>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "elf",
+              "book": "PHB",
+              "option": "drow",
+              "label": "Drow",
+              "labelRu": "Дроу",
+              "traits": {},
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 24
+            },
+            "contentLocale": {
+              "name": "Эльф (PHB)",
+              "description": "<p>Дроу, вариант из PHB.</p><p>Выбрано: Дроу</p><p>Характеристики: ЛОВ +2, ХАР +1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 120 футов.</p><p>Языки: Общий, Эльфийский.</p><p>Расовые заклинания: Огонь фей (уровень 3), Тьма (уровень 5), Пляшущие огоньки (уровень 1).</p><ul><li><strong>Обострённые чувства</strong> Вы владеете Восприятием.</li><li><strong>Наследие фей</strong> Преимущество против очарования. Защита от магического сна действует в версиях, где она указана.</li><li><strong>Транс</strong> Медитируйте четыре часа вместо сна. Поздние версии также могут давать временные владения оружием и инструментами.</li><li><strong>Чувствительность к солнечному свету</strong> Помеха на атаки и Восприятие зрением при прямом солнечном свете на вас, цели или наблюдаемом объекте по условиям особенности.</li><li><strong>Магия дроу</strong> У вас есть «Пляшущие огоньки», «Огонь фей» с 3-го и «Тьма» с 5-го уровня. Используйте Харизму.</li><li><strong>Оружейная подготовка дроу</strong> Владение рапирами, короткими мечами и ручными арбалетами.</li></ul>"
+            }
+          }
+        },
+        "high": {
+          "system": {
+            "identifier": "high-elf",
+            "type": {
+              "value": "humanoid",
+              "subtype": "elf"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "PHB",
+              "page": 23,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR7ad843cfcbfe": {
+                "_id": "DlaR7ad843cfcbfe",
+                "type": "ItemChoice",
+                "configuration": {
+                  "choices": {
+                    "0": {
+                      "count": 1,
+                      "replacement": false
+                    }
+                  },
+                  "allowDrops": false,
+                  "type": "spell",
+                  "pool": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0001"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0002"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR11ab139701ae"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0003"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRa23573c46eaf"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRfbcc3cf260d3"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0004"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0005"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0006"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR2944b8933aa3"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR3e755b17d09f"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0022"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR3e62f4606d23"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00101"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRd3db32d94f7c"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0008"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00102"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0010"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR031680b90866"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0011"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR2ae4d52de875"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0012"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0013"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0014"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR10a06d403513"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0015"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR8adb2a79182f"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF868511870b99"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaBwSpell000001"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0016"
+                    }
+                  ],
+                  "restriction": {
+                    "level": "0"
+                  },
+                  "spell": {
+                    "ability": [
+                      "int"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRc9eda58b286c": {
+                "_id": "DlaRc9eda58b286c",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 2,
+                    "con": 0,
+                    "int": 1,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR9e3b8c15c702": {
+                "_id": "DlaR9e3b8c15c702",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRe94ad75d773a": {
+                "_id": "DlaRe94ad75d773a",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "skills:prc",
+                    "languages:standard:common",
+                    "languages:standard:elvish",
+                    "weapon:mar:longsword",
+                    "weapon:mar:shortsword",
+                    "weapon:sim:shortbow",
+                    "weapon:mar:longbow"
+                  ],
+                  "choices": [
+                    {
+                      "count": 1,
+                      "pool": [
+                        "languages:standard:*"
+                      ]
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR00c07fc21d48": {
+                "_id": "DlaR00c07fc21d48",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR06d3f5af6c18",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRaf6e1817fe34",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR9850840da321",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRf57678e67613",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR5bcbad3f0313",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR1fbf6cdf016f",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>High, a character option from PHB.</p><p>Selected: High</p><p>Ability scores: DEX +2, INT +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Elvish.</p><p>Racial spellcasting: Cantrip of your choice (level 1).</p><ul><li><strong>Keen Senses</strong> You are proficient in Perception.</li><li><strong>Fey Ancestry</strong> You have advantage on saving throws against charm. The ability to resist magical sleep applies when the printing grants it.</li><li><strong>Trance</strong> Meditate for four hours instead of sleeping. Later printings may also grant temporary weapon or tool proficiencies.</li><li><strong>Elf Weapon Training</strong> Proficiency with longsword, shortsword, shortbow and longbow.</li><li><strong>Cantrip</strong> Choose one Wizard cantrip. Intelligence is its spellcasting ability.</li><li><strong>Extra Language</strong> Choose one additional language in the advancement step.</li></ul>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "elf",
+              "book": "PHB",
+              "option": "high",
+              "label": "High",
+              "labelRu": "Высший",
+              "traits": {},
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 23
+            },
+            "contentLocale": {
+              "name": "Эльф (PHB)",
+              "description": "<p>Высший, вариант из PHB.</p><p>Выбрано: Высший</p><p>Характеристики: ЛОВ +2, ИНТ +1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Эльфийский.</p><p>Расовые заклинания: Заговор на выбор (уровень 1).</p><ul><li><strong>Обострённые чувства</strong> Вы владеете Восприятием.</li><li><strong>Наследие фей</strong> Преимущество против очарования. Защита от магического сна действует в версиях, где она указана.</li><li><strong>Транс</strong> Медитируйте четыре часа вместо сна. Поздние версии также могут давать временные владения оружием и инструментами.</li><li><strong>Эльфийская оружейная подготовка</strong> Владение длинным и коротким мечом, коротким и длинным луком.</li><li><strong>Заговор</strong> Выберите один заговор волшебника с Интеллектом.</li><li><strong>Дополнительный язык</strong> Выберите один дополнительный язык в окне развития.</li></ul>"
+            }
+          }
+        },
+        "wood": {
+          "system": {
+            "identifier": "wood-elf",
+            "type": {
+              "value": "humanoid",
+              "subtype": "elf"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 35
+            },
+            "source": {
+              "book": "PHB",
+              "page": 24,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaRd3230b63dedb": {
+                "_id": "DlaRd3230b63dedb",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 2,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 1,
+                    "cha": 0
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR6fd8268af7fe": {
+                "_id": "DlaR6fd8268af7fe",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR480aec08289c": {
+                "_id": "DlaR480aec08289c",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "skills:prc",
+                    "languages:standard:common",
+                    "languages:standard:elvish",
+                    "weapon:mar:longsword",
+                    "weapon:mar:shortsword",
+                    "weapon:sim:shortbow",
+                    "weapon:mar:longbow"
+                  ],
+                  "choices": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR84b5c07dbaf5": {
+                "_id": "DlaR84b5c07dbaf5",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR06d3f5af6c18",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRaf6e1817fe34",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR9850840da321",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRf57678e67613",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR7a5a2f7a8239",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR8e74dc554e00",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Wood, a character option from PHB.</p><p>Selected: Wood</p><p>Ability scores: DEX +2, WIS +1.</p><p>Movement: walk 35 ft. Darkvision 60 ft.</p><p>Languages: Common, Elvish.</p><ul><li><strong>Keen Senses</strong> You are proficient in Perception.</li><li><strong>Fey Ancestry</strong> You have advantage on saving throws against charm. The ability to resist magical sleep applies when the printing grants it.</li><li><strong>Trance</strong> Meditate for four hours instead of sleeping. Later printings may also grant temporary weapon or tool proficiencies.</li><li><strong>Elf Weapon Training</strong> Proficiency with longsword, shortsword, shortbow and longbow.</li><li><strong>Fleet of Foot</strong> Your walking speed increases to 35 feet.</li><li><strong>Mask of the Wild</strong> You can attempt to hide when natural phenomena lightly obscure you.</li></ul>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "elf",
+              "book": "PHB",
+              "option": "wood",
+              "label": "Wood",
+              "labelRu": "Лесной",
+              "traits": {},
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 24
+            },
+            "contentLocale": {
+              "name": "Эльф (PHB)",
+              "description": "<p>Лесной, вариант из PHB.</p><p>Выбрано: Лесной</p><p>Характеристики: ЛОВ +2, МДР +1.</p><p>Скорости: ходьба 35 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Эльфийский.</p><ul><li><strong>Обострённые чувства</strong> Вы владеете Восприятием.</li><li><strong>Наследие фей</strong> Преимущество против очарования. Защита от магического сна действует в версиях, где она указана.</li><li><strong>Транс</strong> Медитируйте четыре часа вместо сна. Поздние версии также могут давать временные владения оружием и инструментами.</li><li><strong>Эльфийская оружейная подготовка</strong> Владение длинным и коротким мечом, коротким и длинным луком.</li><li><strong>Быстрые ноги</strong> Скорость ходьбы 35 футов.</li><li><strong>Маска дикой природы</strong> Можете попытаться спрятаться при слабой заслонённости природными явлениями.</li></ul>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

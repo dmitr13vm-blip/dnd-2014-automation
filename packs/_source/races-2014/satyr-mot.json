@@ -1,0 +1,137 @@
+{
+  "_id": "DlaR7c76cfe9398f",
+  "_key": "!items!DlaR7c76cfe9398f",
+  "name": "Satyr (MOT)",
+  "img": "modules/dnd-2014-automation/assets/races/21.webp",
+  "type": "race",
+  "system": {
+    "identifier": "satyr-mot",
+    "type": {
+      "value": "fey",
+      "subtype": ""
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 35
+    },
+    "source": {
+      "book": "MOT",
+      "page": 24,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRd449e0ea0c4c": {
+        "_id": "DlaRd449e0ea0c4c",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 1,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 2
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRa40cec93509d": {
+        "_id": "DlaRa40cec93509d",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR30958eaff343": {
+        "_id": "DlaR30958eaff343",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:prf",
+            "skills:per",
+            "languages:standard:common",
+            "languages:exotic:sylvan"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:music:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRb203c55181b5": {
+        "_id": "DlaRb203c55181b5",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR98043fee91c9",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR9f8e48c347b2",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR677b33f78267",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR508c16ff4bf2",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Charisma +2 and Dexterity +1. Magic Resistance covers spells and other magical effects. Ram uses d4.</p><p>Ability scores: DEX +1, CHA +2.</p><p>Movement: walk 35 ft.</p><p>Languages: Common, Sylvan.</p><ul><li><strong>Ram</strong> Your horns are natural bludgeoning weapons.</li><li><strong>Magic Resistance</strong> This printing grants saving throw advantage against spells and other magical effects.</li><li><strong>Mirthful Leaps</strong> When you jump, add a d8 to your jumping distance, still limited by remaining movement.</li><li><strong>Reveler</strong> Gain Performance, Persuasion, and a musical instrument proficiency.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "satyr",
+        "book": "MOT",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 24
+      },
+      "contentLocale": {
+        "name": "Сатир (MOT)",
+        "description": "<p>Харизма +2 и Ловкость +1. Сопротивление магии распространяется на заклинания и другие магические эффекты. Удар рогами к4.</p><p>Характеристики: ЛОВ +1, ХАР +2.</p><p>Скорости: ходьба 35 футов.</p><p>Языки: Общий, Сильван.</p><ul><li><strong>Удар рогами</strong> Рога служат природным дробящим оружием.</li><li><strong>Сопротивление магии</strong> Преимущество на спасброски против заклинаний и других магических эффектов.</li><li><strong>Весёлые прыжки</strong> При прыжке добавьте к8 к дальности, в пределах оставшегося перемещения.</li><li><strong>Гуляка</strong> Владение Выступлением, Убеждением и музыкальным инструментом.</li></ul>"
+      }
+    }
+  }
+}

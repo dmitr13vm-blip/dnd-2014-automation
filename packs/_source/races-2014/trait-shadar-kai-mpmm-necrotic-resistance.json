@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRcb6ca1725e79",
+  "_key": "!items!DlaRcb6ca1725e79",
+  "name": "Necrotic Resistance",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-shadar-kai-mpmm-necrotic-resistance",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You resist necrotic damage.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Некротическое сопротивление",
+        "description": "<p>Сопротивление некротическому урону.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "shadar-kai"
+    }
+  }
+}

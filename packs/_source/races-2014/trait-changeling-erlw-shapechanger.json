@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRc690bb79dd9e",
+  "_key": "!items!DlaRc690bb79dd9e",
+  "name": "Shapechanger",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/13.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-changeling-erlw-shapechanger",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Use an action to change appearance and voice. The rules for changing size follow the chosen printing.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Меняющий облик",
+        "description": "<p>Действием меняйте внешность и голос. Правила смены размера зависят от книги.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "changeling"
+    }
+  }
+}

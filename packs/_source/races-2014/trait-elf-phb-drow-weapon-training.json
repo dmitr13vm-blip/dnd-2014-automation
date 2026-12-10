@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR767d3533407b",
+  "_key": "!items!DlaR767d3533407b",
+  "name": "Drow Weapon Training",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-elf-phb-drow-weapon-training",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Gain proficiency in rapiers, shortswords and hand crossbows.</p>"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Оружейная подготовка дроу",
+        "description": "<p>Владение рапирами, короткими мечами и ручными арбалетами.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "elf"
+    }
+  }
+}

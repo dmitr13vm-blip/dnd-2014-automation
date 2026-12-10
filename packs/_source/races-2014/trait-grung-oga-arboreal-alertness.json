@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR14f00d977def",
+  "_key": "!items!DlaR14f00d977def",
+  "name": "Arboreal Alertness",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/14.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-grung-oga-arboreal-alertness",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You are proficient in Perception.</p>"
+    },
+    "source": {
+      "book": "OGA",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Древесная бдительность",
+        "description": "<p>Вы владеете Восприятием.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "grung"
+    }
+  }
+}

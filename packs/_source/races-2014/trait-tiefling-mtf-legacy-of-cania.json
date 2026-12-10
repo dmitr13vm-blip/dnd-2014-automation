@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRfcb657436e5e",
+  "_key": "!items!DlaRfcb657436e5e",
+  "name": "Legacy of Cania",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/07.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-tiefling-mtf-legacy-of-cania",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Mage Hand, Burning Hands at level 3 and Flame Blade at level 5, with Charisma.</p>"
+    },
+    "source": {
+      "book": "MTF",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Наследие Кании",
+        "description": "<p>«Волшебная рука», «Огненные ладони» с 3-го и «Огненный клинок» с 5-го уровня, с Харизмой.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "tiefling"
+    }
+  }
+}

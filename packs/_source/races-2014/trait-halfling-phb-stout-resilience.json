@@ -1,0 +1,37 @@
+{
+  "_id": "DlaRa942cca0dda3",
+  "_key": "!items!DlaRa942cca0dda3",
+  "name": "Stout Resilience",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/03.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-halfling-phb-stout-resilience",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Poison resistance and advantage on saving throws against poison.</p>"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Крепкая стойкость",
+        "description": "<p>Сопротивление яду и преимущество на спасброски против него.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "halfling",
+      "speciesSave": {
+        "statuses": [
+          "poisoned"
+        ]
+      }
+    }
+  }
+}

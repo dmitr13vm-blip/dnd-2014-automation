@@ -1,0 +1,88 @@
+{
+  "_id": "DlaR43fbae0efaa0",
+  "_key": "!items!DlaR43fbae0efaa0",
+  "name": "Bite",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/18.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-lizardfolk-mpmm-bite",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>A natural weapon using Strength. On a hit, it deals 1d6 + the modifier in piercing damage.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaRaf0f573a2f03": {
+        "_id": "DlaRaf0f573a2f03",
+        "name": "Bite",
+        "type": "attack",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "attack": {
+          "ability": "str",
+          "type": {
+            "value": "melee",
+            "classification": "weapon"
+          }
+        },
+        "range": {
+          "units": "touch",
+          "override": true
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "type": "creature",
+            "count": "1"
+          }
+        },
+        "damage": {
+          "includeBase": false,
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 6,
+              "types": [
+                "piercing"
+              ],
+              "bonus": "@mod"
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Укус",
+        "description": "<p>Природное оружие использует Силу. При попадании наносит 1к6 + модификатор урона типа «колющий».</p>",
+        "activities": {
+          "DlaRaf0f573a2f03": "Укус"
+        }
+      },
+      "speciesFamily": "lizardfolk",
+      "speciesActivity": "natural",
+      "speciesTrait": "bite"
+    }
+  }
+}

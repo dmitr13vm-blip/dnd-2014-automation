@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRa99b5cff0fde",
+  "_key": "!items!DlaRa99b5cff0fde",
+  "name": "Water Dependency",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/14.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-grung-oga-water-dependency",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Submerge in water for at least one hour per day or gain exhaustion.</p>"
+    },
+    "source": {
+      "book": "OGA",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Зависимость от воды",
+        "description": "<p>Погружайтесь в воду минимум на час в день, иначе получите истощение.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "grung"
+    }
+  }
+}

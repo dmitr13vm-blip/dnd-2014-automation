@@ -1,0 +1,33 @@
+{
+  "_id": "DlaR5307eb05e962",
+  "_key": "!items!DlaR5307eb05e962",
+  "name": "Sentry's Rest",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/30.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-autognome-aag-sentry-s-rest",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Spend at least six hours motionless while remaining aware during a long rest.</p>"
+    },
+    "source": {
+      "book": "AAG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Часовой отдых",
+        "description": "<p>Во время продолжительного отдыха проведите минимум шесть часов неподвижно, сохраняя сознание.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "autognome",
+      "speciesSentryRest": true
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR7a5a2f7a8239",
+  "_key": "!items!DlaR7a5a2f7a8239",
+  "name": "Fleet of Foot",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-elf-phb-fleet-of-foot",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Your walking speed increases to 35 feet.</p>"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Быстрые ноги",
+        "description": "<p>Скорость ходьбы 35 футов.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "elf"
+    }
+  }
+}

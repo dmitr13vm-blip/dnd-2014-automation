@@ -1,0 +1,33 @@
+{
+  "_id": "DlaRd36625a6c719",
+  "_key": "!items!DlaRd36625a6c719",
+  "name": "Tireless Precision",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/32.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-vedalken-ggr-tireless-precision",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Choose one skill and one tool. Add d4 to ability checks with that skill or tool.</p>"
+    },
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Неутомимая точность",
+        "description": "<p>Выберите один навык и инструмент. Добавляйте к4 к соответствующим проверкам.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "vedalken",
+      "speciesTrait": "tireless-precision"
+    }
+  }
+}

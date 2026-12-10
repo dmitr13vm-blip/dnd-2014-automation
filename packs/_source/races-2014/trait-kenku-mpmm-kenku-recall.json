@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR393074b5cb0d",
+  "_key": "!items!DlaR393074b5cb0d",
+  "name": "Kenku Recall",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/16.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-kenku-mpmm-kenku-recall",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Two skill proficiencies of your choice. You can apply advantage to a check with any proficient skill proficiency times per long rest.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Память кенку",
+        "description": "<p>Два навыка на выбор. Можно получить преимущество на проверку освоенного навыка число раз по владению за продолжительный отдых.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "kenku"
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "_id": "DlaRd86b7e370d3e",
+  "_key": "!items!DlaRd86b7e370d3e",
+  "name": "White Draconic Ancestry",
+  "img": "modules/dnd-2014-automation/assets/races/08.webp",
+  "type": "feat",
+  "effects": [
+    {
+      "_id": "DlaR4ade365684a6",
+      "_key": "!items.effects!DlaRd86b7e370d3e.DlaR4ade365684a6",
+      "name": "Белый драконий предок",
+      "img": "modules/dnd-2014-automation/assets/races/08.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "cold"
+          }
+        ]
+      }
+    }
+  ],
+  "system": {
+    "identifier": "breath-chromatic-white",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Exhale cold damage in a 30-foot line. The save DC is 8 + Constitution modifier + proficiency, for half damage on a success. The initial 1d10 increases at higher levels.</p><p>Replace one attack. Uses equal proficiency per long rest.</p><p>Resistance to cold damage.</p>"
+    },
+    "source": {
+      "book": "FTD",
+      "rules": "2014"
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "activities": {
+      "DlaR8d61eba5dbab": {
+        "_id": "DlaR8d61eba5dbab",
+        "name": "Breath Weapon",
+        "type": "save",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "8 + @abilities.con.mod + @prof"
+          }
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        },
+        "range": {
+          "units": "self",
+          "override": true
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "type": "creature"
+          },
+          "template": {
+            "type": "line",
+            "size": "30",
+            "width": "5",
+            "units": "ft"
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(1 + floor((@details.level + 1) / 6))d10"
+              },
+              "types": [
+                "cold"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Белый драконий предок",
+        "description": "<p>Дыхание наносит урон типа «холод» в линии 30 футов. Сл равна 8 + Телосложение + владение. Успешный спасбросок уменьшает урон вдвое. Базовый урон 1к10 растёт с уровнем.</p><p>Дыхание заменяет одну атаку. Число применений за продолжительный отдых равно владению.</p><p>Сопротивление урону типа «холод».</p>",
+        "activities": {
+          "DlaR8d61eba5dbab": "Дыхание"
+        }
+      },
+      "speciesActivity": "breath",
+      "speciesBreath": {
+        "damage": "cold",
+        "group": "chromatic"
+      }
+    }
+  }
+}

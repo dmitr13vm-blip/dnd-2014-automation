@@ -1,0 +1,46 @@
+{
+  "_id": "DlaR5f26a9fdd958",
+  "_key": "!items!DlaR5f26a9fdd958",
+  "name": "Shell Defense",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/23.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-tortle-egw-shell-defense",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Withdraw into your shell as an action for +4 AC and physical save advantages. You become prone, speed is 0, and a bonus action lets you emerge.</p>"
+    },
+    "source": {
+      "book": "EGW",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaR8d2dd1cf0693": {
+        "_id": "DlaR8d2dd1cf0693",
+        "type": "utility",
+        "name": "Shell Defense",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Защита панцирем",
+        "description": "<p>Действием укройтесь в панцире, получив +4 КД и преимущества на физические спасброски по правилам. Вы падаете ничком, скорость 0, выход занимает бонусное действие.</p>",
+        "activities": {
+          "DlaR8d2dd1cf0693": "Защита панцирем"
+        }
+      },
+      "speciesFamily": "tortle",
+      "speciesTrait": "shell-defense"
+    }
+  }
+}

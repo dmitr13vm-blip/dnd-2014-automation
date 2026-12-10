@@ -1,0 +1,33 @@
+{
+  "_id": "DlaRef7f9d6608e7",
+  "_key": "!items!DlaRef7f9d6608e7",
+  "name": "Deathless Nature",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/07.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-dhampir-vrgr-deathless-nature",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Your lineage has reduced needs. Dhampirs do not need to breathe. Reborn need no food, drink, air or sleep and have protections listed on their sheet.</p>"
+    },
+    "source": {
+      "book": "VRGR",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Бессмертная природа",
+        "description": "<p>Потребности зависят от происхождения. Дампир не дышит. Возрождённый не нуждается в еде, питье, воздухе и сне и получает защиты со своего листа.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "dhampir",
+      "speciesBlocksMagicSleep": true
+    }
+  }
+}

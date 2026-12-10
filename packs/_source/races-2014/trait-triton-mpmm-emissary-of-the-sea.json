@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR52b486ca3166",
+  "_key": "!items!DlaR52b486ca3166",
+  "name": "Emissary of the Sea",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/24.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-triton-mpmm-emissary-of-the-sea",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Aquatic creatures can understand simple ideas from you within the limits of this printing.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Посланник моря",
+        "description": "<p>Водные существа понимают простые идеи, которые вы передаёте, в пределах правил этой версии.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "triton"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "_id": "DlaR766265db2d7e",
+  "_key": "!items!DlaR766265db2d7e",
+  "name": "Centaur (MPMM)",
+  "img": "modules/dnd-2014-automation/assets/races/12.webp",
+  "type": "race",
+  "system": {
+    "identifier": "centaur-mpmm",
+    "type": {
+      "value": "fey",
+      "subtype": ""
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 40
+    },
+    "source": {
+      "book": "MPMM",
+      "page": 9,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRd3d091d5e87c": {
+        "_id": "DlaRd3d091d5e87c",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRb292bc09ce28": {
+        "_id": "DlaRb292bc09ce28",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR38fd918cce07": {
+        "_id": "DlaR38fd918cce07",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "skills:ani",
+                "skills:med",
+                "skills:nat",
+                "skills:sur"
+              ]
+            },
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR94b44a7681b2": {
+        "_id": "DlaR94b44a7681b2",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRb755bb9657a5",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR7528dbdd9732",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRa6f9d52f2f35",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR5c8544133c4a",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Fey with flexible increases and languages. Hooves deal d6, speed remains 40 feet, and equine climbing constraints still apply.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 40 ft.</p><p>Languages: Common.</p><ul><li><strong>Charge</strong> Move at least 30 feet straight to a target, hit with a melee weapon on the same turn and optionally make a hoof strike as a bonus action.</li><li><strong>Equine Build</strong> Count one size larger for carrying and moving loads. Climbing using hands and feet costs extra movement.</li><li><strong>Hooves</strong> Your hooves are natural bludgeoning weapons.</li><li><strong>Natural Affinity</strong> Choose one nature-oriented skill.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "centaur",
+        "book": "MPMM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 9
+      },
+      "contentLocale": {
+        "name": "Кентавр (MPMM)",
+        "description": "<p>Фея, гибкие прибавки и языки. Копыта к6, ходьба 40 футов, особенности лазания лошадиного тела сохраняются.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 40 футов.</p><p>Языки: Общий.</p><ul><li><strong>Наскок</strong> Переместитесь к цели по прямой минимум на 30 футов, попадите в тот же ход рукопашным оружием и при желании ударьте копытами бонусным действием.</li><li><strong>Лошадиное телосложение</strong> Для переноски и перемещения груза считайтесь на категорию крупнее. Лазание на руках и ногах требует дополнительного перемещения.</li><li><strong>Копыта</strong> Копыта служат природным дробящим оружием.</li><li><strong>Природная близость</strong> Выберите один навык, связанный с природой.</li></ul>"
+      }
+    }
+  }
+}

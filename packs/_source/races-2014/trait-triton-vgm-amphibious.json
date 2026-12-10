@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR71ef1afe3546",
+  "_key": "!items!DlaR71ef1afe3546",
+  "name": "Amphibious",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/24.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-triton-vgm-amphibious",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You can breathe both air and water.</p>"
+    },
+    "source": {
+      "book": "VGM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Земноводный",
+        "description": "<p>Вы можете дышать воздухом и водой.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "triton"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR73e0b6ab0381",
+  "_key": "!items!DlaR73e0b6ab0381",
+  "name": "Kender Curiosity",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/03.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-kender-dsotdq-kender-curiosity",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Choose a skill from the selection list.</p>"
+    },
+    "source": {
+      "book": "SDQ",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Любопытство кендера",
+        "description": "<p>Выберите навык из списка.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "kender"
+    }
+  }
+}

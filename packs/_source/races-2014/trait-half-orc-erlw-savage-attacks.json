@@ -1,0 +1,33 @@
+{
+  "_id": "DlaRb78094dc4a20",
+  "_key": "!items!DlaRb78094dc4a20",
+  "name": "Savage Attacks",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/05.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-half-orc-erlw-savage-attacks",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>When you score a critical hit with a melee weapon, add one of its damage dice.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Свирепые атаки",
+        "description": "<p>На критическом попадании рукопашным оружием добавьте одну его кость урона.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "half-orc",
+      "speciesTrait": "savage-attacks"
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "_id": "DlaRdd51499241f0",
+  "_key": "!items!DlaRdd51499241f0",
+  "name": "Bite",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/18.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-lizardfolk-vgm-bite",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>A natural weapon using Strength. On a hit, it deals 1d6 + the modifier in piercing damage.</p>"
+    },
+    "source": {
+      "book": "VGM",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaRcdac7769e54a": {
+        "_id": "DlaRcdac7769e54a",
+        "name": "Bite",
+        "type": "attack",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "attack": {
+          "ability": "str",
+          "type": {
+            "value": "melee",
+            "classification": "weapon"
+          }
+        },
+        "range": {
+          "units": "touch",
+          "override": true
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "type": "creature",
+            "count": "1"
+          }
+        },
+        "damage": {
+          "includeBase": false,
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 6,
+              "types": [
+                "piercing"
+              ],
+              "bonus": "@mod"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Укус",
+        "description": "<p>Природное оружие использует Силу. При попадании наносит 1к6 + модификатор урона типа «колющий».</p>",
+        "activities": {
+          "DlaRcdac7769e54a": "Укус"
+        }
+      },
+      "speciesFamily": "lizardfolk",
+      "speciesActivity": "natural",
+      "speciesTrait": "bite"
+    }
+  }
+}

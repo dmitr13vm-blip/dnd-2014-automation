@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR4cf5f9c5d836",
+  "_key": "!items!DlaR4cf5f9c5d836",
+  "name": "Poison Immunity",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/14.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-grung-oga-poison-immunity",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Immune to poison damage and the poisoned condition.</p>"
+    },
+    "source": {
+      "book": "OGA",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Иммунитет к яду",
+        "description": "<p>Иммунитет к урону ядом и отравлению.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "grung"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRde949e1fa9fb",
+  "_key": "!items!DlaRde949e1fa9fb",
+  "name": "Healing Machine",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/30.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-autognome-aag-healing-machine",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Mending can let you spend a Hit Die, and special healing spells can affect you despite being a Construct.</p>"
+    },
+    "source": {
+      "book": "AAG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Исцеляющийся механизм",
+        "description": "<p>«Починка» позволяет потратить кость хитов. Указанные лечебные заклинания действуют на вас как на конструкта.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "autognome"
+    }
+  }
+}

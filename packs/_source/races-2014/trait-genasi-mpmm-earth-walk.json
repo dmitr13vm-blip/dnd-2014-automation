@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRd0cd31b27690",
+  "_key": "!items!DlaRd0cd31b27690",
+  "name": "Earth Walk",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-genasi-mpmm-earth-walk",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Earth-based difficult terrain is easier for you to cross under the movement rules of this book.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Хождение по земле",
+        "description": "<p>Вам легче пересекать земляную и каменистую труднопроходимую местность по правилам этой книги.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "genasi"
+    }
+  }
+}

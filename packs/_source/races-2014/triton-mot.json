@@ -1,0 +1,82 @@
+{
+  "_id": "DlaR39bd978789ab",
+  "_key": "!items!DlaR39bd978789ab",
+  "name": "Triton (MOT)",
+  "img": "modules/dnd-2014-automation/assets/races/24.webp",
+  "type": "race",
+  "system": {
+    "identifier": "triton-mot",
+    "type": {
+      "value": "humanoid",
+      "subtype": "triton"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "MOT",
+      "page": 26,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRa766f2b6fb54": {
+        "_id": "DlaRa766f2b6fb54",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>The Theros printing follows the Volo triton&#x27;s spells and ability increases, with Theros setting lore.</p><p>Movement: walk 30 ft.</p>"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaR6f7eddcb41e4",
+      "_key": "!items.effects!DlaR39bd978789ab.DlaR6f7eddcb41e4",
+      "name": "Triton",
+      "img": "modules/dnd-2014-automation/assets/races/24.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "cold"
+          }
+        ]
+      }
+    }
+  ],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "triton",
+        "book": "MOT",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 26
+      },
+      "contentLocale": {
+        "name": "Тритон (MOT)",
+        "description": "<p>Публикация Тероса следует заклинаниям и прибавкам тритона из Воло, с описанием Тероса.</p><p>Скорости: ходьба 30 футов.</p>"
+      }
+    }
+  }
+}

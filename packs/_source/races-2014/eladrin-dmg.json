@@ -1,0 +1,165 @@
+{
+  "_id": "DlaRc91d56a9ded1",
+  "_key": "!items!DlaRc91d56a9ded1",
+  "name": "Eladrin (DMG)",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "type": "race",
+  "system": {
+    "identifier": "eladrin-dmg",
+    "type": {
+      "value": "humanoid",
+      "subtype": "eladrin"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "DMG",
+      "page": 286,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRdec3105ab8a8": {
+        "_id": "DlaRdec3105ab8a8",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00023",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "sr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRe4635d776074": {
+        "_id": "DlaRe4635d776074",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 2,
+            "con": 0,
+            "int": 1,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR8955b9cf00f2": {
+        "_id": "DlaR8955b9cf00f2",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR6cb07810f3a5": {
+        "_id": "DlaR6cb07810f3a5",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:prc",
+            "languages:standard:common",
+            "languages:standard:elvish",
+            "weapon:mar:longsword",
+            "weapon:mar:shortsword",
+            "weapon:sim:shortbow",
+            "weapon:mar:longbow"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR3a8f388b7509": {
+        "_id": "DlaR3a8f388b7509",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRaf1d895eb8db",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRbf64e8e2afa5",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR3d20d959b014",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRb42b901c8cba",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR97a69ef272b7",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Optional elf subrace with Intelligence +1, elf weapon training and Misty Step once per rest. Seasonal riders do not appear in this version.</p><p>Ability scores: DEX +2, INT +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Elvish.</p><p>Racial spellcasting: Misty Step (level 1).</p><ul><li><strong>Keen Senses</strong> You are proficient in Perception.</li><li><strong>Fey Ancestry</strong> You have advantage on saving throws against charm. The ability to resist magical sleep applies when the printing grants it.</li><li><strong>Trance</strong> Meditate for four hours instead of sleeping. Later printings may also grant temporary weapon or tool proficiencies.</li><li><strong>Elf Weapon Training</strong> Proficiency with longsword, shortsword, shortbow and longbow.</li><li><strong>Fey Step</strong> Teleport 30 feet to a visible vacant space. In seasonal printings, level 3 unlocks the selected season&#x27;s rider.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "eladrin",
+        "book": "DMG",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 286
+      },
+      "contentLocale": {
+        "name": "Эладрин (DMG)",
+        "description": "<p>Вариант эльфа с Интеллектом +1, эльфийским оружием и «Туманным шагом» раз за отдых. Сезонных эффектов нет.</p><p>Характеристики: ЛОВ +2, ИНТ +1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Эльфийский.</p><p>Расовые заклинания: Туманный шаг (уровень 1).</p><ul><li><strong>Обострённые чувства</strong> Вы владеете Восприятием.</li><li><strong>Наследие фей</strong> Преимущество против очарования. Защита от магического сна действует в версиях, где она указана.</li><li><strong>Транс</strong> Медитируйте четыре часа вместо сна. Поздние версии также могут давать временные владения оружием и инструментами.</li><li><strong>Эльфийская оружейная подготовка</strong> Владение длинным и коротким мечом, коротким и длинным луком.</li><li><strong>Шаг феи</strong> Телепортируйтесь на 30 футов в видимое свободное место. У сезонных эладринов с 3-го уровня действует эффект выбранного сезона.</li></ul>"
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "_id": "DlaR61320c03f09a",
+  "_key": "!items!DlaR61320c03f09a",
+  "name": "Fury of the Small",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/14.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-goblin-vgm-fury-of-the-small",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>On dealing damage to a larger target, optionally add bonus damage. The amount and number of uses depend on the printing.</p>"
+    },
+    "source": {
+      "book": "VGM",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaRf87c28f6e160": {
+        "_id": "DlaRf87c28f6e160",
+        "type": "utility",
+        "name": "Fury of the Small",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Ярость маленьких",
+        "description": "<p>При нанесении урона более крупной цели можно добавить урон. Его величина и количество применений зависят от книги.</p>",
+        "activities": {
+          "DlaRf87c28f6e160": "Ярость маленьких"
+        }
+      },
+      "speciesFamily": "goblin",
+      "speciesTrait": "fury-of-the-small"
+    }
+  }
+}

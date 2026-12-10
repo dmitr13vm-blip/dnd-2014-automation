@@ -1,0 +1,251 @@
+{
+  "_id": "DlaR3111906a59ca",
+  "_key": "!items!DlaR3111906a59ca",
+  "name": "Yuan-Ti (MPMM)",
+  "img": "modules/dnd-2014-automation/assets/races/18.webp",
+  "type": "race",
+  "system": {
+    "identifier": "yuan-ti-mpmm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "yuan-ti"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "MPMM",
+      "page": 36,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRb3a954179fce": {
+        "_id": "DlaRb3a954179fce",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgS433536ef78",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR6013b65a80e9": {
+        "_id": "DlaR6013b65a80e9",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF1b9d379df19c",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 3,
+        "title": ""
+      },
+      "DlaRe87c6aef86d7": {
+        "_id": "DlaRe87c6aef86d7",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0012",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRc972cd3f980a": {
+        "_id": "DlaRc972cd3f980a",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRc13510d0d606": {
+        "_id": "DlaRc13510d0d606",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm",
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR28ec91595da1": {
+        "_id": "DlaR28ec91595da1",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRd399ff0c343e": {
+        "_id": "DlaRd399ff0c343e",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRa23820088b73",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR0cb816d0993e",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRaeb772dbbd04",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Flexible increases and Small or Medium. Poison resistance and advantage against being poisoned. Magic Resistance applies to spells, and mental casting ability is selectable.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Animal Friendship (level 1), Suggestion (level 3), Poison Spray (level 1).</p><ul><li><strong>Magic Resistance</strong> You have advantage on saving throws against spells.</li><li><strong>Poison Resilience</strong> Resist poison damage and have advantage against being poisoned.</li><li><strong>Serpentine Spellcasting</strong> You know Poison Spray and can use Animal Friendship on snakes; Suggestion is added at level 3.</li></ul>"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaR9750e8aea7eb",
+      "_key": "!items.effects!DlaR3111906a59ca.DlaR9750e8aea7eb",
+      "name": "Yuan-Ti",
+      "img": "modules/dnd-2014-automation/assets/races/18.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "poisoned"
+          }
+        ]
+      }
+    }
+  ],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "yuan-ti",
+        "book": "MPMM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "castingAbility": [
+            "int",
+            "wis",
+            "cha"
+          ],
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {
+          "animal-friendship": {
+            "targetType": "snake",
+            "slots": true
+          },
+          "suggestion": {
+            "slots": true
+          }
+        },
+        "expanded": {},
+        "sourcePage": 36
+      },
+      "contentLocale": {
+        "name": "Юань-ти (MPMM)",
+        "description": "<p>Гибкие прибавки, Маленький или Средний размер. Сопротивление яду и преимущество против отравления. Сопротивление магии действует против заклинаний. Характеристика магии на выбор.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Дружба с животными (уровень 1), Внушение (уровень 3), Ядовитые брызги (уровень 1).</p><ul><li><strong>Сопротивление магии</strong> Преимущество на спасброски против заклинаний.</li><li><strong>Устойчивость к яду</strong> Сопротивление яду и преимущество против отравления.</li><li><strong>Змеиные заклинания</strong> Вы знаете «Ядовитые брызги», применяете «Дружбу с животными» к змеям и получаете «Внушение» с 3-го уровня.</li></ul>"
+      }
+    }
+  }
+}

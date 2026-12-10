@@ -1,0 +1,209 @@
+{
+  "_id": "DlaRbadf83609365",
+  "_key": "!items!DlaRbadf83609365",
+  "name": "Half-Orc (ERLW)",
+  "img": "modules/dnd-2014-automation/assets/races/05.webp",
+  "type": "race",
+  "system": {
+    "identifier": "half-orc-erlw",
+    "type": {
+      "value": "humanoid",
+      "subtype": "half-orc"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "ERLW",
+      "page": 41,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRfb1ba0dc4da5": {
+        "_id": "DlaRfb1ba0dc4da5",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00025",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "wis"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR52d447393c4f": {
+        "_id": "DlaR52d447393c4f",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00016",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "wis"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 3,
+        "title": ""
+      },
+      "DlaR054ecd21d9a0": {
+        "_id": "DlaR054ecd21d9a0",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 2,
+            "dex": 0,
+            "con": 1,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR360073c65eb0": {
+        "_id": "DlaR360073c65eb0",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR8f778b15b9da": {
+        "_id": "DlaR8f778b15b9da",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common",
+            "languages:standard:orc",
+            "languages:standard:goblin"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRe0494e70e7a3": {
+        "_id": "DlaRe0494e70e7a3",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR9850ae6d5c70",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRa215a272baf2",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRb78094dc4a20",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRd3c502ccb1e9",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR8809f152f062",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Mark of Finding, a character option from ERLW.</p><p>Selected: Mark of Finding</p><p>Ability scores: STR +2, CON +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Orc, Goblin.</p><p>Racial spellcasting: Hunter&#x27;s Mark (level 1), Locate Object (level 3).</p><p><strong>Spells of the Mark</strong></p><p>Level 1: Faerie Fire, Longstrider.</p><p>Level 2: Locate Animals or Plants, Locate Object.</p><p>Level 3: Clairvoyance, Speak with Plants.</p><p>Level 4: Divination, Locate Creature.</p><p>Level 5: Commune with Nature.</p><ul><li><strong>Menacing</strong> Proficiency in Intimidation.</li><li><strong>Relentless Endurance</strong> When reduced to 0 HP without being killed outright, optionally drop to 1 HP instead. Once per long rest.</li><li><strong>Savage Attacks</strong> When you score a critical hit with a melee weapon, add one of its damage dice.</li><li><strong>Hunter&#x27;s Intuition</strong> Add d4 to Perception and Survival checks.</li><li><strong>Finder&#x27;s Magic</strong> Cast Hunter&#x27;s Mark, and Locate Object from level 3, using Wisdom.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "half-orc",
+        "book": "ERLW",
+        "option": "mark-of-finding",
+        "label": "Mark of Finding",
+        "labelRu": "Метка Поиска",
+        "traits": {},
+        "spells": {},
+        "expanded": {
+          "s1": [
+            "faerie-fire",
+            "longstrider"
+          ],
+          "s2": [
+            "locate-animals-or-plants",
+            "locate-object"
+          ],
+          "s3": [
+            "clairvoyance",
+            "speak-with-plants"
+          ],
+          "s4": [
+            "divination",
+            "locate-creature"
+          ],
+          "s5": [
+            "commune-with-nature"
+          ]
+        },
+        "sourcePage": 41
+      },
+      "contentLocale": {
+        "name": "Полуорк (ERLW)",
+        "description": "<p>Метка Поиска, вариант из ERLW.</p><p>Выбрано: Метка Поиска</p><p>Характеристики: СИЛ +2, ТЕЛ +1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Орочий, Гоблинский.</p><p>Расовые заклинания: Метка охотника (уровень 1), Поиск предмета (уровень 3).</p><p><strong>Заклинания метки</strong></p><p>1-й круг: Огонь фей, Скороход.</p><p>2-й круг: Поиск животных или растений, Поиск предмета.</p><p>3-й круг: Подсматривание, Разговор с растениями.</p><p>4-й круг: Прорицание, Поиск существа.</p><p>5-й круг: Общение с природой.</p><ul><li><strong>Угрожающий</strong> Владение Запугиванием.</li><li><strong>Непоколебимая стойкость</strong> Когда хиты падают до 0 без мгновенной смерти, можно остаться с 1 хитом. Раз за продолжительный отдых.</li><li><strong>Свирепые атаки</strong> На критическом попадании рукопашным оружием добавьте одну его кость урона.</li><li><strong>Интуиция охотника</strong> Добавьте к4 к Восприятию и Выживанию.</li><li><strong>Магия поиска</strong> «Метка охотника» и «Поиск предмета» с 3-го уровня, используя Мудрость.</li></ul>"
+      }
+    }
+  }
+}

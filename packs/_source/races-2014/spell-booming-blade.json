@@ -1,0 +1,59 @@
+{
+  "name": "Booming Blade",
+  "type": "spell",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "effects": [],
+  "system": {
+    "source": {
+      "book": "TCE",
+      "rules": "2014"
+    },
+    "level": 0,
+    "school": "evo",
+    "properties": [
+      "somatic",
+      "material"
+    ],
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      }
+    },
+    "range": {
+      "units": "self"
+    },
+    "duration": {
+      "units": "inst"
+    },
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "activities": {
+      "DlaRa474a4667aae": {
+        "_id": "DlaRa474a4667aae",
+        "type": "utility",
+        "consumption": {
+          "spellSlot": true,
+          "targets": []
+        }
+      }
+    },
+    "identifier": "booming-blade",
+    "description": {
+      "value": "<p>Attack with the weapon used to cast. On a hit, thunder clings to the target, hurting it if it moves willingly. The hit and movement damage scale with character level.</p>"
+    }
+  },
+  "_id": "DlaR11ab139701ae",
+  "_key": "!items!DlaR11ab139701ae",
+  "flags": {
+    "dnd-2014-automation": {
+      "originSpell": true,
+      "contentLocale": {
+        "name": "Громовой клинок",
+        "description": "<p>Атакуйте оружием, использованным при сотворении. При попадании цель получает урон звуком, если добровольно сдвинется. На высоких уровнях растёт урон движения и самого попадания.</p>"
+      }
+    }
+  }
+}

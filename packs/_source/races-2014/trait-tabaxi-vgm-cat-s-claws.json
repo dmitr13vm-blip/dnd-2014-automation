@@ -1,0 +1,77 @@
+{
+  "_id": "DlaR406f6b4cfc29",
+  "_key": "!items!DlaR406f6b4cfc29",
+  "name": "Cat's Claws",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/22.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-tabaxi-vgm-cat-s-claws",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>A natural weapon using Strength. On a hit, it deals 1d4 + the modifier in slashing damage.</p>"
+    },
+    "source": {
+      "book": "VGM",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaRe222477f10fc": {
+        "_id": "DlaRe222477f10fc",
+        "name": "Cat's Claws",
+        "type": "attack",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "attack": {
+          "ability": "str",
+          "type": {
+            "value": "melee",
+            "classification": "weapon"
+          }
+        },
+        "range": {
+          "units": "touch",
+          "override": true
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "type": "creature",
+            "count": "1"
+          }
+        },
+        "damage": {
+          "includeBase": false,
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 4,
+              "types": [
+                "slashing"
+              ],
+              "bonus": "@mod"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Кошачьи когти",
+        "description": "<p>Природное оружие использует Силу. При попадании наносит 1к4 + модификатор урона типа «рубящий».</p>",
+        "activities": {
+          "DlaRe222477f10fc": "Кошачьи когти"
+        }
+      },
+      "speciesFamily": "tabaxi",
+      "speciesActivity": "natural"
+    }
+  }
+}

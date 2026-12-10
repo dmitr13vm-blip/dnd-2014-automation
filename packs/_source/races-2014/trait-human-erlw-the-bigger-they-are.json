@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR1975cba6566a",
+  "_key": "!items!DlaR1975cba6566a",
+  "name": "The Bigger They Are",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/00.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-human-erlw-the-bigger-they-are",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>From level 3 certain spells of your Mark affect sufficiently intelligent or unintelligent monstrosities according to the feature&#x27;s limitations.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Чем больше, тем лучше",
+        "description": "<p>С 3-го уровня указанные заклинания метки действуют на чудовищ, если они подходят под ограничение Интеллекта.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "human"
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "_id": "DlaR531e6ca01bd7",
+  "_key": "!items!DlaR531e6ca01bd7",
+  "name": "Eladrin (MTF)",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "type": "race",
+  "system": {
+    "identifier": "eladrin-mtf",
+    "type": {
+      "value": "humanoid",
+      "subtype": "eladrin"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "MTF",
+      "page": 61,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRc85581d65c5f": {
+        "_id": "DlaRc85581d65c5f",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 2,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 1
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR23d24f4472bd": {
+        "_id": "DlaR23d24f4472bd",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR20c2c672373b": {
+        "_id": "DlaR20c2c672373b",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:prc",
+            "languages:standard:common",
+            "languages:standard:elvish"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRc27086375302": {
+        "_id": "DlaRc27086375302",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR885ab12e045e",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR2034337ac435",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR7d9b0c8fe510",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR6c4af56f6b9e",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Charisma +1. Fey Step returns on a short or long rest. Choose your season, which adds a rider starting at level 3.</p><p>Ability scores: DEX +2, CHA +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Elvish.</p><ul><li><strong>Keen Senses</strong> You are proficient in Perception.</li><li><strong>Fey Ancestry</strong> You have advantage on saving throws against charm. The ability to resist magical sleep applies when the printing grants it.</li><li><strong>Trance</strong> Meditate for four hours instead of sleeping. Later printings may also grant temporary weapon or tool proficiencies.</li><li><strong>Fey Step</strong> Teleport 30 feet to a visible vacant space. In seasonal printings, level 3 unlocks the selected season&#x27;s rider.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "eladrin",
+        "book": "MTF",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "season": true
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 61
+      },
+      "contentLocale": {
+        "name": "Эладрин (MTF)",
+        "description": "<p>Харизма +1. «Шаг феи» возвращается за короткий или продолжительный отдых. С 3-го уровня добавляется эффект выбранного сезона.</p><p>Характеристики: ЛОВ +2, ХАР +1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Эльфийский.</p><ul><li><strong>Обострённые чувства</strong> Вы владеете Восприятием.</li><li><strong>Наследие фей</strong> Преимущество против очарования. Защита от магического сна действует в версиях, где она указана.</li><li><strong>Транс</strong> Медитируйте четыре часа вместо сна. Поздние версии также могут давать временные владения оружием и инструментами.</li><li><strong>Шаг феи</strong> Телепортируйтесь на 30 футов в видимое свободное место. У сезонных эладринов с 3-го уровня действует эффект выбранного сезона.</li></ul>"
+      }
+    }
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "_id": "DlaR114b9ed0d9d1",
+  "_key": "!items!DlaR114b9ed0d9d1",
+  "name": "Triton (VGM)",
+  "img": "modules/dnd-2014-automation/assets/races/24.webp",
+  "type": "race",
+  "system": {
+    "identifier": "triton-vgm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "triton"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30,
+      "swim": 30
+    },
+    "source": {
+      "book": "VGM",
+      "page": 115,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRd00189bfdc2e": {
+        "_id": "DlaRd00189bfdc2e",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgS057918b943",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "cha"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR0d55a773e9d1": {
+        "_id": "DlaR0d55a773e9d1",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0023",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "cha"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 3,
+        "title": ""
+      },
+      "DlaR2c9fee2117d7": {
+        "_id": "DlaR2c9fee2117d7",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRe45b5f1f32e3",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "cha"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 5,
+        "title": ""
+      },
+      "DlaRed28836e479d": {
+        "_id": "DlaRed28836e479d",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 1,
+            "dex": 0,
+            "con": 1,
+            "int": 0,
+            "wis": 0,
+            "cha": 1
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR5506a56f0c95": {
+        "_id": "DlaR5506a56f0c95",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR07695163a3c8": {
+        "_id": "DlaR07695163a3c8",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common",
+            "languages:exotic:primordial"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR6a225364bc32": {
+        "_id": "DlaR6a225364bc32",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR71ef1afe3546",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR5f945026c05e",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR9b33c088319c",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR58b9b21ed5f7",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Strength, Constitution and Charisma +1. Charisma casting includes Wall of Water at level 5. Fixed swimming speed and cold resistance.</p><p>Ability scores: STR +1, CON +1, CHA +1.</p><p>Movement: walk 30 ft, swim 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Primordial.</p><p>Racial spellcasting: Fog Cloud (level 1), Gust of Wind (level 3), Wall of Water (level 5).</p><ul><li><strong>Amphibious</strong> You can breathe both air and water.</li><li><strong>Control Air and Water</strong> You learn the three innate spells listed on the race sheet for this printing.</li><li><strong>Emissary of the Sea</strong> Aquatic creatures can understand simple ideas from you within the limits of this printing.</li><li><strong>Guardians of the Depths</strong> Resist cold damage and handle the pressure of deep water.</li></ul>"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaR611315a44e3c",
+      "_key": "!items.effects!DlaR114b9ed0d9d1.DlaR611315a44e3c",
+      "name": "Triton",
+      "img": "modules/dnd-2014-automation/assets/races/24.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "cold"
+          }
+        ]
+      }
+    }
+  ],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "triton",
+        "book": "VGM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 115
+      },
+      "contentLocale": {
+        "name": "Тритон (VGM)",
+        "description": "<p>Сила, Телосложение и Харизма +1. Магия от Харизмы, на 5-м уровне «Стена воды». Фиксированная скорость плавания и сопротивление холоду.</p><p>Характеристики: СИЛ +1, ТЕЛ +1, ХАР +1.</p><p>Скорости: ходьба 30 футов, плавание 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Первичный.</p><p>Расовые заклинания: Туманное облако (уровень 1), Порыв ветра (уровень 3), Стена воды (уровень 5).</p><ul><li><strong>Земноводный</strong> Вы можете дышать воздухом и водой.</li><li><strong>Управление воздухом и водой</strong> Вы получаете три врождённых заклинания, указанных на листе этой версии расы.</li><li><strong>Посланник моря</strong> Водные существа понимают простые идеи, которые вы передаёте, в пределах правил этой версии.</li><li><strong>Стражи глубин</strong> Сопротивление холоду и переносимость давления глубин.</li></ul>"
+      }
+    }
+  }
+}

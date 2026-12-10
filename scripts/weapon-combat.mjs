@@ -1,3 +1,4 @@
+import { empowerBite, speciesRiders } from "./species/riders.mjs";
 import { offerGreatWeapon } from "./feats/bonus-attacks.mjs";
 import { sentinelHit } from "./feats/advanced-combat.mjs";
 import { featDamageRiders } from "./feats/hits.mjs";
@@ -48,6 +49,7 @@ function netAttack(activity) {
 function weaponAttack(activity) {
   return activity?.type === "attack" && automationEnabled("weapons", activity.item) && (activity.item?.type === "weapon"
     || activity.item?.getFlag?.(MODULE, "barbarianWeapon")
+    || ["natural", "dhampir-bite"].includes(activity.item?.getFlag?.(MODULE, "speciesActivity"))
     || activity.item?.system?.identifier === "keenness-of-the-stone-giant" && activity.item.getFlag(MODULE, "featRules")
     || isPaladinSpell(activity.item)
     || activity.item?.getFlag?.(MODULE, "originSpell") || activity.item?.getFlag?.(MODULE, "backgroundSpell") || activity.item?.getFlag?.(MODULE, "featSpell")
@@ -136,7 +138,7 @@ export async function rollWeaponDamage(attack, activity) {
   if (smite?.target) targets = [smite.target];
   const spell = prepareSpellRider(attack, targets, { untargeted });
   const originRiders = await backgroundAttackRiders(attack, activity, targets);
-  const featRiders = await featDamageRiders(attack, activity, targets, untargeted);
+  const featRiders = [...await featDamageRiders(attack, activity, targets, untargeted), ...await speciesRiders(activity, targets)];
   if (!featRiders.length && !untargeted && !smite && !spell && !originRiders.length && !barbarian.rolls.length && !monk.rolls.length && !monk.replace && !autoWeaponDamage()) return;
   const { ability, ammunitionItem: ammunition, mode: attackMode } = attack.system;
   const flags = { automaticDamage: { attack: attack.id, kind: "weapon" } };
@@ -165,10 +167,11 @@ export async function rollWeaponDamage(attack, activity) {
     } });
     if (rolls?.length && originRiders.length) await finishBackgroundRiders(originRiders, rolls[0].parent);
     if (rolls?.length) for (const [index, rider] of featRiders.entries()) {
-      await rider.commit(rolls[rolls.length - featRiders.length + index]);
+      await rider.commit?.(rolls[rolls.length - featRiders.length + index]);
     }
     if (rolls?.length) await barbarian.commit?.();
     if (rolls?.length) await monk.commit?.();
+    if (rolls?.length) await empowerBite(attack, activity, targets, rolls);
     if (rolls?.length && attack.rolls[0]?.isCritical) void offerGreatWeapon(attack, activity, "critical");
   } finally {
     if (spell && rolledDamage(attack) && spell.actor.getFlag(MODULE, "pendingSmite")?.effect === spell.pending.effect) {

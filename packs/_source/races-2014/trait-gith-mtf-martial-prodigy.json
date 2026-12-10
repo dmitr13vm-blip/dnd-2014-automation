@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR7055b84e75af",
+  "_key": "!items!DlaR7055b84e75af",
+  "name": "Martial Prodigy",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/28.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-gith-mtf-martial-prodigy",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Proficiency with light and medium armor and with shortswords, longswords and greatswords.</p>"
+    },
+    "source": {
+      "book": "MTF",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Военный талант",
+        "description": "<p>Владение лёгкими и средними доспехами, коротким, длинным и двуручным мечом.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "gith"
+    }
+  }
+}

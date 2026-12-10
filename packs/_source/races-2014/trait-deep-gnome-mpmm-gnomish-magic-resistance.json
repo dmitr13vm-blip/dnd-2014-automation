@@ -1,0 +1,40 @@
+{
+  "_id": "DlaRcbd6fa83aaa5",
+  "_key": "!items!DlaRcbd6fa83aaa5",
+  "name": "Gnomish Magic Resistance",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/04.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-deep-gnome-mpmm-gnomish-magic-resistance",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Advantage on Intelligence, Wisdom and Charisma saves against spells.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Гномье сопротивление магии",
+        "description": "<p>Преимущество на спасброски Интеллекта, Мудрости и Харизмы против заклинаний.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "deep-gnome",
+      "speciesSave": {
+        "againstSpell": true,
+        "abilities": [
+          "int",
+          "wis",
+          "cha"
+        ]
+      }
+    }
+  }
+}

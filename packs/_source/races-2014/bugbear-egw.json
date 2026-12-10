@@ -1,0 +1,129 @@
+{
+  "_id": "DlaRc08da26d70fe",
+  "_key": "!items!DlaRc08da26d70fe",
+  "name": "Bugbear (EGW)",
+  "img": "modules/dnd-2014-automation/assets/races/11.webp",
+  "type": "race",
+  "system": {
+    "identifier": "bugbear-egw",
+    "type": {
+      "value": "humanoid",
+      "subtype": "bugbear"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "EGW",
+      "page": 174,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRd97f8fc21670": {
+        "_id": "DlaRd97f8fc21670",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 2,
+            "dex": 1,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR028bbfb037ba": {
+        "_id": "DlaR028bbfb037ba",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR009ad9758e31": {
+        "_id": "DlaR009ad9758e31",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:ste",
+            "languages:standard:common",
+            "languages:standard:goblin"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRc0b563c8e5ce": {
+        "_id": "DlaRc0b563c8e5ce",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR86d92cecd855",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRe9d6c940aafa",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR8f700d098c2a",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR31b7de8589db",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>This printing uses the species features from VGM.</p><p>Ability scores: STR +2, DEX +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Goblin.</p><ul><li><strong>Long-Limbed</strong> When you make a melee attack on your turn, reach for that attack is 5 feet longer.</li><li><strong>Powerful Build</strong> Count one size larger for carrying capacity and the weight you can push, drag or lift.</li><li><strong>Sneaky</strong> You are proficient in Stealth; in MPMM your body can fit through a Small creature&#x27;s space.</li><li><strong>Surprise Attack</strong> Add 2d6 to qualifying weapon hits. Early printings require a surprised target on your first turn; MPMM checks whether it has taken a turn in this combat.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "bugbear",
+        "book": "EGW",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 174
+      },
+      "contentLocale": {
+        "name": "Медвежатник (EGW)",
+        "description": "<p>В этой публикации действуют особенности расы из VGM.</p><p>Характеристики: СИЛ +2, ЛОВ +1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Гоблинский.</p><ul><li><strong>Длинные конечности</strong> При рукопашной атаке в свой ход её досягаемость увеличена на 5 футов.</li><li><strong>Могучее телосложение</strong> Для переноски, толкания, перетаскивания и подъёма груза считайтесь на категорию крупнее.</li><li><strong>Скрытный</strong> Владение Скрытностью. В MPMM вы также проходите через проёмы для Маленьких существ.</li><li><strong>Внезапная атака</strong> Добавьте 2к6 к подходящему попаданию. Ранние версии требуют застигнутую врасплох цель в ваш первый ход. MPMM проверяет, ходила ли цель в этом бою.</li></ul>"
+      }
+    }
+  }
+}

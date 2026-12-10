@@ -1,0 +1,149 @@
+{
+  "_id": "DlaR5503a69c5c41",
+  "_key": "!items!DlaR5503a69c5c41",
+  "name": "Dragonborn (PHB)",
+  "img": "modules/dnd-2014-automation/assets/races/08.webp",
+  "type": "race",
+  "system": {
+    "identifier": "dragonborn-phb",
+    "type": {
+      "value": "humanoid",
+      "subtype": "dragonborn"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "PHB",
+      "page": 32,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR726773f2d19a": {
+        "_id": "DlaR726773f2d19a",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 2,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 1
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR28a191e27c11": {
+        "_id": "DlaR28a191e27c11",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR26114b1980fd": {
+        "_id": "DlaR26114b1980fd",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common",
+            "languages:standard:draconic"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR33bbeee388e6": {
+        "_id": "DlaR33bbeee388e6",
+        "type": "ItemChoice",
+        "configuration": {
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "allowDrops": false,
+          "type": "feat",
+          "pool": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR903f37280463"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRe5230cfbfec4"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR98798d94fc21"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRa61be5259a45"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR928aa83272c9"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR07a08ba1ee1b"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaReb92fab441ae"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR4a4f7b5a7838"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRccab0d2764ea"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRe6df181a2c9d"
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": "Draconic Ancestry"
+      }
+    },
+    "description": {
+      "value": "<p>Choose one of ten draconic ancestors. Strength +2 and Charisma +1. Breath is an action, recharges on a short or long rest and uses d6s at levels 1, 6, 11 and 16.</p><p>Ability scores: STR +2, CHA +1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common, Draconic.</p><ul><li><strong>Breath Weapon</strong> Your draconic ancestry determines the damage type, area and save. Use an action and recover after a short or long rest.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "dragonborn",
+        "book": "PHB",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 32
+      },
+      "contentLocale": {
+        "name": "Драконорождённый (PHB)",
+        "description": "<p>Выберите одного из десяти драконьих предков. Сила +2, Харизма +1. Дыхание занимает действие, восстанавливается за отдых и растёт к6 на уровнях 1, 6, 11 и 16.</p><p>Характеристики: СИЛ +2, ХАР +1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий, Драконий.</p><ul><li><strong>Дыхание</strong> Предок определяет урон, область и спасбросок. Дыхание занимает действие и восстанавливается за короткий или продолжительный отдых.</li></ul>"
+      }
+    }
+  }
+}

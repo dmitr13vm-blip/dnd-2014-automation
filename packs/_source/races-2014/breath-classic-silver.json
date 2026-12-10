@@ -1,0 +1,125 @@
+{
+  "_id": "DlaRccab0d2764ea",
+  "_key": "!items!DlaRccab0d2764ea",
+  "name": "Silver Draconic Ancestry",
+  "img": "modules/dnd-2014-automation/assets/races/08.webp",
+  "type": "feat",
+  "effects": [
+    {
+      "_id": "DlaR1a08db8f8080",
+      "_key": "!items.effects!DlaRccab0d2764ea.DlaR1a08db8f8080",
+      "name": "Серебряный драконий предок",
+      "img": "modules/dnd-2014-automation/assets/races/08.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "cold"
+          }
+        ]
+      }
+    }
+  ],
+  "system": {
+    "identifier": "breath-classic-silver",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Exhale cold damage in a 15-foot cone. The save DC is 8 + Constitution modifier + proficiency, for half damage on a success. The initial 2d6 increases at higher levels.</p><p>Use an action. Recover on a short or long rest.</p><p>Resistance to cold damage.</p>"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "activities": {
+      "DlaR10c8fd3ad1a0": {
+        "_id": "DlaR10c8fd3ad1a0",
+        "name": "Breath Weapon",
+        "type": "save",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "8 + @abilities.con.mod + @prof"
+          }
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        },
+        "range": {
+          "units": "self",
+          "override": true
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "type": "creature"
+          },
+          "template": {
+            "type": "cone",
+            "size": "15",
+            "width": "",
+            "units": "ft"
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(2 + floor(max(@details.level - 1, 0) / 5))d6"
+              },
+              "types": [
+                "cold"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Серебряный драконий предок",
+        "description": "<p>Дыхание наносит урон типа «холод» в конусе 15 футов. Сл равна 8 + Телосложение + владение. Успешный спасбросок уменьшает урон вдвое. Базовый урон 2к6 растёт с уровнем.</p><p>Дыхание занимает действие и восстанавливается за короткий или продолжительный отдых.</p><p>Сопротивление урону типа «холод».</p>",
+        "activities": {
+          "DlaR10c8fd3ad1a0": "Дыхание"
+        }
+      },
+      "speciesActivity": "breath",
+      "speciesBreath": {
+        "damage": "cold",
+        "group": "classic"
+      }
+    }
+  }
+}

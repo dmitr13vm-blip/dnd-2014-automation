@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR379b4e5d8e2c",
+  "_key": "!items!DlaR379b4e5d8e2c",
+  "name": "Amphibious",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/14.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-grung-oga-amphibious",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You can breathe both air and water.</p>"
+    },
+    "source": {
+      "book": "OGA",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Земноводный",
+        "description": "<p>Вы можете дышать воздухом и водой.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "grung"
+    }
+  }
+}

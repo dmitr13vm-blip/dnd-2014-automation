@@ -1,0 +1,63 @@
+{
+  "name": "Wall of Water",
+  "type": "spell",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "effects": [],
+  "system": {
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "level": 3,
+    "school": "evo",
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      }
+    },
+    "range": {
+      "units": "ft",
+      "value": "60"
+    },
+    "duration": {
+      "units": "minute",
+      "value": "10"
+    },
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "activities": {
+      "DlaR74796043b30c": {
+        "_id": "DlaR74796043b30c",
+        "type": "utility",
+        "consumption": {
+          "spellSlot": true,
+          "targets": []
+        }
+      }
+    },
+    "identifier": "wall-of-water",
+    "description": {
+      "value": "<p>Raise a wall or ring of water. Its area is difficult terrain; it hampers ranged weapons and fire, and can freeze against cold effects.</p>"
+    }
+  },
+  "_id": "DlaRe45b5f1f32e3",
+  "_key": "!items!DlaRe45b5f1f32e3",
+  "flags": {
+    "dnd-2014-automation": {
+      "originSpell": true,
+      "contentLocale": {
+        "name": "Стена воды",
+        "description": "<p>Создайте стену или кольцо воды. Пространство труднопроходимо, мешает стрелам и огню. Холод может заморозить часть стены.</p>"
+      }
+    }
+  }
+}

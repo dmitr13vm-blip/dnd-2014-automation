@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRb98dc2cdff47",
+  "_key": "!items!DlaRb98dc2cdff47",
+  "name": "Tinker",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/04.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-gnome-phb-tinker",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Use tinker tools and limited time and materials to create a harmless clockwork trinket.</p>"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Механик",
+        "description": "<p>С инструментами механика, временем и материалами создавайте безвредные заводные безделушки.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "gnome"
+    }
+  }
+}

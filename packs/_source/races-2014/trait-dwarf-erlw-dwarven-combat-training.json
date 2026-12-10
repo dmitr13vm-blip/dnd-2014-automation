@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRcd5f9ab4ee7b",
+  "_key": "!items!DlaRcd5f9ab4ee7b",
+  "name": "Dwarven Combat Training",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/01.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-dwarf-erlw-dwarven-combat-training",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Proficiency with battleaxe, handaxe, light hammer and warhammer.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Дварфья боевая подготовка",
+        "description": "<p>Владение боевым и ручным топором, лёгким и боевым молотом.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "dwarf"
+    }
+  }
+}

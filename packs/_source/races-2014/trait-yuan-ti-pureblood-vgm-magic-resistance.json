@@ -1,0 +1,35 @@
+{
+  "_id": "DlaR47856cad94db",
+  "_key": "!items!DlaR47856cad94db",
+  "name": "Magic Resistance",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/18.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-yuan-ti-pureblood-vgm-magic-resistance",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>This printing grants saving throw advantage against spells and other magical effects.</p>"
+    },
+    "source": {
+      "book": "VGM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Сопротивление магии",
+        "description": "<p>Преимущество на спасброски против заклинаний и других магических эффектов.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "yuan-ti-pureblood",
+      "speciesSave": {
+        "againstMagic": true
+      }
+    }
+  }
+}

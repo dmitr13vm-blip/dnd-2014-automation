@@ -1,0 +1,125 @@
+{
+  "_id": "DlaRc216611f4a9d",
+  "_key": "!items!DlaRc216611f4a9d",
+  "name": "Amethyst Draconic Ancestry",
+  "img": "modules/dnd-2014-automation/assets/races/08.webp",
+  "type": "feat",
+  "effects": [
+    {
+      "_id": "DlaR66860699ce8e",
+      "_key": "!items.effects!DlaRc216611f4a9d.DlaR66860699ce8e",
+      "name": "Аметистовый драконий предок",
+      "img": "modules/dnd-2014-automation/assets/races/08.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "force"
+          }
+        ]
+      }
+    }
+  ],
+  "system": {
+    "identifier": "breath-gem-amethyst",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Exhale force damage in a 15-foot cone. The save DC is 8 + Constitution modifier + proficiency, for half damage on a success. The initial 1d10 increases at higher levels.</p><p>Replace one attack. Uses equal proficiency per long rest.</p><p>Resistance to force damage.</p>"
+    },
+    "source": {
+      "book": "FTD",
+      "rules": "2014"
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "activities": {
+      "DlaRe8271980c088": {
+        "_id": "DlaRe8271980c088",
+        "name": "Breath Weapon",
+        "type": "save",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "8 + @abilities.con.mod + @prof"
+          }
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        },
+        "range": {
+          "units": "self",
+          "override": true
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "type": "creature"
+          },
+          "template": {
+            "type": "cone",
+            "size": "15",
+            "width": "",
+            "units": "ft"
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(1 + floor((@details.level + 1) / 6))d10"
+              },
+              "types": [
+                "force"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Аметистовый драконий предок",
+        "description": "<p>Дыхание наносит урон типа «силовой» в конусе 15 футов. Сл равна 8 + Телосложение + владение. Успешный спасбросок уменьшает урон вдвое. Базовый урон 1к10 растёт с уровнем.</p><p>Дыхание заменяет одну атаку. Число применений за продолжительный отдых равно владению.</p><p>Сопротивление урону типа «силовой».</p>",
+        "activities": {
+          "DlaRe8271980c088": "Дыхание"
+        }
+      },
+      "speciesActivity": "breath",
+      "speciesBreath": {
+        "damage": "force",
+        "group": "gem"
+      }
+    }
+  }
+}

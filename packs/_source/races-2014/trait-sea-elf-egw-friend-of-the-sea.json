@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRad873fc3d1fe",
+  "_key": "!items!DlaRad873fc3d1fe",
+  "name": "Friend of the Sea",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-sea-elf-egw-friend-of-the-sea",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You can communicate simple ideas to appropriate swimming creatures. It does not grant understanding of their replies.</p>"
+    },
+    "source": {
+      "book": "EGW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Друг моря",
+        "description": "<p>Можно передавать простые идеи подходящим плавающим существам. Их ответы вы автоматически не понимаете.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "sea-elf"
+    }
+  }
+}

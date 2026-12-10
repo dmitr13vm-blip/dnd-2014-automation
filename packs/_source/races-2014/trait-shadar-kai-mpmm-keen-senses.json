@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR44704bc62236",
+  "_key": "!items!DlaR44704bc62236",
+  "name": "Keen Senses",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-shadar-kai-mpmm-keen-senses",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You are proficient in Perception.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Обострённые чувства",
+        "description": "<p>Вы владеете Восприятием.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "shadar-kai"
+    }
+  }
+}

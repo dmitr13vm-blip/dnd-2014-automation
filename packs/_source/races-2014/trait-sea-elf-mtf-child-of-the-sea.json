@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRec7b6dc260e9",
+  "_key": "!items!DlaRec7b6dc260e9",
+  "name": "Child of the Sea",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-sea-elf-mtf-child-of-the-sea",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You breathe air and water. This version supplies the swimming speed and, where specified, cold resistance.</p>"
+    },
+    "source": {
+      "book": "MTF",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Дитя моря",
+        "description": "<p>Вы дышите воздухом и водой. Выбранная версия определяет плавание и, если предусмотрено, сопротивление холоду.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "sea-elf"
+    }
+  }
+}

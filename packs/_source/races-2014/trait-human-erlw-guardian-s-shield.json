@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRe4ad93196e8f",
+  "_key": "!items!DlaRe4ad93196e8f",
+  "name": "Guardian's Shield",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/00.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-human-erlw-guardian-s-shield",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Cast Shield with Wisdom once per long rest.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Щит стража",
+        "description": "<p>Применяйте «Щит» с Мудростью раз за продолжительный отдых.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "human"
+    }
+  }
+}

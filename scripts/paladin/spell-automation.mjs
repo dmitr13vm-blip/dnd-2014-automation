@@ -40,7 +40,7 @@ const active = effect => !effect.disabled && !effect.isSuppressed && !effect.sys
 
 export function moduleSpell(item) {
   if (!automationEnabled("spells", item)) return false;
-  if (item?.type === "feat" && item.getFlag?.(MODULE, "summonHealing")) return true;
+  if (item?.type === "feat" && (item.getFlag?.(MODULE, "summonHealing") || ["breath","heal"].includes(item.getFlag?.(MODULE, "speciesActivity")))) return true;
   return item?.type === "spell" && (item.pack === PACK || item._stats?.compendiumSource?.startsWith(`Compendium.${PACK}.`)
     || item.getFlag?.(MODULE, "featSpell") || item.getFlag?.(MODULE, "monkSpell") || item.getFlag?.(MODULE, "originSpell") || typeof item.getFlag?.(MODULE, "paladinSpell") === "boolean");
 }

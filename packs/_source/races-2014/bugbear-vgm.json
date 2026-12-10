@@ -1,0 +1,129 @@
+{
+  "_id": "DlaR681c5d7d5fab",
+  "_key": "!items!DlaR681c5d7d5fab",
+  "name": "Bugbear (VGM)",
+  "img": "modules/dnd-2014-automation/assets/races/11.webp",
+  "type": "race",
+  "system": {
+    "identifier": "bugbear-vgm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "bugbear"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "VGM",
+      "page": 119,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR5ea1edc0f85d": {
+        "_id": "DlaR5ea1edc0f85d",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 2,
+            "dex": 1,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR10f680363d8e": {
+        "_id": "DlaR10f680363d8e",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR5a53f8df9b03": {
+        "_id": "DlaR5a53f8df9b03",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:ste",
+            "languages:standard:common",
+            "languages:standard:goblin"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR539b8e860f1a": {
+        "_id": "DlaR539b8e860f1a",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRcf6300dea7e0",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRa5d5497514fc",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR8851901f0d9d",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRc7cbd1e50fc6",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Fixed Strength and Dexterity increases. Surprise Attack adds 2d6 once per combat if you hit a surprised target on your first turn.</p><p>Ability scores: STR +2, DEX +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Goblin.</p><ul><li><strong>Long-Limbed</strong> When you make a melee attack on your turn, reach for that attack is 5 feet longer.</li><li><strong>Powerful Build</strong> Count one size larger for carrying capacity and the weight you can push, drag or lift.</li><li><strong>Sneaky</strong> You are proficient in Stealth; in MPMM your body can fit through a Small creature&#x27;s space.</li><li><strong>Surprise Attack</strong> Add 2d6 to qualifying weapon hits. Early printings require a surprised target on your first turn; MPMM checks whether it has taken a turn in this combat.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "bugbear",
+        "book": "VGM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 119
+      },
+      "contentLocale": {
+        "name": "Медвежатник (VGM)",
+        "description": "<p>Фиксированные прибавки к Силе и Ловкости. Внезапная атака добавляет 2к6 один раз за бой при попадании по застигнутой врасплох цели в ваш первый ход.</p><p>Характеристики: СИЛ +2, ЛОВ +1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Гоблинский.</p><ul><li><strong>Длинные конечности</strong> При рукопашной атаке в свой ход её досягаемость увеличена на 5 футов.</li><li><strong>Могучее телосложение</strong> Для переноски, толкания, перетаскивания и подъёма груза считайтесь на категорию крупнее.</li><li><strong>Скрытный</strong> Владение Скрытностью. В MPMM вы также проходите через проёмы для Маленьких существ.</li><li><strong>Внезапная атака</strong> Добавьте 2к6 к подходящему попаданию. Ранние версии требуют застигнутую врасплох цель в ваш первый ход. MPMM проверяет, ходила ли цель в этом бою.</li></ul>"
+      }
+    }
+  }
+}

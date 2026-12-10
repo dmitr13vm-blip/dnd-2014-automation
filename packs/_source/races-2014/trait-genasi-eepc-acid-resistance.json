@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR53f518e75494",
+  "_key": "!items!DlaR53f518e75494",
+  "name": "Acid Resistance",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-genasi-eepc-acid-resistance",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You resist acid damage.</p>"
+    },
+    "source": {
+      "book": "EEPC",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Сопротивление кислоте",
+        "description": "<p>У вас сопротивление урону кислотой.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "genasi"
+    }
+  }
+}

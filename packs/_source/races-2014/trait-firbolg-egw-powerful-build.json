@@ -1,0 +1,50 @@
+{
+  "_id": "DlaRdb8978924c51",
+  "_key": "!items!DlaRdb8978924c51",
+  "name": "Powerful Build",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/25.webp",
+  "effects": [
+    {
+      "_id": "DlaR67037207b1cd",
+      "_key": "!items.effects!DlaRdb8978924c51.DlaR67037207b1cd",
+      "name": "Могучее телосложение",
+      "img": "modules/dnd-2014-automation/assets/races/25.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "flags.dnd5e.powerfulBuild",
+            "type": "override",
+            "value": "true"
+          }
+        ]
+      }
+    }
+  ],
+  "system": {
+    "identifier": "trait-firbolg-egw-powerful-build",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Count one size larger for carrying capacity and the weight you can push, drag or lift.</p>"
+    },
+    "source": {
+      "book": "EGW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Могучее телосложение",
+        "description": "<p>Для переноски, толкания, перетаскивания и подъёма груза считайтесь на категорию крупнее.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "firbolg"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRe7c4938c567a",
+  "_key": "!items!DlaRe7c4938c567a",
+  "name": "Specialized Design",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/30.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-warforged-erlw-specialized-design",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Choose proficiencies in the skill and tool categories offered in advancement.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Специализированная конструкция",
+        "description": "<p>Выберите владения навыками или инструментами, предложенные в окне развития.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "warforged"
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "_id": "DlaR8bf69f40e443",
+  "_key": "!items!DlaR8bf69f40e443",
+  "name": "Hobgoblin (MPMM)",
+  "img": "modules/dnd-2014-automation/assets/races/27.webp",
+  "type": "race",
+  "system": {
+    "identifier": "hobgoblin-mpmm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "hobgoblin"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "MPMM",
+      "page": 23,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR6cf54fe3ccd3": {
+        "_id": "DlaR6cf54fe3ccd3",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRefce0434eae1": {
+        "_id": "DlaRefce0434eae1",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRc89975215680": {
+        "_id": "DlaRc89975215680",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR2c72acc9aaf5": {
+        "_id": "DlaR2c72acc9aaf5",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR53efa4fd6438",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRdd53513a1a8a",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRb5d74a14750d",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Fey Ancestry, Fey Gift and Fortune from the Many. Resource uses scale with proficiency and Fortune is capped at +3.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><ul><li><strong>Fey Ancestry</strong> You have advantage on saving throws against charm. The ability to resist magical sleep applies when the printing grants it.</li><li><strong>Fey Gift</strong> Use Help as a bonus action, proficiency times per long rest. Starting at level 3 choose hospitality, passage or spite for an extra effect.</li><li><strong>Fortune from the Many</strong> On a failed attack, check or save, add the number of visible allies within 30 feet up to +3. Proficiency uses per long rest.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "hobgoblin",
+        "book": "MPMM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 23
+      },
+      "contentLocale": {
+        "name": "Хобгоблин (MPMM)",
+        "description": "<p>Наследие фей, Дар фей и Удача от многих. Число применений зависит от владения, бонус удачи до +3.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><ul><li><strong>Наследие фей</strong> Преимущество против очарования. Защита от магического сна действует в версиях, где она указана.</li><li><strong>Дар фей</strong> Помощь бонусным действием, число применений по владению за продолжительный отдых. С 3-го уровня выберите гостеприимство, переход или злобу для дополнительного эффекта.</li><li><strong>Удача от многих</strong> При провале атаки, проверки или спасброска добавьте число видимых союзников в 30 футах, максимум +3. Применений по владению за продолжительный отдых.</li></ul>"
+      }
+    }
+  }
+}

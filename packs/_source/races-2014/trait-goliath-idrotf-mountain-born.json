@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRbe3e62b0fa80",
+  "_key": "!items!DlaRbe3e62b0fa80",
+  "name": "Mountain Born",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/15.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-goliath-idrotf-mountain-born",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You are adapted to high altitude. Cold resistance applies in the printings that list it.</p>"
+    },
+    "source": {
+      "book": "IDROTF",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Рождённый в горах",
+        "description": "<p>Вы приспособлены к большой высоте. Сопротивление холоду действует в версиях, где оно указано.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "goliath"
+    }
+  }
+}

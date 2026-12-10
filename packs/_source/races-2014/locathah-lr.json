@@ -1,0 +1,131 @@
+{
+  "_id": "DlaR833415060148",
+  "_key": "!items!DlaR833415060148",
+  "name": "Locathah (LR)",
+  "img": "modules/dnd-2014-automation/assets/races/24.webp",
+  "type": "race",
+  "system": {
+    "identifier": "locathah-lr",
+    "type": {
+      "value": "humanoid",
+      "subtype": "locathah"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30,
+      "swim": 30
+    },
+    "source": {
+      "book": "LR",
+      "page": 24,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR9c7227d0a75b": {
+        "_id": "DlaR9c7227d0a75b",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 2,
+            "dex": 1,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRbd0ef9b14771": {
+        "_id": "DlaRbd0ef9b14771",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR4861736c03b4": {
+        "_id": "DlaR4861736c03b4",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:ath",
+            "skills:prc",
+            "languages:exotic:primordial:aquan",
+            "languages:standard:common"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR0fcc9bef4eac": {
+        "_id": "DlaR0fcc9bef4eac",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRe54917a6dc93",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR4bd980e71649",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR143c4344a321",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR4867f09b2049",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Ability scores: STR +2, DEX +1.</p><p>Movement: walk 30 ft, swim 30 ft.</p><p>Languages: Aquan, Common.</p><ul><li><strong>Natural Armor</strong> Your race supplies a native AC formula. Check the armor and shield conditions on the character sheet.</li><li><strong>Observant &amp; Athletic</strong> Proficiency with Athletics and Perception.</li><li><strong>Leviathan Will</strong> Advantage against charm, fear, paralysis, poison, stun and sleep.</li><li><strong>Limited Amphibiousness</strong> You breathe air and water, but need to be submerged at least once every four hours.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "locathah",
+        "book": "LR",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 24
+      },
+      "contentLocale": {
+        "name": "Локата (LR)",
+        "description": "<p>Характеристики: СИЛ +2, ЛОВ +1.</p><p>Скорости: ходьба 30 футов, плавание 30 футов.</p><p>Языки: Акван, Общий.</p><ul><li><strong>Природный доспех</strong> Раса даёт формулу КД. Условия брони и щита указаны в настройках КД на листе.</li><li><strong>Наблюдательный атлет</strong> Владение Атлетикой и Восприятием.</li><li><strong>Воля левиафана</strong> Преимущество против очарования, испуга, паралича, отравления, ошеломления и сна.</li><li><strong>Ограниченная земноводность</strong> Вы дышите воздухом и водой, но должны погружаться минимум раз за четыре часа.</li></ul>"
+      }
+    }
+  }
+}

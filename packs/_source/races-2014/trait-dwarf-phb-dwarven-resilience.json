@@ -1,0 +1,37 @@
+{
+  "_id": "DlaR10d4c0dbe704",
+  "_key": "!items!DlaR10d4c0dbe704",
+  "name": "Dwarven Resilience",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/01.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-dwarf-phb-dwarven-resilience",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Resistance to poison damage and advantage on saving throws against poison.</p>"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Дварфья стойкость",
+        "description": "<p>Сопротивление яду и преимущество на спасброски против него.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "dwarf",
+      "speciesSave": {
+        "statuses": [
+          "poisoned"
+        ]
+      }
+    }
+  }
+}

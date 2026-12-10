@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR9e01271e9c68",
+  "_key": "!items!DlaR9e01271e9c68",
+  "name": "Firbolg Magic",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/25.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-firbolg-egw-firbolg-magic",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Cast Detect Magic and Disguise Self with your racial casting ability. Your disguise can make you appear shorter than the spell normally allows.</p>"
+    },
+    "source": {
+      "book": "EGW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Магия фирболгов",
+        "description": "<p>Применяйте «Обнаружение магии» и «Маскировку» с расовой характеристикой. В облике можно выглядеть ниже, чем обычно позволяет заклинание.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "firbolg"
+    }
+  }
+}

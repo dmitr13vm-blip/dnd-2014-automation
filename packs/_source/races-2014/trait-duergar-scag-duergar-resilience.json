@@ -1,0 +1,40 @@
+{
+  "_id": "DlaRdf7f2256bb74",
+  "_key": "!items!DlaRdf7f2256bb74",
+  "name": "Duergar Resilience",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/01.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-duergar-scag-duergar-resilience",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Advantage against illusions and against being charmed, paralyzed or poisoned.</p>"
+    },
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Стойкость двергаров",
+        "description": "<p>Преимущество против иллюзий, очарования, паралича и отравления.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "duergar",
+      "speciesSave": {
+        "statuses": [
+          "charmed",
+          "paralyzed",
+          "poisoned"
+        ],
+        "illusions": true
+      }
+    }
+  }
+}

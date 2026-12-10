@@ -1,0 +1,50 @@
+{
+  "_id": "DlaRe5d0a22c6b58",
+  "_key": "!items!DlaRe5d0a22c6b58",
+  "name": "Lucky",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/03.webp",
+  "effects": [
+    {
+      "_id": "DlaR01ea44750473",
+      "_key": "!items.effects!DlaRe5d0a22c6b58.DlaR01ea44750473",
+      "name": "Везучий",
+      "img": "modules/dnd-2014-automation/assets/races/03.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "flags.dnd5e.halflingLucky",
+            "type": "override",
+            "value": "true"
+          }
+        ]
+      }
+    }
+  ],
+  "system": {
+    "identifier": "trait-halfling-scag-lucky",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Reroll a natural 1 on an attack, check or save and use the new result.</p>"
+    },
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Везучий",
+        "description": "<p>Перебросьте натуральную 1 на атаке, проверке или спасброске и используйте новый итог.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "halfling"
+    }
+  }
+}

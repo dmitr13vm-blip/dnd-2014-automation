@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR1ef9815f71f6",
+  "_key": "!items!DlaR1ef9815f71f6",
+  "name": "Flight",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/26.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-fairy-mpmm-flight",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Your species grants flight. The speed and armor restrictions follow the selected book.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Полёт",
+        "description": "<p>Раса даёт полёт. Скорость и ограничения доспехов зависят от выбранной книги.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "fairy"
+    }
+  }
+}

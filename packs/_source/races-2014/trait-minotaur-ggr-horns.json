@@ -1,0 +1,77 @@
+{
+  "_id": "DlaRa0d5d1c46231",
+  "_key": "!items!DlaRa0d5d1c46231",
+  "name": "Horns",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/19.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-minotaur-ggr-horns",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>A natural weapon using Strength. On a hit, it deals 1d6 + the modifier in piercing damage.</p>"
+    },
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaR12cb1f0c2e6a": {
+        "_id": "DlaR12cb1f0c2e6a",
+        "name": "Horns",
+        "type": "attack",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "attack": {
+          "ability": "str",
+          "type": {
+            "value": "melee",
+            "classification": "weapon"
+          }
+        },
+        "range": {
+          "units": "touch",
+          "override": true
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "type": "creature",
+            "count": "1"
+          }
+        },
+        "damage": {
+          "includeBase": false,
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 6,
+              "types": [
+                "piercing"
+              ],
+              "bonus": "@mod"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Рога",
+        "description": "<p>Природное оружие использует Силу. При попадании наносит 1к6 + модификатор урона типа «колющий».</p>",
+        "activities": {
+          "DlaR12cb1f0c2e6a": "Рога"
+        }
+      },
+      "speciesFamily": "minotaur",
+      "speciesActivity": "natural"
+    }
+  }
+}

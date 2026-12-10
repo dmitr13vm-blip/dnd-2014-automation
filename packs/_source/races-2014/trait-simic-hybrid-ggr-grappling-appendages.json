@@ -1,0 +1,77 @@
+{
+  "_id": "DlaR8e0c038101d2",
+  "_key": "!items!DlaR8e0c038101d2",
+  "name": "Grappling Appendages",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-simic-hybrid-ggr-grappling-appendages",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Gain two appendages that make d6 bludgeoning unarmed strikes. After hitting you can attempt a grapple as a bonus action.</p>"
+    },
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaRfd854601e8cf": {
+        "_id": "DlaRfd854601e8cf",
+        "name": "Grappling Appendages",
+        "type": "attack",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "attack": {
+          "ability": "str",
+          "type": {
+            "value": "melee",
+            "classification": "weapon"
+          }
+        },
+        "range": {
+          "units": "touch",
+          "override": true
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "type": "creature",
+            "count": "1"
+          }
+        },
+        "damage": {
+          "includeBase": false,
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 6,
+              "types": [
+                "bludgeoning"
+              ],
+              "bonus": "@mod"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Хватательные придатки",
+        "description": "<p>Два придатка позволяют делать безоружные атаки на к6 дробящего урона. После попадания можно попытаться схватить цель бонусным действием.</p>",
+        "activities": {
+          "DlaRfd854601e8cf": "Хватательные придатки"
+        }
+      },
+      "speciesFamily": "simic-hybrid",
+      "speciesActivity": "natural"
+    }
+  }
+}

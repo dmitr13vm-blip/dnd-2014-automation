@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRd9ee4191a04f",
+  "_key": "!items!DlaRd9ee4191a04f",
+  "name": "Silent Feathers",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/33.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-owlin-scc-silent-feathers",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Proficiency in Stealth.</p>"
+    },
+    "source": {
+      "book": "SCC",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Бесшумные перья",
+        "description": "<p>Владение Скрытностью.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "owlin"
+    }
+  }
+}

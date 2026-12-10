@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR1fbbe5895209",
+  "_key": "!items!DlaR1fbbe5895209",
+  "name": "Finder's Magic",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/00.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-human-erlw-finder-s-magic",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Cast Hunter&#x27;s Mark, and Locate Object from level 3, using Wisdom.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Магия поиска",
+        "description": "<p>«Метка охотника» и «Поиск предмета» с 3-го уровня, используя Мудрость.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "human"
+    }
+  }
+}

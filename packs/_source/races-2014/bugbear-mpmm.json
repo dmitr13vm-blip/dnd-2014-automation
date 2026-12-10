@@ -1,0 +1,144 @@
+{
+  "_id": "DlaR0eefea0df31f",
+  "_key": "!items!DlaR0eefea0df31f",
+  "name": "Bugbear (MPMM)",
+  "img": "modules/dnd-2014-automation/assets/races/11.webp",
+  "type": "race",
+  "system": {
+    "identifier": "bugbear-mpmm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "bugbear"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "MPMM",
+      "page": 8,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRc79f05a6ebb0": {
+        "_id": "DlaRc79f05a6ebb0",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR2643b112fe73": {
+        "_id": "DlaR2643b112fe73",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR1e592b8cc0c8": {
+        "_id": "DlaR1e592b8cc0c8",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:ste",
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR9ba2ff691ef6": {
+        "_id": "DlaR9ba2ff691ef6",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRfb0d729e17ba",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRb54cbf6cfcbc",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRc994e8b79d95",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRc41d617429f8",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRc02581b92607",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Choose ability increases. Surprise Attack works against targets that have yet to take a turn, and Fey Ancestry adds resistance to charm effects.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><ul><li><strong>Fey Ancestry</strong> You have advantage on saving throws against charm. The ability to resist magical sleep applies when the printing grants it.</li><li><strong>Long-Limbed</strong> When you make a melee attack on your turn, reach for that attack is 5 feet longer.</li><li><strong>Powerful Build</strong> Count one size larger for carrying capacity and the weight you can push, drag or lift.</li><li><strong>Sneaky</strong> You are proficient in Stealth; in MPMM your body can fit through a Small creature&#x27;s space.</li><li><strong>Surprise Attack</strong> Add 2d6 to qualifying weapon hits. Early printings require a surprised target on your first turn; MPMM checks whether it has taken a turn in this combat.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "bugbear",
+        "book": "MPMM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 8
+      },
+      "contentLocale": {
+        "name": "Медвежатник (MPMM)",
+        "description": "<p>Прибавки на выбор. Внезапная атака действует против тех, кто ещё не ходил, а «Наследие фей» даёт преимущество против очарования.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><ul><li><strong>Наследие фей</strong> Преимущество против очарования. Защита от магического сна действует в версиях, где она указана.</li><li><strong>Длинные конечности</strong> При рукопашной атаке в свой ход её досягаемость увеличена на 5 футов.</li><li><strong>Могучее телосложение</strong> Для переноски, толкания, перетаскивания и подъёма груза считайтесь на категорию крупнее.</li><li><strong>Скрытный</strong> Владение Скрытностью. В MPMM вы также проходите через проёмы для Маленьких существ.</li><li><strong>Внезапная атака</strong> Добавьте 2к6 к подходящему попаданию. Ранние версии требуют застигнутую врасплох цель в ваш первый ход. MPMM проверяет, ходила ли цель в этом бою.</li></ul>"
+      }
+    }
+  }
+}

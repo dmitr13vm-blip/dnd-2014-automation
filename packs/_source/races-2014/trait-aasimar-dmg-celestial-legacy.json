@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR5544677c5c1c",
+  "_key": "!items!DlaR5544677c5c1c",
+  "name": "Celestial Legacy",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/10.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-aasimar-dmg-celestial-legacy",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Light is available immediately, Lesser Restoration at level 3 and Daylight at level 5. Charisma is the casting ability.</p>"
+    },
+    "source": {
+      "book": "DMG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Небесное наследие",
+        "description": "<p>«Свет» сразу, «Малое восстановление» с 3-го уровня и «Дневной свет» с 5-го. Заклинания используют Харизму.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "aasimar"
+    }
+  }
+}

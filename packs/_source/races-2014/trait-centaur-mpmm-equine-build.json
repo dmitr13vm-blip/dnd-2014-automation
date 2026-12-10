@@ -1,0 +1,50 @@
+{
+  "_id": "DlaR7528dbdd9732",
+  "_key": "!items!DlaR7528dbdd9732",
+  "name": "Equine Build",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/12.webp",
+  "effects": [
+    {
+      "_id": "DlaR6375e1c0a8cc",
+      "_key": "!items.effects!DlaR7528dbdd9732.DlaR6375e1c0a8cc",
+      "name": "Лошадиное телосложение",
+      "img": "modules/dnd-2014-automation/assets/races/12.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "flags.dnd5e.powerfulBuild",
+            "type": "override",
+            "value": "true"
+          }
+        ]
+      }
+    }
+  ],
+  "system": {
+    "identifier": "trait-centaur-mpmm-equine-build",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Count one size larger for carrying and moving loads. Climbing using hands and feet costs extra movement.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Лошадиное телосложение",
+        "description": "<p>Для переноски и перемещения груза считайтесь на категорию крупнее. Лазание на руках и ногах требует дополнительного перемещения.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "centaur"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "DlaR677b33f78267",
+  "_key": "!items!DlaR677b33f78267",
+  "name": "Mirthful Leaps",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/21.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-satyr-mot-mirthful-leaps",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>When you jump, add a d8 to your jumping distance, still limited by remaining movement.</p>"
+    },
+    "source": {
+      "book": "MOT",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Весёлые прыжки",
+        "description": "<p>При прыжке добавьте к8 к дальности, в пределах оставшегося перемещения.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "satyr",
+      "speciesTrait": "mirthful-leaps"
+    }
+  }
+}

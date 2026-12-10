@@ -1,0 +1,163 @@
+{
+  "_id": "DlaR7f70baafd422",
+  "_key": "!items!DlaR7f70baafd422",
+  "name": "Sea Elf (MPMM)",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "type": "race",
+  "system": {
+    "identifier": "sea-elf-mpmm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "sea-elf"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30,
+      "swim": "@attributes.movement.walk"
+    },
+    "source": {
+      "book": "MPMM",
+      "page": 30,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR488296f321eb": {
+        "_id": "DlaR488296f321eb",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRf29cbc247328": {
+        "_id": "DlaRf29cbc247328",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR9535c27eca05": {
+        "_id": "DlaR9535c27eca05",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:prc",
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR8272ef38b48a": {
+        "_id": "DlaR8272ef38b48a",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR0151b469f515",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR383312927601",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR90fcf4cfdd95",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRa85d24d49215",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR7cdab7b0d99f",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Flexible increases and languages. Swim speed tracks walking speed, and the sea elf gains cold resistance.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft, swim matches walking. Darkvision 60 ft.</p><p>Languages: Common.</p><ul><li><strong>Child of the Sea</strong> You breathe air and water. This version supplies the swimming speed and, where specified, cold resistance.</li><li><strong>Fey Ancestry</strong> You have advantage on saving throws against charm. The ability to resist magical sleep applies when the printing grants it.</li><li><strong>Friend of the Sea</strong> You can communicate simple ideas to appropriate swimming creatures. It does not grant understanding of their replies.</li><li><strong>Keen Senses</strong> You are proficient in Perception.</li><li><strong>Trance</strong> Meditate for four hours instead of sleeping. Later printings may also grant temporary weapon or tool proficiencies.</li></ul>"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaRf225d158dcd8",
+      "_key": "!items.effects!DlaR7f70baafd422.DlaRf225d158dcd8",
+      "name": "Sea Elf",
+      "img": "modules/dnd-2014-automation/assets/races/02.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "cold"
+          }
+        ]
+      }
+    }
+  ],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "sea-elf",
+        "book": "MPMM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 30
+      },
+      "contentLocale": {
+        "name": "Морской эльф (MPMM)",
+        "description": "<p>Гибкие прибавки и языки. Плавание равно ходьбе, есть сопротивление холоду.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов, плавание равно ходьбе. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><ul><li><strong>Дитя моря</strong> Вы дышите воздухом и водой. Выбранная версия определяет плавание и, если предусмотрено, сопротивление холоду.</li><li><strong>Наследие фей</strong> Преимущество против очарования. Защита от магического сна действует в версиях, где она указана.</li><li><strong>Друг моря</strong> Можно передавать простые идеи подходящим плавающим существам. Их ответы вы автоматически не понимаете.</li><li><strong>Обострённые чувства</strong> Вы владеете Восприятием.</li><li><strong>Транс</strong> Медитируйте четыре часа вместо сна. Поздние версии также могут давать временные владения оружием и инструментами.</li></ul>"
+      }
+    }
+  }
+}

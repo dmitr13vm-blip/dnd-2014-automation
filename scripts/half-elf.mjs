@@ -34,7 +34,7 @@ const RACE = "DlaHalfElf000001";
 const lineage = item => item?.type === "race" && (item.system.identifier === "half-elf"
   || item.system.identifier?.startsWith("half-elf-"));
 const catalogue = item => automationEnabled("origins", item) && lineage(item) && item.getFlag(MODULE, "halfElfHeritages");
-const ownsLineage = item => automationEnabled("origins", item) && lineage(item) && (item.getFlag(MODULE, "contentLocale")
+const ownsLineage = item => automationEnabled("origins", item) && lineage(item) && !item.getFlag(MODULE,"speciesEdition") && (item.getFlag(MODULE, "contentLocale")
   || item._stats?.compendiumSource?.startsWith(`Compendium.${PACK}.`));
 
 export function heritageManager(actor, data, existing) {
@@ -53,7 +53,10 @@ export function heritageManager(actor, data, existing) {
 async function chooseHalfElf(actor, item, existing) {
   item = catalogue(item) ? item : await game.packs.get(PACK)?.getDocument(RACE);
   if (!item || (existing ? !actor.items.has(existing.id) : actor.itemTypes.race.length)) return;
-  const choices = Object.keys(races).filter(key => ruleValue("half-elf", key, existing ?? item))
+  const separateMarks = game.packs.get(`${MODULE}.races-2014`);
+  const chosenMark = existing?.getFlag(MODULE, "halfElfHeritage")?.heritage;
+  const choices = Object.keys(races).filter(key => ruleValue("half-elf", key, existing ?? item)
+    && (!separateMarks || !["detection", "storm"].includes(key) || key === chosenMark))
     .map(key => [key, local(`Heritage.${key}`)]);
   if (!choices.length) return warn("NoHeritages");
   const response = await form(item.name, select("heritage", local("ChooseHeritage"), choices), { modal: true });

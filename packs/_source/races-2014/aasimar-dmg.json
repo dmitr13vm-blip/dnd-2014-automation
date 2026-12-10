@@ -1,0 +1,227 @@
+{
+  "_id": "DlaR98e082f2bc22",
+  "_key": "!items!DlaR98e082f2bc22",
+  "name": "Aasimar (DMG)",
+  "img": "modules/dnd-2014-automation/assets/races/10.webp",
+  "type": "race",
+  "system": {
+    "identifier": "aasimar-dmg",
+    "type": {
+      "value": "humanoid",
+      "subtype": "aasimar"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "DMG",
+      "page": 286,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR173bfaf36ca8": {
+        "_id": "DlaR173bfaf36ca8",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00015",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "cha"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 3,
+        "title": ""
+      },
+      "DlaR12a7d88208bc": {
+        "_id": "DlaR12a7d88208bc",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00227",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "cha"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 5,
+        "title": ""
+      },
+      "DlaR781263483937": {
+        "_id": "DlaR781263483937",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00101",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "cha"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRba6037a7d819": {
+        "_id": "DlaRba6037a7d819",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 1,
+            "cha": 2
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR101c2da7f3a5": {
+        "_id": "DlaR101c2da7f3a5",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR171ddec440fa": {
+        "_id": "DlaR171ddec440fa",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common",
+            "languages:exotic:celestial"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR8eabae479319": {
+        "_id": "DlaR8eabae479319",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR9ee28f1274b1",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR5544677c5c1c",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Dungeon Master&#x27;s Workshop example. Wisdom +1 and Charisma +2. Light, Lesser Restoration at 3 and Daylight at 5. Celestial resistance and darkvision.</p><p>Ability scores: WIS +1, CHA +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Celestial.</p><p>Racial spellcasting: Lesser Restoration (level 3), Daylight (level 5), Light (level 1).</p><ul><li><strong>Celestial Resistance</strong> You resist necrotic and radiant damage.</li><li><strong>Celestial Legacy</strong> Light is available immediately, Lesser Restoration at level 3 and Daylight at level 5. Charisma is the casting ability.</li></ul>"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaR50632c26320e",
+      "_key": "!items.effects!DlaR98e082f2bc22.DlaR50632c26320e",
+      "name": "Aasimar",
+      "img": "modules/dnd-2014-automation/assets/races/10.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "necrotic"
+          },
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "radiant"
+          }
+        ]
+      }
+    }
+  ],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "aasimar",
+        "book": "DMG",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 286
+      },
+      "contentLocale": {
+        "name": "Аасимар (DMG)",
+        "description": "<p>Пример расы из мастерской ведущего. Мудрость +1 и Харизма +2. «Свет», «Малое восстановление» с 3-го и «Дневной свет» с 5-го уровня. Небесное сопротивление и тёмное зрение.</p><p>Характеристики: МДР +1, ХАР +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Небесный.</p><p>Расовые заклинания: Малое восстановление (уровень 3), Дневной свет (уровень 5), Свет (уровень 1).</p><ul><li><strong>Небесное сопротивление</strong> Сопротивление некротическому урону и излучению.</li><li><strong>Небесное наследие</strong> «Свет» сразу, «Малое восстановление» с 3-го уровня и «Дневной свет» с 5-го. Заклинания используют Харизму.</li></ul>"
+      }
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "_id": "DlaR52d4b95b6610",
+  "_key": "!items!DlaR52d4b95b6610",
+  "name": "Verdan (AI)",
+  "img": "modules/dnd-2014-automation/assets/races/14.webp",
+  "type": "race",
+  "system": {
+    "identifier": "verdan-ai",
+    "type": {
+      "value": "humanoid",
+      "subtype": "verdan"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "AI",
+      "page": 72,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRad404a3f04cd": {
+        "_id": "DlaRad404a3f04cd",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 1,
+            "int": 0,
+            "wis": 0,
+            "cha": 2
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRaef6ad5773cd": {
+        "_id": "DlaRaef6ad5773cd",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR78b0fc6c2d8a": {
+        "_id": "DlaR78b0fc6c2d8a",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 5,
+        "title": "Growth"
+      },
+      "DlaRd61ee7ac8a2f": {
+        "_id": "DlaRd61ee7ac8a2f",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:per",
+            "languages:standard:common",
+            "languages:standard:goblin"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:standard:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRfd73f6b45e1b": {
+        "_id": "DlaRfd73f6b45e1b",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR574c224c9ce8",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR4c0bd19fc296",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR0ce097e2243d",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRe98f1ae06421",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Ability scores: CON +1, CHA +2.</p><p>Movement: walk 30 ft.</p><p>Languages: Common, Goblin.</p><ul><li><strong>Black Blood Healing</strong> When a short-rest Hit Die shows 1 or 2, reroll it and use the new result.</li><li><strong>Limited Telepathy</strong> Communicate simple ideas telepathically with a creature you see within 30 feet that understands a language.</li><li><strong>Persuasive</strong> Proficiency in Persuasion.</li><li><strong>Telepathic Insight</strong> Advantage on Wisdom and Charisma saves.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "verdan",
+        "book": "AI",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 72
+      },
+      "contentLocale": {
+        "name": "Вердан (AI)",
+        "description": "<p>Характеристики: ТЕЛ +1, ХАР +2.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий, Гоблинский.</p><ul><li><strong>Чёрная кровь</strong> Если при коротком отдыхе на кости хитов выпало 1 или 2, перебросьте её и используйте новый результат.</li><li><strong>Ограниченная телепатия</strong> Телепатически передавайте простые мысли видимому существу в 30 футах, знающему хотя бы один язык.</li><li><strong>Убедительность</strong> Владение Убеждением.</li><li><strong>Телепатическая проницательность</strong> Преимущество на спасброски Мудрости и Харизмы.</li></ul>"
+      }
+    }
+  }
+}

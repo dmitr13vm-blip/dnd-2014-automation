@@ -1,0 +1,138 @@
+{
+  "_id": "DlaR33acfa7af9e9",
+  "_key": "!items!DlaR33acfa7af9e9",
+  "name": "Owlin (SCC)",
+  "img": "modules/dnd-2014-automation/assets/races/33.webp",
+  "type": "race",
+  "system": {
+    "identifier": "owlin-scc",
+    "type": {
+      "value": "humanoid",
+      "subtype": "owlin"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 120
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30,
+      "fly": "@attributes.movement.walk"
+    },
+    "source": {
+      "book": "SCC",
+      "page": 29,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR6898597ec6fd": {
+        "_id": "DlaR6898597ec6fd",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRdf017044a710": {
+        "_id": "DlaRdf017044a710",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm",
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR7a14fc83f227": {
+        "_id": "DlaR7a14fc83f227",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:ste",
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRc2a242ab168b": {
+        "_id": "DlaRc2a242ab168b",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR8627519c5123",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRd9ee4191a04f",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft, fly matches walking. Darkvision 120 ft.</p><p>Languages: Common.</p><ul><li><strong>Flight</strong> Your species grants flight. The speed and armor restrictions follow the selected book.</li><li><strong>Silent Feathers</strong> Proficiency in Stealth.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "owlin",
+        "book": "SCC",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "flightArmor": [
+            "medium",
+            "heavy"
+          ],
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 29
+      },
+      "contentLocale": {
+        "name": "Совлин (SCC)",
+        "description": "<p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов, полёт равно ходьбе. Тёмное зрение 120 футов.</p><p>Языки: Общий.</p><ul><li><strong>Полёт</strong> Раса даёт полёт. Скорость и ограничения доспехов зависят от выбранной книги.</li><li><strong>Бесшумные перья</strong> Владение Скрытностью.</li></ul>"
+      }
+    }
+  }
+}

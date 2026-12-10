@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR5398c2efcd34",
+  "_key": "!items!DlaR5398c2efcd34",
+  "name": "Cat's Talent",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/22.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-tabaxi-mpmm-cat-s-talent",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You gain proficiency in Perception and Stealth.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Кошачьи таланты",
+        "description": "<p>Вы владеете Восприятием и Скрытностью.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "tabaxi"
+    }
+  }
+}

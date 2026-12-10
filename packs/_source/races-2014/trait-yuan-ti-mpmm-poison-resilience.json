@@ -1,0 +1,37 @@
+{
+  "_id": "DlaR0cb816d0993e",
+  "_key": "!items!DlaR0cb816d0993e",
+  "name": "Poison Resilience",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/18.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-yuan-ti-mpmm-poison-resilience",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Resist poison damage and have advantage against being poisoned.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Устойчивость к яду",
+        "description": "<p>Сопротивление яду и преимущество против отравления.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "yuan-ti",
+      "speciesSave": {
+        "statuses": [
+          "poisoned"
+        ]
+      }
+    }
+  }
+}

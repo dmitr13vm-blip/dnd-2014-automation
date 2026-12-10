@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR7ced71ab7ba2",
+  "_key": "!items!DlaR7ced71ab7ba2",
+  "name": "Manta Glide",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-simic-hybrid-ggr-manta-glide",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>When falling, subtract up to 100 feet from the fall and move 2 feet horizontally for every foot descended.</p>"
+    },
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Планирование манты",
+        "description": "<p>При падении вычтите до 100 футов и переместитесь горизонтально на 2 фута за фут снижения.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "simic-hybrid"
+    }
+  }
+}

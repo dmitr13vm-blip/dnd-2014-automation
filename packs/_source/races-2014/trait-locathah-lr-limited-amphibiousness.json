@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR4867f09b2049",
+  "_key": "!items!DlaR4867f09b2049",
+  "name": "Limited Amphibiousness",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/24.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-locathah-lr-limited-amphibiousness",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You breathe air and water, but need to be submerged at least once every four hours.</p>"
+    },
+    "source": {
+      "book": "LR",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Ограниченная земноводность",
+        "description": "<p>Вы дышите воздухом и водой, но должны погружаться минимум раз за четыре часа.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "locathah"
+    }
+  }
+}

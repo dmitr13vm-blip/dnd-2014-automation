@@ -1,0 +1,50 @@
+{
+  "_id": "DlaR920447d64f94",
+  "_key": "!items!DlaR920447d64f94",
+  "name": "Underwater Adaptation",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "effects": [
+    {
+      "_id": "DlaRda4d2516af4a",
+      "_key": "!items.effects!DlaR920447d64f94.DlaRda4d2516af4a",
+      "name": "Подводное приспособление",
+      "img": "modules/dnd-2014-automation/assets/races/31.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.swim",
+            "type": "override",
+            "value": "@attributes.movement.walk"
+          }
+        ]
+      }
+    }
+  ],
+  "system": {
+    "identifier": "trait-simic-hybrid-ggr-underwater-adaptation",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You breathe air and water and swim at your walking speed.</p>"
+    },
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Подводное приспособление",
+        "description": "<p>Вы дышите воздухом и водой, плаваете со скоростью ходьбы.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "simic-hybrid"
+    }
+  }
+}

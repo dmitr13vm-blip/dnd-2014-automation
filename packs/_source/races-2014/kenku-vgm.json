@@ -1,0 +1,134 @@
+{
+  "_id": "DlaR632f404cf311",
+  "_key": "!items!DlaR632f404cf311",
+  "name": "Kenku (VGM)",
+  "img": "modules/dnd-2014-automation/assets/races/16.webp",
+  "type": "race",
+  "system": {
+    "identifier": "kenku-vgm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "kenku"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "VGM",
+      "page": 109,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR82725d333d05": {
+        "_id": "DlaR82725d333d05",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 2,
+            "con": 0,
+            "int": 0,
+            "wis": 1,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR09dac7567bb9": {
+        "_id": "DlaR09dac7567bb9",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR4ba99e00f77a": {
+        "_id": "DlaR4ba99e00f77a",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common",
+            "languages:exotic:primordial:auran"
+          ],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "skills:acr",
+                "skills:dec",
+                "skills:slt",
+                "skills:ste"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR7568d69bbdeb": {
+        "_id": "DlaR7568d69bbdeb",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR6241a7556674",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR16bc896c9297",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRaf26f689fae0",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Fixed Dexterity and Wisdom. Forgery and Mimicry, with the original restriction on speaking and the choice of two training skills.</p><p>Ability scores: DEX +2, WIS +1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common, Auran.</p><ul><li><strong>Expert Forgery</strong> You can replicate another creature&#x27;s handwriting and craftwork with advantage.</li><li><strong>Kenku Training</strong> Choose two skills from Acrobatics, Deception, Stealth and Sleight of Hand.</li><li><strong>Mimicry</strong> Imitate sounds and voices you heard. A listener can identify the imitation with Insight under the rules of the book.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "kenku",
+        "book": "VGM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 109
+      },
+      "contentLocale": {
+        "name": "Кенку (VGM)",
+        "description": "<p>Фиксированные Ловкость и Мудрость. Подделка и подражание со старым ограничением речи и двумя навыками на выбор.</p><p>Характеристики: ЛОВ +2, МДР +1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий, Ауран.</p><ul><li><strong>Искусная подделка</strong> Копируйте чужой почерк и работу с преимуществом.</li><li><strong>Подготовка кенку</strong> Выберите два навыка из Акробатики, Обмана, Скрытности и Ловкости рук.</li><li><strong>Подражание</strong> Подражайте услышанным голосам и звукам. Слушатель может распознать подражание проверкой Проницательности.</li></ul>"
+      }
+    }
+  }
+}

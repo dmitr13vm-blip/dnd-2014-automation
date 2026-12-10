@@ -1,0 +1,135 @@
+{
+  "_id": "DlaRb46ddcad1e40",
+  "_key": "!items!DlaRb46ddcad1e40",
+  "name": "Goblin (MPMM)",
+  "img": "modules/dnd-2014-automation/assets/races/14.webp",
+  "type": "race",
+  "system": {
+    "identifier": "goblin-mpmm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "goblin"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "MPMM",
+      "page": 20,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRba5dbf93d498": {
+        "_id": "DlaRba5dbf93d498",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRef368fb6851a": {
+        "_id": "DlaRef368fb6851a",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR7fb6c1cf4e00": {
+        "_id": "DlaR7fb6c1cf4e00",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRc3e16e81e0bb": {
+        "_id": "DlaRc3e16e81e0bb",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRbe541248393b",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRa0f6574c05bd",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR5ce78743a3f4",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Fey Ancestry and flexible increases. Fury of the Small adds proficiency bonus damage, once per turn, with proficiency uses per long rest.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><ul><li><strong>Fey Ancestry</strong> You have advantage on saving throws against charm. The ability to resist magical sleep applies when the printing grants it.</li><li><strong>Fury of the Small</strong> On dealing damage to a larger target, optionally add bonus damage. The amount and number of uses depend on the printing.</li><li><strong>Nimble Escape</strong> Hide or Disengage as a bonus action.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "goblin",
+        "book": "MPMM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 20
+      },
+      "contentLocale": {
+        "name": "Гоблин (MPMM)",
+        "description": "<p>Наследие фей и гибкие прибавки. «Ярость маленьких» добавляет бонус владения к урону, раз за ход и число раз по владению за продолжительный отдых.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><ul><li><strong>Наследие фей</strong> Преимущество против очарования. Защита от магического сна действует в версиях, где она указана.</li><li><strong>Ярость маленьких</strong> При нанесении урона более крупной цели можно добавить урон. Его величина и количество применений зависят от книги.</li><li><strong>Проворный побег</strong> Можно Спрятаться или Отойти бонусным действием.</li></ul>"
+      }
+    }
+  }
+}

@@ -1,0 +1,815 @@
+{
+  "_id": "DlaR24088433beae",
+  "_key": "!items!DlaR24088433beae",
+  "name": "Genasi (EEPC)",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "type": "race",
+  "system": {
+    "identifier": "genasi-eepc",
+    "type": {
+      "value": "humanoid",
+      "subtype": "genasi"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "EEPC",
+      "page": 9,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRc63ff83a5f86": {
+        "_id": "DlaRc63ff83a5f86",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF2a57376b0e3e",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "con"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR8334e79cf3b6": {
+        "_id": "DlaR8334e79cf3b6",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 1,
+            "con": 2,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRab4d35da7a7b": {
+        "_id": "DlaRab4d35da7a7b",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRc0cf39d6b3d2": {
+        "_id": "DlaRc0cf39d6b3d2",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common",
+            "languages:exotic:primordial"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRdb3e66efee1c": {
+        "_id": "DlaRdb3e66efee1c",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRb98771507bf4",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR27cd92abb65d",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Choose the ancestry or heritage for this book when adding the race.</p><h3>Air</h3><p>All four elements share Constitution +2 and gain a fixed secondary increase. Their innate magic uses Constitution. Air gets Levitate and Earth gets Pass without Trace immediately.</p><p>Selected: Air</p><p>Ability scores: CON +2, DEX +1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common, Primordial.</p><p>Racial spellcasting: Levitate (level 1).</p><ul><li><strong>Unending Breath</strong> You can hold your breath indefinitely while not incapacitated.</li><li><strong>Mingle with the Wind</strong> Grants the air genasi spell list from the selected book. The early version grants Levitate immediately.</li></ul><h3>Earth</h3><p>All four elements share Constitution +2 and gain a fixed secondary increase. Their innate magic uses Constitution. Air gets Levitate and Earth gets Pass without Trace immediately.</p><p>Selected: Earth</p><p>Ability scores: CON +2, STR +1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common, Primordial.</p><p>Racial spellcasting: Pass without Trace (level 1).</p><ul><li><strong>Earth Walk</strong> Earth-based difficult terrain is easier for you to cross under the movement rules of this book.</li><li><strong>Merge with Stone</strong> Cast Pass without Trace; the modernized legacy printing also supplies Blade Ward, including limited bonus-action castings.</li></ul><h3>Fire</h3><p>All four elements share Constitution +2 and gain a fixed secondary increase. Their innate magic uses Constitution. Air gets Levitate and Earth gets Pass without Trace immediately.</p><p>Selected: Fire</p><p>Ability scores: CON +2, INT +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Primordial.</p><p>Racial spellcasting: Burning Hands (level 3), Produce Flame (level 1).</p><ul><li><strong>Fire Resistance</strong> You resist fire damage.</li><li><strong>Reach to the Blaze</strong> Your fire ancestry grants the listed fire cantrip and levelled spells.</li></ul><h3>Water</h3><p>All four elements share Constitution +2 and gain a fixed secondary increase. Their innate magic uses Constitution. Air gets Levitate and Earth gets Pass without Trace immediately.</p><p>Selected: Water</p><p>Ability scores: CON +2, WIS +1.</p><p>Movement: walk 30 ft, swim 30 ft.</p><p>Languages: Common, Primordial.</p><p>Racial spellcasting: Create or Destroy Water (level 3), Shape Water (level 1).</p><ul><li><strong>Acid Resistance</strong> You resist acid damage.</li><li><strong>Amphibious</strong> You can breathe both air and water.</li><li><strong>Call to the Wave</strong> Your ancestry grants water-themed innate spells. The list depends on the book.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "genasi",
+        "book": "EEPC",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 9
+      },
+      "contentLocale": {
+        "name": "Генази (EEPC)",
+        "description": "<p>При добавлении расы выберите наследие или подрасу из этой книги.</p><h3>Воздух</h3><p>У всех четырёх стихий Телосложение +2 и фиксированная вторая прибавка. Магия использует Телосложение. Воздух сразу получает «Левитацию», земля «Бесследное передвижение».</p><p>Выбрано: Воздух</p><p>Характеристики: ТЕЛ +2, ЛОВ +1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий, Первичный.</p><p>Расовые заклинания: Левитация (уровень 1).</p><ul><li><strong>Бесконечное дыхание</strong> Можете задерживать дыхание без ограничения, пока дееспособны.</li><li><strong>Слияние с ветром</strong> Даёт заклинания воздушного генази из выбранной книги. Ранняя версия сразу даёт «Левитацию».</li></ul><h3>Земля</h3><p>У всех четырёх стихий Телосложение +2 и фиксированная вторая прибавка. Магия использует Телосложение. Воздух сразу получает «Левитацию», земля «Бесследное передвижение».</p><p>Выбрано: Земля</p><p>Характеристики: ТЕЛ +2, СИЛ +1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий, Первичный.</p><p>Расовые заклинания: Бесследное передвижение (уровень 1).</p><ul><li><strong>Хождение по земле</strong> Вам легче пересекать земляную и каменистую труднопроходимую местность по правилам этой книги.</li><li><strong>Слияние с камнем</strong> Применяйте «Бесследное передвижение». Обновлённая версия также даёт «Защиту от оружия», которую ограниченно можно накладывать бонусным действием.</li></ul><h3>Огонь</h3><p>У всех четырёх стихий Телосложение +2 и фиксированная вторая прибавка. Магия использует Телосложение. Воздух сразу получает «Левитацию», земля «Бесследное передвижение».</p><p>Выбрано: Огонь</p><p>Характеристики: ТЕЛ +2, ИНТ +1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Первичный.</p><p>Расовые заклинания: Огненные ладони (уровень 3), Сотворение пламени (уровень 1).</p><ul><li><strong>Сопротивление огню</strong> Сопротивление урону огнём.</li><li><strong>Прикосновение к пламени</strong> Огненное наследие даёт указанный заговор и заклинания огня.</li></ul><h3>Вода</h3><p>У всех четырёх стихий Телосложение +2 и фиксированная вторая прибавка. Магия использует Телосложение. Воздух сразу получает «Левитацию», земля «Бесследное передвижение».</p><p>Выбрано: Вода</p><p>Характеристики: ТЕЛ +2, МДР +1.</p><p>Скорости: ходьба 30 футов, плавание 30 футов.</p><p>Языки: Общий, Первичный.</p><p>Расовые заклинания: Сотворение или уничтожение воды (уровень 3), Формование воды (уровень 1).</p><ul><li><strong>Сопротивление кислоте</strong> У вас сопротивление урону кислотой.</li><li><strong>Земноводный</strong> Вы можете дышать воздухом и водой.</li><li><strong>Зов волны</strong> Наследие даёт врождённую магию воды. Список зависит от выбранной книги.</li></ul>"
+      },
+      "speciesVariants": {
+        "air": {
+          "system": {
+            "identifier": "genasi-eepc",
+            "type": {
+              "value": "humanoid",
+              "subtype": "genasi"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": null
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "EEPC",
+              "page": 9,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaRc63ff83a5f86": {
+                "_id": "DlaRc63ff83a5f86",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF2a57376b0e3e",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "con"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR8334e79cf3b6": {
+                "_id": "DlaR8334e79cf3b6",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 1,
+                    "con": 2,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRab4d35da7a7b": {
+                "_id": "DlaRab4d35da7a7b",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRc0cf39d6b3d2": {
+                "_id": "DlaRc0cf39d6b3d2",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common",
+                    "languages:exotic:primordial"
+                  ],
+                  "choices": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRdb3e66efee1c": {
+                "_id": "DlaRdb3e66efee1c",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRb98771507bf4",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR27cd92abb65d",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>All four elements share Constitution +2 and gain a fixed secondary increase. Their innate magic uses Constitution. Air gets Levitate and Earth gets Pass without Trace immediately.</p><p>Selected: Air</p><p>Ability scores: CON +2, DEX +1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common, Primordial.</p><p>Racial spellcasting: Levitate (level 1).</p><ul><li><strong>Unending Breath</strong> You can hold your breath indefinitely while not incapacitated.</li><li><strong>Mingle with the Wind</strong> Grants the air genasi spell list from the selected book. The early version grants Levitate immediately.</li></ul>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "genasi",
+              "book": "EEPC",
+              "option": "air",
+              "label": "Air",
+              "labelRu": "Воздух",
+              "traits": {},
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 9
+            },
+            "contentLocale": {
+              "name": "Генази (EEPC)",
+              "description": "<p>У всех четырёх стихий Телосложение +2 и фиксированная вторая прибавка. Магия использует Телосложение. Воздух сразу получает «Левитацию», земля «Бесследное передвижение».</p><p>Выбрано: Воздух</p><p>Характеристики: ТЕЛ +2, ЛОВ +1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий, Первичный.</p><p>Расовые заклинания: Левитация (уровень 1).</p><ul><li><strong>Бесконечное дыхание</strong> Можете задерживать дыхание без ограничения, пока дееспособны.</li><li><strong>Слияние с ветром</strong> Даёт заклинания воздушного генази из выбранной книги. Ранняя версия сразу даёт «Левитацию».</li></ul>"
+            }
+          }
+        },
+        "earth": {
+          "system": {
+            "identifier": "genasi-eepc",
+            "type": {
+              "value": "humanoid",
+              "subtype": "genasi"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": null
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "EEPC",
+              "page": 9,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaRfb739ceda018": {
+                "_id": "DlaRfb739ceda018",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.monk-2014.Item.DlaM084078f4aa03",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "con"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR7e9a1c526bed": {
+                "_id": "DlaR7e9a1c526bed",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 1,
+                    "dex": 0,
+                    "con": 2,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRdd16c059c3f5": {
+                "_id": "DlaRdd16c059c3f5",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR9bb4a6ce9fe3": {
+                "_id": "DlaR9bb4a6ce9fe3",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common",
+                    "languages:exotic:primordial"
+                  ],
+                  "choices": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR92890bbcfd75": {
+                "_id": "DlaR92890bbcfd75",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRf1c38d2e8339",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR6e7804199cb5",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>All four elements share Constitution +2 and gain a fixed secondary increase. Their innate magic uses Constitution. Air gets Levitate and Earth gets Pass without Trace immediately.</p><p>Selected: Earth</p><p>Ability scores: CON +2, STR +1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common, Primordial.</p><p>Racial spellcasting: Pass without Trace (level 1).</p><ul><li><strong>Earth Walk</strong> Earth-based difficult terrain is easier for you to cross under the movement rules of this book.</li><li><strong>Merge with Stone</strong> Cast Pass without Trace; the modernized legacy printing also supplies Blade Ward, including limited bonus-action castings.</li></ul>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "genasi",
+              "book": "EEPC",
+              "option": "earth",
+              "label": "Earth",
+              "labelRu": "Земля",
+              "traits": {},
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 9
+            },
+            "contentLocale": {
+              "name": "Генази (EEPC)",
+              "description": "<p>У всех четырёх стихий Телосложение +2 и фиксированная вторая прибавка. Магия использует Телосложение. Воздух сразу получает «Левитацию», земля «Бесследное передвижение».</p><p>Выбрано: Земля</p><p>Характеристики: ТЕЛ +2, СИЛ +1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий, Первичный.</p><p>Расовые заклинания: Бесследное передвижение (уровень 1).</p><ul><li><strong>Хождение по земле</strong> Вам легче пересекать земляную и каменистую труднопроходимую местность по правилам этой книги.</li><li><strong>Слияние с камнем</strong> Применяйте «Бесследное передвижение». Обновлённая версия также даёт «Защиту от оружия», которую ограниченно можно накладывать бонусным действием.</li></ul>"
+            }
+          }
+        },
+        "fire": {
+          "system": {
+            "identifier": "genasi-eepc",
+            "type": {
+              "value": "humanoid",
+              "subtype": "genasi"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "EEPC",
+              "page": 9,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR02a4d74e5b39": {
+                "_id": "DlaR02a4d74e5b39",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgSf40c6d96c8",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "con"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 3,
+                "title": ""
+              },
+              "DlaRb7a456b55f13": {
+                "_id": "DlaRb7a456b55f13",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgS056e9cad14",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "con"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR3c5b19e17c27": {
+                "_id": "DlaR3c5b19e17c27",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 2,
+                    "int": 1,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR1c62af9f4cc0": {
+                "_id": "DlaR1c62af9f4cc0",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRa4184b4402ff": {
+                "_id": "DlaRa4184b4402ff",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common",
+                    "languages:exotic:primordial"
+                  ],
+                  "choices": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR5b28bf03672b": {
+                "_id": "DlaR5b28bf03672b",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR04e29c6fcb92",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR65205b2e36e2",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>All four elements share Constitution +2 and gain a fixed secondary increase. Their innate magic uses Constitution. Air gets Levitate and Earth gets Pass without Trace immediately.</p><p>Selected: Fire</p><p>Ability scores: CON +2, INT +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Primordial.</p><p>Racial spellcasting: Burning Hands (level 3), Produce Flame (level 1).</p><ul><li><strong>Fire Resistance</strong> You resist fire damage.</li><li><strong>Reach to the Blaze</strong> Your fire ancestry grants the listed fire cantrip and levelled spells.</li></ul>"
+            }
+          },
+          "effects": [
+            {
+              "_id": "DlaR25d318f72198",
+              "_key": "!items.effects!DlaR24088433beae.DlaR25d318f72198",
+              "name": "Genasi",
+              "img": "modules/dnd-2014-automation/assets/races/31.webp",
+              "type": "base",
+              "transfer": true,
+              "system": {
+                "changes": [
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "fire"
+                  }
+                ]
+              }
+            }
+          ],
+          "flags": {
+            "speciesEdition": {
+              "family": "genasi",
+              "book": "EEPC",
+              "option": "fire",
+              "label": "Fire",
+              "labelRu": "Огонь",
+              "traits": {},
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 9
+            },
+            "contentLocale": {
+              "name": "Генази (EEPC)",
+              "description": "<p>У всех четырёх стихий Телосложение +2 и фиксированная вторая прибавка. Магия использует Телосложение. Воздух сразу получает «Левитацию», земля «Бесследное передвижение».</p><p>Выбрано: Огонь</p><p>Характеристики: ТЕЛ +2, ИНТ +1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Первичный.</p><p>Расовые заклинания: Огненные ладони (уровень 3), Сотворение пламени (уровень 1).</p><ul><li><strong>Сопротивление огню</strong> Сопротивление урону огнём.</li><li><strong>Прикосновение к пламени</strong> Огненное наследие даёт указанный заговор и заклинания огня.</li></ul>"
+            }
+          }
+        },
+        "water": {
+          "system": {
+            "identifier": "genasi-eepc",
+            "type": {
+              "value": "humanoid",
+              "subtype": "genasi"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": null
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30,
+              "swim": 30
+            },
+            "source": {
+              "book": "EEPC",
+              "page": 10,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR61a3059de9c6": {
+                "_id": "DlaR61a3059de9c6",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgS6e0ea9795a",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "con"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 3,
+                "title": ""
+              },
+              "DlaR94d95d194f66": {
+                "_id": "DlaR94d95d194f66",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR10a06d403513",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "con"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR82de1f6f0a5c": {
+                "_id": "DlaR82de1f6f0a5c",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 2,
+                    "int": 0,
+                    "wis": 1,
+                    "cha": 0
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRc92384561171": {
+                "_id": "DlaRc92384561171",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR4a911f38473c": {
+                "_id": "DlaR4a911f38473c",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common",
+                    "languages:exotic:primordial"
+                  ],
+                  "choices": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR8a38504c6097": {
+                "_id": "DlaR8a38504c6097",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR53f518e75494",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR314f83285222",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR7fb9b67bf183",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>All four elements share Constitution +2 and gain a fixed secondary increase. Their innate magic uses Constitution. Air gets Levitate and Earth gets Pass without Trace immediately.</p><p>Selected: Water</p><p>Ability scores: CON +2, WIS +1.</p><p>Movement: walk 30 ft, swim 30 ft.</p><p>Languages: Common, Primordial.</p><p>Racial spellcasting: Create or Destroy Water (level 3), Shape Water (level 1).</p><ul><li><strong>Acid Resistance</strong> You resist acid damage.</li><li><strong>Amphibious</strong> You can breathe both air and water.</li><li><strong>Call to the Wave</strong> Your ancestry grants water-themed innate spells. The list depends on the book.</li></ul>"
+            }
+          },
+          "effects": [
+            {
+              "_id": "DlaRa34a21e4473b",
+              "_key": "!items.effects!DlaR24088433beae.DlaRa34a21e4473b",
+              "name": "Genasi",
+              "img": "modules/dnd-2014-automation/assets/races/31.webp",
+              "type": "base",
+              "transfer": true,
+              "system": {
+                "changes": [
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "acid"
+                  }
+                ]
+              }
+            }
+          ],
+          "flags": {
+            "speciesEdition": {
+              "family": "genasi",
+              "book": "EEPC",
+              "option": "water",
+              "label": "Water",
+              "labelRu": "Вода",
+              "traits": {},
+              "spells": {
+                "create-or-destroy-water": {
+                  "level": 2
+                }
+              },
+              "expanded": {},
+              "sourcePage": 10
+            },
+            "contentLocale": {
+              "name": "Генази (EEPC)",
+              "description": "<p>У всех четырёх стихий Телосложение +2 и фиксированная вторая прибавка. Магия использует Телосложение. Воздух сразу получает «Левитацию», земля «Бесследное передвижение».</p><p>Выбрано: Вода</p><p>Характеристики: ТЕЛ +2, МДР +1.</p><p>Скорости: ходьба 30 футов, плавание 30 футов.</p><p>Языки: Общий, Первичный.</p><p>Расовые заклинания: Сотворение или уничтожение воды (уровень 3), Формование воды (уровень 1).</p><ul><li><strong>Сопротивление кислоте</strong> У вас сопротивление урону кислотой.</li><li><strong>Земноводный</strong> Вы можете дышать воздухом и водой.</li><li><strong>Зов волны</strong> Наследие даёт врождённую магию воды. Список зависит от выбранной книги.</li></ul>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

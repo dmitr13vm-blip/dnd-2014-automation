@@ -1,0 +1,33 @@
+{
+  "_id": "DlaR88c44492751c",
+  "_key": "!items!DlaR88c44492751c",
+  "name": "Astral Trance",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-astral-elf-aag-astral-trance",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Meditate for four hours for a long rest. Choose up to two temporary weapon or tool proficiencies, and magic cannot put you to sleep.</p>"
+    },
+    "source": {
+      "book": "AAG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Астральный транс",
+        "description": "<p>Медитация четыре часа даёт продолжительный отдых. Выберите до двух временных владений оружием или инструментами. Магия не может вас усыпить.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "astral-elf",
+      "speciesBlocksMagicSleep": true
+    }
+  }
+}

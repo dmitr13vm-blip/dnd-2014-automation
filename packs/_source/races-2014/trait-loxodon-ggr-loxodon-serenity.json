@@ -1,0 +1,38 @@
+{
+  "_id": "DlaRaf1862f8b9ec",
+  "_key": "!items!DlaRaf1862f8b9ec",
+  "name": "Loxodon Serenity",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/25.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-loxodon-ggr-loxodon-serenity",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Advantage on saves against charm or fear.</p>"
+    },
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Безмятежность локсодона",
+        "description": "<p>Преимущество против очарования или испуга.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "loxodon",
+      "speciesSave": {
+        "statuses": [
+          "charmed",
+          "frightened"
+        ]
+      }
+    }
+  }
+}

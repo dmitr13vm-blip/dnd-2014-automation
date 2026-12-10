@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRd1441e2c0f69",
+  "_key": "!items!DlaRd1441e2c0f69",
+  "name": "Gift of the Svirfneblin",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/04.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-deep-gnome-mpmm-gift-of-the-svirfneblin",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Disguise Self at level 3 and Nondetection at level 5, with a chosen mental ability.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Дар свирфнеблина",
+        "description": "<p>«Маскировка» с 3-го и «Необнаружимость» с 5-го уровня с ментальной характеристикой на выбор.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "deep-gnome"
+    }
+  }
+}

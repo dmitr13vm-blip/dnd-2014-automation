@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR9782e560c3e8",
+  "_key": "!items!DlaR9782e560c3e8",
+  "name": "Variable Trait",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/00.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-custom-lineage-tce-variable-trait",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Choose darkvision or one skill proficiency.</p>"
+    },
+    "source": {
+      "book": "TCE",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Изменяемая особенность",
+        "description": "<p>Выберите тёмное зрение или владение навыком.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "custom-lineage"
+    }
+  }
+}

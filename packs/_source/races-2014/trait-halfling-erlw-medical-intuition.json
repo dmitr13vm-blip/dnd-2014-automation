@@ -1,0 +1,33 @@
+{
+  "_id": "DlaR1e2a67b2c400",
+  "_key": "!items!DlaR1e2a67b2c400",
+  "name": "Medical Intuition",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/03.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-halfling-erlw-medical-intuition",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Add d4 to Medicine checks and checks with an herbalism kit.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Медицинская интуиция",
+        "description": "<p>Добавьте к4 к Медицине и проверкам набором травника.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "halfling",
+      "speciesTrait": "medical-intuition"
+    }
+  }
+}

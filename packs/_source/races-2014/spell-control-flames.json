@@ -1,0 +1,59 @@
+{
+  "name": "Control Flames",
+  "type": "spell",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "effects": [],
+  "system": {
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "level": 0,
+    "school": "trs",
+    "properties": [
+      "somatic"
+    ],
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      }
+    },
+    "range": {
+      "units": "ft",
+      "value": "60"
+    },
+    "duration": {
+      "units": "inst"
+    },
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "activities": {
+      "DlaR4533543254d1": {
+        "_id": "DlaR4533543254d1",
+        "type": "utility",
+        "consumption": {
+          "spellSlot": true,
+          "targets": []
+        }
+      }
+    },
+    "identifier": "control-flames",
+    "description": {
+      "value": "<p>Expand, extinguish, shape or change the light and color of a small patch of nonmagical fire.</p>"
+    }
+  },
+  "_id": "DlaRa23573c46eaf",
+  "_key": "!items!DlaRa23573c46eaf",
+  "flags": {
+    "dnd-2014-automation": {
+      "originSpell": true,
+      "contentLocale": {
+        "name": "Власть над огнём",
+        "description": "<p>Распространите, потушите или измените вид, цвет либо освещение небольшого немагического огня.</p>"
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "_id": "DlaR263a6f2eb067",
+  "_key": "!items!DlaR263a6f2eb067",
+  "name": "Integrated Protection",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/30.webp",
+  "effects": [
+    {
+      "_id": "DlaR312bfbd8e1b2",
+      "_key": "!items.effects!DlaR263a6f2eb067.DlaR312bfbd8e1b2",
+      "name": "Встроенная защита",
+      "img": "modules/dnd-2014-automation/assets/races/30.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.ac.bonus",
+            "type": "add",
+            "value": "1"
+          }
+        ]
+      }
+    }
+  ],
+  "system": {
+    "identifier": "trait-warforged-erlw-integrated-protection",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>AC +1. Attaching or removing armor takes one hour, and it cannot be removed against your will while you live.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Встроенная защита",
+        "description": "<p>КД +1. Присоединение или снятие доспехов занимает час. Пока вы живы, их не снимут против вашей воли.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "warforged"
+    }
+  }
+}

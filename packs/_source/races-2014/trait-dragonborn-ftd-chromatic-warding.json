@@ -1,0 +1,65 @@
+{
+  "_id": "DlaRccb59ddca3fc",
+  "_key": "!items!DlaRccb59ddca3fc",
+  "name": "Chromatic Warding",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/08.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-dragonborn-ftd-chromatic-warding",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>From level 5, use an action to gain immunity to your ancestry&#x27;s damage type for one minute. One use per long rest.</p>"
+    },
+    "source": {
+      "book": "FTD",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaR3c1f0b8adf17": {
+        "_id": "DlaR3c1f0b8adf17",
+        "type": "utility",
+        "name": "Chromatic Warding",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Цветная защита",
+        "description": "<p>С 5-го уровня действием получите иммунитет к урону предка на минуту. Раз за продолжительный отдых.</p>",
+        "activities": {
+          "DlaR3c1f0b8adf17": "Цветная защита"
+        }
+      },
+      "speciesFamily": "dragonborn",
+      "speciesTrait": "chromatic-warding"
+    }
+  }
+}

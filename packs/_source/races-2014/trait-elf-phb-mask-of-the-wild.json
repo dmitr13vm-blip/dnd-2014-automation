@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR8e74dc554e00",
+  "_key": "!items!DlaR8e74dc554e00",
+  "name": "Mask of the Wild",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-elf-phb-mask-of-the-wild",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You can attempt to hide when natural phenomena lightly obscure you.</p>"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Маска дикой природы",
+        "description": "<p>Можете попытаться спрятаться при слабой заслонённости природными явлениями.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "elf"
+    }
+  }
+}

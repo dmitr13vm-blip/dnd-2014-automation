@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR7b670abd2436",
+  "_key": "!items!DlaR7b670abd2436",
+  "name": "Eerie Token",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/26.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-hexblood-vrgr-eerie-token",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Create a token from your body to send a message to its carrier or briefly see and hear from its location.</p>"
+    },
+    "source": {
+      "book": "VRGR",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Жуткий знак",
+        "description": "<p>Создайте знак из части тела, чтобы передать его носителю сообщение или недолго видеть и слышать с его позиции.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "hexblood"
+    }
+  }
+}

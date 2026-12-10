@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRf0014b6f5458",
+  "_key": "!items!DlaRf0014b6f5458",
+  "name": "Reveler",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/21.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-satyr-mpmm-reveler",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Gain Performance, Persuasion, and a musical instrument proficiency.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Гуляка",
+        "description": "<p>Владение Выступлением, Убеждением и музыкальным инструментом.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "satyr"
+    }
+  }
+}

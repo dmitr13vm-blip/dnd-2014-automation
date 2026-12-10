@@ -1,0 +1,239 @@
+{
+  "_id": "DlaR8ce8b26daa1c",
+  "_key": "!items!DlaR8ce8b26daa1c",
+  "name": "Duergar (MTF)",
+  "img": "modules/dnd-2014-automation/assets/races/01.webp",
+  "type": "race",
+  "system": {
+    "identifier": "duergar-mtf",
+    "type": {
+      "value": "humanoid",
+      "subtype": "duergar"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 120
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 25
+    },
+    "source": {
+      "book": "MTF",
+      "page": 81,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR7932a754aeb4": {
+        "_id": "DlaR7932a754aeb4",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF7fb627fa2907",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 3,
+        "title": ""
+      },
+      "DlaR2afc87d26ef5": {
+        "_id": "DlaR2afc87d26ef5",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF48fce45f4035",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 5,
+        "title": ""
+      },
+      "DlaR603e15ff104c": {
+        "_id": "DlaR603e15ff104c",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 1,
+            "dex": 0,
+            "con": 2,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRe99396e49951": {
+        "_id": "DlaRe99396e49951",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRf10a7416a2a6": {
+        "_id": "DlaRf10a7416a2a6",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common",
+            "languages:standard:dwarvish",
+            "languages:exotic:undercommon",
+            "weapon:mar:battleaxe",
+            "weapon:sim:handaxe",
+            "weapon:sim:lighthammer",
+            "weapon:mar:warhammer"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:art:smith-s-tools",
+                "tool:art:brewer-s-supplies",
+                "tool:art:mason-s-tools"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRdbd5576dd560": {
+        "_id": "DlaRdbd5576dd560",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR25ec296d8c0c",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR997109f9325b",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR1e9373b68e61",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR6730bc84c69a",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRb6ba9a4dfb99",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRce5bf76a4b06",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRd315f2689a73",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Dwarf subrace with fixed dwarf ability increases, 25-ft speed, 120-ft darkvision and Sunlight Sensitivity. Enlarge and Invisibility use Intelligence.</p><p>Ability scores: CON +2, STR +1.</p><p>Movement: walk 25 ft. Darkvision 120 ft.</p><p>Languages: Common, Dwarvish, Undercommon.</p><p>Racial spellcasting: Enlarge/Reduce (level 3), Invisibility (level 5).</p><ul><li><strong>Dwarven Resilience</strong> Resistance to poison damage and advantage on saving throws against poison.</li><li><strong>Dwarven Combat Training</strong> Proficiency with battleaxe, handaxe, light hammer and warhammer.</li><li><strong>Tool Proficiency</strong> Choose one of the eligible artisan proficiencies.</li><li><strong>Stonecunning</strong> Use twice proficiency on History checks related to stonework.</li><li><strong>Duergar Resilience</strong> Advantage against illusions and against being charmed, paralyzed or poisoned.</li><li><strong>Duergar Magic</strong> At level 3 enlarge yourself; at level 5 turn invisible. The recharge and spellcasting ability follow this book&#x27;s rules.</li><li><strong>Sunlight Sensitivity</strong> Disadvantage on attacks and sight-based Perception when you, the target or what you look at is in direct sunlight, under the trait&#x27;s conditions.</li></ul>"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaR9886602778bf",
+      "_key": "!items.effects!DlaR8ce8b26daa1c.DlaR9886602778bf",
+      "name": "Duergar",
+      "img": "modules/dnd-2014-automation/assets/races/01.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "poisoned"
+          },
+          {
+            "key": "flags.dnd5e.ignoreArmorSpeedReduction",
+            "type": "override",
+            "value": "true"
+          }
+        ]
+      }
+    }
+  ],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "duergar",
+        "book": "MTF",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {
+          "enlarge-reduce": {
+            "removeMaterial": true,
+            "self": true,
+            "enlargeOnly": true
+          }
+        },
+        "expanded": {},
+        "sourcePage": 81
+      },
+      "contentLocale": {
+        "name": "Двергар (MTF)",
+        "description": "<p>Подраса дварфа с фиксированными прибавками, ходьбой 25 футов, тёмным зрением 120 футов и чувствительностью к солнцу. «Увеличение» и «Невидимость» используют Интеллект.</p><p>Характеристики: ТЕЛ +2, СИЛ +1.</p><p>Скорости: ходьба 25 футов. Тёмное зрение 120 футов.</p><p>Языки: Общий, Дварфский, Подземный.</p><p>Расовые заклинания: Увеличение/уменьшение (уровень 3), Невидимость (уровень 5).</p><ul><li><strong>Дварфья стойкость</strong> Сопротивление яду и преимущество на спасброски против него.</li><li><strong>Дварфья боевая подготовка</strong> Владение боевым и ручным топором, лёгким и боевым молотом.</li><li><strong>Владение инструментами</strong> Выберите одно подходящее ремесленное владение.</li><li><strong>Знание камня</strong> Используйте удвоенное владение на проверках Истории, связанных с каменной кладкой и обработкой камня.</li><li><strong>Стойкость двергаров</strong> Преимущество против иллюзий, очарования, паралича и отравления.</li><li><strong>Магия двергаров</strong> С 3-го уровня можно увеличить себя, с 5-го стать невидимым. Восстановление и характеристика зависят от версии книги.</li><li><strong>Чувствительность к солнечному свету</strong> Помеха на атаки и Восприятие зрением при прямом солнечном свете на вас, цели или наблюдаемом объекте по условиям особенности.</li></ul>"
+      }
+    }
+  }
+}

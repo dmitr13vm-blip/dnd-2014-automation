@@ -1,0 +1,146 @@
+{
+  "_id": "DlaRcc7c9811ca55",
+  "_key": "!items!DlaRcc7c9811ca55",
+  "name": "Kender (SDQ)",
+  "img": "modules/dnd-2014-automation/assets/races/03.webp",
+  "type": "race",
+  "system": {
+    "identifier": "kender-sdq",
+    "type": {
+      "value": "humanoid",
+      "subtype": "kender"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "SDQ",
+      "page": 27,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRb9b1af6fbd70": {
+        "_id": "DlaRb9b1af6fbd70",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRb8c7a99bd1af": {
+        "_id": "DlaRb8c7a99bd1af",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRdbac6a3b8737": {
+        "_id": "DlaRdbac6a3b8737",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "skills:ins",
+                "skills:inv",
+                "skills:slt",
+                "skills:ste",
+                "skills:sur"
+              ]
+            },
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR9d5841bf52ef": {
+        "_id": "DlaR9d5841bf52ef",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR857b5b443d6b",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR73e0b6ab0381",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRaeeddc8d7269",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common.</p><ul><li><strong>Fearless</strong> Advantage on saving throws against fear. Once per long rest you may turn a failed save against fear into a success.</li><li><strong>Kender Curiosity</strong> Choose a skill from the selection list.</li><li><strong>Taunt</strong> As a bonus action force a Wisdom save by a creature within 60 feet that hears you. On a failure it has disadvantage attacking others until your next turn starts.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "kender",
+        "book": "SDQ",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ],
+          "fearImmunityUse": true
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 27
+      },
+      "contentLocale": {
+        "name": "Кендер (SDQ)",
+        "description": "<p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий.</p><ul><li><strong>Бесстрашный</strong> Преимущество против испуга. Раз за продолжительный отдых можно превратить провал спасброска против испуга в успех.</li><li><strong>Любопытство кендера</strong> Выберите навык из списка.</li><li><strong>Насмешка</strong> Бонусным действием потребуйте спасбросок Мудрости у слышащего вас существа в 60 футах. При провале оно атакует других с помехой до начала вашего следующего хода.</li></ul>"
+      }
+    }
+  }
+}

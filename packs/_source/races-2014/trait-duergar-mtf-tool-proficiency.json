@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR1e9373b68e61",
+  "_key": "!items!DlaR1e9373b68e61",
+  "name": "Tool Proficiency",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/01.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-duergar-mtf-tool-proficiency",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Choose one of the eligible artisan proficiencies.</p>"
+    },
+    "source": {
+      "book": "MTF",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Владение инструментами",
+        "description": "<p>Выберите одно подходящее ремесленное владение.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "duergar"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "_id": "DlaR8e0208c8e657",
+  "_key": "!items!DlaR8e0208c8e657",
+  "name": "Mental Discipline",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/00.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-kalashtar-erlw-mental-discipline",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Advantage against charm and fear.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Ментальная дисциплина",
+        "description": "<p>Преимущество против очарования и испуга.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "kalashtar",
+      "speciesSave": {
+        "statuses": [
+          "charmed",
+          "frightened"
+        ]
+      }
+    }
+  }
+}

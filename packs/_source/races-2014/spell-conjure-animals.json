@@ -1,0 +1,271 @@
+{
+  "_id": "DlaRa7f0cac70fc8",
+  "name": "Conjure Animals",
+  "type": "spell",
+  "system": {
+    "description": {
+      "value": "<p>Conjure fey spirits in beast forms of a chosen number and challenge rating. They follow your verbal commands while you concentrate.</p>"
+    },
+    "source": {
+      "custom": "",
+      "book": "PHB",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2014"
+    },
+    "activation": {
+      "type": "action",
+      "condition": "",
+      "value": 1
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "affects": {
+        "type": "space",
+        "choice": false,
+        "count": "",
+        "special": ""
+      },
+      "template": {
+        "units": "any",
+        "contiguous": false,
+        "type": ""
+      }
+    },
+    "range": {
+      "value": "60",
+      "units": "ft",
+      "special": ""
+    },
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "spent": 0
+    },
+    "level": 3,
+    "school": "con",
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "preparation": {
+      "mode": "prepared",
+      "prepared": false
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "concentration"
+    ],
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "summon",
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false
+        },
+        "range": {
+          "override": false
+        },
+        "target": {
+          "prompt": true,
+          "template": {
+            "contiguous": false,
+            "units": "ft"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false
+        },
+        "bonuses": {
+          "ac": "",
+          "hd": "",
+          "hp": "",
+          "attackDamage": "",
+          "saveDamage": "",
+          "healing": ""
+        },
+        "creatureSizes": [],
+        "creatureTypes": [
+          "fey"
+        ],
+        "match": {
+          "attacks": false,
+          "disposition": true,
+          "proficiency": false,
+          "saves": false,
+          "ability": ""
+        },
+        "profiles": [
+          {
+            "count": "1 * floor((@item.level - 1) / 2)",
+            "cr": "2",
+            "name": "",
+            "_id": "L0UhkCz2NI01zinq",
+            "uuid": "",
+            "types": [
+              "beast"
+            ],
+            "level": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "count": "2 * floor((@item.level - 1) / 2)",
+            "cr": "1",
+            "name": "",
+            "_id": "CFJttKXu4rVgI4hX",
+            "uuid": "",
+            "types": [
+              "beast"
+            ],
+            "level": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "count": "4 * floor((@item.level - 1) / 2)",
+            "cr": "0.5",
+            "name": "",
+            "_id": "D5jhKf0u1tiEPE88",
+            "uuid": "",
+            "types": [
+              "beast"
+            ],
+            "level": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "count": "8 * floor((@item.level - 1) / 2)",
+            "cr": "0.25",
+            "name": "",
+            "_id": "04lzPfFqexz2myIV",
+            "uuid": "",
+            "types": [
+              "beast"
+            ],
+            "level": {
+              "min": null,
+              "max": null
+            }
+          }
+        ],
+        "summon": {
+          "identifier": "",
+          "mode": "cr",
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "sort": 0,
+        "name": "",
+        "img": "",
+        "appliedEffects": [],
+        "effects": [
+          {
+            "_id": "sfKQeT5HoeUFiaBj",
+            "level": {}
+          }
+        ]
+      }
+    },
+    "identifier": "conjure-animals"
+  },
+  "sort": 0,
+  "flags": {
+    "dnd-2014-automation": {
+      "originSpell": true,
+      "contentLocale": {
+        "name": "Призыв животных",
+        "description": "<p>Призовите духов фей в облике зверей выбранного числа и опасности. Пока вы концентрируетесь, они выполняют ваши словесные команды.</p>"
+      }
+    }
+  },
+  "img": "icons/magic/nature/wolf-paw-glow-large-orange.webp",
+  "effects": [
+    {
+      "name": "Conjured Animal",
+      "img": "icons/magic/nature/wolf-paw-glow-large-orange.webp",
+      "origin": "Compendium.dnd5e.spells.Item.1Drt0SHxbEAHxprN",
+      "transfer": false,
+      "_id": "sfKQeT5HoeUFiaBj",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "name",
+            "type": "override",
+            "value": "Conjured {}",
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "<p>You have been summoned by the @UUID[Compendium.dnd5e.spells.Item.1Drt0SHxbEAHxprN]{Conjure Animals} spell.</p>",
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "statuses": []
+          }
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.361",
+        "systemId": "dnd5e",
+        "systemVersion": "6.0.0",
+        "createdTime": 1781355602201,
+        "modifiedTime": 1781355705786,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!DlaRa7f0cac70fc8.sfKQeT5HoeUFiaBj"
+    }
+  ],
+  "_key": "!items!DlaRa7f0cac70fc8"
+}

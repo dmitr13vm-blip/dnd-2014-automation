@@ -1,0 +1,135 @@
+{
+  "_id": "DlaRf77c74c30100",
+  "_key": "!items!DlaRf77c74c30100",
+  "name": "Orc (MPMM)",
+  "img": "modules/dnd-2014-automation/assets/races/20.webp",
+  "type": "race",
+  "system": {
+    "identifier": "orc-mpmm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "orc"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "MPMM",
+      "page": 28,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR89331c0b79dc": {
+        "_id": "DlaR89331c0b79dc",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRfff7433e2601": {
+        "_id": "DlaRfff7433e2601",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRba365229283f": {
+        "_id": "DlaRba365229283f",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR97edba74b74b": {
+        "_id": "DlaR97edba74b74b",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR4e4742c71a51",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR147001408a4c",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRfbaac6e148f6",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Adrenaline Rush uses Dash plus temporary HP. Relentless Endurance is added, darkvision remains 60 feet, and increases are chosen.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><ul><li><strong>Adrenaline Rush</strong> Dash as a bonus action and gain temporary HP equal to proficiency. Proficiency uses per long rest.</li><li><strong>Powerful Build</strong> Count one size larger for carrying capacity and the weight you can push, drag or lift.</li><li><strong>Relentless Endurance</strong> When reduced to 0 HP without being killed outright, optionally drop to 1 HP instead. Once per long rest.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "orc",
+        "book": "MPMM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 28
+      },
+      "contentLocale": {
+        "name": "Орк (MPMM)",
+        "description": "<p>«Прилив адреналина» даёт Рывок и временные хиты. Есть «Непоколебимая стойкость», тёмное зрение 60 футов и прибавки на выбор.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><ul><li><strong>Прилив адреналина</strong> Рывок бонусным действием даёт временные хиты по бонусу владения. Число применений равно владению за продолжительный отдых.</li><li><strong>Могучее телосложение</strong> Для переноски, толкания, перетаскивания и подъёма груза считайтесь на категорию крупнее.</li><li><strong>Непоколебимая стойкость</strong> Когда хиты падают до 0 без мгновенной смерти, можно остаться с 1 хитом. Раз за продолжительный отдых.</li></ul>"
+      }
+    }
+  }
+}

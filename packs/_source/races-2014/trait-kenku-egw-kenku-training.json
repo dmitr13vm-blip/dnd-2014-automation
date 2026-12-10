@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR3c299a4e1528",
+  "_key": "!items!DlaR3c299a4e1528",
+  "name": "Kenku Training",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/16.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-kenku-egw-kenku-training",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Choose two skills from Acrobatics, Deception, Stealth and Sleight of Hand.</p>"
+    },
+    "source": {
+      "book": "EGW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Подготовка кенку",
+        "description": "<p>Выберите два навыка из Акробатики, Обмана, Скрытности и Ловкости рук.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "kenku"
+    }
+  }
+}

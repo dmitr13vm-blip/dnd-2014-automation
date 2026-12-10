@@ -1,0 +1,33 @@
+{
+  "_id": "DlaRa3161182ca7f",
+  "_key": "!items!DlaRa3161182ca7f",
+  "name": "Sentinel's Intuition",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/00.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-human-erlw-sentinel-s-intuition",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Add d4 to Insight and Perception checks.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Интуиция стража",
+        "description": "<p>Добавьте к4 к Проницательности и Восприятию.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "human",
+      "speciesTrait": "sentinel-s-intuition"
+    }
+  }
+}

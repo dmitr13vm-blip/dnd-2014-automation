@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRe0352ee1d6ac",
+  "_key": "!items!DlaRe0352ee1d6ac",
+  "name": "Timberwalk",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/03.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-halfling-egw-timberwalk",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Moving through nonmagical plants costs no extra movement, and tracking you is harder.</p>"
+    },
+    "source": {
+      "book": "EGW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Лесная поступь",
+        "description": "<p>Немагические растения не замедляют вас, вас труднее выследить.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "halfling"
+    }
+  }
+}

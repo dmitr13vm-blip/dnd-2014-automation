@@ -1,0 +1,276 @@
+{
+  "_id": "DlaR0cbf6c0570fe",
+  "_key": "!items!DlaR0cbf6c0570fe",
+  "name": "Dwarf (ERLW)",
+  "img": "modules/dnd-2014-automation/assets/races/01.webp",
+  "type": "race",
+  "system": {
+    "identifier": "dwarf-erlw",
+    "type": {
+      "value": "humanoid",
+      "subtype": "dwarf"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 25
+    },
+    "source": {
+      "book": "ERLW",
+      "page": 51,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRf3846d8c4b89": {
+        "_id": "DlaRf3846d8c4b89",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF171231d89d3d",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 3,
+        "title": ""
+      },
+      "DlaR71147913fc4d": {
+        "_id": "DlaR71147913fc4d",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00038",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRfd992fc624fb": {
+        "_id": "DlaRfd992fc624fb",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgS2f2cf823b2",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRd614c1e9be46": {
+        "_id": "DlaRd614c1e9be46",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 2,
+            "int": 1,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRfefcf9dbf959": {
+        "_id": "DlaRfefcf9dbf959",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR0925e7fbd521": {
+        "_id": "DlaR0925e7fbd521",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common",
+            "languages:standard:dwarvish",
+            "weapon:mar:battleaxe",
+            "weapon:sim:handaxe",
+            "weapon:sim:lighthammer",
+            "weapon:mar:warhammer"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:art:smith-s-tools",
+                "tool:art:brewer-s-supplies",
+                "tool:art:mason-s-tools"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRd680522e69da": {
+        "_id": "DlaRd680522e69da",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR3da1149d7f8c",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRcd5f9ab4ee7b",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR10fdc8a88e4d",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR09221c02d229",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR59f006e9bf28",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR42277b7e77f6",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Mark of Warding, a character option from ERLW.</p><p>Selected: Mark of Warding</p><p>Ability scores: CON +2, INT +1.</p><p>Movement: walk 25 ft. Darkvision 60 ft.</p><p>Languages: Common, Dwarvish.</p><p>Racial spellcasting: Arcane Lock (level 3), Alarm (level 1), Mage Armor (level 1).</p><p><strong>Spells of the Mark</strong></p><p>Level 1: Alarm, Armor of Agathys.</p><p>Level 2: Arcane Lock, Knock.</p><p>Level 3: Glyph of Warding, Magic Circle.</p><p>Level 4: Secret Chest, Faithful Hound.</p><p>Level 5: Antilife Shell.</p><ul><li><strong>Dwarven Resilience</strong> Resistance to poison damage and advantage on saving throws against poison.</li><li><strong>Dwarven Combat Training</strong> Proficiency with battleaxe, handaxe, light hammer and warhammer.</li><li><strong>Tool Proficiency</strong> Choose one of the eligible artisan proficiencies.</li><li><strong>Stonecunning</strong> Use twice proficiency on History checks related to stonework.</li><li><strong>Warder&#x27;s Intuition</strong> Add d4 to Investigation checks and checks with thieves&#x27; tools.</li><li><strong>Wards and Seals</strong> Gain Alarm, Mage Armor and from level 3 Arcane Lock with Intelligence.</li></ul>"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaR6b0e8de51069",
+      "_key": "!items.effects!DlaR0cbf6c0570fe.DlaR6b0e8de51069",
+      "name": "Dwarf",
+      "img": "modules/dnd-2014-automation/assets/races/01.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "poisoned"
+          },
+          {
+            "key": "flags.dnd5e.ignoreArmorSpeedReduction",
+            "type": "override",
+            "value": "true"
+          }
+        ]
+      }
+    }
+  ],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "dwarf",
+        "book": "ERLW",
+        "option": "mark-of-warding",
+        "label": "Mark of Warding",
+        "labelRu": "Метка Охраны",
+        "traits": {},
+        "spells": {},
+        "expanded": {
+          "s1": [
+            "alarm",
+            "armor-of-agathys"
+          ],
+          "s2": [
+            "arcane-lock",
+            "knock"
+          ],
+          "s3": [
+            "glyph-of-warding",
+            "magic-circle"
+          ],
+          "s4": [
+            "secret-chest",
+            "faithful-hound"
+          ],
+          "s5": [
+            "antilife-shell"
+          ]
+        },
+        "sourcePage": 51
+      },
+      "contentLocale": {
+        "name": "Дварф (ERLW)",
+        "description": "<p>Метка Охраны, вариант из ERLW.</p><p>Выбрано: Метка Охраны</p><p>Характеристики: ТЕЛ +2, ИНТ +1.</p><p>Скорости: ходьба 25 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Дварфский.</p><p>Расовые заклинания: Волшебный замок (уровень 3), Сигнал тревоги (уровень 1), Доспехи мага (уровень 1).</p><p><strong>Заклинания метки</strong></p><p>1-й круг: Сигнал тревоги, Доспех Агатиса.</p><p>2-й круг: Волшебный замок, Стук.</p><p>3-й круг: Охранная руна, Магический круг.</p><p>4-й круг: Потайной сундук Леомунда, Верный пёс Морденкайнена.</p><p>5-й круг: Преграда жизни.</p><ul><li><strong>Дварфья стойкость</strong> Сопротивление яду и преимущество на спасброски против него.</li><li><strong>Дварфья боевая подготовка</strong> Владение боевым и ручным топором, лёгким и боевым молотом.</li><li><strong>Владение инструментами</strong> Выберите одно подходящее ремесленное владение.</li><li><strong>Знание камня</strong> Используйте удвоенное владение на проверках Истории, связанных с каменной кладкой и обработкой камня.</li><li><strong>Интуиция охранителя</strong> Добавьте к4 к Расследованию и проверкам воровскими инструментами.</li><li><strong>Охраны и печати</strong> «Сигнал тревоги», «Доспехи мага» и с 3-го уровня «Волшебный замок» с Интеллектом.</li></ul>"
+      }
+    }
+  }
+}

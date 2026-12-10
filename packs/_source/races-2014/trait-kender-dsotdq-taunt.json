@@ -1,0 +1,65 @@
+{
+  "_id": "DlaRaeeddc8d7269",
+  "_key": "!items!DlaRaeeddc8d7269",
+  "name": "Taunt",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/03.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-kender-dsotdq-taunt",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>As a bonus action force a Wisdom save by a creature within 60 feet that hears you. On a failure it has disadvantage attacking others until your next turn starts.</p>"
+    },
+    "source": {
+      "book": "SDQ",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaR622e575c6040": {
+        "_id": "DlaR622e575c6040",
+        "type": "utility",
+        "name": "Taunt",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Насмешка",
+        "description": "<p>Бонусным действием потребуйте спасбросок Мудрости у слышащего вас существа в 60 футах. При провале оно атакует других с помехой до начала вашего следующего хода.</p>",
+        "activities": {
+          "DlaR622e575c6040": "Насмешка"
+        }
+      },
+      "speciesFamily": "kender",
+      "speciesTrait": "taunt"
+    }
+  }
+}

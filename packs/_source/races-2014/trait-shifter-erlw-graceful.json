@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR275f49f6b3d9",
+  "_key": "!items!DlaR275f49f6b3d9",
+  "name": "Graceful",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/29.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-shifter-erlw-graceful",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>After shifting, your walking speed increases and you can move away as a reaction when enemies end their turns nearby.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Грациозность",
+        "description": "<p>В облике ходите быстрее и можете реакцией отойти, когда враг заканчивает ход рядом.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "shifter"
+    }
+  }
+}

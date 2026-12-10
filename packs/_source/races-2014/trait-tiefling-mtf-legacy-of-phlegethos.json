@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR224236e72fb3",
+  "_key": "!items!DlaR224236e72fb3",
+  "name": "Legacy of Phlegethos",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/07.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-tiefling-mtf-legacy-of-phlegethos",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Friends, Charm Person at level 3 and Suggestion at level 5, with Charisma.</p>"
+    },
+    "source": {
+      "book": "MTF",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Наследие Флегетоса",
+        "description": "<p>«Дружба», «Очарование личности» с 3-го и «Внушение» с 5-го уровня, с Харизмой.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "tiefling"
+    }
+  }
+}

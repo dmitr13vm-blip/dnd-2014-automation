@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR084fa3bb401f",
+  "_key": "!items!DlaR084fa3bb401f",
+  "name": "Survival Instinct",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/23.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-tortle-egw-survival-instinct",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You have Survival proficiency.</p>"
+    },
+    "source": {
+      "book": "EGW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Инстинкт выживания",
+        "description": "<p>Вы владеете Выживанием.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "tortle"
+    }
+  }
+}

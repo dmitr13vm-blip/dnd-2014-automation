@@ -1,0 +1,37 @@
+{
+  "_id": "DlaR857b5b443d6b",
+  "_key": "!items!DlaR857b5b443d6b",
+  "name": "Fearless",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/03.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-kender-dsotdq-fearless",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Advantage on saving throws against fear. Once per long rest you may turn a failed save against fear into a success.</p>"
+    },
+    "source": {
+      "book": "SDQ",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Бесстрашный",
+        "description": "<p>Преимущество против испуга. Раз за продолжительный отдых можно превратить провал спасброска против испуга в успех.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "kender",
+      "speciesSave": {
+        "statuses": [
+          "frightened"
+        ]
+      }
+    }
+  }
+}

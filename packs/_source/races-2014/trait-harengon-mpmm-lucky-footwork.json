@@ -1,0 +1,56 @@
+{
+  "_id": "DlaR873bbef810de",
+  "_key": "!items!DlaR873bbef810de",
+  "name": "Lucky Footwork",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/34.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-harengon-mpmm-lucky-footwork",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>When failing a Dexterity save, react to add d4 if standing and your speed is above zero.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaRf9a817587c96": {
+        "_id": "DlaRf9a817587c96",
+        "type": "utility",
+        "name": "Lucky Footwork",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Счастливая поступь",
+        "description": "<p>При провале спасброска Ловкости можно реакцией добавить к4, если вы стоите и скорость выше нуля.</p>",
+        "activities": {
+          "DlaRf9a817587c96": "Счастливая поступь"
+        }
+      },
+      "speciesFamily": "harengon",
+      "speciesTrait": "lucky-footwork"
+    }
+  }
+}

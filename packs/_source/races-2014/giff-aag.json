@@ -1,0 +1,137 @@
+{
+  "_id": "DlaR5cbb346b7662",
+  "_key": "!items!DlaR5cbb346b7662",
+  "name": "Giff (AAG)",
+  "img": "modules/dnd-2014-automation/assets/races/15.webp",
+  "type": "race",
+  "system": {
+    "identifier": "giff-aag",
+    "type": {
+      "value": "humanoid",
+      "subtype": "giff"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30,
+      "swim": "@attributes.movement.walk"
+    },
+    "source": {
+      "book": "AAG",
+      "page": 12,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR97d8419308b1": {
+        "_id": "DlaR97d8419308b1",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR46853d6d54cb": {
+        "_id": "DlaR46853d6d54cb",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRd1adb61a8892": {
+        "_id": "DlaRd1adb61a8892",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "weapon:mar:firearms",
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR11026d4369f6": {
+        "_id": "DlaR11026d4369f6",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR15cd2bb22da5",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR209583ac4936",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR6d7066f219ef",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft, swim matches walking.</p><p>Languages: Common.</p><ul><li><strong>Astral Spark</strong> On a simple or martial weapon hit, optionally add force damage equal to proficiency. Once per turn and proficiency uses per long rest.</li><li><strong>Firearms Mastery</strong> Proficiency with all firearms. Ignore loading and long range disadvantage for them.</li><li><strong>Hippo Build</strong> Advantage on Strength checks and saves. Count one size larger for carrying, pushing and dragging.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "giff",
+        "book": "AAG",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 12
+      },
+      "contentLocale": {
+        "name": "Гифф (AAG)",
+        "description": "<p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов, плавание равно ходьбе.</p><p>Языки: Общий.</p><ul><li><strong>Астральная искра</strong> При попадании простым или воинским оружием можно добавить силовой урон по бонусу владения. Раз за ход, число применений за продолжительный отдых равно владению.</li><li><strong>Мастерство огнестрельного оружия</strong> Владение огнестрельным оружием. Для него игнорируйте перезарядку и помеху из-за предельной дальности.</li><li><strong>Телосложение бегемота</strong> Преимущество на проверки и спасброски Силы. Для переноски, толкания и перетаскивания считайтесь крупнее на категорию.</li></ul>"
+      }
+    }
+  }
+}

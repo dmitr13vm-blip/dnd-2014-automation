@@ -1,0 +1,147 @@
+{
+  "_id": "DlaRc8984c3b3433",
+  "_key": "!items!DlaRc8984c3b3433",
+  "name": "Satyr (MPMM)",
+  "img": "modules/dnd-2014-automation/assets/races/21.webp",
+  "type": "race",
+  "system": {
+    "identifier": "satyr-mpmm",
+    "type": {
+      "value": "fey",
+      "subtype": ""
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 35
+    },
+    "source": {
+      "book": "MPMM",
+      "page": 29,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR3ca8dd4ccba3": {
+        "_id": "DlaR3ca8dd4ccba3",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR146527c1f806": {
+        "_id": "DlaR146527c1f806",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR047e653cbb38": {
+        "_id": "DlaR047e653cbb38",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:prf",
+            "skills:per",
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:music:*"
+              ]
+            },
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR719aad0e36c7": {
+        "_id": "DlaR719aad0e36c7",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR2edf664ba178",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRcc4e0649d588",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRce7a1a2804a0",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRf0014b6f5458",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Flexible increases, d6 ram and Magic Resistance against spells.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 35 ft.</p><p>Languages: Common.</p><ul><li><strong>Ram</strong> Your horns are natural bludgeoning weapons.</li><li><strong>Magic Resistance</strong> You have advantage on saving throws against spells.</li><li><strong>Mirthful Leaps</strong> When you jump, add a d8 to your jumping distance, still limited by remaining movement.</li><li><strong>Reveler</strong> Gain Performance, Persuasion, and a musical instrument proficiency.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "satyr",
+        "book": "MPMM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 29
+      },
+      "contentLocale": {
+        "name": "Сатир (MPMM)",
+        "description": "<p>Гибкие прибавки, удар рогами к6 и преимущество на спасброски против заклинаний.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 35 футов.</p><p>Языки: Общий.</p><ul><li><strong>Удар рогами</strong> Рога служат природным дробящим оружием.</li><li><strong>Сопротивление магии</strong> Преимущество на спасброски против заклинаний.</li><li><strong>Весёлые прыжки</strong> При прыжке добавьте к8 к дальности, в пределах оставшегося перемещения.</li><li><strong>Гуляка</strong> Владение Выступлением, Убеждением и музыкальным инструментом.</li></ul>"
+      }
+    }
+  }
+}

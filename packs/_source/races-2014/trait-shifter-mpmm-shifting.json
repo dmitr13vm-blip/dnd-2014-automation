@@ -1,0 +1,65 @@
+{
+  "_id": "DlaR24cf4d76bd91",
+  "_key": "!items!DlaR24cf4d76bd91",
+  "name": "Shifting",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/29.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-shifter-mpmm-shifting",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>As a bonus action shift for one minute to gain temporary HP and your form&#x27;s benefits. Frequency and temporary HP follow the book.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaR6e93b127e6a9": {
+        "_id": "DlaR6e93b127e6a9",
+        "type": "utility",
+        "name": "Shifting",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Превращение",
+        "description": "<p>Бонусным действием превратитесь на минуту, получив временные хиты и свойства формы. Хиты и частота зависят от книги.</p>",
+        "activities": {
+          "DlaR6e93b127e6a9": "Превращение"
+        }
+      },
+      "speciesFamily": "shifter",
+      "speciesTrait": "shifting"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "_id": "DlaR068d48c39849",
+  "_key": "!items!DlaR068d48c39849",
+  "name": "Fey Ancestry",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-elf-erlw-fey-ancestry",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You have advantage on saving throws against charm. The ability to resist magical sleep applies when the printing grants it.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Наследие фей",
+        "description": "<p>Преимущество против очарования. Защита от магического сна действует в версиях, где она указана.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "elf",
+      "speciesSave": {
+        "statuses": [
+          "charmed"
+        ]
+      },
+      "speciesBlocksMagicSleep": true
+    }
+  }
+}

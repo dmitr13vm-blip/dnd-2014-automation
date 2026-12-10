@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR32066a884829",
+  "_key": "!items!DlaR32066a884829",
+  "name": "Legacy of Malbolge",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/07.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-tiefling-mtf-legacy-of-malbolge",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Minor Illusion, Disguise Self at level 3 and Invisibility at level 5, with Charisma.</p>"
+    },
+    "source": {
+      "book": "MTF",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Наследие Малболджа",
+        "description": "<p>«Малая иллюзия», «Маскировка» с 3-го и «Невидимость» с 5-го уровня, с Харизмой.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "tiefling"
+    }
+  }
+}

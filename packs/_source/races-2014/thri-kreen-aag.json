@@ -1,0 +1,140 @@
+{
+  "_id": "DlaR3d75ee890087",
+  "_key": "!items!DlaR3d75ee890087",
+  "name": "Thri-kreen (AAG)",
+  "img": "modules/dnd-2014-automation/assets/races/18.webp",
+  "type": "race",
+  "system": {
+    "identifier": "thri-kreen-aag",
+    "type": {
+      "value": "monstrosity",
+      "subtype": ""
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "AAG",
+      "page": 15,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRdd141c5ea04f": {
+        "_id": "DlaRdd141c5ea04f",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR47f75b5b293e": {
+        "_id": "DlaR47f75b5b293e",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm",
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRae3e6613d92f": {
+        "_id": "DlaRae3e6613d92f",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR2e04bd8a26a2": {
+        "_id": "DlaR2e04bd8a26a2",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR01bad33c6874",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRdaa6cf819971",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRfd6dd1c908a8",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR3e9a48ca675c",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><ul><li><strong>Chameleon Carapace</strong> Use an action to adjust your color to the surroundings for advantage on hiding checks.</li><li><strong>Secondary Arms</strong> The smaller hands can manipulate objects and wield light weapons within the rules for this trait.</li><li><strong>Sleepless</strong> You do not sleep, and can complete a long rest by remaining inactive.</li><li><strong>Thri-kreen Telepathy</strong> Speak with willing visible creatures telepathically within 120 feet. The creature must know a language.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "thri-kreen",
+        "book": "AAG",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 15
+      },
+      "contentLocale": {
+        "name": "Три-крин (AAG)",
+        "description": "<p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><ul><li><strong>Панцирь-хамелеон</strong> Действием подстройте окраску к окружению и получите преимущество на Скрытность при попытке спрятаться.</li><li><strong>Дополнительные руки</strong> Маленькие руки работают с предметами и лёгким оружием в пределах правил особенности.</li><li><strong>Без сна</strong> Вы не спите и можете завершить продолжительный отдых, оставаясь бездеятельным.</li><li><strong>Телепатия три-крина</strong> Говорите телепатически с согласными видимыми существами в 120 футах. Существо должно знать язык.</li></ul>"
+      }
+    }
+  }
+}

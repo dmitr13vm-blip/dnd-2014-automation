@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRcaef333eeab4",
+  "_key": "!items!DlaRcaef333eeab4",
+  "name": "Winged",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/07.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-tiefling-scag-winged",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You have 30-foot flight, which you cannot use in heavy armor.</p>"
+    },
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Крылатый",
+        "description": "<p>Полёт на 30 футов, который недоступен в тяжёлом доспехе.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "tiefling"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR63fa5388e384",
+  "_key": "!items!DlaR63fa5388e384",
+  "name": "Speech of Beast and Leaf",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/25.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-firbolg-vgm-speech-of-beast-and-leaf",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Beasts and plants can understand your simple meanings, and you have advantage on Charisma checks to influence them.</p>"
+    },
+    "source": {
+      "book": "VGM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Речь зверя и листа",
+        "description": "<p>Звери и растения понимают ваши простые мысли. Преимущество на проверки Харизмы для влияния на них.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "firbolg"
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "name": "Sword Burst",
+  "type": "spell",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "effects": [],
+  "system": {
+    "source": {
+      "book": "TCE",
+      "rules": "2014"
+    },
+    "level": 0,
+    "school": "con",
+    "properties": [
+      "vocal"
+    ],
+    "target": {
+      "affects": {
+        "type": "creature"
+      },
+      "template": {
+        "type": "radius",
+        "size": "5",
+        "units": "ft"
+      }
+    },
+    "range": {
+      "units": "self"
+    },
+    "duration": {
+      "units": "inst"
+    },
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "activities": {
+      "DlaR608b2421ce0c": {
+        "_id": "DlaR608b2421ce0c",
+        "type": "save",
+        "consumption": {
+          "spellSlot": true,
+          "targets": []
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting"
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 6,
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "whole",
+                "number": 1
+              }
+            }
+          ]
+        }
+      }
+    },
+    "identifier": "sword-burst",
+    "description": {
+      "value": "<p>Creatures other than you within five feet take force damage on a failed Dexterity save.</p>"
+    }
+  },
+  "_id": "DlaR8adb2a79182f",
+  "_key": "!items!DlaR8adb2a79182f",
+  "flags": {
+    "dnd-2014-automation": {
+      "originSpell": true,
+      "contentLocale": {
+        "name": "Вспышка мечей",
+        "description": "<p>Все другие существа в 5 футах получают силовой урон при провале спасброска Ловкости.</p>"
+      }
+    }
+  }
+}

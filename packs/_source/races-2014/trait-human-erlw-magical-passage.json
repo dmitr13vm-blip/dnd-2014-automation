@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRd8060151ea16",
+  "_key": "!items!DlaRd8060151ea16",
+  "name": "Magical Passage",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/00.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-human-erlw-magical-passage",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Cast Misty Step using Dexterity once per long rest.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Магический переход",
+        "description": "<p>«Туманный шаг» с Ловкостью раз за продолжительный отдых.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "human"
+    }
+  }
+}

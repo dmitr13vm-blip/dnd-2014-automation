@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR4b6e100cf4be",
+  "_key": "!items!DlaR4b6e100cf4be",
+  "name": "Trunk",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/25.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-loxodon-ggr-trunk",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Manipulate simple objects and lift a limited weight without a hand. Your trunk cannot wield weapons or perform precise components.</p>"
+    },
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Хобот",
+        "description": "<p>Хобот позволяет работать с простыми предметами и поднимать ограниченный вес без рук. Им нельзя владеть оружием или выполнять точные компоненты заклинаний.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "loxodon"
+    }
+  }
+}

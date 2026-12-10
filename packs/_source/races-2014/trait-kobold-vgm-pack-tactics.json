@@ -1,0 +1,33 @@
+{
+  "_id": "DlaReafd0b4c2237",
+  "_key": "!items!DlaReafd0b4c2237",
+  "name": "Pack Tactics",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/17.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-kobold-vgm-pack-tactics",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Advantage on attacks against a creature if a capable ally is within 5 feet of it.</p>"
+    },
+    "source": {
+      "book": "VGM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Тактика стаи",
+        "description": "<p>Преимущество на атаку по существу, если в 5 футах от него есть дееспособный союзник.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "kobold",
+      "speciesTrait": "pack-tactics"
+    }
+  }
+}

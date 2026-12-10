@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR4e7fee72c7cf",
+  "_key": "!items!DlaR4e7fee72c7cf",
+  "name": "Extra Language",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-sea-elf-egw-extra-language",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Choose one additional language in the advancement step.</p>"
+    },
+    "source": {
+      "book": "EGW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Дополнительный язык",
+        "description": "<p>Выберите один дополнительный язык в окне развития.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "sea-elf"
+    }
+  }
+}

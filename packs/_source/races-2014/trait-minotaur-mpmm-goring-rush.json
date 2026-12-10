@@ -1,0 +1,65 @@
+{
+  "_id": "DlaR82c16295d17a",
+  "_key": "!items!DlaR82c16295d17a",
+  "name": "Goring Rush",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/19.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-minotaur-mpmm-goring-rush",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>After Dashing and moving at least 20 feet, you can make a horn attack as a bonus action.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaR48521e777cc5": {
+        "_id": "DlaR48521e777cc5",
+        "type": "utility",
+        "name": "Goring Rush",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Бодающий рывок",
+        "description": "<p>После Рывка и перемещения минимум на 20 футов можно атаковать рогами бонусным действием.</p>",
+        "activities": {
+          "DlaR48521e777cc5": "Бодающий рывок"
+        }
+      },
+      "speciesFamily": "minotaur",
+      "speciesTrait": "goring-rush"
+    }
+  }
+}

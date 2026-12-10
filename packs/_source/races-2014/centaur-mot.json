@@ -1,0 +1,64 @@
+{
+  "_id": "DlaR236731bfcd77",
+  "_key": "!items!DlaR236731bfcd77",
+  "name": "Centaur (MOT)",
+  "img": "modules/dnd-2014-automation/assets/races/12.webp",
+  "type": "race",
+  "system": {
+    "identifier": "centaur-mot",
+    "type": {
+      "value": "humanoid",
+      "subtype": "centaur"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "MOT",
+      "page": 18,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR1f829b2683a8": {
+        "_id": "DlaR1f829b2683a8",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>The Theros printing uses the same combat and movement rules as the Ravnica printing.</p><p>Movement: walk 30 ft.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "centaur",
+        "book": "MOT",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 18
+      },
+      "contentLocale": {
+        "name": "Кентавр (MOT)",
+        "description": "<p>Публикация Тероса использует те же боевые правила и скорости, что версия Равники.</p><p>Скорости: ходьба 30 футов.</p>"
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRf57678e67613",
+  "_key": "!items!DlaRf57678e67613",
+  "name": "Elf Weapon Training",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-elf-phb-elf-weapon-training",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Proficiency with longsword, shortsword, shortbow and longbow.</p>"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Эльфийская оружейная подготовка",
+        "description": "<p>Владение длинным и коротким мечом, коротким и длинным луком.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "elf"
+    }
+  }
+}

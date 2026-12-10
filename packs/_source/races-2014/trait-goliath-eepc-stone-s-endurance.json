@@ -1,0 +1,56 @@
+{
+  "_id": "DlaRa4212dab7e83",
+  "_key": "!items!DlaRa4212dab7e83",
+  "name": "Stone's Endurance",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/15.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-goliath-eepc-stone-s-endurance",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>React when damaged to reduce the damage by 1d12 + Constitution modifier. The recharge follows the book.</p>"
+    },
+    "source": {
+      "book": "EEPC",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaRb79ecddbd90e": {
+        "_id": "DlaRb79ecddbd90e",
+        "type": "utility",
+        "name": "Stone's Endurance",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Выносливость камня",
+        "description": "<p>Реакцией уменьшите полученный урон на 1к12 + модификатор Телосложения. Восстановление зависит от книги.</p>",
+        "activities": {
+          "DlaRb79ecddbd90e": "Выносливость камня"
+        }
+      },
+      "speciesFamily": "goliath",
+      "speciesTrait": "stone-s-endurance"
+    }
+  }
+}

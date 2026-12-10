@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRb4a1291b672f",
+  "_key": "!items!DlaRb4a1291b672f",
+  "name": "Innkeeper's Magic",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/03.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-halfling-erlw-innkeeper-s-magic",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Learn Prestidigitation, Purify Food and Drink and Unseen Servant with Charisma.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Магия хозяина",
+        "description": "<p>Получите «Фокусы», «Очищение пищи и питья» и «Невидимый слуга» с Харизмой.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "halfling"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "_id": "DlaR833e160b96ef",
+  "_key": "!items!DlaR833e160b96ef",
+  "name": "Mechanical Nature",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/30.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-autognome-aag-mechanical-nature",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Resist poison damage, have immunity to disease and advantage against paralysis or poison. You need no food, drink or air.</p>"
+    },
+    "source": {
+      "book": "AAG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Механическая природа",
+        "description": "<p>Сопротивление урону ядом, иммунитет к болезням и преимущество против паралича и отравления. Еда, питьё и воздух не нужны.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "autognome",
+      "speciesSave": {
+        "statuses": [
+          "poisoned",
+          "paralyzed"
+        ]
+      },
+      "speciesBlocksMagicSleep": true
+    }
+  }
+}

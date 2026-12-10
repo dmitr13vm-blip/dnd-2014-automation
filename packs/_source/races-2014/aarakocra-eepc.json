@@ -1,0 +1,127 @@
+{
+  "_id": "DlaR73f2c79fbc55",
+  "_key": "!items!DlaR73f2c79fbc55",
+  "name": "Aarakocra (EEPC)",
+  "img": "modules/dnd-2014-automation/assets/races/09.webp",
+  "type": "race",
+  "system": {
+    "identifier": "aarakocra-eepc",
+    "type": {
+      "value": "humanoid",
+      "subtype": "aarakocra"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 25,
+      "fly": 50
+    },
+    "source": {
+      "book": "EEPC",
+      "page": 5,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRe1ed2123af87": {
+        "_id": "DlaRe1ed2123af87",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 2,
+            "con": 0,
+            "int": 0,
+            "wis": 1,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRb7353670fc80": {
+        "_id": "DlaRb7353670fc80",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR24f057b13f26": {
+        "_id": "DlaR24f057b13f26",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common",
+            "languages:exotic:aarakocra",
+            "languages:exotic:primordial:auran"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR1d1a4cf65d38": {
+        "_id": "DlaR1d1a4cf65d38",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRe48b17de35e8",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR91a1ce1e1ddf",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Fixed Dexterity +2 and Wisdom +1, walking 25 ft, flight 50 ft in light armor or without armor, and d4 talons.</p><p>Ability scores: DEX +2, WIS +1.</p><p>Movement: walk 25 ft, fly 50 ft.</p><p>Languages: Common, Aarakocra, Auran.</p><ul><li><strong>Flight</strong> Your species grants flight. The speed and armor restrictions follow the selected book.</li><li><strong>Talons</strong> Make unarmed slashing attacks with your talons.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "aarakocra",
+        "book": "EEPC",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "flightArmor": [
+            "heavy",
+            "medium"
+          ]
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 5
+      },
+      "contentLocale": {
+        "name": "Ааракокра (EEPC)",
+        "description": "<p>Ловкость +2 и Мудрость +1. Ходьба 25 футов, полёт 50 футов без средних и тяжёлых доспехов, когти к4.</p><p>Характеристики: ЛОВ +2, МДР +1.</p><p>Скорости: ходьба 25 футов, полёт 50 футов.</p><p>Языки: Общий, Ааракокра, Ауран.</p><ul><li><strong>Полёт</strong> Раса даёт полёт. Скорость и ограничения доспехов зависят от выбранной книги.</li><li><strong>Когти</strong> Используйте когти для безоружных рубящих атак.</li></ul>"
+      }
+    }
+  }
+}

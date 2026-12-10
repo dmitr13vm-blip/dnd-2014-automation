@@ -1,0 +1,85 @@
+{
+  "name": "Infestation",
+  "type": "spell",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "effects": [],
+  "system": {
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "level": 0,
+    "school": "con",
+    "properties": [
+      "vocal",
+      "somatic",
+      "material"
+    ],
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      }
+    },
+    "range": {
+      "units": "ft",
+      "value": "30"
+    },
+    "duration": {
+      "units": "inst"
+    },
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "activities": {
+      "DlaR29adec13b39d": {
+        "_id": "DlaR29adec13b39d",
+        "type": "save",
+        "consumption": {
+          "spellSlot": true,
+          "targets": []
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting"
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 6,
+              "types": [
+                "poison"
+              ],
+              "scaling": {
+                "mode": "whole",
+                "number": 1
+              }
+            }
+          ]
+        }
+      }
+    },
+    "identifier": "infestation",
+    "description": {
+      "value": "<p>On a failed Constitution save, deal poison damage and move the target 5 feet in a random direction if possible. The move does not provoke opportunity attacks.</p>"
+    }
+  },
+  "_id": "DlaR3e62f4606d23",
+  "_key": "!items!DlaR3e62f4606d23",
+  "flags": {
+    "dnd-2014-automation": {
+      "originSpell": true,
+      "contentLocale": {
+        "name": "Заражение",
+        "description": "<p>При провале спасброска Телосложения нанесите урон ядом и переместите цель на 5 футов в случайном направлении, если возможно. Перемещение не провоцирует атак.</p>"
+      }
+    }
+  }
+}

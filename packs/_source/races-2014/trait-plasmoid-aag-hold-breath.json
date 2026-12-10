@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRacef88f55d6b",
+  "_key": "!items!DlaRacef88f55d6b",
+  "name": "Hold Breath",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/35.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-plasmoid-aag-hold-breath",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You can hold your breath for an extended time. Use the printed duration for this creature.</p>"
+    },
+    "source": {
+      "book": "AAG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Задержка дыхания",
+        "description": "<p>Вы можете задерживать дыхание дольше обычного. Длительность указана для выбранной версии существа.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "plasmoid"
+    }
+  }
+}

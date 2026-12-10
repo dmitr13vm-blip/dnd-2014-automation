@@ -1,0 +1,207 @@
+{
+  "_id": "DlaR2d2dfed35214",
+  "_key": "!items!DlaR2d2dfed35214",
+  "name": "Firbolg (MPMM)",
+  "img": "modules/dnd-2014-automation/assets/races/25.webp",
+  "type": "race",
+  "system": {
+    "identifier": "firbolg-mpmm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "firbolg"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "MPMM",
+      "page": 15,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR28afd6afded0": {
+        "_id": "DlaR28afd6afded0",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00005",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR863793875bf0": {
+        "_id": "DlaR863793875bf0",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgS8d0ed0cf3a",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRe4a14e4735ef": {
+        "_id": "DlaRe4a14e4735ef",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR362dc3915479": {
+        "_id": "DlaR362dc3915479",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRf134157d7e9f": {
+        "_id": "DlaRf134157d7e9f",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRd3b181b5676f": {
+        "_id": "DlaRd3b181b5676f",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRba7f54fbcff0",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR373c500e5567",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR7da0baa6621c",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR997e08ad20ad",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Flexible increases. Hidden Step has proficiency bonus uses per long rest. Firbolg Magic uses a chosen mental ability and permits slot casting.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Detect Magic (level 1), Disguise Self (level 1).</p><ul><li><strong>Firbolg Magic</strong> Cast Detect Magic and Disguise Self with your racial casting ability. Your disguise can make you appear shorter than the spell normally allows.</li><li><strong>Hidden Step</strong> As a bonus action become invisible until your next turn starts or until you attack, deal damage or force a save.</li><li><strong>Powerful Build</strong> Count one size larger for carrying capacity and the weight you can push, drag or lift.</li><li><strong>Speech of Beast and Leaf</strong> Beasts and plants can understand your simple meanings, and you have advantage on Charisma checks to influence them.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "firbolg",
+        "book": "MPMM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "castingAbility": [
+            "int",
+            "wis",
+            "cha"
+          ],
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {
+          "detect-magic": {
+            "slots": true
+          },
+          "disguise-self": {
+            "slots": true
+          }
+        },
+        "expanded": {},
+        "sourcePage": 15
+      },
+      "contentLocale": {
+        "name": "Фирболг (MPMM)",
+        "description": "<p>Гибкие прибавки. У «Скрытого шага» число применений по владению за продолжительный отдых. Характеристика магии на выбор, можно тратить ячейки.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Обнаружение магии (уровень 1), Маскировка (уровень 1).</p><ul><li><strong>Магия фирболгов</strong> Применяйте «Обнаружение магии» и «Маскировку» с расовой характеристикой. В облике можно выглядеть ниже, чем обычно позволяет заклинание.</li><li><strong>Скрытый шаг</strong> Бонусным действием станьте невидимым до начала следующего хода, атаки, нанесения урона или вынужденного спасброска.</li><li><strong>Могучее телосложение</strong> Для переноски, толкания, перетаскивания и подъёма груза считайтесь на категорию крупнее.</li><li><strong>Речь зверя и листа</strong> Звери и растения понимают ваши простые мысли. Преимущество на проверки Харизмы для влияния на них.</li></ul>"
+      }
+    }
+  }
+}

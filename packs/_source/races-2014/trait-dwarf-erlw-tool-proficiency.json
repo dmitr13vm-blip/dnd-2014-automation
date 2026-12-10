@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR10fdc8a88e4d",
+  "_key": "!items!DlaR10fdc8a88e4d",
+  "name": "Tool Proficiency",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/01.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-dwarf-erlw-tool-proficiency",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Choose one of the eligible artisan proficiencies.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Владение инструментами",
+        "description": "<p>Выберите одно подходящее ремесленное владение.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "dwarf"
+    }
+  }
+}

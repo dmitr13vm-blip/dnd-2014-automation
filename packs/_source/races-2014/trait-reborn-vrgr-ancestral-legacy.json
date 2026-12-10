@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR957512b48d3e",
+  "_key": "!items!DlaR957512b48d3e",
+  "name": "Ancestral Legacy",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/00.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-reborn-vrgr-ancestral-legacy",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>When changing lineage you can retain skill proficiencies and climbing, flying or swimming speeds from the previous race. Otherwise choose two skills.</p>"
+    },
+    "source": {
+      "book": "VRGR",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Наследие предков",
+        "description": "<p>При смене происхождения можно сохранить владения навыками и скорости лазания, полёта и плавания. Иначе выберите два навыка.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "reborn"
+    }
+  }
+}

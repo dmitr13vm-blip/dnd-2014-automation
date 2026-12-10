@@ -1,0 +1,56 @@
+{
+  "_id": "DlaRc8ebe4c20029",
+  "_key": "!items!DlaRc8ebe4c20029",
+  "name": "Vengeful Assault",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/08.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-dragonborn-egw-vengeful-assault",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>When damaged by a creature in range, react with one weapon attack against it. Once per rest.</p>"
+    },
+    "source": {
+      "book": "EGW",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaR109f09dc69c7": {
+        "_id": "DlaR109f09dc69c7",
+        "type": "utility",
+        "name": "Vengeful Assault",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Мстительное нападение",
+        "description": "<p>При получении урона от цели в досягаемости реакцией атакуйте её оружием. Раз за отдых.</p>",
+        "activities": {
+          "DlaR109f09dc69c7": "Мстительное нападение"
+        }
+      },
+      "speciesFamily": "dragonborn",
+      "speciesTrait": "vengeful-assault"
+    }
+  }
+}

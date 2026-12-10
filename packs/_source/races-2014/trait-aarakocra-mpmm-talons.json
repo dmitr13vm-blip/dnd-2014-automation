@@ -1,0 +1,77 @@
+{
+  "_id": "DlaR1ded9b6fa789",
+  "_key": "!items!DlaR1ded9b6fa789",
+  "name": "Talons",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/09.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-aarakocra-mpmm-talons",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>A natural weapon using Strength. On a hit, it deals 1d6 + the modifier in slashing damage.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaR6bee4aa7d4bd": {
+        "_id": "DlaR6bee4aa7d4bd",
+        "name": "Talons",
+        "type": "attack",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "attack": {
+          "ability": "str",
+          "type": {
+            "value": "melee",
+            "classification": "weapon"
+          }
+        },
+        "range": {
+          "units": "touch",
+          "override": true
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "type": "creature",
+            "count": "1"
+          }
+        },
+        "damage": {
+          "includeBase": false,
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 6,
+              "types": [
+                "slashing"
+              ],
+              "bonus": "@mod"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Когти",
+        "description": "<p>Природное оружие использует Силу. При попадании наносит 1к6 + модификатор урона типа «рубящий».</p>",
+        "activities": {
+          "DlaR6bee4aa7d4bd": "Когти"
+        }
+      },
+      "speciesFamily": "aarakocra",
+      "speciesActivity": "natural"
+    }
+  }
+}

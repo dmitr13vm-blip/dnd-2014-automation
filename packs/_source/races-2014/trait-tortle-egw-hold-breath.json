@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR9b79594610d5",
+  "_key": "!items!DlaR9b79594610d5",
+  "name": "Hold Breath",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/23.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-tortle-egw-hold-breath",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You can hold your breath for an extended time. Use the printed duration for this creature.</p>"
+    },
+    "source": {
+      "book": "EGW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Задержка дыхания",
+        "description": "<p>Вы можете задерживать дыхание дольше обычного. Длительность указана для выбранной версии существа.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "tortle"
+    }
+  }
+}

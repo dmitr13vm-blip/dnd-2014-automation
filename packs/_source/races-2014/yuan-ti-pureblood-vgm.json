@@ -1,0 +1,236 @@
+{
+  "_id": "DlaR29d237ecf7dc",
+  "_key": "!items!DlaR29d237ecf7dc",
+  "name": "Yuan-ti Pureblood (VGM)",
+  "img": "modules/dnd-2014-automation/assets/races/18.webp",
+  "type": "race",
+  "system": {
+    "identifier": "yuan-ti-pureblood-vgm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "yuan-ti-pureblood"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "VGM",
+      "page": 120,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR840c537f8282": {
+        "_id": "DlaR840c537f8282",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgS433536ef78",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "cha"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRf3f304a50676": {
+        "_id": "DlaRf3f304a50676",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF1b9d379df19c",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "cha"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 3,
+        "title": ""
+      },
+      "DlaR4c59f94cf4e8": {
+        "_id": "DlaR4c59f94cf4e8",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0012",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "cha"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR7e1d25e97894": {
+        "_id": "DlaR7e1d25e97894",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 1,
+            "wis": 0,
+            "cha": 2
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRac545248c05c": {
+        "_id": "DlaRac545248c05c",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRd6cd389d6fda": {
+        "_id": "DlaRd6cd389d6fda",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common",
+            "languages:exotic:abyssal",
+            "languages:standard:draconic"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRbf67146c713f": {
+        "_id": "DlaRbf67146c713f",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR671a9b9bb889",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR47856cad94db",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR2ac8792bc59b",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Charisma +2 and Intelligence +1, poison damage and poisoned condition immunity, advantage on saves against spells and other magical effects.</p><p>Ability scores: INT +1, CHA +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Abyssal, Draconic.</p><p>Racial spellcasting: Animal Friendship (level 1), Suggestion (level 3), Poison Spray (level 1).</p><ul><li><strong>Innate Spellcasting</strong> Access to Poison Spray, Animal Friendship for snakes, and Suggestion from level 3.</li><li><strong>Magic Resistance</strong> This printing grants saving throw advantage against spells and other magical effects.</li><li><strong>Poison Immunity</strong> Immune to poison damage and the poisoned condition.</li></ul>"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaR9d2542baf847",
+      "_key": "!items.effects!DlaR29d237ecf7dc.DlaR9d2542baf847",
+      "name": "Yuan-ti Pureblood",
+      "img": "modules/dnd-2014-automation/assets/races/18.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.di.value",
+            "type": "add",
+            "value": "poisoned"
+          },
+          {
+            "key": "system.traits.ci.value",
+            "type": "add",
+            "value": "poisoned"
+          }
+        ]
+      }
+    }
+  ],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "yuan-ti-pureblood",
+        "book": "VGM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {
+          "animal-friendship": {
+            "targetType": "snake"
+          }
+        },
+        "expanded": {},
+        "sourcePage": 120
+      },
+      "contentLocale": {
+        "name": "Чистокровный юань-ти (VGM)",
+        "description": "<p>Харизма +2 и Интеллект +1, иммунитет к урону ядом и отравлению, преимущество против заклинаний и других магических эффектов.</p><p>Характеристики: ИНТ +1, ХАР +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Бездны, Драконий.</p><p>Расовые заклинания: Дружба с животными (уровень 1), Внушение (уровень 3), Ядовитые брызги (уровень 1).</p><ul><li><strong>Врождённое сотворение заклинаний</strong> «Ядовитые брызги», «Дружба с животными» для змей и «Внушение» с 3-го уровня.</li><li><strong>Сопротивление магии</strong> Преимущество на спасброски против заклинаний и других магических эффектов.</li><li><strong>Иммунитет к яду</strong> Иммунитет к урону ядом и отравлению.</li></ul>"
+      }
+    }
+  }
+}

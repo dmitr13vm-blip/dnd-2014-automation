@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRbb3fbb040b16",
+  "_key": "!items!DlaRbb3fbb040b16",
+  "name": "Light Bearer",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/10.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-aasimar-vgm-light-bearer",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You know the Light cantrip.</p>"
+    },
+    "source": {
+      "book": "VGM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Несущий свет",
+        "description": "<p>Вы знаете заговор «Свет».</p>",
+        "activities": {}
+      },
+      "speciesFamily": "aasimar"
+    }
+  }
+}

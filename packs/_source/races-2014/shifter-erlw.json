@@ -1,0 +1,604 @@
+{
+  "_id": "DlaRf541bf271327",
+  "_key": "!items!DlaRf541bf271327",
+  "name": "Shifter (ERLW)",
+  "img": "modules/dnd-2014-automation/assets/races/29.webp",
+  "type": "race",
+  "system": {
+    "identifier": "shifter-erlw",
+    "type": {
+      "value": "humanoid",
+      "subtype": "shifter"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "ERLW",
+      "page": 34,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR075493b07433": {
+        "_id": "DlaR075493b07433",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 1,
+            "dex": 0,
+            "con": 2,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRb6ec414ccfad": {
+        "_id": "DlaRb6ec414ccfad",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaReceaf65c3d45": {
+        "_id": "DlaReceaf65c3d45",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:ath",
+            "languages:standard:common"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR64c2a574d6ef": {
+        "_id": "DlaR64c2a574d6ef",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRe3ae1467bb03",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR490b18f4261d",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRf6e28f4df132",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Choose the ancestry or heritage for this book when adding the race.</p><h3>Beasthide</h3><p>Choose one of four kinds. Each supplies its own fixed ability scores and shifting benefit. Shifting restores on a rest and grants temporary HP from level and Constitution.</p><p>Selected: Beasthide</p><p>On shifting, gain an additional d6 temporary HP and +1 AC until it ends.</p><p>Ability scores: STR +1, CON +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><ul><li><strong>Shifting</strong> As a bonus action shift for one minute to gain temporary HP and your form&#x27;s benefits. Frequency and temporary HP follow the book.</li><li><strong>Natural Athlete</strong> You are proficient in Athletics.</li><li><strong>Shifting Feature</strong> Your chosen form grants a temporary benefit for the duration of shifting.</li></ul><h3>Longtooth</h3><p>Choose one of four kinds. Each supplies its own fixed ability scores and shifting benefit. Shifting restores on a rest and grants temporary HP from level and Constitution.</p><p>Selected: Longtooth</p><p>While shifted, use elongated fangs for a bonus-action bite. MPMM also permits the bite as part of the bonus action used to shift.</p><p>Ability scores: STR +2, DEX +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><ul><li><strong>Shifting</strong> As a bonus action shift for one minute to gain temporary HP and your form&#x27;s benefits. Frequency and temporary HP follow the book.</li><li><strong>Fierce</strong> Your shifting form grants a bonus-action bite and Intimidation proficiency.</li><li><strong>Shifting Feature</strong> Your chosen form grants a temporary benefit for the duration of shifting.</li></ul><h3>Swiftstride</h3><p>Choose one of four kinds. Each supplies its own fixed ability scores and shifting benefit. Shifting restores on a rest and grants temporary HP from level and Constitution.</p><p>Selected: Swiftstride</p><p>While shifted, walking speed increases by 10 feet. You can move up to 10 feet without provoking as a reaction when an adjacent creature ends its turn.</p><p>Ability scores: DEX +2, CHA +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><ul><li><strong>Shifting</strong> As a bonus action shift for one minute to gain temporary HP and your form&#x27;s benefits. Frequency and temporary HP follow the book.</li><li><strong>Graceful</strong> After shifting, your walking speed increases and you can move away as a reaction when enemies end their turns nearby.</li><li><strong>Shifting Feature</strong> Your chosen form grants a temporary benefit for the duration of shifting.</li></ul><h3>Wildhunt</h3><p>Choose one of four kinds. Each supplies its own fixed ability scores and shifting benefit. Shifting restores on a rest and grants temporary HP from level and Constitution.</p><p>Selected: Wildhunt</p><p>While shifted, have advantage on Wisdom checks. Nearby creatures cannot attack you with advantage while you are conscious.</p><p>Ability scores: DEX +1, WIS +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><ul><li><strong>Shifting</strong> As a bonus action shift for one minute to gain temporary HP and your form&#x27;s benefits. Frequency and temporary HP follow the book.</li><li><strong>Natural Tracker</strong> You have Survival proficiency.</li><li><strong>Shifting Feature</strong> Your chosen form grants a temporary benefit for the duration of shifting.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "shifter",
+        "book": "ERLW",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "shifting": "beasthide"
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 34
+      },
+      "contentLocale": {
+        "name": "Перевёртыш (ERLW)",
+        "description": "<p>При добавлении расы выберите наследие или подрасу из этой книги.</p><h3>Зверошкурый</h3><p>Выберите один из четырёх видов. У каждого собственные фиксированные прибавки и эффект превращения. Превращение возвращается за отдых, временные хиты от уровня и Телосложения.</p><p>Выбрано: Зверошкурый</p><p>При превращении получите дополнительно к6 временных хитов и +1 КД на время превращения.</p><p>Характеристики: СИЛ +1, ТЕЛ +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><ul><li><strong>Превращение</strong> Бонусным действием превратитесь на минуту, получив временные хиты и свойства формы. Хиты и частота зависят от книги.</li><li><strong>Природный атлет</strong> Вы владеете Атлетикой.</li><li><strong>Свойство превращения</strong> Выбранная форма даёт временное преимущество, пока длится превращение.</li></ul><h3>Длиннозубый</h3><p>Выберите один из четырёх видов. У каждого собственные фиксированные прибавки и эффект превращения. Превращение возвращается за отдых, временные хиты от уровня и Телосложения.</p><p>Выбрано: Длиннозубый</p><p>Пока превращены, кусайте клыками бонусным действием. В MPMM укус также доступен как часть бонусного действия превращения.</p><p>Характеристики: СИЛ +2, ЛОВ +1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><ul><li><strong>Превращение</strong> Бонусным действием превратитесь на минуту, получив временные хиты и свойства формы. Хиты и частота зависят от книги.</li><li><strong>Свирепость</strong> Облик даёт укус бонусным действием и владение Запугиванием.</li><li><strong>Свойство превращения</strong> Выбранная форма даёт временное преимущество, пока длится превращение.</li></ul><h3>Быстроногий</h3><p>Выберите один из четырёх видов. У каждого собственные фиксированные прибавки и эффект превращения. Превращение возвращается за отдых, временные хиты от уровня и Телосложения.</p><p>Выбрано: Быстроногий</p><p>На время превращения скорость ходьбы +10 футов. Реакцией можете отойти на 10 футов без провокаций, когда соседнее существо заканчивает ход.</p><p>Характеристики: ЛОВ +2, ХАР +1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><ul><li><strong>Превращение</strong> Бонусным действием превратитесь на минуту, получив временные хиты и свойства формы. Хиты и частота зависят от книги.</li><li><strong>Грациозность</strong> В облике ходите быстрее и можете реакцией отойти, когда враг заканчивает ход рядом.</li><li><strong>Свойство превращения</strong> Выбранная форма даёт временное преимущество, пока длится превращение.</li></ul><h3>Дикий охотник</h3><p>Выберите один из четырёх видов. У каждого собственные фиксированные прибавки и эффект превращения. Превращение возвращается за отдых, временные хиты от уровня и Телосложения.</p><p>Выбрано: Дикий охотник</p><p>На время превращения преимущество на проверки Мудрости. Ближайшие существа не могут атаковать вас с преимуществом, пока вы в сознании.</p><p>Характеристики: ЛОВ +1, МДР +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><ul><li><strong>Превращение</strong> Бонусным действием превратитесь на минуту, получив временные хиты и свойства формы. Хиты и частота зависят от книги.</li><li><strong>Природный следопыт</strong> Вы владеете Выживанием.</li><li><strong>Свойство превращения</strong> Выбранная форма даёт временное преимущество, пока длится превращение.</li></ul>"
+      },
+      "speciesVariants": {
+        "beasthide": {
+          "system": {
+            "identifier": "shifter-erlw",
+            "type": {
+              "value": "humanoid",
+              "subtype": "shifter"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "ERLW",
+              "page": 34,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR075493b07433": {
+                "_id": "DlaR075493b07433",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 1,
+                    "dex": 0,
+                    "con": 2,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRb6ec414ccfad": {
+                "_id": "DlaRb6ec414ccfad",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaReceaf65c3d45": {
+                "_id": "DlaReceaf65c3d45",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "skills:ath",
+                    "languages:standard:common"
+                  ],
+                  "choices": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR64c2a574d6ef": {
+                "_id": "DlaR64c2a574d6ef",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRe3ae1467bb03",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR490b18f4261d",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRf6e28f4df132",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Choose one of four kinds. Each supplies its own fixed ability scores and shifting benefit. Shifting restores on a rest and grants temporary HP from level and Constitution.</p><p>Selected: Beasthide</p><p>On shifting, gain an additional d6 temporary HP and +1 AC until it ends.</p><p>Ability scores: STR +1, CON +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><ul><li><strong>Shifting</strong> As a bonus action shift for one minute to gain temporary HP and your form&#x27;s benefits. Frequency and temporary HP follow the book.</li><li><strong>Natural Athlete</strong> You are proficient in Athletics.</li><li><strong>Shifting Feature</strong> Your chosen form grants a temporary benefit for the duration of shifting.</li></ul>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "shifter",
+              "book": "ERLW",
+              "option": "beasthide",
+              "label": "Beasthide",
+              "labelRu": "Зверошкурый",
+              "traits": {
+                "shifting": "beasthide"
+              },
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 34
+            },
+            "contentLocale": {
+              "name": "Перевёртыш (ERLW)",
+              "description": "<p>Выберите один из четырёх видов. У каждого собственные фиксированные прибавки и эффект превращения. Превращение возвращается за отдых, временные хиты от уровня и Телосложения.</p><p>Выбрано: Зверошкурый</p><p>При превращении получите дополнительно к6 временных хитов и +1 КД на время превращения.</p><p>Характеристики: СИЛ +1, ТЕЛ +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><ul><li><strong>Превращение</strong> Бонусным действием превратитесь на минуту, получив временные хиты и свойства формы. Хиты и частота зависят от книги.</li><li><strong>Природный атлет</strong> Вы владеете Атлетикой.</li><li><strong>Свойство превращения</strong> Выбранная форма даёт временное преимущество, пока длится превращение.</li></ul>"
+            }
+          }
+        },
+        "longtooth": {
+          "system": {
+            "identifier": "shifter-erlw",
+            "type": {
+              "value": "humanoid",
+              "subtype": "shifter"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "ERLW",
+              "page": 34,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaRa1a324ae1e92": {
+                "_id": "DlaRa1a324ae1e92",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 2,
+                    "dex": 1,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR10e0699d55c2": {
+                "_id": "DlaR10e0699d55c2",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR131239d0abac": {
+                "_id": "DlaR131239d0abac",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "skills:itm",
+                    "languages:standard:common"
+                  ],
+                  "choices": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR454c5d9a78f5": {
+                "_id": "DlaR454c5d9a78f5",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRe3ae1467bb03",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR65b67071cfe7",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRf6e28f4df132",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Choose one of four kinds. Each supplies its own fixed ability scores and shifting benefit. Shifting restores on a rest and grants temporary HP from level and Constitution.</p><p>Selected: Longtooth</p><p>While shifted, use elongated fangs for a bonus-action bite. MPMM also permits the bite as part of the bonus action used to shift.</p><p>Ability scores: STR +2, DEX +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><ul><li><strong>Shifting</strong> As a bonus action shift for one minute to gain temporary HP and your form&#x27;s benefits. Frequency and temporary HP follow the book.</li><li><strong>Fierce</strong> Your shifting form grants a bonus-action bite and Intimidation proficiency.</li><li><strong>Shifting Feature</strong> Your chosen form grants a temporary benefit for the duration of shifting.</li></ul>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "shifter",
+              "book": "ERLW",
+              "option": "longtooth",
+              "label": "Longtooth",
+              "labelRu": "Длиннозубый",
+              "traits": {
+                "shifting": "longtooth"
+              },
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 34
+            },
+            "contentLocale": {
+              "name": "Перевёртыш (ERLW)",
+              "description": "<p>Выберите один из четырёх видов. У каждого собственные фиксированные прибавки и эффект превращения. Превращение возвращается за отдых, временные хиты от уровня и Телосложения.</p><p>Выбрано: Длиннозубый</p><p>Пока превращены, кусайте клыками бонусным действием. В MPMM укус также доступен как часть бонусного действия превращения.</p><p>Характеристики: СИЛ +2, ЛОВ +1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><ul><li><strong>Превращение</strong> Бонусным действием превратитесь на минуту, получив временные хиты и свойства формы. Хиты и частота зависят от книги.</li><li><strong>Свирепость</strong> Облик даёт укус бонусным действием и владение Запугиванием.</li><li><strong>Свойство превращения</strong> Выбранная форма даёт временное преимущество, пока длится превращение.</li></ul>"
+            }
+          }
+        },
+        "swiftstride": {
+          "system": {
+            "identifier": "shifter-erlw",
+            "type": {
+              "value": "humanoid",
+              "subtype": "shifter"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "ERLW",
+              "page": 34,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR6f2fff991ef2": {
+                "_id": "DlaR6f2fff991ef2",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 2,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 1
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRf1b77cdf3c19": {
+                "_id": "DlaRf1b77cdf3c19",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRf029d451ec77": {
+                "_id": "DlaRf029d451ec77",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "skills:acr",
+                    "languages:standard:common"
+                  ],
+                  "choices": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR3f645507c157": {
+                "_id": "DlaR3f645507c157",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRe3ae1467bb03",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR275f49f6b3d9",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRf6e28f4df132",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Choose one of four kinds. Each supplies its own fixed ability scores and shifting benefit. Shifting restores on a rest and grants temporary HP from level and Constitution.</p><p>Selected: Swiftstride</p><p>While shifted, walking speed increases by 10 feet. You can move up to 10 feet without provoking as a reaction when an adjacent creature ends its turn.</p><p>Ability scores: DEX +2, CHA +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><ul><li><strong>Shifting</strong> As a bonus action shift for one minute to gain temporary HP and your form&#x27;s benefits. Frequency and temporary HP follow the book.</li><li><strong>Graceful</strong> After shifting, your walking speed increases and you can move away as a reaction when enemies end their turns nearby.</li><li><strong>Shifting Feature</strong> Your chosen form grants a temporary benefit for the duration of shifting.</li></ul>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "shifter",
+              "book": "ERLW",
+              "option": "swiftstride",
+              "label": "Swiftstride",
+              "labelRu": "Быстроногий",
+              "traits": {
+                "shifting": "swiftstride"
+              },
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 34
+            },
+            "contentLocale": {
+              "name": "Перевёртыш (ERLW)",
+              "description": "<p>Выберите один из четырёх видов. У каждого собственные фиксированные прибавки и эффект превращения. Превращение возвращается за отдых, временные хиты от уровня и Телосложения.</p><p>Выбрано: Быстроногий</p><p>На время превращения скорость ходьбы +10 футов. Реакцией можете отойти на 10 футов без провокаций, когда соседнее существо заканчивает ход.</p><p>Характеристики: ЛОВ +2, ХАР +1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><ul><li><strong>Превращение</strong> Бонусным действием превратитесь на минуту, получив временные хиты и свойства формы. Хиты и частота зависят от книги.</li><li><strong>Грациозность</strong> В облике ходите быстрее и можете реакцией отойти, когда враг заканчивает ход рядом.</li><li><strong>Свойство превращения</strong> Выбранная форма даёт временное преимущество, пока длится превращение.</li></ul>"
+            }
+          }
+        },
+        "wildhunt": {
+          "system": {
+            "identifier": "shifter-erlw",
+            "type": {
+              "value": "humanoid",
+              "subtype": "shifter"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "ERLW",
+              "page": 34,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR106e6076c329": {
+                "_id": "DlaR106e6076c329",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 1,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 2,
+                    "cha": 0
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRe5ca6951a825": {
+                "_id": "DlaRe5ca6951a825",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR262e377b05a0": {
+                "_id": "DlaR262e377b05a0",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "skills:sur",
+                    "languages:standard:common"
+                  ],
+                  "choices": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRd239e2079661": {
+                "_id": "DlaRd239e2079661",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRe3ae1467bb03",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR5f30becafec4",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRf6e28f4df132",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Choose one of four kinds. Each supplies its own fixed ability scores and shifting benefit. Shifting restores on a rest and grants temporary HP from level and Constitution.</p><p>Selected: Wildhunt</p><p>While shifted, have advantage on Wisdom checks. Nearby creatures cannot attack you with advantage while you are conscious.</p><p>Ability scores: DEX +1, WIS +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><ul><li><strong>Shifting</strong> As a bonus action shift for one minute to gain temporary HP and your form&#x27;s benefits. Frequency and temporary HP follow the book.</li><li><strong>Natural Tracker</strong> You have Survival proficiency.</li><li><strong>Shifting Feature</strong> Your chosen form grants a temporary benefit for the duration of shifting.</li></ul>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "shifter",
+              "book": "ERLW",
+              "option": "wildhunt",
+              "label": "Wildhunt",
+              "labelRu": "Дикий охотник",
+              "traits": {
+                "shifting": "wildhunt"
+              },
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 34
+            },
+            "contentLocale": {
+              "name": "Перевёртыш (ERLW)",
+              "description": "<p>Выберите один из четырёх видов. У каждого собственные фиксированные прибавки и эффект превращения. Превращение возвращается за отдых, временные хиты от уровня и Телосложения.</p><p>Выбрано: Дикий охотник</p><p>На время превращения преимущество на проверки Мудрости. Ближайшие существа не могут атаковать вас с преимуществом, пока вы в сознании.</p><p>Характеристики: ЛОВ +1, МДР +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><ul><li><strong>Превращение</strong> Бонусным действием превратитесь на минуту, получив временные хиты и свойства формы. Хиты и частота зависят от книги.</li><li><strong>Природный следопыт</strong> Вы владеете Выживанием.</li><li><strong>Свойство превращения</strong> Выбранная форма даёт временное преимущество, пока длится превращение.</li></ul>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

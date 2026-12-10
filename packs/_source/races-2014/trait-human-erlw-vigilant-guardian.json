@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRbdffbad2a622",
+  "_key": "!items!DlaRbdffbad2a622",
+  "name": "Vigilant Guardian",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/00.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-human-erlw-vigilant-guardian",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>When a creature within 5 feet is hit, react to swap places and take the attack. Once per long rest.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Бдительный страж",
+        "description": "<p>Когда попадают по существу в 5 футах, поменяйтесь местами реакцией и примите атаку. Раз за продолжительный отдых.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "human"
+    }
+  }
+}

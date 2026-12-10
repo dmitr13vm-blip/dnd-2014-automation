@@ -1,0 +1,33 @@
+{
+  "_id": "DlaR298a85285ad8",
+  "_key": "!items!DlaR298a85285ad8",
+  "name": "Ever Hospitable",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/03.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-halfling-erlw-ever-hospitable",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Add d4 to Persuasion checks and checks using brewer&#x27;s supplies or cook&#x27;s utensils.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Всегда гостеприимный",
+        "description": "<p>Добавьте к4 к Убеждению и проверкам инструментов пивовара или повара.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "halfling",
+      "speciesTrait": "ever-hospitable"
+    }
+  }
+}

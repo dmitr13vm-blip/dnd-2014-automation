@@ -1,0 +1,151 @@
+{
+  "_id": "DlaR23c66974a4e7",
+  "_key": "!items!DlaR23c66974a4e7",
+  "name": "Shadar-kai (MTF)",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "type": "race",
+  "system": {
+    "identifier": "shadar-kai-mtf",
+    "type": {
+      "value": "humanoid",
+      "subtype": "shadar-kai"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "MTF",
+      "page": 62,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaReb11946479bc": {
+        "_id": "DlaReb11946479bc",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 2,
+            "con": 1,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR37fbf3caf97a": {
+        "_id": "DlaR37fbf3caf97a",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR2f2b663f8c3c": {
+        "_id": "DlaR2f2b663f8c3c",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:prc",
+            "languages:standard:common",
+            "languages:standard:elvish"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR783a15887bb6": {
+        "_id": "DlaR783a15887bb6",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRbd028bc05d8c",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR4f40ee292f3e",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR3ba727352ca5",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRc95a973f9da8",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR40ecda6ba802",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Elf subrace with fixed Dexterity and Constitution. Blessing of the Raven Queen teleports once per long rest, with resistance at level 3.</p><p>Ability scores: DEX +2, CON +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Elvish.</p><ul><li><strong>Keen Senses</strong> You are proficient in Perception.</li><li><strong>Fey Ancestry</strong> You have advantage on saving throws against charm. The ability to resist magical sleep applies when the printing grants it.</li><li><strong>Trance</strong> Meditate for four hours instead of sleeping. Later printings may also grant temporary weapon or tool proficiencies.</li><li><strong>Necrotic Resistance</strong> You resist necrotic damage.</li><li><strong>Blessing of the Raven Queen</strong> As a bonus action teleport up to 30 feet to a visible empty space. Starting at level 3 you resist all damage until the start of your next turn after teleporting.</li></ul>"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaRc1415161167e",
+      "_key": "!items.effects!DlaR23c66974a4e7.DlaRc1415161167e",
+      "name": "Shadar-kai",
+      "img": "modules/dnd-2014-automation/assets/races/02.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "necrotic"
+          }
+        ]
+      }
+    }
+  ],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "shadar-kai",
+        "book": "MTF",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 62
+      },
+      "contentLocale": {
+        "name": "Шадар-кай (MTF)",
+        "description": "<p>Подраса эльфа с фиксированными Ловкостью и Телосложением. «Благословение Королевы Воронов» телепортирует раз за продолжительный отдых, с сопротивлением от 3-го уровня.</p><p>Характеристики: ЛОВ +2, ТЕЛ +1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Эльфийский.</p><ul><li><strong>Обострённые чувства</strong> Вы владеете Восприятием.</li><li><strong>Наследие фей</strong> Преимущество против очарования. Защита от магического сна действует в версиях, где она указана.</li><li><strong>Транс</strong> Медитируйте четыре часа вместо сна. Поздние версии также могут давать временные владения оружием и инструментами.</li><li><strong>Некротическое сопротивление</strong> Сопротивление некротическому урону.</li><li><strong>Благословение Королевы Воронов</strong> Бонусным действием телепортируйтесь на 30 футов в видимое свободное место. С 3-го уровня после телепортации сопротивляйтесь всему урону до начала следующего хода.</li></ul>"
+      }
+    }
+  }
+}

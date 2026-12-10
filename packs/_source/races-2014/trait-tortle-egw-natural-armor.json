@@ -1,0 +1,36 @@
+{
+  "_id": "DlaR30156ecc3841",
+  "_key": "!items!DlaR30156ecc3841",
+  "name": "Natural Armor",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/23.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-tortle-egw-natural-armor",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Your race supplies a native AC formula. Check the armor and shield conditions on the character sheet.</p>"
+    },
+    "source": {
+      "book": "EGW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Природный доспех",
+        "description": "<p>Раса даёт формулу КД. Условия брони и щита указаны в настройках КД на листе.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "tortle",
+      "speciesAC": {
+        "formula": "17",
+        "armored": null
+      }
+    }
+  }
+}

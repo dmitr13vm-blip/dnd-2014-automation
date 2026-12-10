@@ -1,0 +1,640 @@
+{
+  "_id": "DlaR4e03c5575f73",
+  "_key": "!items!DlaR4e03c5575f73",
+  "name": "Halfling (ERLW)",
+  "img": "modules/dnd-2014-automation/assets/races/03.webp",
+  "type": "race",
+  "system": {
+    "identifier": "halfling-erlw",
+    "type": {
+      "value": "humanoid",
+      "subtype": "halfling"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 25
+    },
+    "source": {
+      "book": "ERLW",
+      "page": 43,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR69f2e7f0b407": {
+        "_id": "DlaR69f2e7f0b407",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00003",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "wis"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRd7f1d6bee089": {
+        "_id": "DlaRd7f1d6bee089",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00015",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "wis"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 3,
+        "title": ""
+      },
+      "DlaR07f6241d8ab8": {
+        "_id": "DlaR07f6241d8ab8",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 2,
+            "con": 0,
+            "int": 0,
+            "wis": 1,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR46e8ce1fa743": {
+        "_id": "DlaR46e8ce1fa743",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR07e01777406f": {
+        "_id": "DlaR07e01777406f",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common",
+            "languages:standard:halfling"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR63bdec5b7144": {
+        "_id": "DlaR63bdec5b7144",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR1b2b775fdf27",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRe144cbd942b8",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRbb67535aa7cc",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR1e2a67b2c400",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRe89474a403ae",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Choose the ancestry or heritage for this book when adding the race.</p><h3>Mark of Healing</h3><p>Mark of Healing, a character option from ERLW.</p><p>Selected: Mark of Healing</p><p>Ability scores: DEX +2, WIS +1.</p><p>Movement: walk 25 ft.</p><p>Languages: Common, Halfling.</p><p>Racial spellcasting: Cure Wounds (level 1), Lesser Restoration (level 3).</p><p><strong>Spells of the Mark</strong></p><p>Level 1: Cure Wounds, Healing Word.</p><p>Level 2: Lesser Restoration, Prayer of Healing.</p><p>Level 3: Aura of Vitality, Mass Healing Word.</p><p>Level 4: Aura of Purity, Aura of Life.</p><p>Level 5: Greater Restoration.</p><ul><li><strong>Lucky</strong> Reroll a natural 1 on an attack, check or save and use the new result.</li><li><strong>Brave</strong> You have advantage on saves against being frightened.</li><li><strong>Halfling Nimbleness</strong> Move through the space of a creature larger than you.</li><li><strong>Medical Intuition</strong> Add d4 to Medicine checks and checks with an herbalism kit.</li><li><strong>Healing Touch</strong> Cast Cure Wounds, then also Lesser Restoration from level 3, with Wisdom.</li></ul><h3>Mark of Hospitality</h3><p>Mark of Hospitality, a character option from ERLW.</p><p>Selected: Mark of Hospitality</p><p>Ability scores: DEX +2, CHA +1.</p><p>Movement: walk 25 ft.</p><p>Languages: Common, Halfling.</p><p>Racial spellcasting: Prestidigitation (level 1), Purify Food and Drink (level 1), Unseen Servant (level 1).</p><p><strong>Spells of the Mark</strong></p><p>Level 1: Goodberry, Sleep.</p><p>Level 2: Aid, Calm Emotions.</p><p>Level 3: Create Food and Water, Tiny Hut.</p><p>Level 4: Aura of Purity, Private Sanctum.</p><p>Level 5: Hallow.</p><ul><li><strong>Lucky</strong> Reroll a natural 1 on an attack, check or save and use the new result.</li><li><strong>Brave</strong> You have advantage on saves against being frightened.</li><li><strong>Halfling Nimbleness</strong> Move through the space of a creature larger than you.</li><li><strong>Ever Hospitable</strong> Add d4 to Persuasion checks and checks using brewer&#x27;s supplies or cook&#x27;s utensils.</li><li><strong>Innkeeper&#x27;s Magic</strong> Learn Prestidigitation, Purify Food and Drink and Unseen Servant with Charisma.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "halfling",
+        "book": "ERLW",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {
+          "s1": [
+            "cure-wounds",
+            "healing-word"
+          ],
+          "s2": [
+            "lesser-restoration",
+            "prayer-of-healing"
+          ],
+          "s3": [
+            "aura-of-vitality",
+            "mass-healing-word"
+          ],
+          "s4": [
+            "aura-of-purity",
+            "aura-of-life"
+          ],
+          "s5": [
+            "greater-restoration"
+          ]
+        },
+        "sourcePage": 43
+      },
+      "contentLocale": {
+        "name": "Полурослик (ERLW)",
+        "description": "<p>При добавлении расы выберите наследие или подрасу из этой книги.</p><h3>Метка Исцеления</h3><p>Метка Исцеления, вариант из ERLW.</p><p>Выбрано: Метка Исцеления</p><p>Характеристики: ЛОВ +2, МДР +1.</p><p>Скорости: ходьба 25 футов.</p><p>Языки: Общий, Полуросликов.</p><p>Расовые заклинания: Лечение ран (уровень 1), Малое восстановление (уровень 3).</p><p><strong>Заклинания метки</strong></p><p>1-й круг: Лечение ран, Лечащее слово.</p><p>2-й круг: Малое восстановление, Молебен лечения.</p><p>3-й круг: Аура живучести, Множественное лечащее слово.</p><p>4-й круг: Аура очищения, Аура жизни.</p><p>5-й круг: Высшее восстановление.</p><ul><li><strong>Везучий</strong> Перебросьте натуральную 1 на атаке, проверке или спасброске и используйте новый итог.</li><li><strong>Храбрый</strong> Преимущество на спасброски против испуга.</li><li><strong>Проворство полурослика</strong> Вы можете проходить через пространство более крупного существа.</li><li><strong>Медицинская интуиция</strong> Добавьте к4 к Медицине и проверкам набором травника.</li><li><strong>Целительное касание</strong> Применяйте «Лечение ран», а с 3-го уровня также «Малое восстановление» с Мудростью.</li></ul><h3>Метка Гостеприимства</h3><p>Метка Гостеприимства, вариант из ERLW.</p><p>Выбрано: Метка Гостеприимства</p><p>Характеристики: ЛОВ +2, ХАР +1.</p><p>Скорости: ходьба 25 футов.</p><p>Языки: Общий, Полуросликов.</p><p>Расовые заклинания: Фокусы (уровень 1), Очищение пищи и питья (уровень 1), Невидимый слуга (уровень 1).</p><p><strong>Заклинания метки</strong></p><p>1-й круг: Чудо-ягоды, Усыпление.</p><p>2-й круг: Подмога, Умиротворение.</p><p>3-й круг: Сотворение пищи и воды, Хижина Леомунда.</p><p>4-й круг: Аура очищения, Личное убежище Морденкайнена.</p><p>5-й круг: Святилище.</p><ul><li><strong>Везучий</strong> Перебросьте натуральную 1 на атаке, проверке или спасброске и используйте новый итог.</li><li><strong>Храбрый</strong> Преимущество на спасброски против испуга.</li><li><strong>Проворство полурослика</strong> Вы можете проходить через пространство более крупного существа.</li><li><strong>Всегда гостеприимный</strong> Добавьте к4 к Убеждению и проверкам инструментов пивовара или повара.</li><li><strong>Магия хозяина</strong> Получите «Фокусы», «Очищение пищи и питья» и «Невидимый слуга» с Харизмой.</li></ul>"
+      },
+      "speciesVariants": {
+        "mark-of-healing": {
+          "system": {
+            "identifier": "halfling-erlw",
+            "type": {
+              "value": "humanoid",
+              "subtype": "halfling"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": null
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 25
+            },
+            "source": {
+              "book": "ERLW",
+              "page": 43,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR69f2e7f0b407": {
+                "_id": "DlaR69f2e7f0b407",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00003",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "wis"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRd7f1d6bee089": {
+                "_id": "DlaRd7f1d6bee089",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00015",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "wis"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 3,
+                "title": ""
+              },
+              "DlaR07f6241d8ab8": {
+                "_id": "DlaR07f6241d8ab8",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 2,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 1,
+                    "cha": 0
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR46e8ce1fa743": {
+                "_id": "DlaR46e8ce1fa743",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "sm"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR07e01777406f": {
+                "_id": "DlaR07e01777406f",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common",
+                    "languages:standard:halfling"
+                  ],
+                  "choices": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR63bdec5b7144": {
+                "_id": "DlaR63bdec5b7144",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR1b2b775fdf27",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRe144cbd942b8",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRbb67535aa7cc",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR1e2a67b2c400",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRe89474a403ae",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Mark of Healing, a character option from ERLW.</p><p>Selected: Mark of Healing</p><p>Ability scores: DEX +2, WIS +1.</p><p>Movement: walk 25 ft.</p><p>Languages: Common, Halfling.</p><p>Racial spellcasting: Cure Wounds (level 1), Lesser Restoration (level 3).</p><p><strong>Spells of the Mark</strong></p><p>Level 1: Cure Wounds, Healing Word.</p><p>Level 2: Lesser Restoration, Prayer of Healing.</p><p>Level 3: Aura of Vitality, Mass Healing Word.</p><p>Level 4: Aura of Purity, Aura of Life.</p><p>Level 5: Greater Restoration.</p><ul><li><strong>Lucky</strong> Reroll a natural 1 on an attack, check or save and use the new result.</li><li><strong>Brave</strong> You have advantage on saves against being frightened.</li><li><strong>Halfling Nimbleness</strong> Move through the space of a creature larger than you.</li><li><strong>Medical Intuition</strong> Add d4 to Medicine checks and checks with an herbalism kit.</li><li><strong>Healing Touch</strong> Cast Cure Wounds, then also Lesser Restoration from level 3, with Wisdom.</li></ul>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "halfling",
+              "book": "ERLW",
+              "option": "mark-of-healing",
+              "label": "Mark of Healing",
+              "labelRu": "Метка Исцеления",
+              "traits": {},
+              "spells": {},
+              "expanded": {
+                "s1": [
+                  "cure-wounds",
+                  "healing-word"
+                ],
+                "s2": [
+                  "lesser-restoration",
+                  "prayer-of-healing"
+                ],
+                "s3": [
+                  "aura-of-vitality",
+                  "mass-healing-word"
+                ],
+                "s4": [
+                  "aura-of-purity",
+                  "aura-of-life"
+                ],
+                "s5": [
+                  "greater-restoration"
+                ]
+              },
+              "sourcePage": 43
+            },
+            "contentLocale": {
+              "name": "Полурослик (ERLW)",
+              "description": "<p>Метка Исцеления, вариант из ERLW.</p><p>Выбрано: Метка Исцеления</p><p>Характеристики: ЛОВ +2, МДР +1.</p><p>Скорости: ходьба 25 футов.</p><p>Языки: Общий, Полуросликов.</p><p>Расовые заклинания: Лечение ран (уровень 1), Малое восстановление (уровень 3).</p><p><strong>Заклинания метки</strong></p><p>1-й круг: Лечение ран, Лечащее слово.</p><p>2-й круг: Малое восстановление, Молебен лечения.</p><p>3-й круг: Аура живучести, Множественное лечащее слово.</p><p>4-й круг: Аура очищения, Аура жизни.</p><p>5-й круг: Высшее восстановление.</p><ul><li><strong>Везучий</strong> Перебросьте натуральную 1 на атаке, проверке или спасброске и используйте новый итог.</li><li><strong>Храбрый</strong> Преимущество на спасброски против испуга.</li><li><strong>Проворство полурослика</strong> Вы можете проходить через пространство более крупного существа.</li><li><strong>Медицинская интуиция</strong> Добавьте к4 к Медицине и проверкам набором травника.</li><li><strong>Целительное касание</strong> Применяйте «Лечение ран», а с 3-го уровня также «Малое восстановление» с Мудростью.</li></ul>"
+            }
+          }
+        },
+        "mark-of-hospitality": {
+          "system": {
+            "identifier": "halfling-erlw",
+            "type": {
+              "value": "humanoid",
+              "subtype": "halfling"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": null
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 25
+            },
+            "source": {
+              "book": "ERLW",
+              "page": 44,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR3eccca682884": {
+                "_id": "DlaR3eccca682884",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0013",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRe26508d354cc": {
+                "_id": "DlaRe26508d354cc",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00010",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR7456a0bbc1cf": {
+                "_id": "DlaR7456a0bbc1cf",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgS5fd97bdc5b",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRc21e77059c57": {
+                "_id": "DlaRc21e77059c57",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 2,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 1
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR650ecf912773": {
+                "_id": "DlaR650ecf912773",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "sm"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR981406613c53": {
+                "_id": "DlaR981406613c53",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common",
+                    "languages:standard:halfling"
+                  ],
+                  "choices": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR972415fba0b1": {
+                "_id": "DlaR972415fba0b1",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR1b2b775fdf27",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRe144cbd942b8",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRbb67535aa7cc",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR298a85285ad8",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRb4a1291b672f",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Mark of Hospitality, a character option from ERLW.</p><p>Selected: Mark of Hospitality</p><p>Ability scores: DEX +2, CHA +1.</p><p>Movement: walk 25 ft.</p><p>Languages: Common, Halfling.</p><p>Racial spellcasting: Prestidigitation (level 1), Purify Food and Drink (level 1), Unseen Servant (level 1).</p><p><strong>Spells of the Mark</strong></p><p>Level 1: Goodberry, Sleep.</p><p>Level 2: Aid, Calm Emotions.</p><p>Level 3: Create Food and Water, Tiny Hut.</p><p>Level 4: Aura of Purity, Private Sanctum.</p><p>Level 5: Hallow.</p><ul><li><strong>Lucky</strong> Reroll a natural 1 on an attack, check or save and use the new result.</li><li><strong>Brave</strong> You have advantage on saves against being frightened.</li><li><strong>Halfling Nimbleness</strong> Move through the space of a creature larger than you.</li><li><strong>Ever Hospitable</strong> Add d4 to Persuasion checks and checks using brewer&#x27;s supplies or cook&#x27;s utensils.</li><li><strong>Innkeeper&#x27;s Magic</strong> Learn Prestidigitation, Purify Food and Drink and Unseen Servant with Charisma.</li></ul>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "halfling",
+              "book": "ERLW",
+              "option": "mark-of-hospitality",
+              "label": "Mark of Hospitality",
+              "labelRu": "Метка Гостеприимства",
+              "traits": {},
+              "spells": {},
+              "expanded": {
+                "s1": [
+                  "goodberry",
+                  "sleep"
+                ],
+                "s2": [
+                  "aid",
+                  "calm-emotions"
+                ],
+                "s3": [
+                  "create-food-and-water",
+                  "tiny-hut"
+                ],
+                "s4": [
+                  "aura-of-purity",
+                  "private-sanctum"
+                ],
+                "s5": [
+                  "hallow"
+                ]
+              },
+              "sourcePage": 44
+            },
+            "contentLocale": {
+              "name": "Полурослик (ERLW)",
+              "description": "<p>Метка Гостеприимства, вариант из ERLW.</p><p>Выбрано: Метка Гостеприимства</p><p>Характеристики: ЛОВ +2, ХАР +1.</p><p>Скорости: ходьба 25 футов.</p><p>Языки: Общий, Полуросликов.</p><p>Расовые заклинания: Фокусы (уровень 1), Очищение пищи и питья (уровень 1), Невидимый слуга (уровень 1).</p><p><strong>Заклинания метки</strong></p><p>1-й круг: Чудо-ягоды, Усыпление.</p><p>2-й круг: Подмога, Умиротворение.</p><p>3-й круг: Сотворение пищи и воды, Хижина Леомунда.</p><p>4-й круг: Аура очищения, Личное убежище Морденкайнена.</p><p>5-й круг: Святилище.</p><ul><li><strong>Везучий</strong> Перебросьте натуральную 1 на атаке, проверке или спасброске и используйте новый итог.</li><li><strong>Храбрый</strong> Преимущество на спасброски против испуга.</li><li><strong>Проворство полурослика</strong> Вы можете проходить через пространство более крупного существа.</li><li><strong>Всегда гостеприимный</strong> Добавьте к4 к Убеждению и проверкам инструментов пивовара или повара.</li><li><strong>Магия хозяина</strong> Получите «Фокусы», «Очищение пищи и питья» и «Невидимый слуга» с Харизмой.</li></ul>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

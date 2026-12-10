@@ -1,0 +1,137 @@
+{
+  "_id": "DlaR5bb19208964b",
+  "_key": "!items!DlaR5bb19208964b",
+  "name": "Changeling (ERLW)",
+  "img": "modules/dnd-2014-automation/assets/races/13.webp",
+  "type": "race",
+  "system": {
+    "identifier": "changeling-erlw",
+    "type": {
+      "value": "humanoid",
+      "subtype": "changeling"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "ERLW",
+      "page": 17,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRf200466f1913": {
+        "_id": "DlaRf200466f1913",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 2
+          },
+          "cap": 1,
+          "points": 1,
+          "locked": [
+            "cha"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR2b71784a3329": {
+        "_id": "DlaR2b71784a3329",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR31fb3e087949": {
+        "_id": "DlaR31fb3e087949",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "skills:dec",
+                "skills:ins",
+                "skills:itm",
+                "skills:per"
+              ]
+            },
+            {
+              "count": 2,
+              "pool": [
+                "languages:standard:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR1b8a0b176b1c": {
+        "_id": "DlaR1b8a0b176b1c",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRc690bb79dd9e",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR9634c3e85168",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Medium Humanoid. Charisma +2 and +1 to another ability using the published errata. Shapechanger keeps your basic size and does not change game statistics.</p><p>Ability scores: CHA +2, 1 choice(s) at +1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common.</p><ul><li><strong>Shapechanger</strong> Use an action to change appearance and voice. The rules for changing size follow the chosen printing.</li><li><strong>Changeling Instincts</strong> Choose two proficiencies from the skills in the advancement step.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "changeling",
+        "book": "ERLW",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 17
+      },
+      "contentLocale": {
+        "name": "Подменыш (ERLW)",
+        "description": "<p>Средний Гуманоид. Харизма +2 и +1 к другой характеристике по исправлению книги. Смена облика сохраняет размер и игровые параметры.</p><p>Характеристики: ХАР +2, выбор 1 на +1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий.</p><ul><li><strong>Меняющий облик</strong> Действием меняйте внешность и голос. Правила смены размера зависят от книги.</li><li><strong>Инстинкты подменыша</strong> Выберите два владения из списка навыков в окне развития.</li></ul>"
+      }
+    }
+  }
+}

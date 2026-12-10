@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRf008660a20c8",
+  "_key": "!items!DlaRf008660a20c8",
+  "name": "Severed from Dreams",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/00.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-kalashtar-erlw-severed-from-dreams",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You are immune to magical spells and effects requiring you to dream.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Отрезанный от снов",
+        "description": "<p>Иммунитет к заклинаниям и эффектам, которым нужно, чтобы вы видели сны.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "kalashtar"
+    }
+  }
+}

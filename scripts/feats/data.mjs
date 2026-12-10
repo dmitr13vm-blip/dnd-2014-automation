@@ -46,8 +46,13 @@ const hasPactMagic = actor => (actor.classes?.warlock?.system?.levels ?? 0) > 0
 const hasSpell = actor => hasSpellcasting(actor) || hasPactMagic(actor) || actor.itemTypes?.spell?.length;
 export function isRace(actor, accepted) {
   const race = actor.itemTypes?.race?.[0];
-  const sub = race?.getFlag?.(MODULE, "halfElfHeritage");
-  const ids = [identifier(race), sub?.heritage, sub?.subrace, ...items(actor)
+  const edition = race?.getFlag?.(MODULE, "speciesEdition");
+  const group = edition?.family;
+  const options = { "high": "high-elf", wood: "wood-elf", drow: "drow", hill: "hill-dwarf", mountain: "mountain-dwarf" };
+  const declared = group === "elf" || group === "dwarf" ? options[edition.option] : null;
+  const families = { "astral-elf": "elf", "sea-elf": "elf", eladrin: "elf", "shadar-kai": "elf",
+    duergar: "dwarf", "deep-gnome": "gnome" };
+  const ids = [identifier(race), group, families[group], declared, ...items(actor)
     .filter(item => item.type === "feat" && item.system.type?.value === "race").map(identifier)].filter(Boolean);
   if (ids.some(id => accepted.includes(id))) return true;
   const parent = { drow: "elf", "high-elf": "elf", "wood-elf": "elf",
@@ -84,7 +89,9 @@ function check(actor, rule) {
     case "martial,giant": return martial(actor) || backgroundsOfActor.includes("giant-foundling");
     case "solamnia": return backgroundsOfActor.includes("knight-of-solamnia");
     case "strixhaven": return items(actor).some(item => /^(strixhaven-(?!mascot)|strixhaven-initiate)/.test(identifier(item) ?? ""));
-    case "dragonmark": return !items(actor).some(item => /dragonmark|^mark-of-/.test(identifier(item) ?? ""));
+    case "dragonmark": return !items(actor).some(item => /dragonmark|^mark-of-/.test(identifier(item) ?? "")
+      || item.type === "race" && (item.getFlag(MODULE, "speciesEdition")?.option?.startsWith("mark-of-")
+        || ["storm", "detection"].includes(item.getFlag(MODULE, "halfElfHeritage")?.heritage)));
     case "dwarfOrSmall": return isRace(actor, ["dwarf"]) || actor.system.traits?.size === "sm";
     default: return true;
   }

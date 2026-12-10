@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR4bd980e71649",
+  "_key": "!items!DlaR4bd980e71649",
+  "name": "Observant & Athletic",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/24.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-locathah-lr-observant-athletic",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Proficiency with Athletics and Perception.</p>"
+    },
+    "source": {
+      "book": "LR",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Наблюдательный атлет",
+        "description": "<p>Владение Атлетикой и Восприятием.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "locathah"
+    }
+  }
+}

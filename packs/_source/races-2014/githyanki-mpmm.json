@@ -1,0 +1,254 @@
+{
+  "_id": "DlaR5d0b70056468",
+  "_key": "!items!DlaR5d0b70056468",
+  "name": "Githyanki (MPMM)",
+  "img": "modules/dnd-2014-automation/assets/races/28.webp",
+  "type": "race",
+  "system": {
+    "identifier": "githyanki-mpmm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "githyanki"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "MPMM",
+      "page": 18,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRfd79fe784b7f": {
+        "_id": "DlaRfd79fe784b7f",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgS6bdaf554e4",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 3,
+        "title": ""
+      },
+      "DlaRd7d04be147f3": {
+        "_id": "DlaRd7d04be147f3",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00023",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 5,
+        "title": ""
+      },
+      "DlaR44cba1de8592": {
+        "_id": "DlaR44cba1de8592",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0008",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRb49a6970ab21": {
+        "_id": "DlaRb49a6970ab21",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR6ed0a60bce09": {
+        "_id": "DlaR6ed0a60bce09",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRfc9f8bb15478": {
+        "_id": "DlaRfc9f8bb15478",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR7a50cdd572b9": {
+        "_id": "DlaR7a50cdd572b9",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR67d7e6ecd4f9",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRef8d28172ef7",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRb63074793ba6",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Separate race, with psychic resistance and floating long-rest proficiencies. Choose the ability used by psionics.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Jump (level 3), Misty Step (level 5), Mage Hand (level 1).</p><ul><li><strong>Astral Knowledge</strong> After a long rest choose one skill and one weapon or tool proficiency until your next long rest.</li><li><strong>Githyanki Psionics</strong> Mage Hand immediately, Jump at 3 and Misty Step at 5. Mage Hand is invisible.</li><li><strong>Psychic Resilience</strong> You resist psychic damage.</li></ul>"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaR68e835f68ece",
+      "_key": "!items.effects!DlaR5d0b70056468.DlaR68e835f68ece",
+      "name": "Githyanki",
+      "img": "modules/dnd-2014-automation/assets/races/28.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "psychic"
+          }
+        ]
+      }
+    }
+  ],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "githyanki",
+        "book": "MPMM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "castingAbility": [
+            "int",
+            "wis",
+            "cha"
+          ],
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {
+          "jump": {
+            "removeMaterial": true,
+            "slots": true
+          },
+          "misty-step": {
+            "removeMaterial": true,
+            "slots": true
+          },
+          "mage-hand": {
+            "removeMaterial": true
+          }
+        },
+        "expanded": {},
+        "sourcePage": 18
+      },
+      "contentLocale": {
+        "name": "Гитьянки (MPMM)",
+        "description": "<p>Отдельная раса с сопротивлением психическому урону и владениями, выбираемыми после продолжительного отдыха. Характеристика псионики на выбор.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Прыжок (уровень 3), Туманный шаг (уровень 5), Волшебная рука (уровень 1).</p><ul><li><strong>Астральное знание</strong> После продолжительного отдыха выберите владение навыком и оружием или инструментом до следующего продолжительного отдыха.</li><li><strong>Псионика гитьянки</strong> «Волшебная рука» сразу, «Прыжок» на 3-м, «Туманный шаг» на 5-м уровне. Рука невидима.</li><li><strong>Психическая стойкость</strong> Сопротивление психическому урону.</li></ul>"
+      }
+    }
+  }
+}

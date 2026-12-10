@@ -1,0 +1,65 @@
+{
+  "_id": "DlaRb4371d38d378",
+  "_key": "!items!DlaRb4371d38d378",
+  "name": "Blessing of the Raven Queen",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-shadar-kai-mpmm-blessing-of-the-raven-queen",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>As a bonus action teleport up to 30 feet to a visible empty space. Starting at level 3 you resist all damage until the start of your next turn after teleporting.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaR31f774136c22": {
+        "_id": "DlaR31f774136c22",
+        "type": "utility",
+        "name": "Blessing of the Raven Queen",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Благословение Королевы Воронов",
+        "description": "<p>Бонусным действием телепортируйтесь на 30 футов в видимое свободное место. С 3-го уровня после телепортации сопротивляйтесь всему урону до начала следующего хода.</p>",
+        "activities": {
+          "DlaR31f774136c22": "Благословение Королевы Воронов"
+        }
+      },
+      "speciesFamily": "shadar-kai",
+      "speciesTrait": "blessing-of-the-raven-queen"
+    }
+  }
+}

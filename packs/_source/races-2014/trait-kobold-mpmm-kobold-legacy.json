@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR604822560d7e",
+  "_key": "!items!DlaR604822560d7e",
+  "name": "Kobold Legacy",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/17.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-kobold-mpmm-kobold-legacy",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Choose Craftiness, Defiance or a Sorcerer cantrip, each with its own benefit.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Наследие кобольда",
+        "description": "<p>Выберите сноровку, непокорность или заговор чародея. У каждого варианта своё преимущество.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "kobold"
+    }
+  }
+}

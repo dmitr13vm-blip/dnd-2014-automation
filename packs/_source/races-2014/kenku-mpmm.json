@@ -1,0 +1,142 @@
+{
+  "_id": "DlaR85a32b93f546",
+  "_key": "!items!DlaR85a32b93f546",
+  "name": "Kenku (MPMM)",
+  "img": "modules/dnd-2014-automation/assets/races/16.webp",
+  "type": "race",
+  "system": {
+    "identifier": "kenku-mpmm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "kenku"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "MPMM",
+      "page": 24,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR7db9ea724031": {
+        "_id": "DlaR7db9ea724031",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR2c6975b46462": {
+        "_id": "DlaR2c6975b46462",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm",
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRca91e1ef488e": {
+        "_id": "DlaRca91e1ef488e",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "skills:*"
+              ]
+            },
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR6fc6af713243": {
+        "_id": "DlaR6fc6af713243",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRcaf56be48925",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR393074b5cb0d",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR758133785f19",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Choose Small or Medium and any two skills. Kenku Recall can give advantage on proficient skill checks. Ordinary speech is allowed.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common.</p><ul><li><strong>Expert Duplication</strong> You have advantage on checks to duplicate handwriting and craftwork.</li><li><strong>Kenku Recall</strong> Two skill proficiencies of your choice. You can apply advantage to a check with any proficient skill proficiency times per long rest.</li><li><strong>Mimicry</strong> Imitate sounds and voices you heard. A listener can identify the imitation with Insight under the rules of the book.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "kenku",
+        "book": "MPMM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 24
+      },
+      "contentLocale": {
+        "name": "Кенку (MPMM)",
+        "description": "<p>Маленький или Средний размер и два любых навыка. «Память кенку» даёт преимущество с освоенными навыками. Можно говорить обычной речью.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий.</p><ul><li><strong>Умелое копирование</strong> Преимущество на проверки копирования почерка и предметов.</li><li><strong>Память кенку</strong> Два навыка на выбор. Можно получить преимущество на проверку освоенного навыка число раз по владению за продолжительный отдых.</li><li><strong>Подражание</strong> Подражайте услышанным голосам и звукам. Слушатель может распознать подражание проверкой Проницательности.</li></ul>"
+      }
+    }
+  }
+}

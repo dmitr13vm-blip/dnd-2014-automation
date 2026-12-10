@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR70913cf95fd3",
+  "_key": "!items!DlaR70913cf95fd3",
+  "name": "Headwinds",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/06.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-half-elf-erlw-headwinds",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Gain Gust and, at level 3, Gust of Wind with Charisma.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Встречный ветер",
+        "description": "<p>Получите «Порыв», а на 3-м уровне «Порыв ветра», с Харизмой.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "half-elf"
+    }
+  }
+}

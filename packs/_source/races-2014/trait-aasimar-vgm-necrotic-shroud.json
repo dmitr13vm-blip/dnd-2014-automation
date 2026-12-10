@@ -1,0 +1,65 @@
+{
+  "_id": "DlaR2ea2235390e0",
+  "_key": "!items!DlaR2ea2235390e0",
+  "name": "Necrotic Shroud",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/10.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-aasimar-vgm-necrotic-shroud",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>From level 3, transform and frighten nearby creatures that fail a Charisma save. The transformation adds necrotic damage, with details from this book.</p>"
+    },
+    "source": {
+      "book": "VGM",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaR3bb72464bf03": {
+        "_id": "DlaR3bb72464bf03",
+        "type": "utility",
+        "name": "Necrotic Shroud",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Некротический саван",
+        "description": "<p>С 3-го уровня трансформируйтесь и пугайте ближайших существ при провале спасброска Харизмы. Облик добавляет некротический урон по правилам версии.</p>",
+        "activities": {
+          "DlaR3bb72464bf03": "Некротический саван"
+        }
+      },
+      "speciesFamily": "aasimar",
+      "speciesTrait": "necrotic-shroud"
+    }
+  }
+}

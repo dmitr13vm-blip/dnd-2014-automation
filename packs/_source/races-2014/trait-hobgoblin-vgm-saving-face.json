@@ -1,0 +1,56 @@
+{
+  "_id": "DlaR34ccf956802f",
+  "_key": "!items!DlaR34ccf956802f",
+  "name": "Saving Face",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/27.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-hobgoblin-vgm-saving-face",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>On a failed attack, check, or save add the number of visible allies within 30 feet up to +5. Once per rest.</p>"
+    },
+    "source": {
+      "book": "VGM",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaR152d4ce2e783": {
+        "_id": "DlaR152d4ce2e783",
+        "type": "utility",
+        "name": "Saving Face",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Сохранить лицо",
+        "description": "<p>На проваленной атаке, проверке или спасброске добавьте число видимых союзников в 30 футах, максимум +5. Раз за отдых.</p>",
+        "activities": {
+          "DlaR152d4ce2e783": "Сохранить лицо"
+        }
+      },
+      "speciesFamily": "hobgoblin",
+      "speciesTrait": "saving-face"
+    }
+  }
+}

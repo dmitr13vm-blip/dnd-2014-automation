@@ -1,0 +1,59 @@
+{
+  "name": "Shape Water",
+  "type": "spell",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "effects": [],
+  "system": {
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "level": 0,
+    "school": "trs",
+    "properties": [
+      "somatic"
+    ],
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      }
+    },
+    "range": {
+      "units": "ft",
+      "value": "30"
+    },
+    "duration": {
+      "units": "inst"
+    },
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "activities": {
+      "DlaRad982e04f380": {
+        "_id": "DlaRad982e04f380",
+        "type": "utility",
+        "consumption": {
+          "spellSlot": true,
+          "targets": []
+        }
+      }
+    },
+    "identifier": "shape-water",
+    "description": {
+      "value": "<p>Move, shape, color or freeze a small quantity of water, depending on conditions.</p>"
+    }
+  },
+  "_id": "DlaR10a06d403513",
+  "_key": "!items!DlaR10a06d403513",
+  "flags": {
+    "dnd-2014-automation": {
+      "originSpell": true,
+      "contentLocale": {
+        "name": "Формование воды",
+        "description": "<p>Перемещайте, формируйте, окрашивайте или замораживайте небольшой объём воды, если условия это позволяют.</p>"
+      }
+    }
+  }
+}

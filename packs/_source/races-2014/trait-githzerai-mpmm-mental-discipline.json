@@ -1,0 +1,38 @@
+{
+  "_id": "DlaR918b8d0a3254",
+  "_key": "!items!DlaR918b8d0a3254",
+  "name": "Mental Discipline",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/28.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-githzerai-mpmm-mental-discipline",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Advantage against charm and fear.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Ментальная дисциплина",
+        "description": "<p>Преимущество против очарования и испуга.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "githzerai",
+      "speciesSave": {
+        "statuses": [
+          "charmed",
+          "frightened"
+        ]
+      }
+    }
+  }
+}

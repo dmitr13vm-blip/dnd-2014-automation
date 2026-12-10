@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR14bc33e07973",
+  "_key": "!items!DlaR14bc33e07973",
+  "name": "Psionic Mind",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/08.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-dragonborn-ftd-psionic-mind",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Speak telepathically to a visible creature within 30 feet that understands a language.</p>"
+    },
+    "source": {
+      "book": "FTD",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Псионический разум",
+        "description": "<p>Говорите телепатически с видимым существом в 30 футах, если оно знает язык.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "dragonborn"
+    }
+  }
+}

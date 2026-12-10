@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR9d9e68863c29",
+  "_key": "!items!DlaR9d9e68863c29",
+  "name": "Legacy of Stygia",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/07.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-tiefling-mtf-legacy-of-stygia",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Ray of Frost, Armor of Agathys at level 3 and Darkness at level 5, with Charisma.</p>"
+    },
+    "source": {
+      "book": "MTF",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Наследие Стигии",
+        "description": "<p>«Луч холода», «Доспех Агатиса» с 3-го и «Тьма» с 5-го уровня, с Харизмой.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "tiefling"
+    }
+  }
+}

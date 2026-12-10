@@ -1,0 +1,37 @@
+{
+  "_id": "DlaR876b608fde6f",
+  "_key": "!items!DlaR876b608fde6f",
+  "name": "Dual Mind",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/00.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-kalashtar-erlw-dual-mind",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You have advantage on Wisdom saving throws.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Двойной разум",
+        "description": "<p>Преимущество на спасброски Мудрости.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "kalashtar",
+      "speciesSave": {
+        "abilities": [
+          "wis"
+        ]
+      }
+    }
+  }
+}

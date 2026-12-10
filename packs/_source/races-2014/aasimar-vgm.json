@@ -1,0 +1,745 @@
+{
+  "_id": "DlaRd8e589a92904",
+  "_key": "!items!DlaRd8e589a92904",
+  "name": "Aasimar (VGM)",
+  "img": "modules/dnd-2014-automation/assets/races/10.webp",
+  "type": "race",
+  "system": {
+    "identifier": "aasimar-vgm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "aasimar"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "VGM",
+      "page": 105,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR7a6363836649": {
+        "_id": "DlaR7a6363836649",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00101",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "cha"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR701db6c4bf6f": {
+        "_id": "DlaR701db6c4bf6f",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 1,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 2
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR458275854a33": {
+        "_id": "DlaR458275854a33",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR84836ccd19f2": {
+        "_id": "DlaR84836ccd19f2",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common",
+            "languages:exotic:celestial"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRd73ebd4b7e10": {
+        "_id": "DlaRd73ebd4b7e10",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR4fe4bab968bd",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR287a270f7f3f",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRbb3fbb040b16",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRdd78e05f3d2e": {
+        "_id": "DlaRdd78e05f3d2e",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR2ea2235390e0",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 3,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Choose the ancestry or heritage for this book when adding the race.</p><h3>Fallen</h3><p>Select Protector, Scourge or Fallen. It determines the extra ability increase and the action-based transformation at level 3. Healing Hands restores HP equal to level.</p><p>Selected: Fallen</p><p>Strength +1. At level 3 Necrotic Shroud can frighten nearby creatures and adds necrotic damage once per turn.</p><p>Ability scores: CHA +2, STR +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Celestial.</p><p>Racial spellcasting: Light (level 1).</p><ul><li><strong>Celestial Resistance</strong> You resist necrotic and radiant damage.</li><li><strong>Healing Hands</strong> As an action touch a creature to restore HP equal to your level. Once per long rest.</li><li><strong>Light Bearer</strong> You know the Light cantrip.</li><li><strong>Necrotic Shroud</strong> From level 3, transform and frighten nearby creatures that fail a Charisma save. The transformation adds necrotic damage, with details from this book.</li></ul><h3>Protector</h3><p>Select Protector, Scourge or Fallen. It determines the extra ability increase and the action-based transformation at level 3. Healing Hands restores HP equal to level.</p><p>Selected: Protector</p><p>Wisdom +1. At level 3 Radiant Soul gives flight and radiant damage once per turn.</p><p>Ability scores: CHA +2, WIS +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Celestial.</p><p>Racial spellcasting: Light (level 1).</p><ul><li><strong>Celestial Resistance</strong> You resist necrotic and radiant damage.</li><li><strong>Healing Hands</strong> As an action touch a creature to restore HP equal to your level. Once per long rest.</li><li><strong>Light Bearer</strong> You know the Light cantrip.</li><li><strong>Radiant Soul</strong> From level 3 transform to gain radiant wings and additional radiant damage on one target per turn.</li></ul><h3>Scourge</h3><p>Select Protector, Scourge or Fallen. It determines the extra ability increase and the action-based transformation at level 3. Healing Hands restores HP equal to level.</p><p>Selected: Scourge</p><p>Constitution +1. At level 3 Radiant Consumption deals radiant damage to you and nearby creatures and adds radiant damage to a hit or spell.</p><p>Ability scores: CHA +2, CON +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Celestial.</p><p>Racial spellcasting: Light (level 1).</p><ul><li><strong>Celestial Resistance</strong> You resist necrotic and radiant damage.</li><li><strong>Healing Hands</strong> As an action touch a creature to restore HP equal to your level. Once per long rest.</li><li><strong>Light Bearer</strong> You know the Light cantrip.</li><li><strong>Radiant Consumption</strong> From level 3 transform and emit radiant heat. It can harm you and nearby creatures, and adds radiant damage once per turn.</li></ul>"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaR49212dd37a2d",
+      "_key": "!items.effects!DlaRd8e589a92904.DlaR49212dd37a2d",
+      "name": "Aasimar",
+      "img": "modules/dnd-2014-automation/assets/races/10.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "necrotic"
+          },
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "radiant"
+          }
+        ]
+      }
+    }
+  ],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "aasimar",
+        "book": "VGM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 105
+      },
+      "contentLocale": {
+        "name": "Аасимар (VGM)",
+        "description": "<p>При добавлении расы выберите наследие или подрасу из этой книги.</p><h3>Падший</h3><p>Выберите защитника, карателя или падшего. От этого зависят дополнительная прибавка к характеристике и превращение действием на 3-м уровне. «Исцеляющие руки» восстанавливают хиты в размере уровня.</p><p>Выбрано: Падший</p><p>Сила +1. С 3-го уровня «Некротический саван» может испугать существ рядом и добавляет некротический урон раз за ход.</p><p>Характеристики: ХАР +2, СИЛ +1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Небесный.</p><p>Расовые заклинания: Свет (уровень 1).</p><ul><li><strong>Небесное сопротивление</strong> Сопротивление некротическому урону и излучению.</li><li><strong>Исцеляющие руки</strong> Действием коснитесь существа и восстановите ему хиты в размере вашего уровня. Раз за продолжительный отдых.</li><li><strong>Несущий свет</strong> Вы знаете заговор «Свет».</li><li><strong>Некротический саван</strong> С 3-го уровня трансформируйтесь и пугайте ближайших существ при провале спасброска Харизмы. Облик добавляет некротический урон по правилам версии.</li></ul><h3>Защитник</h3><p>Выберите защитника, карателя или падшего. От этого зависят дополнительная прибавка к характеристике и превращение действием на 3-м уровне. «Исцеляющие руки» восстанавливают хиты в размере уровня.</p><p>Выбрано: Защитник</p><p>Мудрость +1. С 3-го уровня «Сияющая душа» даёт полёт и дополнительное излучение раз за ход.</p><p>Характеристики: ХАР +2, МДР +1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Небесный.</p><p>Расовые заклинания: Свет (уровень 1).</p><ul><li><strong>Небесное сопротивление</strong> Сопротивление некротическому урону и излучению.</li><li><strong>Исцеляющие руки</strong> Действием коснитесь существа и восстановите ему хиты в размере вашего уровня. Раз за продолжительный отдых.</li><li><strong>Несущий свет</strong> Вы знаете заговор «Свет».</li><li><strong>Сияющая душа</strong> С 3-го уровня примите облик с сияющими крыльями и добавляйте урон излучением одной цели за ход.</li></ul><h3>Каратель</h3><p>Выберите защитника, карателя или падшего. От этого зависят дополнительная прибавка к характеристике и превращение действием на 3-м уровне. «Исцеляющие руки» восстанавливают хиты в размере уровня.</p><p>Выбрано: Каратель</p><p>Телосложение +1. С 3-го уровня «Сияющее поглощение» поражает излучением вас и существ рядом и усиливает попадание или заклинание.</p><p>Характеристики: ХАР +2, ТЕЛ +1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Небесный.</p><p>Расовые заклинания: Свет (уровень 1).</p><ul><li><strong>Небесное сопротивление</strong> Сопротивление некротическому урону и излучению.</li><li><strong>Исцеляющие руки</strong> Действием коснитесь существа и восстановите ему хиты в размере вашего уровня. Раз за продолжительный отдых.</li><li><strong>Несущий свет</strong> Вы знаете заговор «Свет».</li><li><strong>Сияющее поглощение</strong> С 3-го уровня преобразитесь и излучайте жар. Он может ранить вас и существ рядом и добавляет урон излучением раз за ход.</li></ul>"
+      },
+      "speciesVariants": {
+        "fallen": {
+          "system": {
+            "identifier": "aasimar-vgm",
+            "type": {
+              "value": "humanoid",
+              "subtype": "aasimar"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "VGM",
+              "page": 105,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR7a6363836649": {
+                "_id": "DlaR7a6363836649",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00101",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR701db6c4bf6f": {
+                "_id": "DlaR701db6c4bf6f",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 1,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 2
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR458275854a33": {
+                "_id": "DlaR458275854a33",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR84836ccd19f2": {
+                "_id": "DlaR84836ccd19f2",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common",
+                    "languages:exotic:celestial"
+                  ],
+                  "choices": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRd73ebd4b7e10": {
+                "_id": "DlaRd73ebd4b7e10",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR4fe4bab968bd",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR287a270f7f3f",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRbb3fbb040b16",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRdd78e05f3d2e": {
+                "_id": "DlaRdd78e05f3d2e",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR2ea2235390e0",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 3,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Select Protector, Scourge or Fallen. It determines the extra ability increase and the action-based transformation at level 3. Healing Hands restores HP equal to level.</p><p>Selected: Fallen</p><p>Strength +1. At level 3 Necrotic Shroud can frighten nearby creatures and adds necrotic damage once per turn.</p><p>Ability scores: CHA +2, STR +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Celestial.</p><p>Racial spellcasting: Light (level 1).</p><ul><li><strong>Celestial Resistance</strong> You resist necrotic and radiant damage.</li><li><strong>Healing Hands</strong> As an action touch a creature to restore HP equal to your level. Once per long rest.</li><li><strong>Light Bearer</strong> You know the Light cantrip.</li><li><strong>Necrotic Shroud</strong> From level 3, transform and frighten nearby creatures that fail a Charisma save. The transformation adds necrotic damage, with details from this book.</li></ul>"
+            }
+          },
+          "effects": [
+            {
+              "_id": "DlaR49212dd37a2d",
+              "_key": "!items.effects!DlaRd8e589a92904.DlaR49212dd37a2d",
+              "name": "Aasimar",
+              "img": "modules/dnd-2014-automation/assets/races/10.webp",
+              "type": "base",
+              "transfer": true,
+              "system": {
+                "changes": [
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "necrotic"
+                  },
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "radiant"
+                  }
+                ]
+              }
+            }
+          ],
+          "flags": {
+            "speciesEdition": {
+              "family": "aasimar",
+              "book": "VGM",
+              "option": "fallen",
+              "label": "Fallen",
+              "labelRu": "Падший",
+              "traits": {},
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 105
+            },
+            "contentLocale": {
+              "name": "Аасимар (VGM)",
+              "description": "<p>Выберите защитника, карателя или падшего. От этого зависят дополнительная прибавка к характеристике и превращение действием на 3-м уровне. «Исцеляющие руки» восстанавливают хиты в размере уровня.</p><p>Выбрано: Падший</p><p>Сила +1. С 3-го уровня «Некротический саван» может испугать существ рядом и добавляет некротический урон раз за ход.</p><p>Характеристики: ХАР +2, СИЛ +1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Небесный.</p><p>Расовые заклинания: Свет (уровень 1).</p><ul><li><strong>Небесное сопротивление</strong> Сопротивление некротическому урону и излучению.</li><li><strong>Исцеляющие руки</strong> Действием коснитесь существа и восстановите ему хиты в размере вашего уровня. Раз за продолжительный отдых.</li><li><strong>Несущий свет</strong> Вы знаете заговор «Свет».</li><li><strong>Некротический саван</strong> С 3-го уровня трансформируйтесь и пугайте ближайших существ при провале спасброска Харизмы. Облик добавляет некротический урон по правилам версии.</li></ul>"
+            }
+          }
+        },
+        "protector": {
+          "system": {
+            "identifier": "aasimar-vgm",
+            "type": {
+              "value": "humanoid",
+              "subtype": "aasimar"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "VGM",
+              "page": 105,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaRd3399b0f8691": {
+                "_id": "DlaRd3399b0f8691",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00101",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR14976f7049db": {
+                "_id": "DlaR14976f7049db",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 1,
+                    "cha": 2
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR0dd18bf45e6b": {
+                "_id": "DlaR0dd18bf45e6b",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRc97686994b37": {
+                "_id": "DlaRc97686994b37",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common",
+                    "languages:exotic:celestial"
+                  ],
+                  "choices": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR6f472d51332c": {
+                "_id": "DlaR6f472d51332c",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR4fe4bab968bd",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR287a270f7f3f",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRbb3fbb040b16",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR45d1ce3fded3": {
+                "_id": "DlaR45d1ce3fded3",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRa78143adb6f8",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 3,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Select Protector, Scourge or Fallen. It determines the extra ability increase and the action-based transformation at level 3. Healing Hands restores HP equal to level.</p><p>Selected: Protector</p><p>Wisdom +1. At level 3 Radiant Soul gives flight and radiant damage once per turn.</p><p>Ability scores: CHA +2, WIS +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Celestial.</p><p>Racial spellcasting: Light (level 1).</p><ul><li><strong>Celestial Resistance</strong> You resist necrotic and radiant damage.</li><li><strong>Healing Hands</strong> As an action touch a creature to restore HP equal to your level. Once per long rest.</li><li><strong>Light Bearer</strong> You know the Light cantrip.</li><li><strong>Radiant Soul</strong> From level 3 transform to gain radiant wings and additional radiant damage on one target per turn.</li></ul>"
+            }
+          },
+          "effects": [
+            {
+              "_id": "DlaRe6604abbe9dd",
+              "_key": "!items.effects!DlaRd8e589a92904.DlaRe6604abbe9dd",
+              "name": "Aasimar",
+              "img": "modules/dnd-2014-automation/assets/races/10.webp",
+              "type": "base",
+              "transfer": true,
+              "system": {
+                "changes": [
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "necrotic"
+                  },
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "radiant"
+                  }
+                ]
+              }
+            }
+          ],
+          "flags": {
+            "speciesEdition": {
+              "family": "aasimar",
+              "book": "VGM",
+              "option": "protector",
+              "label": "Protector",
+              "labelRu": "Защитник",
+              "traits": {},
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 105
+            },
+            "contentLocale": {
+              "name": "Аасимар (VGM)",
+              "description": "<p>Выберите защитника, карателя или падшего. От этого зависят дополнительная прибавка к характеристике и превращение действием на 3-м уровне. «Исцеляющие руки» восстанавливают хиты в размере уровня.</p><p>Выбрано: Защитник</p><p>Мудрость +1. С 3-го уровня «Сияющая душа» даёт полёт и дополнительное излучение раз за ход.</p><p>Характеристики: ХАР +2, МДР +1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Небесный.</p><p>Расовые заклинания: Свет (уровень 1).</p><ul><li><strong>Небесное сопротивление</strong> Сопротивление некротическому урону и излучению.</li><li><strong>Исцеляющие руки</strong> Действием коснитесь существа и восстановите ему хиты в размере вашего уровня. Раз за продолжительный отдых.</li><li><strong>Несущий свет</strong> Вы знаете заговор «Свет».</li><li><strong>Сияющая душа</strong> С 3-го уровня примите облик с сияющими крыльями и добавляйте урон излучением одной цели за ход.</li></ul>"
+            }
+          }
+        },
+        "scourge": {
+          "system": {
+            "identifier": "aasimar-vgm",
+            "type": {
+              "value": "humanoid",
+              "subtype": "aasimar"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "VGM",
+              "page": 105,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR57b9cbe4f08c": {
+                "_id": "DlaR57b9cbe4f08c",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00101",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "cha"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRc29c350fadca": {
+                "_id": "DlaRc29c350fadca",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 1,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 2
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR9d6fae31edac": {
+                "_id": "DlaR9d6fae31edac",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR57119f449499": {
+                "_id": "DlaR57119f449499",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common",
+                    "languages:exotic:celestial"
+                  ],
+                  "choices": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR612bef0fad12": {
+                "_id": "DlaR612bef0fad12",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR4fe4bab968bd",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR287a270f7f3f",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRbb3fbb040b16",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRff55dbec8499": {
+                "_id": "DlaRff55dbec8499",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR02cf0dbd55a2",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 3,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Select Protector, Scourge or Fallen. It determines the extra ability increase and the action-based transformation at level 3. Healing Hands restores HP equal to level.</p><p>Selected: Scourge</p><p>Constitution +1. At level 3 Radiant Consumption deals radiant damage to you and nearby creatures and adds radiant damage to a hit or spell.</p><p>Ability scores: CHA +2, CON +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Celestial.</p><p>Racial spellcasting: Light (level 1).</p><ul><li><strong>Celestial Resistance</strong> You resist necrotic and radiant damage.</li><li><strong>Healing Hands</strong> As an action touch a creature to restore HP equal to your level. Once per long rest.</li><li><strong>Light Bearer</strong> You know the Light cantrip.</li><li><strong>Radiant Consumption</strong> From level 3 transform and emit radiant heat. It can harm you and nearby creatures, and adds radiant damage once per turn.</li></ul>"
+            }
+          },
+          "effects": [
+            {
+              "_id": "DlaR071a68eab14b",
+              "_key": "!items.effects!DlaRd8e589a92904.DlaR071a68eab14b",
+              "name": "Aasimar",
+              "img": "modules/dnd-2014-automation/assets/races/10.webp",
+              "type": "base",
+              "transfer": true,
+              "system": {
+                "changes": [
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "necrotic"
+                  },
+                  {
+                    "key": "system.traits.dr.value",
+                    "type": "add",
+                    "value": "radiant"
+                  }
+                ]
+              }
+            }
+          ],
+          "flags": {
+            "speciesEdition": {
+              "family": "aasimar",
+              "book": "VGM",
+              "option": "scourge",
+              "label": "Scourge",
+              "labelRu": "Каратель",
+              "traits": {},
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 105
+            },
+            "contentLocale": {
+              "name": "Аасимар (VGM)",
+              "description": "<p>Выберите защитника, карателя или падшего. От этого зависят дополнительная прибавка к характеристике и превращение действием на 3-м уровне. «Исцеляющие руки» восстанавливают хиты в размере уровня.</p><p>Выбрано: Каратель</p><p>Телосложение +1. С 3-го уровня «Сияющее поглощение» поражает излучением вас и существ рядом и усиливает попадание или заклинание.</p><p>Характеристики: ХАР +2, ТЕЛ +1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Небесный.</p><p>Расовые заклинания: Свет (уровень 1).</p><ul><li><strong>Небесное сопротивление</strong> Сопротивление некротическому урону и излучению.</li><li><strong>Исцеляющие руки</strong> Действием коснитесь существа и восстановите ему хиты в размере вашего уровня. Раз за продолжительный отдых.</li><li><strong>Несущий свет</strong> Вы знаете заговор «Свет».</li><li><strong>Сияющее поглощение</strong> С 3-го уровня преобразитесь и излучайте жар. Он может ранить вас и существ рядом и добавляет урон излучением раз за ход.</li></ul>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

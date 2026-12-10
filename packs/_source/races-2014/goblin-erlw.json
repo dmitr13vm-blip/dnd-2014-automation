@@ -1,0 +1,64 @@
+{
+  "_id": "DlaR2f01c79b9dcd",
+  "_key": "!items!DlaR2f01c79b9dcd",
+  "name": "Goblin (ERLW)",
+  "img": "modules/dnd-2014-automation/assets/races/14.webp",
+  "type": "race",
+  "system": {
+    "identifier": "goblin-erlw",
+    "type": {
+      "value": "humanoid",
+      "subtype": "goblin"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "ERLW",
+      "page": 26,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR2bf8ace17c28": {
+        "_id": "DlaR2bf8ace17c28",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>The Eberron printing retains fixed Dexterity and Constitution and Volo-era combat traits.</p><p>Movement: walk 30 ft.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "goblin",
+        "book": "ERLW",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 26
+      },
+      "contentLocale": {
+        "name": "Гоблин (ERLW)",
+        "description": "<p>Публикация Эберрона сохраняет фиксированные Ловкость и Телосложение и боевые особенности из Воло.</p><p>Скорости: ходьба 30 футов.</p>"
+      }
+    }
+  }
+}

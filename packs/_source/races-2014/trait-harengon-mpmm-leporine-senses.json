@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR62f4901d3f6a",
+  "_key": "!items!DlaR62f4901d3f6a",
+  "name": "Leporine Senses",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/34.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-harengon-mpmm-leporine-senses",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Proficiency in Perception.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Заячьи чувства",
+        "description": "<p>Владение Восприятием.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "harengon"
+    }
+  }
+}

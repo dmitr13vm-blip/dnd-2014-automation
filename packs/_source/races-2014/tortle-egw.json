@@ -1,0 +1,135 @@
+{
+  "_id": "DlaRd363ae187403",
+  "_key": "!items!DlaRd363ae187403",
+  "name": "Tortle (EGW)",
+  "img": "modules/dnd-2014-automation/assets/races/23.webp",
+  "type": "race",
+  "system": {
+    "identifier": "tortle-egw",
+    "type": {
+      "value": "humanoid",
+      "subtype": "tortle"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "EGW",
+      "page": 181,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRa8c1148ae3a7": {
+        "_id": "DlaRa8c1148ae3a7",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 2,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 1,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRa0089c658383": {
+        "_id": "DlaRa0089c658383",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRadc766ff9531": {
+        "_id": "DlaRadc766ff9531",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:sur",
+            "languages:exotic:primordial:aquan",
+            "languages:standard:common"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR9ae000a67d99": {
+        "_id": "DlaR9ae000a67d99",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR1d14dd00800a",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR9b79594610d5",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR30156ecc3841",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR5f26a9fdd958",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR084fa3bb401f",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>This printing uses the species features from TTP.</p><p>Ability scores: STR +2, WIS +1.</p><p>Movement: walk 30 ft.</p><p>Languages: Aquan, Common.</p><ul><li><strong>Claws</strong> Your claws deal slashing damage as natural weapons.</li><li><strong>Hold Breath</strong> You can hold your breath for an extended time. Use the printed duration for this creature.</li><li><strong>Natural Armor</strong> Your race supplies a native AC formula. Check the armor and shield conditions on the character sheet.</li><li><strong>Shell Defense</strong> Withdraw into your shell as an action for +4 AC and physical save advantages. You become prone, speed is 0, and a bonus action lets you emerge.</li><li><strong>Survival Instinct</strong> You have Survival proficiency.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "tortle",
+        "book": "EGW",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "armorRestriction": "tortle"
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 181
+      },
+      "contentLocale": {
+        "name": "Тортл (EGW)",
+        "description": "<p>В этой публикации действуют особенности расы из TTP.</p><p>Характеристики: СИЛ +2, МДР +1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Акван, Общий.</p><ul><li><strong>Когти</strong> Когти наносят рубящий урон как природное оружие.</li><li><strong>Задержка дыхания</strong> Вы можете задерживать дыхание дольше обычного. Длительность указана для выбранной версии существа.</li><li><strong>Природный доспех</strong> Раса даёт формулу КД. Условия брони и щита указаны в настройках КД на листе.</li><li><strong>Защита панцирем</strong> Действием укройтесь в панцире, получив +4 КД и преимущества на физические спасброски по правилам. Вы падаете ничком, скорость 0, выход занимает бонусное действие.</li><li><strong>Инстинкт выживания</strong> Вы владеете Выживанием.</li></ul>"
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR574c224c9ce8",
+  "_key": "!items!DlaR574c224c9ce8",
+  "name": "Black Blood Healing",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/14.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-verdan-ai-black-blood-healing",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>When a short-rest Hit Die shows 1 or 2, reroll it and use the new result.</p>"
+    },
+    "source": {
+      "book": "AI",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Чёрная кровь",
+        "description": "<p>Если при коротком отдыхе на кости хитов выпало 1 или 2, перебросьте её и используйте новый результат.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "verdan"
+    }
+  }
+}

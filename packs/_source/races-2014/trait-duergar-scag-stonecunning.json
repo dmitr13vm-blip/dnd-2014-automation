@@ -1,0 +1,33 @@
+{
+  "_id": "DlaRa31f0128c7a5",
+  "_key": "!items!DlaRa31f0128c7a5",
+  "name": "Stonecunning",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/01.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-duergar-scag-stonecunning",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Use twice proficiency on History checks related to stonework.</p>"
+    },
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Знание камня",
+        "description": "<p>Используйте удвоенное владение на проверках Истории, связанных с каменной кладкой и обработкой камня.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "duergar",
+      "speciesTrait": "stonecunning"
+    }
+  }
+}

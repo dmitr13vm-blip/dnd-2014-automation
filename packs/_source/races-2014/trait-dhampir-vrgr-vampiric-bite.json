@@ -1,0 +1,87 @@
+{
+  "_id": "DlaRffb7bd954ef2",
+  "_key": "!items!DlaRffb7bd954ef2",
+  "name": "Vampiric Bite",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/07.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-dhampir-vrgr-vampiric-bite",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>A natural weapon using Constitution. On a hit, it deals 1d4 + the modifier in piercing damage. Against creatures other than Constructs and Undead, choose healing or a bonus to your next ability check or attack from the piercing damage.</p>"
+    },
+    "source": {
+      "book": "VRGR",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaR4b64624f5f65": {
+        "_id": "DlaR4b64624f5f65",
+        "name": "Vampiric Bite",
+        "type": "attack",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "attack": {
+          "ability": "con",
+          "type": {
+            "value": "melee",
+            "classification": "weapon"
+          }
+        },
+        "range": {
+          "units": "touch",
+          "override": true
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "type": "creature",
+            "count": "1"
+          }
+        },
+        "damage": {
+          "includeBase": false,
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 4,
+              "types": [
+                "piercing"
+              ],
+              "bonus": "@mod"
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Вампирский укус",
+        "description": "<p>Природное оружие использует Телосложение. При попадании наносит 1к4 + модификатор урона типа «колющий». Против существ, кроме конструктов и нежити, выберите лечение или бонус к следующей проверке или атаке по колющему урону.</p>",
+        "activities": {
+          "DlaR4b64624f5f65": "Вампирский укус"
+        }
+      },
+      "speciesFamily": "dhampir",
+      "speciesActivity": "dhampir-bite"
+    }
+  }
+}

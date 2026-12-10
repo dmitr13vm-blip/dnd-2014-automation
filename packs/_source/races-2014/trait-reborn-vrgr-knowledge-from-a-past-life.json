@@ -1,0 +1,56 @@
+{
+  "_id": "DlaRbf82577b45fa",
+  "_key": "!items!DlaRbf82577b45fa",
+  "name": "Knowledge from a Past Life",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/00.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-reborn-vrgr-knowledge-from-a-past-life",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Add d6 to an ability check after seeing the d20 before the outcome. Proficiency uses per long rest.</p>"
+    },
+    "source": {
+      "book": "VRGR",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaRc43a442149f9": {
+        "_id": "DlaRc43a442149f9",
+        "type": "utility",
+        "name": "Knowledge from a Past Life",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Знания прошлой жизни",
+        "description": "<p>Добавьте к6 к проверке после броска к20 до объявления результата. Число применений по владению за продолжительный отдых.</p>",
+        "activities": {
+          "DlaRc43a442149f9": "Знания прошлой жизни"
+        }
+      },
+      "speciesFamily": "reborn",
+      "speciesTrait": "knowledge-from-a-past-life"
+    }
+  }
+}

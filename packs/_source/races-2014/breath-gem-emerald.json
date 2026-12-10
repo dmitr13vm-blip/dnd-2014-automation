@@ -1,0 +1,125 @@
+{
+  "_id": "DlaR69b33d036b6d",
+  "_key": "!items!DlaR69b33d036b6d",
+  "name": "Emerald Draconic Ancestry",
+  "img": "modules/dnd-2014-automation/assets/races/08.webp",
+  "type": "feat",
+  "effects": [
+    {
+      "_id": "DlaRa45fc128046e",
+      "_key": "!items.effects!DlaR69b33d036b6d.DlaRa45fc128046e",
+      "name": "Изумрудный драконий предок",
+      "img": "modules/dnd-2014-automation/assets/races/08.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "psychic"
+          }
+        ]
+      }
+    }
+  ],
+  "system": {
+    "identifier": "breath-gem-emerald",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Exhale psychic damage in a 15-foot cone. The save DC is 8 + Constitution modifier + proficiency, for half damage on a success. The initial 1d10 increases at higher levels.</p><p>Replace one attack. Uses equal proficiency per long rest.</p><p>Resistance to psychic damage.</p>"
+    },
+    "source": {
+      "book": "FTD",
+      "rules": "2014"
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "activities": {
+      "DlaRc9d3350349fe": {
+        "_id": "DlaRc9d3350349fe",
+        "name": "Breath Weapon",
+        "type": "save",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "8 + @abilities.con.mod + @prof"
+          }
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        },
+        "range": {
+          "units": "self",
+          "override": true
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "type": "creature"
+          },
+          "template": {
+            "type": "cone",
+            "size": "15",
+            "width": "",
+            "units": "ft"
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(1 + floor((@details.level + 1) / 6))d10"
+              },
+              "types": [
+                "psychic"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Изумрудный драконий предок",
+        "description": "<p>Дыхание наносит урон типа «психический» в конусе 15 футов. Сл равна 8 + Телосложение + владение. Успешный спасбросок уменьшает урон вдвое. Базовый урон 1к10 растёт с уровнем.</p><p>Дыхание заменяет одну атаку. Число применений за продолжительный отдых равно владению.</p><p>Сопротивление урону типа «психический».</p>",
+        "activities": {
+          "DlaRc9d3350349fe": "Дыхание"
+        }
+      },
+      "speciesActivity": "breath",
+      "speciesBreath": {
+        "damage": "psychic",
+        "group": "gem"
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR8809f152f062",
+  "_key": "!items!DlaR8809f152f062",
+  "name": "Finder's Magic",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/05.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-half-orc-erlw-finder-s-magic",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Cast Hunter&#x27;s Mark, and Locate Object from level 3, using Wisdom.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Магия поиска",
+        "description": "<p>«Метка охотника» и «Поиск предмета» с 3-го уровня, используя Мудрость.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "half-orc"
+    }
+  }
+}

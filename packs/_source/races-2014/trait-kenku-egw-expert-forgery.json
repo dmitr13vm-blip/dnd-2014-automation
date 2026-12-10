@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRf59462350140",
+  "_key": "!items!DlaRf59462350140",
+  "name": "Expert Forgery",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/16.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-kenku-egw-expert-forgery",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You can replicate another creature&#x27;s handwriting and craftwork with advantage.</p>"
+    },
+    "source": {
+      "book": "EGW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Искусная подделка",
+        "description": "<p>Копируйте чужой почерк и работу с преимуществом.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "kenku"
+    }
+  }
+}

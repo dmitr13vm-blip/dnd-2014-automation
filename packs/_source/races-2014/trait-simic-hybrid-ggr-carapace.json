@@ -1,0 +1,33 @@
+{
+  "_id": "DlaR6d85a5766e1a",
+  "_key": "!items!DlaR6d85a5766e1a",
+  "name": "Carapace",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-simic-hybrid-ggr-carapace",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>AC +1 while not wearing heavy armor.</p>"
+    },
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Панцирь",
+        "description": "<p>КД +1 без тяжёлого доспеха.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "simic-hybrid",
+      "speciesCarapace": true
+    }
+  }
+}

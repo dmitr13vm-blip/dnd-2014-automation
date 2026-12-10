@@ -1,0 +1,232 @@
+{
+  "_id": "DlaR30a3a2f14ac8",
+  "_key": "!items!DlaR30a3a2f14ac8",
+  "name": "Fairy (MPMM)",
+  "img": "modules/dnd-2014-automation/assets/races/26.webp",
+  "type": "race",
+  "system": {
+    "identifier": "fairy-mpmm",
+    "type": {
+      "value": "fey",
+      "subtype": ""
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30,
+      "fly": "@attributes.movement.walk"
+    },
+    "source": {
+      "book": "MPMM",
+      "page": 14,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR41957c1e9012": {
+        "_id": "DlaR41957c1e9012",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0017",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 3,
+        "title": ""
+      },
+      "DlaR93d2ef14af91": {
+        "_id": "DlaR93d2ef14af91",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF7fb627fa2907",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 5,
+        "title": ""
+      },
+      "DlaR67d4e792248c": {
+        "_id": "DlaR67d4e792248c",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgSf974177565",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaReeb8fa976b1c": {
+        "_id": "DlaReeb8fa976b1c",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR8d764a18269e": {
+        "_id": "DlaR8d764a18269e",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRe2b98a439aaf": {
+        "_id": "DlaRe2b98a439aaf",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR120140f07668": {
+        "_id": "DlaR120140f07668",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRaa79f5812918",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR1ef9815f71f6",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Reprints the Witchlight flight, spell progression and ability choices in the multiverse catalog.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft, fly matches walking.</p><p>Languages: Common.</p><p>Racial spellcasting: Faerie Fire (level 3), Enlarge/Reduce (level 5), Druidcraft (level 1).</p><ul><li><strong>Fairy Magic</strong> Druidcraft immediately, Faerie Fire at level 3 and Enlarge/Reduce at level 5. Select a mental casting ability.</li><li><strong>Flight</strong> Your species grants flight. The speed and armor restrictions follow the selected book.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "fairy",
+        "book": "MPMM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "castingAbility": [
+            "int",
+            "wis",
+            "cha"
+          ],
+          "flightArmor": [
+            "heavy",
+            "medium"
+          ],
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {
+          "faerie-fire": {
+            "slots": true
+          },
+          "enlarge-reduce": {
+            "slots": true
+          }
+        },
+        "expanded": {},
+        "sourcePage": 14
+      },
+      "contentLocale": {
+        "name": "Фея (MPMM)",
+        "description": "<p>Переиздание феи из «Света ведьм» с теми же скоростью полёта, развитием магии и выбором характеристик.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов, полёт равно ходьбе.</p><p>Языки: Общий.</p><p>Расовые заклинания: Огонь фей (уровень 3), Увеличение/уменьшение (уровень 5), Искусство друидов (уровень 1).</p><ul><li><strong>Магия фей</strong> «Искусство друидов» сразу, «Огонь фей» с 3-го и «Увеличение/уменьшение» с 5-го. Выберите ментальную характеристику.</li><li><strong>Полёт</strong> Раса даёт полёт. Скорость и ограничения доспехов зависят от выбранной книги.</li></ul>"
+      }
+    }
+  }
+}

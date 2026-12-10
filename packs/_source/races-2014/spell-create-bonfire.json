@@ -1,0 +1,86 @@
+{
+  "name": "Create Bonfire",
+  "type": "spell",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "effects": [],
+  "system": {
+    "source": {
+      "book": "XGE",
+      "rules": "2014"
+    },
+    "level": 0,
+    "school": "con",
+    "properties": [
+      "vocal",
+      "somatic",
+      "concentration"
+    ],
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      }
+    },
+    "range": {
+      "units": "ft",
+      "value": "60"
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1"
+    },
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "activities": {
+      "DlaRa7a03f17a7e5": {
+        "_id": "DlaRa7a03f17a7e5",
+        "type": "save",
+        "consumption": {
+          "spellSlot": true,
+          "targets": []
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting"
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 8,
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "whole",
+                "number": 1
+              }
+            }
+          ]
+        }
+      }
+    },
+    "identifier": "create-bonfire",
+    "description": {
+      "value": "<p>Create a bonfire in a five-foot cube. Creatures in it must save Dexterity when it appears and when they enter it for the first time on a turn or end a turn there.</p>"
+    }
+  },
+  "_id": "DlaRfbcc3cf260d3",
+  "_key": "!items!DlaRfbcc3cf260d3",
+  "flags": {
+    "dnd-2014-automation": {
+      "originSpell": true,
+      "contentLocale": {
+        "name": "Создание костра",
+        "description": "<p>Создайте костёр в пятифутовом кубе. Существа совершают спасбросок Ловкости при появлении огня, первом входе за ход и окончании хода в нём.</p>"
+      }
+    }
+  }
+}

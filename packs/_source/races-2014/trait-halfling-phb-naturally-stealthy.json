@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR23362044763d",
+  "_key": "!items!DlaR23362044763d",
+  "name": "Naturally Stealthy",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/03.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-halfling-phb-naturally-stealthy",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You may hide behind a creature at least one size larger than you.</p>"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Природная скрытность",
+        "description": "<p>Можно прятаться за существом хотя бы на одну категорию крупнее.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "halfling"
+    }
+  }
+}

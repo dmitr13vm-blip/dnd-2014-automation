@@ -16,6 +16,7 @@ import { applySavingThrowAuras, savingThrowAuraBonus } from "./saving-throws.mjs
 import { SaveSheetDisplay } from "./save-sheet-display.mjs";
 import { AuraVisuals } from "./aura-visuals.mjs";
 import { registerPaladinHooks } from "./paladin/register.mjs";
+import { registerSpecies } from "./species/register.mjs";
 import { registerOrigins } from "./origins.mjs";
 import { contentLanguage, moduleText, registerContentLanguage } from "./content-language.mjs";
 
@@ -176,6 +177,7 @@ Hooks.once("init", () => {
   registerActivityVisuals();
   saveSheets.register(Hooks);
   registerFeats(supported);
+  registerSpecies(supported);
   registerPaladinHooks(supported);
   registerBarbarian(supported, waitForAttack);
   registerMonk(supported, waitForAttack);

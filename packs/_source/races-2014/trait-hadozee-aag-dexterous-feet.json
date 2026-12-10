@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRcbc0ccdbf5bb",
+  "_key": "!items!DlaRcbc0ccdbf5bb",
+  "name": "Dexterous Feet",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/29.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-hadozee-aag-dexterous-feet",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>As a bonus action manipulate an object, open a container or pick up a small item with your feet.</p>"
+    },
+    "source": {
+      "book": "AAG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Ловкие ступни",
+        "description": "<p>Бонусным действием можно работать ступнями с предметом, открыть ёмкость или поднять небольшой предмет.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "hadozee"
+    }
+  }
+}

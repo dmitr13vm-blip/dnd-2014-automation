@@ -1,0 +1,155 @@
+{
+  "_id": "DlaRda045b6971a4",
+  "_key": "!items!DlaRda045b6971a4",
+  "name": "Lizardfolk (MPMM)",
+  "img": "modules/dnd-2014-automation/assets/races/18.webp",
+  "type": "race",
+  "system": {
+    "identifier": "lizardfolk-mpmm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "lizardfolk"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30,
+      "swim": "@attributes.movement.walk"
+    },
+    "source": {
+      "book": "MPMM",
+      "page": 26,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR906c56539150": {
+        "_id": "DlaR906c56539150",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRbc7453c4a63e": {
+        "_id": "DlaRbc7453c4a63e",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR32af6a00fe71": {
+        "_id": "DlaR32af6a00fe71",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "skills:ani",
+                "skills:med",
+                "skills:nat",
+                "skills:prc",
+                "skills:ste",
+                "skills:sur"
+              ]
+            },
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRf113cfbbc424": {
+        "_id": "DlaRf113cfbbc424",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR43fbae0efaa0",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR0a041a3a2ee7",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR8443f569823d",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR005b4935ad61",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRadf1d1e5223c",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Flexible increases, nature-skill choices, and swim speed equal to walking. Hungry Jaws has proficiency uses per long rest and grants temporary HP equal to proficiency.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft, swim matches walking.</p><p>Languages: Common.</p><ul><li><strong>Bite</strong> Your jaws count as a natural weapon for unarmed strikes.</li><li><strong>Hold Breath</strong> You can hold your breath for an extended time. Use the printed duration for this creature.</li><li><strong>Hungry Jaws</strong> Make a bonus-action bite. On a hit, gain temporary HP calculated according to the printing.</li><li><strong>Natural Armor</strong> Your race supplies a native AC formula. Check the armor and shield conditions on the character sheet.</li><li><strong>Nature&#x27;s Intuition</strong> Choose a nature skill from the options in this printing.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "lizardfolk",
+        "book": "MPMM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 26
+      },
+      "contentLocale": {
+        "name": "Людоящер (MPMM)",
+        "description": "<p>Гибкие прибавки и природные навыки. Плавание равно ходьбе. «Голодные челюсти» применяются по владению за продолжительный отдых и дают столько же временных хитов.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов, плавание равно ходьбе.</p><p>Языки: Общий.</p><ul><li><strong>Укус</strong> Челюсти служат природным оружием для безоружных ударов.</li><li><strong>Задержка дыхания</strong> Вы можете задерживать дыхание дольше обычного. Длительность указана для выбранной версии существа.</li><li><strong>Голодные челюсти</strong> Укусите бонусным действием. При попадании получите временные хиты по правилам выбранной книги.</li><li><strong>Природный доспех</strong> Раса даёт формулу КД. Условия брони и щита указаны в настройках КД на листе.</li><li><strong>Природная интуиция</strong> Выберите природный навык из вариантов этой книги.</li></ul>"
+      }
+    }
+  }
+}

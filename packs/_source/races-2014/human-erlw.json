@@ -1,0 +1,1151 @@
+{
+  "_id": "DlaR8d807e621bed",
+  "_key": "!items!DlaR8d807e621bed",
+  "name": "Human (ERLW)",
+  "img": "modules/dnd-2014-automation/assets/races/00.webp",
+  "type": "race",
+  "system": {
+    "identifier": "human-erlw",
+    "type": {
+      "value": "humanoid",
+      "subtype": "human"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "ERLW",
+      "page": 42,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR980162d9b26d": {
+        "_id": "DlaR980162d9b26d",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgS433536ef78",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "wis"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "sr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR96233a80a706": {
+        "_id": "DlaR96233a80a706",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00021",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "wis"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "sr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRe70e6e4eef91": {
+        "_id": "DlaRe70e6e4eef91",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 2,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 1,
+          "locked": [
+            "wis"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR1a2a8846baca": {
+        "_id": "DlaR1a2a8846baca",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRffc474306eae": {
+        "_id": "DlaRffc474306eae",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:standard:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRc388a28e98b1": {
+        "_id": "DlaRc388a28e98b1",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR58c499aef20c",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR0c6779976795",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR1975cba6566a",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Choose the ancestry or heritage for this book when adding the race.</p><h3>Mark of Handling</h3><p>Mark of Handling, a character option from ERLW.</p><p>Selected: Mark of Handling</p><p>Ability scores: WIS +2, 1 choice(s) at +1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Animal Friendship (level 1), Speak with Animals (level 1).</p><p><strong>Spells of the Mark</strong></p><p>Level 1: Animal Friendship, Speak with Animals.</p><p>Level 2: Beast Sense, Calm Emotions.</p><p>Level 3: Beacon of Hope, Conjure Animals.</p><p>Level 4: Aura of Life, Dominate Beast.</p><p>Level 5: Awaken.</p><ul><li><strong>Wild Intuition</strong> Add d4 to Animal Handling and Nature checks.</li><li><strong>Primal Connection</strong> Cast Animal Friendship and Speak with Animals with Wisdom.</li><li><strong>The Bigger They Are</strong> From level 3 certain spells of your Mark affect sufficiently intelligent or unintelligent monstrosities according to the feature&#x27;s limitations.</li></ul><h3>Mark of Making</h3><p>Mark of Making, a character option from ERLW.</p><p>Selected: Mark of Making</p><p>Ability scores: INT +2, 1 choice(s) at +1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Mending (level 1), Magic Weapon (level 1).</p><p><strong>Spells of the Mark</strong></p><p>Level 1: Identify, Floating Disk.</p><p>Level 2: Continual Flame, Magic Weapon.</p><p>Level 3: Conjure Barrage, Elemental Weapon.</p><p>Level 4: Fabricate, Stone Shape.</p><p>Level 5: Creation.</p><ul><li><strong>Artisan&#x27;s Intuition</strong> Add d4 to Arcana checks and checks using artisan&#x27;s tools.</li><li><strong>Maker&#x27;s Gift</strong> Gain proficiency with one type of artisan&#x27;s tools.</li><li><strong>Spellsmith</strong> Gain Mending and a free Magic Weapon spell that does not require concentration.</li></ul><h3>Mark of Passage</h3><p>Mark of Passage, a character option from ERLW.</p><p>Selected: Mark of Passage</p><p>Ability scores: DEX +2, 1 choice(s) at +1.</p><p>Movement: walk 35 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Misty Step (level 1).</p><p><strong>Spells of the Mark</strong></p><p>Level 1: Expeditious Retreat, Jump.</p><p>Level 2: Misty Step, Pass without Trace.</p><p>Level 3: Blink, Phantom Steed.</p><p>Level 4: Dimension Door, Freedom of Movement.</p><p>Level 5: Teleportation Circle.</p><ul><li><strong>Courier&#x27;s Speed</strong> Your walking speed is 35 feet.</li><li><strong>Intuitive Motion</strong> Add d4 to Acrobatics and checks to operate land vehicles.</li><li><strong>Magical Passage</strong> Cast Misty Step using Dexterity once per long rest.</li></ul><h3>Mark of Sentinel</h3><p>Mark of Sentinel, a character option from ERLW.</p><p>Selected: Mark of Sentinel</p><p>Ability scores: CON +2, WIS +1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Shield (level 1).</p><p><strong>Spells of the Mark</strong></p><p>Level 1: Compelled Duel, Shield of Faith.</p><p>Level 2: Warding Bond, Zone of Truth.</p><p>Level 3: Counterspell, Protection from Energy.</p><p>Level 4: Death Ward, Guardian of Faith.</p><p>Level 5: Arcane Hand.</p><ul><li><strong>Sentinel&#x27;s Intuition</strong> Add d4 to Insight and Perception checks.</li><li><strong>Guardian&#x27;s Shield</strong> Cast Shield with Wisdom once per long rest.</li><li><strong>Vigilant Guardian</strong> When a creature within 5 feet is hit, react to swap places and take the attack. Once per long rest.</li></ul><h3>Mark of Finding</h3><p>Mark of Finding, a character option from ERLW.</p><p>Selected: Mark of Finding</p><p>Ability scores: CON +1, WIS +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Goblin.</p><p>Racial spellcasting: Hunter&#x27;s Mark (level 1), Locate Object (level 3).</p><p><strong>Spells of the Mark</strong></p><p>Level 1: Faerie Fire, Longstrider.</p><p>Level 2: Locate Animals or Plants, Locate Object.</p><p>Level 3: Clairvoyance, Speak with Plants.</p><p>Level 4: Divination, Locate Creature.</p><p>Level 5: Commune with Nature.</p><ul><li><strong>Hunter&#x27;s Intuition</strong> Add d4 to Perception and Survival checks.</li><li><strong>Finder&#x27;s Magic</strong> Cast Hunter&#x27;s Mark, and Locate Object from level 3, using Wisdom.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "human",
+        "book": "ERLW",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {
+          "s1": [
+            "animal-friendship",
+            "speak-with-animals"
+          ],
+          "s2": [
+            "beast-sense",
+            "calm-emotions"
+          ],
+          "s3": [
+            "beacon-of-hope",
+            "conjure-animals"
+          ],
+          "s4": [
+            "aura-of-life",
+            "dominate-beast"
+          ],
+          "s5": [
+            "awaken"
+          ]
+        },
+        "sourcePage": 42
+      },
+      "contentLocale": {
+        "name": "Человек (ERLW)",
+        "description": "<p>При добавлении расы выберите наследие или подрасу из этой книги.</p><h3>Метка Ухода</h3><p>Метка Ухода, вариант из ERLW.</p><p>Выбрано: Метка Ухода</p><p>Характеристики: МДР +2, выбор 1 на +1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Дружба с животными (уровень 1), Разговор с животными (уровень 1).</p><p><strong>Заклинания метки</strong></p><p>1-й круг: Дружба с животными, Разговор с животными.</p><p>2-й круг: Животное чутьё, Умиротворение.</p><p>3-й круг: Маяк надежды, Призыв животных.</p><p>4-й круг: Аура жизни, Подчинение зверя.</p><p>5-й круг: Пробуждение.</p><ul><li><strong>Дикая интуиция</strong> Добавьте к4 к Уходу за животными и Природе.</li><li><strong>Первобытная связь</strong> Применяйте «Дружбу с животными» и «Разговор с животными» с Мудростью.</li><li><strong>Чем больше, тем лучше</strong> С 3-го уровня указанные заклинания метки действуют на чудовищ, если они подходят под ограничение Интеллекта.</li></ul><h3>Метка Создания</h3><p>Метка Создания, вариант из ERLW.</p><p>Выбрано: Метка Создания</p><p>Характеристики: ИНТ +2, выбор 1 на +1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Починка (уровень 1), Магическое оружие (уровень 1).</p><p><strong>Заклинания метки</strong></p><p>1-й круг: Опознание, Тензеров парящий диск.</p><p>2-й круг: Вечное пламя, Магическое оружие.</p><p>3-й круг: Призыв заграждения, Стихийное оружие.</p><p>4-й круг: Изготовление, Изменение формы камня.</p><p>5-й круг: Сотворение.</p><ul><li><strong>Чутьё ремесленника</strong> Добавьте к4 к проверкам Магии и ремесленных инструментов.</li><li><strong>Дар создателя</strong> Владение одним ремесленным инструментом на выбор.</li><li><strong>Кузнец заклинаний</strong> «Починка» и бесплатное «Магическое оружие» без концентрации.</li></ul><h3>Метка Перехода</h3><p>Метка Перехода, вариант из ERLW.</p><p>Выбрано: Метка Перехода</p><p>Характеристики: ЛОВ +2, выбор 1 на +1.</p><p>Скорости: ходьба 35 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Туманный шаг (уровень 1).</p><p><strong>Заклинания метки</strong></p><p>1-й круг: Поспешное отступление, Прыжок.</p><p>2-й круг: Туманный шаг, Бесследное передвижение.</p><p>3-й круг: Мерцание, Призрачный скакун.</p><p>4-й круг: Переносящая дверь, Свобода перемещения.</p><p>5-й круг: Круг телепортации.</p><ul><li><strong>Скорость курьера</strong> Ваша скорость ходьбы 35 футов.</li><li><strong>Интуитивное движение</strong> Добавьте к4 к Акробатике и проверкам управления наземным транспортом.</li><li><strong>Магический переход</strong> «Туманный шаг» с Ловкостью раз за продолжительный отдых.</li></ul><h3>Метка Стража</h3><p>Метка Стража, вариант из ERLW.</p><p>Выбрано: Метка Стража</p><p>Характеристики: ТЕЛ +2, МДР +1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Щит (уровень 1).</p><p><strong>Заклинания метки</strong></p><p>1-й круг: Вызов на дуэль, Щит веры.</p><p>2-й круг: Охраняющая связь, Область истины.</p><p>3-й круг: Контрзаклинание, Защита от энергии.</p><p>4-й круг: Защита от смерти, Страж веры.</p><p>5-й круг: Рука Бигби.</p><ul><li><strong>Интуиция стража</strong> Добавьте к4 к Проницательности и Восприятию.</li><li><strong>Щит стража</strong> Применяйте «Щит» с Мудростью раз за продолжительный отдых.</li><li><strong>Бдительный страж</strong> Когда попадают по существу в 5 футах, поменяйтесь местами реакцией и примите атаку. Раз за продолжительный отдых.</li></ul><h3>Метка Поиска</h3><p>Метка Поиска, вариант из ERLW.</p><p>Выбрано: Метка Поиска</p><p>Характеристики: ТЕЛ +1, МДР +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Гоблинский.</p><p>Расовые заклинания: Метка охотника (уровень 1), Поиск предмета (уровень 3).</p><p><strong>Заклинания метки</strong></p><p>1-й круг: Огонь фей, Скороход.</p><p>2-й круг: Поиск животных или растений, Поиск предмета.</p><p>3-й круг: Подсматривание, Разговор с растениями.</p><p>4-й круг: Прорицание, Поиск существа.</p><p>5-й круг: Общение с природой.</p><ul><li><strong>Интуиция охотника</strong> Добавьте к4 к Восприятию и Выживанию.</li><li><strong>Магия поиска</strong> «Метка охотника» и «Поиск предмета» с 3-го уровня, используя Мудрость.</li></ul>"
+      },
+      "speciesVariants": {
+        "mark-of-handling": {
+          "system": {
+            "identifier": "human-erlw",
+            "type": {
+              "value": "humanoid",
+              "subtype": "human"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": null
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "ERLW",
+              "page": 42,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR980162d9b26d": {
+                "_id": "DlaR980162d9b26d",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgS433536ef78",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "wis"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "sr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR96233a80a706": {
+                "_id": "DlaR96233a80a706",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00021",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "wis"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "sr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRe70e6e4eef91": {
+                "_id": "DlaRe70e6e4eef91",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 2,
+                    "cha": 0
+                  },
+                  "cap": 1,
+                  "points": 1,
+                  "locked": [
+                    "wis"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR1a2a8846baca": {
+                "_id": "DlaR1a2a8846baca",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRffc474306eae": {
+                "_id": "DlaRffc474306eae",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common"
+                  ],
+                  "choices": [
+                    {
+                      "count": 1,
+                      "pool": [
+                        "languages:standard:*"
+                      ]
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRc388a28e98b1": {
+                "_id": "DlaRc388a28e98b1",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR58c499aef20c",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR0c6779976795",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR1975cba6566a",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Mark of Handling, a character option from ERLW.</p><p>Selected: Mark of Handling</p><p>Ability scores: WIS +2, 1 choice(s) at +1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Animal Friendship (level 1), Speak with Animals (level 1).</p><p><strong>Spells of the Mark</strong></p><p>Level 1: Animal Friendship, Speak with Animals.</p><p>Level 2: Beast Sense, Calm Emotions.</p><p>Level 3: Beacon of Hope, Conjure Animals.</p><p>Level 4: Aura of Life, Dominate Beast.</p><p>Level 5: Awaken.</p><ul><li><strong>Wild Intuition</strong> Add d4 to Animal Handling and Nature checks.</li><li><strong>Primal Connection</strong> Cast Animal Friendship and Speak with Animals with Wisdom.</li><li><strong>The Bigger They Are</strong> From level 3 certain spells of your Mark affect sufficiently intelligent or unintelligent monstrosities according to the feature&#x27;s limitations.</li></ul>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "human",
+              "book": "ERLW",
+              "option": "mark-of-handling",
+              "label": "Mark of Handling",
+              "labelRu": "Метка Ухода",
+              "traits": {},
+              "spells": {},
+              "expanded": {
+                "s1": [
+                  "animal-friendship",
+                  "speak-with-animals"
+                ],
+                "s2": [
+                  "beast-sense",
+                  "calm-emotions"
+                ],
+                "s3": [
+                  "beacon-of-hope",
+                  "conjure-animals"
+                ],
+                "s4": [
+                  "aura-of-life",
+                  "dominate-beast"
+                ],
+                "s5": [
+                  "awaken"
+                ]
+              },
+              "sourcePage": 42
+            },
+            "contentLocale": {
+              "name": "Человек (ERLW)",
+              "description": "<p>Метка Ухода, вариант из ERLW.</p><p>Выбрано: Метка Ухода</p><p>Характеристики: МДР +2, выбор 1 на +1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Дружба с животными (уровень 1), Разговор с животными (уровень 1).</p><p><strong>Заклинания метки</strong></p><p>1-й круг: Дружба с животными, Разговор с животными.</p><p>2-й круг: Животное чутьё, Умиротворение.</p><p>3-й круг: Маяк надежды, Призыв животных.</p><p>4-й круг: Аура жизни, Подчинение зверя.</p><p>5-й круг: Пробуждение.</p><ul><li><strong>Дикая интуиция</strong> Добавьте к4 к Уходу за животными и Природе.</li><li><strong>Первобытная связь</strong> Применяйте «Дружбу с животными» и «Разговор с животными» с Мудростью.</li><li><strong>Чем больше, тем лучше</strong> С 3-го уровня указанные заклинания метки действуют на чудовищ, если они подходят под ограничение Интеллекта.</li></ul>"
+            }
+          }
+        },
+        "mark-of-making": {
+          "system": {
+            "identifier": "human-erlw",
+            "type": {
+              "value": "humanoid",
+              "subtype": "human"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": null
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "ERLW",
+              "page": 45,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR2e2549126f06": {
+                "_id": "DlaR2e2549126f06",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00102",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "int"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR50fa6215679b": {
+                "_id": "DlaR50fa6215679b",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00017",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "int"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR1f8c5f286cc3": {
+                "_id": "DlaR1f8c5f286cc3",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 2,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 1,
+                  "points": 1,
+                  "locked": [
+                    "int"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRaad1667d08c9": {
+                "_id": "DlaRaad1667d08c9",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRc7aeff347762": {
+                "_id": "DlaRc7aeff347762",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common"
+                  ],
+                  "choices": [
+                    {
+                      "count": 1,
+                      "pool": [
+                        "languages:standard:*"
+                      ]
+                    },
+                    {
+                      "count": 1,
+                      "pool": [
+                        "tool:art:*"
+                      ]
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR48fe5ca8c8f8": {
+                "_id": "DlaR48fe5ca8c8f8",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR5d6d4e7c392a",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR5566350a0e7e",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRfcbd47a840af",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Mark of Making, a character option from ERLW.</p><p>Selected: Mark of Making</p><p>Ability scores: INT +2, 1 choice(s) at +1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Mending (level 1), Magic Weapon (level 1).</p><p><strong>Spells of the Mark</strong></p><p>Level 1: Identify, Floating Disk.</p><p>Level 2: Continual Flame, Magic Weapon.</p><p>Level 3: Conjure Barrage, Elemental Weapon.</p><p>Level 4: Fabricate, Stone Shape.</p><p>Level 5: Creation.</p><ul><li><strong>Artisan&#x27;s Intuition</strong> Add d4 to Arcana checks and checks using artisan&#x27;s tools.</li><li><strong>Maker&#x27;s Gift</strong> Gain proficiency with one type of artisan&#x27;s tools.</li><li><strong>Spellsmith</strong> Gain Mending and a free Magic Weapon spell that does not require concentration.</li></ul>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "human",
+              "book": "ERLW",
+              "option": "mark-of-making",
+              "label": "Mark of Making",
+              "labelRu": "Метка Создания",
+              "traits": {},
+              "spells": {},
+              "expanded": {
+                "s1": [
+                  "identify",
+                  "floating-disk"
+                ],
+                "s2": [
+                  "continual-flame",
+                  "magic-weapon"
+                ],
+                "s3": [
+                  "conjure-barrage",
+                  "elemental-weapon"
+                ],
+                "s4": [
+                  "fabricate",
+                  "stone-shape"
+                ],
+                "s5": [
+                  "creation"
+                ]
+              },
+              "sourcePage": 45
+            },
+            "contentLocale": {
+              "name": "Человек (ERLW)",
+              "description": "<p>Метка Создания, вариант из ERLW.</p><p>Выбрано: Метка Создания</p><p>Характеристики: ИНТ +2, выбор 1 на +1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Починка (уровень 1), Магическое оружие (уровень 1).</p><p><strong>Заклинания метки</strong></p><p>1-й круг: Опознание, Тензеров парящий диск.</p><p>2-й круг: Вечное пламя, Магическое оружие.</p><p>3-й круг: Призыв заграждения, Стихийное оружие.</p><p>4-й круг: Изготовление, Изменение формы камня.</p><p>5-й круг: Сотворение.</p><ul><li><strong>Чутьё ремесленника</strong> Добавьте к4 к проверкам Магии и ремесленных инструментов.</li><li><strong>Дар создателя</strong> Владение одним ремесленным инструментом на выбор.</li><li><strong>Кузнец заклинаний</strong> «Починка» и бесплатное «Магическое оружие» без концентрации.</li></ul>"
+            }
+          }
+        },
+        "mark-of-passage": {
+          "system": {
+            "identifier": "human-erlw",
+            "type": {
+              "value": "humanoid",
+              "subtype": "human"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": null
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 35
+            },
+            "source": {
+              "book": "ERLW",
+              "page": 46,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR09d6e9e958e5": {
+                "_id": "DlaR09d6e9e958e5",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00023",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "dex"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR6c12b7865eee": {
+                "_id": "DlaR6c12b7865eee",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 2,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 1,
+                  "points": 1,
+                  "locked": [
+                    "dex"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRfdca3fde2107": {
+                "_id": "DlaRfdca3fde2107",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRb0e08cfb8bdc": {
+                "_id": "DlaRb0e08cfb8bdc",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common"
+                  ],
+                  "choices": [
+                    {
+                      "count": 1,
+                      "pool": [
+                        "languages:standard:*"
+                      ]
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR680bce18b8d4": {
+                "_id": "DlaR680bce18b8d4",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR93f77e498c17",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRa343de415d67",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRd8060151ea16",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Mark of Passage, a character option from ERLW.</p><p>Selected: Mark of Passage</p><p>Ability scores: DEX +2, 1 choice(s) at +1.</p><p>Movement: walk 35 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Misty Step (level 1).</p><p><strong>Spells of the Mark</strong></p><p>Level 1: Expeditious Retreat, Jump.</p><p>Level 2: Misty Step, Pass without Trace.</p><p>Level 3: Blink, Phantom Steed.</p><p>Level 4: Dimension Door, Freedom of Movement.</p><p>Level 5: Teleportation Circle.</p><ul><li><strong>Courier&#x27;s Speed</strong> Your walking speed is 35 feet.</li><li><strong>Intuitive Motion</strong> Add d4 to Acrobatics and checks to operate land vehicles.</li><li><strong>Magical Passage</strong> Cast Misty Step using Dexterity once per long rest.</li></ul>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "human",
+              "book": "ERLW",
+              "option": "mark-of-passage",
+              "label": "Mark of Passage",
+              "labelRu": "Метка Перехода",
+              "traits": {},
+              "spells": {},
+              "expanded": {
+                "s1": [
+                  "expeditious-retreat",
+                  "jump"
+                ],
+                "s2": [
+                  "misty-step",
+                  "pass-without-trace"
+                ],
+                "s3": [
+                  "blink",
+                  "phantom-steed"
+                ],
+                "s4": [
+                  "dimension-door",
+                  "freedom-of-movement"
+                ],
+                "s5": [
+                  "teleportation-circle"
+                ]
+              },
+              "sourcePage": 46
+            },
+            "contentLocale": {
+              "name": "Человек (ERLW)",
+              "description": "<p>Метка Перехода, вариант из ERLW.</p><p>Выбрано: Метка Перехода</p><p>Характеристики: ЛОВ +2, выбор 1 на +1.</p><p>Скорости: ходьба 35 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Туманный шаг (уровень 1).</p><p><strong>Заклинания метки</strong></p><p>1-й круг: Поспешное отступление, Прыжок.</p><p>2-й круг: Туманный шаг, Бесследное передвижение.</p><p>3-й круг: Мерцание, Призрачный скакун.</p><p>4-й круг: Переносящая дверь, Свобода перемещения.</p><p>5-й круг: Круг телепортации.</p><ul><li><strong>Скорость курьера</strong> Ваша скорость ходьбы 35 футов.</li><li><strong>Интуитивное движение</strong> Добавьте к4 к Акробатике и проверкам управления наземным транспортом.</li><li><strong>Магический переход</strong> «Туманный шаг» с Ловкостью раз за продолжительный отдых.</li></ul>"
+            }
+          }
+        },
+        "mark-of-sentinel": {
+          "system": {
+            "identifier": "human-erlw",
+            "type": {
+              "value": "humanoid",
+              "subtype": "human"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": null
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "ERLW",
+              "page": 48,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaRcdf7c540cb44": {
+                "_id": "DlaRcdf7c540cb44",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00031",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "wis"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR78a035a5772d": {
+                "_id": "DlaR78a035a5772d",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 2,
+                    "int": 0,
+                    "wis": 1,
+                    "cha": 0
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR79e22bac2620": {
+                "_id": "DlaR79e22bac2620",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRbbb230626f82": {
+                "_id": "DlaRbbb230626f82",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common"
+                  ],
+                  "choices": [
+                    {
+                      "count": 1,
+                      "pool": [
+                        "languages:standard:*"
+                      ]
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRb1d75a495bd4": {
+                "_id": "DlaRb1d75a495bd4",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRa3161182ca7f",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRe4ad93196e8f",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRbdffbad2a622",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Mark of Sentinel, a character option from ERLW.</p><p>Selected: Mark of Sentinel</p><p>Ability scores: CON +2, WIS +1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Shield (level 1).</p><p><strong>Spells of the Mark</strong></p><p>Level 1: Compelled Duel, Shield of Faith.</p><p>Level 2: Warding Bond, Zone of Truth.</p><p>Level 3: Counterspell, Protection from Energy.</p><p>Level 4: Death Ward, Guardian of Faith.</p><p>Level 5: Arcane Hand.</p><ul><li><strong>Sentinel&#x27;s Intuition</strong> Add d4 to Insight and Perception checks.</li><li><strong>Guardian&#x27;s Shield</strong> Cast Shield with Wisdom once per long rest.</li><li><strong>Vigilant Guardian</strong> When a creature within 5 feet is hit, react to swap places and take the attack. Once per long rest.</li></ul>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "human",
+              "book": "ERLW",
+              "option": "mark-of-sentinel",
+              "label": "Mark of Sentinel",
+              "labelRu": "Метка Стража",
+              "traits": {},
+              "spells": {},
+              "expanded": {
+                "s1": [
+                  "compelled-duel",
+                  "shield-of-faith"
+                ],
+                "s2": [
+                  "warding-bond",
+                  "zone-of-truth"
+                ],
+                "s3": [
+                  "counterspell",
+                  "protection-from-energy"
+                ],
+                "s4": [
+                  "death-ward",
+                  "guardian-of-faith"
+                ],
+                "s5": [
+                  "arcane-hand"
+                ]
+              },
+              "sourcePage": 48
+            },
+            "contentLocale": {
+              "name": "Человек (ERLW)",
+              "description": "<p>Метка Стража, вариант из ERLW.</p><p>Выбрано: Метка Стража</p><p>Характеристики: ТЕЛ +2, МДР +1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Щит (уровень 1).</p><p><strong>Заклинания метки</strong></p><p>1-й круг: Вызов на дуэль, Щит веры.</p><p>2-й круг: Охраняющая связь, Область истины.</p><p>3-й круг: Контрзаклинание, Защита от энергии.</p><p>4-й круг: Защита от смерти, Страж веры.</p><p>5-й круг: Рука Бигби.</p><ul><li><strong>Интуиция стража</strong> Добавьте к4 к Проницательности и Восприятию.</li><li><strong>Щит стража</strong> Применяйте «Щит» с Мудростью раз за продолжительный отдых.</li><li><strong>Бдительный страж</strong> Когда попадают по существу в 5 футах, поменяйтесь местами реакцией и примите атаку. Раз за продолжительный отдых.</li></ul>"
+            }
+          }
+        },
+        "mark-of-finding": {
+          "system": {
+            "identifier": "human-erlw",
+            "type": {
+              "value": "humanoid",
+              "subtype": "human"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "ERLW",
+              "page": 41,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaRd9e3b3f2faae": {
+                "_id": "DlaRd9e3b3f2faae",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00025",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "wis"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR9bb7eb22f32d": {
+                "_id": "DlaR9bb7eb22f32d",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00016",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false,
+                  "spell": {
+                    "ability": [
+                      "wis"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "1",
+                      "per": "lr",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 3,
+                "title": ""
+              },
+              "DlaR3cc2927cdf8f": {
+                "_id": "DlaR3cc2927cdf8f",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 1,
+                    "int": 0,
+                    "wis": 2,
+                    "cha": 0
+                  },
+                  "cap": 2,
+                  "points": 0,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR52087b0c598e": {
+                "_id": "DlaR52087b0c598e",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "med"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRe9377bc50eb3": {
+                "_id": "DlaRe9377bc50eb3",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common",
+                    "languages:standard:goblin"
+                  ],
+                  "choices": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRe0081e31d16f": {
+                "_id": "DlaRe0081e31d16f",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR713133e8257c",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR1fbbe5895209",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Mark of Finding, a character option from ERLW.</p><p>Selected: Mark of Finding</p><p>Ability scores: CON +1, WIS +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Goblin.</p><p>Racial spellcasting: Hunter&#x27;s Mark (level 1), Locate Object (level 3).</p><p><strong>Spells of the Mark</strong></p><p>Level 1: Faerie Fire, Longstrider.</p><p>Level 2: Locate Animals or Plants, Locate Object.</p><p>Level 3: Clairvoyance, Speak with Plants.</p><p>Level 4: Divination, Locate Creature.</p><p>Level 5: Commune with Nature.</p><ul><li><strong>Hunter&#x27;s Intuition</strong> Add d4 to Perception and Survival checks.</li><li><strong>Finder&#x27;s Magic</strong> Cast Hunter&#x27;s Mark, and Locate Object from level 3, using Wisdom.</li></ul>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "human",
+              "book": "ERLW",
+              "option": "mark-of-finding",
+              "label": "Mark of Finding",
+              "labelRu": "Метка Поиска",
+              "traits": {},
+              "spells": {},
+              "expanded": {
+                "s1": [
+                  "faerie-fire",
+                  "longstrider"
+                ],
+                "s2": [
+                  "locate-animals-or-plants",
+                  "locate-object"
+                ],
+                "s3": [
+                  "clairvoyance",
+                  "speak-with-plants"
+                ],
+                "s4": [
+                  "divination",
+                  "locate-creature"
+                ],
+                "s5": [
+                  "commune-with-nature"
+                ]
+              },
+              "sourcePage": 41
+            },
+            "contentLocale": {
+              "name": "Человек (ERLW)",
+              "description": "<p>Метка Поиска, вариант из ERLW.</p><p>Выбрано: Метка Поиска</p><p>Характеристики: ТЕЛ +1, МДР +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Гоблинский.</p><p>Расовые заклинания: Метка охотника (уровень 1), Поиск предмета (уровень 3).</p><p><strong>Заклинания метки</strong></p><p>1-й круг: Огонь фей, Скороход.</p><p>2-й круг: Поиск животных или растений, Поиск предмета.</p><p>3-й круг: Подсматривание, Разговор с растениями.</p><p>4-й круг: Прорицание, Поиск существа.</p><p>5-й круг: Общение с природой.</p><ul><li><strong>Интуиция охотника</strong> Добавьте к4 к Восприятию и Выживанию.</li><li><strong>Магия поиска</strong> «Метка охотника» и «Поиск предмета» с 3-го уровня, используя Мудрость.</li></ul>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

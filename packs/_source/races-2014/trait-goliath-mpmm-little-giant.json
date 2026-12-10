@@ -1,0 +1,50 @@
+{
+  "_id": "DlaR2904bef4211e",
+  "_key": "!items!DlaR2904bef4211e",
+  "name": "Little Giant",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/15.webp",
+  "effects": [
+    {
+      "_id": "DlaR37ac98f07926",
+      "_key": "!items.effects!DlaR2904bef4211e.DlaR37ac98f07926",
+      "name": "Маленький великан",
+      "img": "modules/dnd-2014-automation/assets/races/15.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "flags.dnd5e.powerfulBuild",
+            "type": "override",
+            "value": "true"
+          }
+        ]
+      }
+    }
+  ],
+  "system": {
+    "identifier": "trait-goliath-mpmm-little-giant",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Gain Athletics proficiency and count one size larger for carrying and moving loads.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Маленький великан",
+        "description": "<p>Владение Атлетикой. Для переноски и перемещения груза считайтесь на категорию крупнее.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "goliath"
+    }
+  }
+}

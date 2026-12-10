@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR0388325e9ca0",
+  "_key": "!items!DlaR0388325e9ca0",
+  "name": "Specialized Design",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/30.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-autognome-aag-specialized-design",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Choose proficiencies in the skill and tool categories offered in advancement.</p>"
+    },
+    "source": {
+      "book": "AAG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Специализированная конструкция",
+        "description": "<p>Выберите владения навыками или инструментами, предложенные в окне развития.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "autognome"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRef8d28172ef7",
+  "_key": "!items!DlaRef8d28172ef7",
+  "name": "Githyanki Psionics",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/28.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-githyanki-mpmm-githyanki-psionics",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Mage Hand immediately, Jump at 3 and Misty Step at 5. Mage Hand is invisible.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Псионика гитьянки",
+        "description": "<p>«Волшебная рука» сразу, «Прыжок» на 3-м, «Туманный шаг» на 5-м уровне. Рука невидима.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "githyanki"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR565296e9bce8",
+  "_key": "!items!DlaR565296e9bce8",
+  "name": "Primal Intuition",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/20.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-orc-erlw-primal-intuition",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Choose two skills from the printed list in advancement.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Первобытная интуиция",
+        "description": "<p>Выберите два навыка из списка книги в окне развития.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "orc"
+    }
+  }
+}

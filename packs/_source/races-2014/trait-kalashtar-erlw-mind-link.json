@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRd4812c52bf6e",
+  "_key": "!items!DlaRd4812c52bf6e",
+  "name": "Mind Link",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/00.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-kalashtar-erlw-mind-link",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Speak telepathically within a distance based on character level; use an action to let a creature reply for a limited time.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Связь разумов",
+        "description": "<p>Говорите телепатически на расстоянии от уровня персонажа. Действием можно временно позволить собеседнику отвечать.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "kalashtar"
+    }
+  }
+}

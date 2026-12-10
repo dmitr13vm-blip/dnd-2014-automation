@@ -1,0 +1,134 @@
+{
+  "_id": "DlaR3f51c930e987",
+  "_key": "!items!DlaR3f51c930e987",
+  "name": "Leonin (MOT)",
+  "img": "modules/dnd-2014-automation/assets/races/22.webp",
+  "type": "race",
+  "system": {
+    "identifier": "leonin-mot",
+    "type": {
+      "value": "humanoid",
+      "subtype": "leonin"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 35
+    },
+    "source": {
+      "book": "MOT",
+      "page": 20,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR560afd9f9de7": {
+        "_id": "DlaR560afd9f9de7",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 1,
+            "dex": 0,
+            "con": 2,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRf754fd688ba7": {
+        "_id": "DlaRf754fd688ba7",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR9944c3c64c3f": {
+        "_id": "DlaR9944c3c64c3f",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common",
+            "languages:exotic:quori"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "skills:ath",
+                "skills:itm",
+                "skills:prc",
+                "skills:sur"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR122407cc618a": {
+        "_id": "DlaR122407cc618a",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR36919d8adb20",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR447ebe842c4e",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR874d37a1b5fc",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Ability scores: STR +1, CON +2.</p><p>Movement: walk 35 ft. Darkvision 60 ft.</p><p>Languages: Common, Quori.</p><ul><li><strong>Claws</strong> Your claws deal slashing damage as natural weapons.</li><li><strong>Hunter&#x27;s Instincts</strong> Choose one appropriate hunting skill in the advancement step.</li><li><strong>Daunting Roar</strong> As a bonus action chosen creatures within 10 feet that hear you make a Wisdom save or become frightened until the end of your next turn. DC uses Constitution. Once per rest.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "leonin",
+        "book": "MOT",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 20
+      },
+      "contentLocale": {
+        "name": "Леонин (MOT)",
+        "description": "<p>Характеристики: СИЛ +1, ТЕЛ +2.</p><p>Скорости: ходьба 35 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Куори.</p><ul><li><strong>Когти</strong> Когти наносят рубящий урон как природное оружие.</li><li><strong>Инстинкты охотника</strong> Выберите один охотничий навык в окне развития.</li><li><strong>Устрашающий рык</strong> Бонусным действием выбранные слышащие вас существа в 10 футах совершают спасбросок Мудрости против испуга до конца вашего следующего хода. Сл от Телосложения. Раз за отдых.</li></ul>"
+      }
+    }
+  }
+}

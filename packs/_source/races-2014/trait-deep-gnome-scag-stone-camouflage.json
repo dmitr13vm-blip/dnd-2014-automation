@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR89b57e03a30a",
+  "_key": "!items!DlaR89b57e03a30a",
+  "name": "Stone Camouflage",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/04.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-deep-gnome-scag-stone-camouflage",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Advantage on Stealth checks to hide in rocky terrain.</p>"
+    },
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Каменный камуфляж",
+        "description": "<p>Преимущество на Скрытность, когда прячетесь среди камней.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "deep-gnome"
+    }
+  }
+}

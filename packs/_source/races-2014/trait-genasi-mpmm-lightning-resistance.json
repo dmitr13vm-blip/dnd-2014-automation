@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR2abadddea4a6",
+  "_key": "!items!DlaR2abadddea4a6",
+  "name": "Lightning Resistance",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-genasi-mpmm-lightning-resistance",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You resist lightning damage.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Сопротивление электричеству",
+        "description": "<p>Сопротивление урону электричеством.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "genasi"
+    }
+  }
+}

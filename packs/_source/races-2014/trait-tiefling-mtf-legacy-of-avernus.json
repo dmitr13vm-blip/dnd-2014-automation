@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR01ea84ec7500",
+  "_key": "!items!DlaR01ea84ec7500",
+  "name": "Legacy of Avernus",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/07.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-tiefling-mtf-legacy-of-avernus",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Thaumaturgy, Searing Smite at level 3 and Branding Smite at level 5, with Charisma.</p>"
+    },
+    "source": {
+      "book": "MTF",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Наследие Авернуса",
+        "description": "<p>«Чудотворство», «Опаляющая кара» с 3-го и «Клеймящая кара» с 5-го уровня, с Харизмой.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "tiefling"
+    }
+  }
+}

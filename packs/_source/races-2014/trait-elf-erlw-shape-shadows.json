@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR1171a0c9d1d5",
+  "_key": "!items!DlaR1171a0c9d1d5",
+  "name": "Shape Shadows",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-elf-erlw-shape-shadows",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Learn Minor Illusion and at level 3 Invisibility, using Charisma.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Сотворение теней",
+        "description": "<p>Изучите «Малую иллюзию» и с 3-го уровня «Невидимость», используя Харизму.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "elf"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR0da3fad908fc",
+  "_key": "!items!DlaR0da3fad908fc",
+  "name": "Infernal Legacy",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/07.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-tiefling-mtf-infernal-legacy",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You learn Thaumaturgy, Hellish Rebuke at level 3 and Darkness at level 5 with Charisma.</p>"
+    },
+    "source": {
+      "book": "MTF",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Инфернальное наследие",
+        "description": "<p>Вы знаете «Чудотворство», «Адское возмездие» с 3-го и «Тьму» с 5-го уровня с Харизмой.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "tiefling"
+    }
+  }
+}

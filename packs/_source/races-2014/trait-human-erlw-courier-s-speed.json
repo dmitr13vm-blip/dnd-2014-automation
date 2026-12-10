@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR93f77e498c17",
+  "_key": "!items!DlaR93f77e498c17",
+  "name": "Courier's Speed",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/00.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-human-erlw-courier-s-speed",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Your walking speed is 35 feet.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Скорость курьера",
+        "description": "<p>Ваша скорость ходьбы 35 футов.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "human"
+    }
+  }
+}

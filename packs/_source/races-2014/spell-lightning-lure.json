@@ -1,0 +1,82 @@
+{
+  "name": "Lightning Lure",
+  "type": "spell",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "effects": [],
+  "system": {
+    "source": {
+      "book": "TCE",
+      "rules": "2014"
+    },
+    "level": 0,
+    "school": "evo",
+    "properties": [
+      "vocal"
+    ],
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      }
+    },
+    "range": {
+      "units": "self"
+    },
+    "duration": {
+      "units": "inst"
+    },
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "activities": {
+      "DlaRcfc776d1f683": {
+        "_id": "DlaRcfc776d1f683",
+        "type": "save",
+        "consumption": {
+          "spellSlot": true,
+          "targets": []
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting"
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 8,
+              "types": [
+                "lightning"
+              ],
+              "scaling": {
+                "mode": "whole",
+                "number": 1
+              }
+            }
+          ]
+        }
+      }
+    },
+    "identifier": "lightning-lure",
+    "description": {
+      "value": "<p>A creature within 15 feet that fails a Strength save is pulled up to 10 feet; it takes lightning damage if it reaches within 5 feet.</p>"
+    }
+  },
+  "_id": "DlaRd3db32d94f7c",
+  "_key": "!items!DlaRd3db32d94f7c",
+  "flags": {
+    "dnd-2014-automation": {
+      "originSpell": true,
+      "contentLocale": {
+        "name": "Молниевая приманка",
+        "description": "<p>Существо в 15 футах при провале спасброска Силы подтягивается на расстояние до 10 футов и получает урон электричеством, если оказывается в 5 футах.</p>"
+      }
+    }
+  }
+}

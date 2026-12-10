@@ -1,0 +1,56 @@
+{
+  "_id": "DlaR271d71c44f60",
+  "_key": "!items!DlaR271d71c44f60",
+  "name": "Hungry Jaws",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/18.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-lizardfolk-vgm-hungry-jaws",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Make a bonus-action bite. On a hit, gain temporary HP calculated according to the printing.</p>"
+    },
+    "source": {
+      "book": "VGM",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaRce887ada5bca": {
+        "_id": "DlaRce887ada5bca",
+        "type": "utility",
+        "name": "Hungry Jaws",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Голодные челюсти",
+        "description": "<p>Укусите бонусным действием. При попадании получите временные хиты по правилам выбранной книги.</p>",
+        "activities": {
+          "DlaRce887ada5bca": "Голодные челюсти"
+        }
+      },
+      "speciesFamily": "lizardfolk",
+      "speciesTrait": "hungry-jaws"
+    }
+  }
+}

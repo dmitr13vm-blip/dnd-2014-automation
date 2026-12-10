@@ -1,0 +1,228 @@
+{
+  "_id": "DlaRfd27e022d1d5",
+  "_key": "!items!DlaRfd27e022d1d5",
+  "name": "Gnome (ERLW)",
+  "img": "modules/dnd-2014-automation/assets/races/04.webp",
+  "type": "race",
+  "system": {
+    "identifier": "gnome-erlw",
+    "type": {
+      "value": "humanoid",
+      "subtype": "gnome"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 25
+    },
+    "source": {
+      "book": "ERLW",
+      "page": 47,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR71dcd61de710": {
+        "_id": "DlaR71dcd61de710",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgSf8a625cbc3",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "sr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR3de19e7d3062": {
+        "_id": "DlaR3de19e7d3062",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRe3dfc60c1df2",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 3,
+        "title": ""
+      },
+      "DlaR2418916d2380": {
+        "_id": "DlaR2418916d2380",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0010",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRe709f9b23232": {
+        "_id": "DlaRe709f9b23232",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 2,
+            "wis": 0,
+            "cha": 1
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR4744202eb0e6": {
+        "_id": "DlaR4744202eb0e6",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRba49bd610a6b": {
+        "_id": "DlaRba49bd610a6b",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common",
+            "languages:standard:gnomish"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR052ce7c64ca4": {
+        "_id": "DlaR052ce7c64ca4",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR2126f3d4ea90",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRd1128f913b0f",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR85c523cdc223",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Mark of Scribing, a character option from ERLW.</p><p>Selected: Mark of Scribing</p><p>Ability scores: INT +2, CHA +1.</p><p>Movement: walk 25 ft. Darkvision 60 ft.</p><p>Languages: Common, Gnomish.</p><p>Racial spellcasting: Comprehend Languages (level 1), Magic Mouth (level 3), Message (level 1).</p><p><strong>Spells of the Mark</strong></p><p>Level 1: Comprehend Languages, Illusory Script.</p><p>Level 2: Animal Messenger, Silence.</p><p>Level 3: Sending, Tongues.</p><p>Level 4: Arcane Eye, Confusion.</p><p>Level 5: Dream.</p><ul><li><strong>Gnome Cunning</strong> Advantage on Intelligence, Wisdom and Charisma saves against magic.</li><li><strong>Gifted Scribe</strong> Add d4 on History checks and checks using calligrapher&#x27;s supplies.</li><li><strong>Scribe&#x27;s Insight</strong> Learn Message, Comprehend Languages and later Magic Mouth with Intelligence.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "gnome",
+        "book": "ERLW",
+        "option": "mark-of-scribing",
+        "label": "Mark of Scribing",
+        "labelRu": "Метка Письма",
+        "traits": {},
+        "spells": {},
+        "expanded": {
+          "s1": [
+            "comprehend-languages",
+            "illusory-script"
+          ],
+          "s2": [
+            "animal-messenger",
+            "silence"
+          ],
+          "s3": [
+            "sending",
+            "tongues"
+          ],
+          "s4": [
+            "arcane-eye",
+            "confusion"
+          ],
+          "s5": [
+            "dream"
+          ]
+        },
+        "sourcePage": 47
+      },
+      "contentLocale": {
+        "name": "Гном (ERLW)",
+        "description": "<p>Метка Письма, вариант из ERLW.</p><p>Выбрано: Метка Письма</p><p>Характеристики: ИНТ +2, ХАР +1.</p><p>Скорости: ходьба 25 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Гномий.</p><p>Расовые заклинания: Понимание языков (уровень 1), Волшебные уста (уровень 3), Сообщение (уровень 1).</p><p><strong>Заклинания метки</strong></p><p>1-й круг: Понимание языков, Невидимое письмо.</p><p>2-й круг: Животное-посланник, Тишина.</p><p>3-й круг: Послание, Языки.</p><p>4-й круг: Магический глаз, Смятение.</p><p>5-й круг: Сон-послание.</p><ul><li><strong>Гномья хитрость</strong> Преимущество на спасброски Интеллекта, Мудрости и Харизмы против магии.</li><li><strong>Одарённый писарь</strong> Добавьте к4 к Истории и проверкам инструментов каллиграфа.</li><li><strong>Проницательность писаря</strong> «Сообщение», «Понимание языков», а позднее «Волшебные уста», с Интеллектом.</li></ul>"
+      }
+    }
+  }
+}

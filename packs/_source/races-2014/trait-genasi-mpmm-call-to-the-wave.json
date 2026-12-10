@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRaa8051cf500a",
+  "_key": "!items!DlaRaa8051cf500a",
+  "name": "Call to the Wave",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-genasi-mpmm-call-to-the-wave",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Your ancestry grants water-themed innate spells. The list depends on the book.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Зов волны",
+        "description": "<p>Наследие даёт врождённую магию воды. Список зависит от выбранной книги.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "genasi"
+    }
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "_id": "DlaR1856d603db64",
+  "_key": "!items!DlaR1856d603db64",
+  "name": "Reborn (VRGR)",
+  "img": "modules/dnd-2014-automation/assets/races/00.webp",
+  "type": "race",
+  "system": {
+    "identifier": "reborn-vrgr",
+    "type": {
+      "value": "humanoid",
+      "subtype": "reborn"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "VRGR",
+      "page": 20,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRa9a502a61685": {
+        "_id": "DlaRa9a502a61685",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR561913c01dfc": {
+        "_id": "DlaR561913c01dfc",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm",
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRe924cb423010": {
+        "_id": "DlaRe924cb423010",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            },
+            {
+              "count": 2,
+              "pool": [
+                "skills:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR9e724ea42a84": {
+        "_id": "DlaR9e724ea42a84",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR957512b48d3e",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR64197f29538c",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRbf82577b45fa",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common.</p><ul><li><strong>Ancestral Legacy</strong> When changing lineage you can retain skill proficiencies and climbing, flying or swimming speeds from the previous race. Otherwise choose two skills.</li><li><strong>Deathless Nature</strong> Your lineage has reduced needs. Dhampirs do not need to breathe. Reborn need no food, drink, air or sleep and have protections listed on their sheet.</li><li><strong>Knowledge from a Past Life</strong> Add d6 to an ability check after seeing the d20 before the outcome. Proficiency uses per long rest.</li></ul>"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaR39f2ff0b1e9d",
+      "_key": "!items.effects!DlaR1856d603db64.DlaR39f2ff0b1e9d",
+      "name": "Reborn",
+      "img": "modules/dnd-2014-automation/assets/races/00.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "poisoned"
+          }
+        ]
+      }
+    }
+  ],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "reborn",
+        "book": "VRGR",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ],
+          "ancestralLegacy": true
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 20
+      },
+      "contentLocale": {
+        "name": "Возрождённый (VRGR)",
+        "description": "<p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий.</p><ul><li><strong>Наследие предков</strong> При смене происхождения можно сохранить владения навыками и скорости лазания, полёта и плавания. Иначе выберите два навыка.</li><li><strong>Бессмертная природа</strong> Потребности зависят от происхождения. Дампир не дышит. Возрождённый не нуждается в еде, питье, воздухе и сне и получает защиты со своего листа.</li><li><strong>Знания прошлой жизни</strong> Добавьте к6 к проверке после броска к20 до объявления результата. Число применений по владению за продолжительный отдых.</li></ul>"
+      }
+    }
+  }
+}

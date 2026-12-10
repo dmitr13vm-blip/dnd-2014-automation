@@ -1,0 +1,148 @@
+{
+  "_id": "DlaR3088ee600ce6",
+  "_key": "!items!DlaR3088ee600ce6",
+  "name": "Vedalken (GGR)",
+  "img": "modules/dnd-2014-automation/assets/races/32.webp",
+  "type": "race",
+  "system": {
+    "identifier": "vedalken-ggr",
+    "type": {
+      "value": "humanoid",
+      "subtype": "vedalken"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "GGR",
+      "page": 21,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR2f822bf8e526": {
+        "_id": "DlaR2f822bf8e526",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 2,
+            "wis": 1,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR5a886bdde471": {
+        "_id": "DlaR5a886bdde471",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR5b297f9effc9": {
+        "_id": "DlaR5b297f9effc9",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common",
+            "languages:exotic:vedalken"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "skills:arc",
+                "skills:his",
+                "skills:inv",
+                "skills:med",
+                "skills:prf",
+                "skills:slt"
+              ]
+            },
+            {
+              "count": 1,
+              "pool": [
+                "languages:standard:*"
+              ]
+            },
+            {
+              "count": 1,
+              "pool": [
+                "tool:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR324ae8fb36cc": {
+        "_id": "DlaR324ae8fb36cc",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRca99c710f081",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRd36625a6c719",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR46cce978d677",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Ability scores: INT +2, WIS +1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common, Vedalken.</p><ul><li><strong>Vedalken Dispassion</strong> Advantage on Intelligence, Wisdom and Charisma saves.</li><li><strong>Tireless Precision</strong> Choose one skill and one tool. Add d4 to ability checks with that skill or tool.</li><li><strong>Partially Amphibious</strong> Breathe under water for up to one hour, then recover the ability after a long rest.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "vedalken",
+        "book": "GGR",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 21
+      },
+      "contentLocale": {
+        "name": "Ведалкен (GGR)",
+        "description": "<p>Характеристики: ИНТ +2, МДР +1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий, Ведалкенский.</p><ul><li><strong>Хладнокровие ведалкена</strong> Преимущество на спасброски Интеллекта, Мудрости и Харизмы.</li><li><strong>Неутомимая точность</strong> Выберите один навык и инструмент. Добавляйте к4 к соответствующим проверкам.</li><li><strong>Частичная земноводность</strong> Дышите под водой до часа, затем восстановите способность продолжительным отдыхом.</li></ul>"
+      }
+    }
+  }
+}

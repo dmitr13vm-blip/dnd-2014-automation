@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR64095fc35a9e",
+  "_key": "!items!DlaR64095fc35a9e",
+  "name": "Natural Athlete",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/15.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-goliath-vgm-natural-athlete",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You are proficient in Athletics.</p>"
+    },
+    "source": {
+      "book": "VGM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Природный атлет",
+        "description": "<p>Вы владеете Атлетикой.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "goliath"
+    }
+  }
+}

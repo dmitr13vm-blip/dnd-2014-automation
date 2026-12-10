@@ -1,0 +1,128 @@
+{
+  "_id": "DlaRafbbf6234f36",
+  "_key": "!items!DlaRafbbf6234f36",
+  "name": "Halfling (SCAG)",
+  "img": "modules/dnd-2014-automation/assets/races/03.webp",
+  "type": "race",
+  "system": {
+    "identifier": "halfling-scag",
+    "type": {
+      "value": "humanoid",
+      "subtype": "halfling"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 25
+    },
+    "source": {
+      "book": "SCAG",
+      "page": 110,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR6b0ed9ad4487": {
+        "_id": "DlaR6b0ed9ad4487",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 2,
+            "con": 0,
+            "int": 0,
+            "wis": 1,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR9ffadf380ee8": {
+        "_id": "DlaR9ffadf380ee8",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR783ab16a5d83": {
+        "_id": "DlaR783ab16a5d83",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common",
+            "languages:standard:halfling"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRca6f251bdce1": {
+        "_id": "DlaRca6f251bdce1",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRe5d0a22c6b58",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR243bcbd6f980",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR4643f5ba6ca5",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR8e97f930924b",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Ghostwise, a character option from SCAG.</p><p>Selected: Ghostwise</p><p>Ability scores: DEX +2, WIS +1.</p><p>Movement: walk 25 ft.</p><p>Languages: Common, Halfling.</p><ul><li><strong>Lucky</strong> Reroll a natural 1 on an attack, check or save and use the new result.</li><li><strong>Brave</strong> You have advantage on saves against being frightened.</li><li><strong>Halfling Nimbleness</strong> Move through the space of a creature larger than you.</li><li><strong>Silent Speech</strong> Speak telepathically with one creature within 30 feet if you share a language.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "halfling",
+        "book": "SCAG",
+        "option": "ghostwise",
+        "label": "Ghostwise",
+        "labelRu": "Призрачный",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 110
+      },
+      "contentLocale": {
+        "name": "Полурослик (SCAG)",
+        "description": "<p>Призрачный, вариант из SCAG.</p><p>Выбрано: Призрачный</p><p>Характеристики: ЛОВ +2, МДР +1.</p><p>Скорости: ходьба 25 футов.</p><p>Языки: Общий, Полуросликов.</p><ul><li><strong>Везучий</strong> Перебросьте натуральную 1 на атаке, проверке или спасброске и используйте новый итог.</li><li><strong>Храбрый</strong> Преимущество на спасброски против испуга.</li><li><strong>Проворство полурослика</strong> Вы можете проходить через пространство более крупного существа.</li><li><strong>Безмолвная речь</strong> Говорите телепатически с одним существом в 30 футах, если у вас есть общий язык.</li></ul>"
+      }
+    }
+  }
+}

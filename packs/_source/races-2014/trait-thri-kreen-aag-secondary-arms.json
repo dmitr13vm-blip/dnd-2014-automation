@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRdaa6cf819971",
+  "_key": "!items!DlaRdaa6cf819971",
+  "name": "Secondary Arms",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/18.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-thri-kreen-aag-secondary-arms",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>The smaller hands can manipulate objects and wield light weapons within the rules for this trait.</p>"
+    },
+    "source": {
+      "book": "AAG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Дополнительные руки",
+        "description": "<p>Маленькие руки работают с предметами и лёгким оружием в пределах правил особенности.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "thri-kreen"
+    }
+  }
+}

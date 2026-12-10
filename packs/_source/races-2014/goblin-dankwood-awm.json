@@ -1,0 +1,84 @@
+{
+  "_id": "DlaR06b5d27d97e1",
+  "_key": "!items!DlaR06b5d27d97e1",
+  "name": "Goblin (Dankwood) (AWM)",
+  "img": "modules/dnd-2014-automation/assets/races/14.webp",
+  "type": "race",
+  "system": {
+    "identifier": "goblin-dankwood-awm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "goblin-dankwood"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "AWM",
+      "page": 35,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR5cd150f608e0": {
+        "_id": "DlaR5cd150f608e0",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 2,
+            "con": 0,
+            "int": 0,
+            "wis": 1,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR126ccba7ce1a": {
+        "_id": "DlaR126ccba7ce1a",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>The Dankwood variant speaks with small beasts in place of Fury of the Small.</p><p>Ability scores: DEX +2, WIS +1.</p><p>Movement: walk 30 ft.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "goblin-dankwood",
+        "book": "AWM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 35
+      },
+      "contentLocale": {
+        "name": "Гоблин из Сырого леса (AWM)",
+        "description": "<p>Гоблин Сырого леса умеет общаться с мелкими зверями вместо «Ярости маленьких».</p><p>Характеристики: ЛОВ +2, МДР +1.</p><p>Скорости: ходьба 30 футов.</p>"
+      }
+    }
+  }
+}

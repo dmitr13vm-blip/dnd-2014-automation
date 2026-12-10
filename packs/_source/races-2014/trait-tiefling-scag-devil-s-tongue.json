@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR9e8675a2b9a0",
+  "_key": "!items!DlaR9e8675a2b9a0",
+  "name": "Devil's Tongue",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/07.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-tiefling-scag-devil-s-tongue",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You gain Vicious Mockery, Charm Person at level 3 and Enthrall at level 5 using Charisma.</p>"
+    },
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Дьявольский язык",
+        "description": "<p>Получите «Злую насмешку», «Очарование личности» с 3-го и «Заворожить» с 5-го уровня, используя Харизму.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "tiefling"
+    }
+  }
+}

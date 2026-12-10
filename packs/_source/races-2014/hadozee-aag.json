@@ -1,0 +1,137 @@
+{
+  "_id": "DlaR5bc8d8d07b9e",
+  "_key": "!items!DlaR5bc8d8d07b9e",
+  "name": "Hadozee (AAG)",
+  "img": "modules/dnd-2014-automation/assets/races/29.webp",
+  "type": "race",
+  "system": {
+    "identifier": "hadozee-aag",
+    "type": {
+      "value": "humanoid",
+      "subtype": "hadozee"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30,
+      "climb": "@attributes.movement.walk"
+    },
+    "source": {
+      "book": "AAG",
+      "page": 13,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR6139b40a452c": {
+        "_id": "DlaR6139b40a452c",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR116e2851bb30": {
+        "_id": "DlaR116e2851bb30",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm",
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR564ec48df0ba": {
+        "_id": "DlaR564ec48df0ba",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRc794c6b4768c": {
+        "_id": "DlaRc794c6b4768c",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRcbc0ccdbf5bb",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR81cca0d95a6e",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR4e7e489f3e56",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft, climb matches walking.</p><p>Languages: Common.</p><ul><li><strong>Dexterous Feet</strong> As a bonus action manipulate an object, open a container or pick up a small item with your feet.</li><li><strong>Glide</strong> On falling at least 10 feet, spend your reaction to move up to your walking speed horizontally and take no damage from the fall.</li><li><strong>Hadozee Dodge</strong> Use a reaction to reduce damage by d6 + proficiency. Proficiency uses per long rest.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "hadozee",
+        "book": "AAG",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 13
+      },
+      "contentLocale": {
+        "name": "Хадози (AAG)",
+        "description": "<p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов, лазание равно ходьбе.</p><p>Языки: Общий.</p><ul><li><strong>Ловкие ступни</strong> Бонусным действием можно работать ступнями с предметом, открыть ёмкость или поднять небольшой предмет.</li><li><strong>Планирование</strong> При падении минимум на 10 футов реакцией переместитесь горизонтально на скорость ходьбы и избегите урона от падения.</li><li><strong>Уклонение хадози</strong> Реакцией уменьшите урон на к6 + владение. Количество применений по владению за продолжительный отдых.</li></ul>"
+      }
+    }
+  }
+}

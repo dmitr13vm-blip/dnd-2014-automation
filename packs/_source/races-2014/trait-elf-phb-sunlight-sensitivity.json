@@ -1,0 +1,33 @@
+{
+  "_id": "DlaR813ac74da19f",
+  "_key": "!items!DlaR813ac74da19f",
+  "name": "Sunlight Sensitivity",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-elf-phb-sunlight-sensitivity",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Disadvantage on attacks and sight-based Perception when you, the target or what you look at is in direct sunlight, under the trait&#x27;s conditions.</p>"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Чувствительность к солнечному свету",
+        "description": "<p>Помеха на атаки и Восприятие зрением при прямом солнечном свете на вас, цели или наблюдаемом объекте по условиям особенности.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "elf",
+      "speciesTrait": "sunlight-sensitivity"
+    }
+  }
+}

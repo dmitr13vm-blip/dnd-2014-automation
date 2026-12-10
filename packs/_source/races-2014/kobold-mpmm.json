@@ -1,0 +1,692 @@
+{
+  "_id": "DlaRd454be8e36c3",
+  "_key": "!items!DlaRd454be8e36c3",
+  "name": "Kobold (MPMM)",
+  "img": "modules/dnd-2014-automation/assets/races/17.webp",
+  "type": "race",
+  "system": {
+    "identifier": "kobold-mpmm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "kobold"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "MPMM",
+      "page": 25,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR58647827e3e7": {
+        "_id": "DlaR58647827e3e7",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR03083018fd65": {
+        "_id": "DlaR03083018fd65",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR87ec725cfd1e": {
+        "_id": "DlaR87ec725cfd1e",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "skills:arc",
+                "skills:inv",
+                "skills:med",
+                "skills:slt",
+                "skills:sur"
+              ]
+            },
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            },
+            {
+              "count": 1,
+              "pool": [
+                "skills:arc",
+                "skills:inv",
+                "skills:med",
+                "skills:slt",
+                "skills:sur"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRf48ca9b79b39": {
+        "_id": "DlaRf48ca9b79b39",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRa6c4672f2699",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR604822560d7e",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Choose the ancestry or heritage for this book when adding the race.</p><h3>Craftiness</h3><p>Draconic Cry and a choice of Craftiness, Defiance or sorcerer cantrip. Flexible increases and regular darkvision, with no Pack Tactics or Sunlight Sensitivity traits.</p><p>Selected: Craftiness</p><p>Choose one proficiency in Arcana, Investigation, Medicine, Sleight of Hand or Survival.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Cantrip of your choice (level 1).</p><ul><li><strong>Draconic Cry</strong> As a bonus action cry at enemies within 10 feet that hear you. You and allies have advantage attacking those enemies until the start of your next turn. Proficiency uses per long rest.</li><li><strong>Kobold Legacy</strong> Choose Craftiness, Defiance or a Sorcerer cantrip, each with its own benefit.</li></ul><h3>Defiance</h3><p>Draconic Cry and a choice of Craftiness, Defiance or sorcerer cantrip. Flexible increases and regular darkvision, with no Pack Tactics or Sunlight Sensitivity traits.</p><p>Selected: Defiance</p><p>Gain advantage on saving throws to avoid or end being frightened.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Cantrip of your choice (level 1).</p><ul><li><strong>Draconic Cry</strong> As a bonus action cry at enemies within 10 feet that hear you. You and allies have advantage attacking those enemies until the start of your next turn. Proficiency uses per long rest.</li><li><strong>Kobold Legacy</strong> Choose Craftiness, Defiance or a Sorcerer cantrip, each with its own benefit.</li></ul><h3>Draconic Sorcery</h3><p>Draconic Cry and a choice of Craftiness, Defiance or sorcerer cantrip. Flexible increases and regular darkvision, with no Pack Tactics or Sunlight Sensitivity traits.</p><p>Selected: Draconic Sorcery</p><p>Choose a Sorcerer cantrip and Intelligence, Wisdom or Charisma as its casting ability.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Cantrip of your choice (level 1).</p><ul><li><strong>Draconic Cry</strong> As a bonus action cry at enemies within 10 feet that hear you. You and allies have advantage attacking those enemies until the start of your next turn. Proficiency uses per long rest.</li><li><strong>Kobold Legacy</strong> Choose Craftiness, Defiance or a Sorcerer cantrip, each with its own benefit.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "kobold",
+        "book": "MPMM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 25
+      },
+      "contentLocale": {
+        "name": "Кобольд (MPMM)",
+        "description": "<p>При добавлении расы выберите наследие или подрасу из этой книги.</p><h3>Сноровка</h3><p>Драконий крик и выбор сноровки, непокорности или заговора чародея. Гибкие прибавки и тёмное зрение. Тактики стаи и чувствительности к солнцу нет.</p><p>Выбрано: Сноровка</p><p>Выберите владение Магией, Расследованием, Медициной, Ловкостью рук или Выживанием.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Заговор на выбор (уровень 1).</p><ul><li><strong>Драконий крик</strong> Бонусным действием крикните на слышащих вас врагов в 10 футах. Союзники и вы атакуют этих врагов с преимуществом до начала вашего следующего хода. Число применений по владению за продолжительный отдых.</li><li><strong>Наследие кобольда</strong> Выберите сноровку, непокорность или заговор чародея. У каждого варианта своё преимущество.</li></ul><h3>Непокорность</h3><p>Драконий крик и выбор сноровки, непокорности или заговора чародея. Гибкие прибавки и тёмное зрение. Тактики стаи и чувствительности к солнцу нет.</p><p>Выбрано: Непокорность</p><p>Преимущество на спасброски, чтобы избежать испуга или закончить его.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Заговор на выбор (уровень 1).</p><ul><li><strong>Драконий крик</strong> Бонусным действием крикните на слышащих вас врагов в 10 футах. Союзники и вы атакуют этих врагов с преимуществом до начала вашего следующего хода. Число применений по владению за продолжительный отдых.</li><li><strong>Наследие кобольда</strong> Выберите сноровку, непокорность или заговор чародея. У каждого варианта своё преимущество.</li></ul><h3>Драконье чародейство</h3><p>Драконий крик и выбор сноровки, непокорности или заговора чародея. Гибкие прибавки и тёмное зрение. Тактики стаи и чувствительности к солнцу нет.</p><p>Выбрано: Драконье чародейство</p><p>Выберите заговор чародея и Интеллект, Мудрость или Харизму для его сотворения.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Заговор на выбор (уровень 1).</p><ul><li><strong>Драконий крик</strong> Бонусным действием крикните на слышащих вас врагов в 10 футах. Союзники и вы атакуют этих врагов с преимуществом до начала вашего следующего хода. Число применений по владению за продолжительный отдых.</li><li><strong>Наследие кобольда</strong> Выберите сноровку, непокорность или заговор чародея. У каждого варианта своё преимущество.</li></ul>"
+      },
+      "speciesVariants": {
+        "craftiness": {
+          "system": {
+            "identifier": "kobold-mpmm",
+            "type": {
+              "value": "humanoid",
+              "subtype": "kobold"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "MPMM",
+              "page": 25,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR58647827e3e7": {
+                "_id": "DlaR58647827e3e7",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 1,
+                  "points": 2,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR03083018fd65": {
+                "_id": "DlaR03083018fd65",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "sm"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR87ec725cfd1e": {
+                "_id": "DlaR87ec725cfd1e",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common"
+                  ],
+                  "choices": [
+                    {
+                      "count": 1,
+                      "pool": [
+                        "skills:arc",
+                        "skills:inv",
+                        "skills:med",
+                        "skills:slt",
+                        "skills:sur"
+                      ]
+                    },
+                    {
+                      "count": 1,
+                      "pool": [
+                        "languages:*"
+                      ]
+                    },
+                    {
+                      "count": 1,
+                      "pool": [
+                        "skills:arc",
+                        "skills:inv",
+                        "skills:med",
+                        "skills:slt",
+                        "skills:sur"
+                      ]
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRf48ca9b79b39": {
+                "_id": "DlaRf48ca9b79b39",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRa6c4672f2699",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR604822560d7e",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Draconic Cry and a choice of Craftiness, Defiance or sorcerer cantrip. Flexible increases and regular darkvision, with no Pack Tactics or Sunlight Sensitivity traits.</p><p>Selected: Craftiness</p><p>Choose one proficiency in Arcana, Investigation, Medicine, Sleight of Hand or Survival.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Cantrip of your choice (level 1).</p><ul><li><strong>Draconic Cry</strong> As a bonus action cry at enemies within 10 feet that hear you. You and allies have advantage attacking those enemies until the start of your next turn. Proficiency uses per long rest.</li><li><strong>Kobold Legacy</strong> Choose Craftiness, Defiance or a Sorcerer cantrip, each with its own benefit.</li></ul>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "kobold",
+              "book": "MPMM",
+              "option": "craftiness",
+              "label": "Craftiness",
+              "labelRu": "Сноровка",
+              "traits": {
+                "abilityPatterns": [
+                  "2-1",
+                  "1-1-1"
+                ]
+              },
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 25
+            },
+            "contentLocale": {
+              "name": "Кобольд (MPMM)",
+              "description": "<p>Драконий крик и выбор сноровки, непокорности или заговора чародея. Гибкие прибавки и тёмное зрение. Тактики стаи и чувствительности к солнцу нет.</p><p>Выбрано: Сноровка</p><p>Выберите владение Магией, Расследованием, Медициной, Ловкостью рук или Выживанием.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Заговор на выбор (уровень 1).</p><ul><li><strong>Драконий крик</strong> Бонусным действием крикните на слышащих вас врагов в 10 футах. Союзники и вы атакуют этих врагов с преимуществом до начала вашего следующего хода. Число применений по владению за продолжительный отдых.</li><li><strong>Наследие кобольда</strong> Выберите сноровку, непокорность или заговор чародея. У каждого варианта своё преимущество.</li></ul>"
+            }
+          }
+        },
+        "defiance": {
+          "system": {
+            "identifier": "kobold-mpmm",
+            "type": {
+              "value": "humanoid",
+              "subtype": "kobold"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "MPMM",
+              "page": 25,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaRbcd9593b9a55": {
+                "_id": "DlaRbcd9593b9a55",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 1,
+                  "points": 2,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR1cd290a4b87e": {
+                "_id": "DlaR1cd290a4b87e",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "sm"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR799d848e16b3": {
+                "_id": "DlaR799d848e16b3",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common"
+                  ],
+                  "choices": [
+                    {
+                      "count": 1,
+                      "pool": [
+                        "skills:arc",
+                        "skills:inv",
+                        "skills:med",
+                        "skills:slt",
+                        "skills:sur"
+                      ]
+                    },
+                    {
+                      "count": 1,
+                      "pool": [
+                        "languages:*"
+                      ]
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRc31e18229fa5": {
+                "_id": "DlaRc31e18229fa5",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRa6c4672f2699",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR604822560d7e",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Draconic Cry and a choice of Craftiness, Defiance or sorcerer cantrip. Flexible increases and regular darkvision, with no Pack Tactics or Sunlight Sensitivity traits.</p><p>Selected: Defiance</p><p>Gain advantage on saving throws to avoid or end being frightened.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Cantrip of your choice (level 1).</p><ul><li><strong>Draconic Cry</strong> As a bonus action cry at enemies within 10 feet that hear you. You and allies have advantage attacking those enemies until the start of your next turn. Proficiency uses per long rest.</li><li><strong>Kobold Legacy</strong> Choose Craftiness, Defiance or a Sorcerer cantrip, each with its own benefit.</li></ul>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "kobold",
+              "book": "MPMM",
+              "option": "defiance",
+              "label": "Defiance",
+              "labelRu": "Непокорность",
+              "traits": {
+                "abilityPatterns": [
+                  "2-1",
+                  "1-1-1"
+                ],
+                "fearAdvantage": true
+              },
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 25
+            },
+            "contentLocale": {
+              "name": "Кобольд (MPMM)",
+              "description": "<p>Драконий крик и выбор сноровки, непокорности или заговора чародея. Гибкие прибавки и тёмное зрение. Тактики стаи и чувствительности к солнцу нет.</p><p>Выбрано: Непокорность</p><p>Преимущество на спасброски, чтобы избежать испуга или закончить его.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Заговор на выбор (уровень 1).</p><ul><li><strong>Драконий крик</strong> Бонусным действием крикните на слышащих вас врагов в 10 футах. Союзники и вы атакуют этих врагов с преимуществом до начала вашего следующего хода. Число применений по владению за продолжительный отдых.</li><li><strong>Наследие кобольда</strong> Выберите сноровку, непокорность или заговор чародея. У каждого варианта своё преимущество.</li></ul>"
+            }
+          }
+        },
+        "draconic-sorcery": {
+          "system": {
+            "identifier": "kobold-mpmm",
+            "type": {
+              "value": "humanoid",
+              "subtype": "kobold"
+            },
+            "senses": {
+              "units": "ft",
+              "darkvision": 60
+            },
+            "movement": {
+              "units": "ft",
+              "walk": 30
+            },
+            "source": {
+              "book": "MPMM",
+              "page": 25,
+              "rules": "2014"
+            },
+            "advancement": {
+              "DlaR015def35b976": {
+                "_id": "DlaR015def35b976",
+                "type": "ItemChoice",
+                "configuration": {
+                  "choices": {
+                    "0": {
+                      "count": 1,
+                      "replacement": false
+                    }
+                  },
+                  "allowDrops": false,
+                  "type": "spell",
+                  "pool": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0001"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0002"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR11ab139701ae"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0003"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRa23573c46eaf"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRfbcc3cf260d3"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0004"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0005"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0006"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR2944b8933aa3"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR3e755b17d09f"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0022"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR3e62f4606d23"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00101"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRd3db32d94f7c"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0008"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00102"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0010"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR031680b90866"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0011"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR2ae4d52de875"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0012"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0013"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0014"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR10a06d403513"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0015"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR8adb2a79182f"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF868511870b99"
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0016"
+                    }
+                  ],
+                  "restriction": {
+                    "level": "0"
+                  },
+                  "spell": {
+                    "ability": [
+                      "int"
+                    ],
+                    "method": "innate",
+                    "uses": {
+                      "max": "",
+                      "per": "",
+                      "requireSlot": false
+                    },
+                    "prepared": 2
+                  }
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR7631c2d7ff50": {
+                "_id": "DlaR7631c2d7ff50",
+                "type": "AbilityScoreImprovement",
+                "configuration": {
+                  "fixed": {
+                    "str": 0,
+                    "dex": 0,
+                    "con": 0,
+                    "int": 0,
+                    "wis": 0,
+                    "cha": 0
+                  },
+                  "cap": 1,
+                  "points": 2,
+                  "locked": []
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaR620bdc49b7b8": {
+                "_id": "DlaR620bdc49b7b8",
+                "type": "Size",
+                "configuration": {
+                  "sizes": [
+                    "sm"
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRd0a90c7b8c31": {
+                "_id": "DlaRd0a90c7b8c31",
+                "type": "Trait",
+                "configuration": {
+                  "mode": "default",
+                  "allowReplacements": false,
+                  "grants": [
+                    "languages:standard:common"
+                  ],
+                  "choices": [
+                    {
+                      "count": 1,
+                      "pool": [
+                        "skills:arc",
+                        "skills:inv",
+                        "skills:med",
+                        "skills:slt",
+                        "skills:sur"
+                      ]
+                    },
+                    {
+                      "count": 1,
+                      "pool": [
+                        "languages:*"
+                      ]
+                    }
+                  ]
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              },
+              "DlaRee5a1dcc3c2d": {
+                "_id": "DlaRee5a1dcc3c2d",
+                "type": "ItemGrant",
+                "configuration": {
+                  "items": [
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRa6c4672f2699",
+                      "optional": false
+                    },
+                    {
+                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR604822560d7e",
+                      "optional": false
+                    }
+                  ],
+                  "optional": false
+                },
+                "value": {},
+                "level": 0,
+                "title": ""
+              }
+            },
+            "description": {
+              "value": "<p>Draconic Cry and a choice of Craftiness, Defiance or sorcerer cantrip. Flexible increases and regular darkvision, with no Pack Tactics or Sunlight Sensitivity traits.</p><p>Selected: Draconic Sorcery</p><p>Choose a Sorcerer cantrip and Intelligence, Wisdom or Charisma as its casting ability.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Cantrip of your choice (level 1).</p><ul><li><strong>Draconic Cry</strong> As a bonus action cry at enemies within 10 feet that hear you. You and allies have advantage attacking those enemies until the start of your next turn. Proficiency uses per long rest.</li><li><strong>Kobold Legacy</strong> Choose Craftiness, Defiance or a Sorcerer cantrip, each with its own benefit.</li></ul>"
+            }
+          },
+          "effects": [],
+          "flags": {
+            "speciesEdition": {
+              "family": "kobold",
+              "book": "MPMM",
+              "option": "draconic-sorcery",
+              "label": "Draconic Sorcery",
+              "labelRu": "Драконье чародейство",
+              "traits": {
+                "castingAbility": [
+                  "int",
+                  "wis",
+                  "cha"
+                ],
+                "abilityPatterns": [
+                  "2-1",
+                  "1-1-1"
+                ]
+              },
+              "spells": {},
+              "expanded": {},
+              "sourcePage": 25
+            },
+            "contentLocale": {
+              "name": "Кобольд (MPMM)",
+              "description": "<p>Драконий крик и выбор сноровки, непокорности или заговора чародея. Гибкие прибавки и тёмное зрение. Тактики стаи и чувствительности к солнцу нет.</p><p>Выбрано: Драконье чародейство</p><p>Выберите заговор чародея и Интеллект, Мудрость или Харизму для его сотворения.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Заговор на выбор (уровень 1).</p><ul><li><strong>Драконий крик</strong> Бонусным действием крикните на слышащих вас врагов в 10 футах. Союзники и вы атакуют этих врагов с преимуществом до начала вашего следующего хода. Число применений по владению за продолжительный отдых.</li><li><strong>Наследие кобольда</strong> Выберите сноровку, непокорность или заговор чародея. У каждого варианта своё преимущество.</li></ul>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

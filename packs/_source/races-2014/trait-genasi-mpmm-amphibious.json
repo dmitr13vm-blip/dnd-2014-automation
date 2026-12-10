@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR8d0756700d10",
+  "_key": "!items!DlaR8d0756700d10",
+  "name": "Amphibious",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-genasi-mpmm-amphibious",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You can breathe both air and water.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Земноводный",
+        "description": "<p>Вы можете дышать воздухом и водой.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "genasi"
+    }
+  }
+}

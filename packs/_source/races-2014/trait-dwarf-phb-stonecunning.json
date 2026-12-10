@@ -1,0 +1,33 @@
+{
+  "_id": "DlaRd099dd8b80aa",
+  "_key": "!items!DlaRd099dd8b80aa",
+  "name": "Stonecunning",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/01.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-dwarf-phb-stonecunning",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Use twice proficiency on History checks related to stonework.</p>"
+    },
+    "source": {
+      "book": "PHB",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Знание камня",
+        "description": "<p>Используйте удвоенное владение на проверках Истории, связанных с каменной кладкой и обработкой камня.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "dwarf",
+      "speciesTrait": "stonecunning"
+    }
+  }
+}

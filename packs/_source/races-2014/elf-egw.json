@@ -1,0 +1,217 @@
+{
+  "_id": "DlaRdce6db495d71",
+  "_key": "!items!DlaRdce6db495d71",
+  "name": "Elf (EGW)",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "type": "race",
+  "system": {
+    "identifier": "elf-egw",
+    "type": {
+      "value": "humanoid",
+      "subtype": "elf"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "EGW",
+      "page": 21,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR7d14459c80e1": {
+        "_id": "DlaR7d14459c80e1",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00039",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "wis"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 3,
+        "title": ""
+      },
+      "DlaRd6d458f4734d": {
+        "_id": "DlaRd6d458f4734d",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF48fce45f4035",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "wis"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 5,
+        "title": ""
+      },
+      "DlaRab6a1d50fb59": {
+        "_id": "DlaRab6a1d50fb59",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00101",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "wis"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR8fcadb4b450c": {
+        "_id": "DlaR8fcadb4b450c",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 2,
+            "con": 0,
+            "int": 0,
+            "wis": 1,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR5085777a38dc": {
+        "_id": "DlaR5085777a38dc",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRbec9b94a08a6": {
+        "_id": "DlaRbec9b94a08a6",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:prc",
+            "languages:standard:common",
+            "languages:standard:elvish"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRa7ab0aafaffd": {
+        "_id": "DlaRa7ab0aafaffd",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR1bdb4b6ccc85",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRe647bee29400",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR4983c0be7164",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRa1020c6b4c97",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR865a9c555eed",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Pallid, a character option from EGW.</p><p>Selected: Pallid</p><p>Ability scores: DEX +2, WIS +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Elvish.</p><p>Racial spellcasting: Sleep (level 3), Invisibility (level 5), Light (level 1).</p><ul><li><strong>Keen Senses</strong> You are proficient in Perception.</li><li><strong>Fey Ancestry</strong> You have advantage on saving throws against charm. The ability to resist magical sleep applies when the printing grants it.</li><li><strong>Trance</strong> Meditate for four hours instead of sleeping. Later printings may also grant temporary weapon or tool proficiencies.</li><li><strong>Incisive Sense</strong> Advantage on Investigation and Insight checks.</li><li><strong>Blessing of the Moon Weaver</strong> Learn Light, then Sleep at level 3 and Invisibility at level 5. The levelled spells use Wisdom and recover after a long rest.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "elf",
+        "book": "EGW",
+        "option": "pallid",
+        "label": "Pallid",
+        "labelRu": "Бледный",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 21
+      },
+      "contentLocale": {
+        "name": "Эльф (EGW)",
+        "description": "<p>Бледный, вариант из EGW.</p><p>Выбрано: Бледный</p><p>Характеристики: ЛОВ +2, МДР +1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Эльфийский.</p><p>Расовые заклинания: Усыпление (уровень 3), Невидимость (уровень 5), Свет (уровень 1).</p><ul><li><strong>Обострённые чувства</strong> Вы владеете Восприятием.</li><li><strong>Наследие фей</strong> Преимущество против очарования. Защита от магического сна действует в версиях, где она указана.</li><li><strong>Транс</strong> Медитируйте четыре часа вместо сна. Поздние версии также могут давать временные владения оружием и инструментами.</li><li><strong>Проницательное чутьё</strong> Преимущество на Расследование и Проницательность.</li><li><strong>Благословение Лунной Ткачихи</strong> Получите «Свет», с 3-го уровня «Сон», с 5-го «Невидимость». Заклинания с кругом используют Мудрость и восстанавливаются за продолжительный отдых.</li></ul>"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "DlaR245da57064ec",
+  "_key": "!items!DlaR245da57064ec",
+  "name": "Long-Limbed",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/11.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-bugbear-erlw-long-limbed",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>When you make a melee attack on your turn, reach for that attack is 5 feet longer.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Длинные конечности",
+        "description": "<p>При рукопашной атаке в свой ход её досягаемость увеличена на 5 футов.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "bugbear",
+      "speciesTrait": "long-limbed"
+    }
+  }
+}

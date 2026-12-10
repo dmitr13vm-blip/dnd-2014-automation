@@ -1,0 +1,141 @@
+{
+  "_id": "DlaR7cdc8049ffac",
+  "_key": "!items!DlaR7cdc8049ffac",
+  "name": "Harengon (MPMM)",
+  "img": "modules/dnd-2014-automation/assets/races/34.webp",
+  "type": "race",
+  "system": {
+    "identifier": "harengon-mpmm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "harengon"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "MPMM",
+      "page": 22,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR4850623bc986": {
+        "_id": "DlaR4850623bc986",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR9158a937a50c": {
+        "_id": "DlaR9158a937a50c",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm",
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR8a66bc49ddd3": {
+        "_id": "DlaR8a66bc49ddd3",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:prc",
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRb030ba828f0d": {
+        "_id": "DlaRb030ba828f0d",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR034ac8aec89b",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR62f4901d3f6a",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR873bbef810de",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaReb9601e1aad4",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Reprints the Witchlight harefolk traits and selectable size, with the book&#x27;s shared ability and language rules.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common.</p><ul><li><strong>Hare-Trigger</strong> Add proficiency bonus to initiative rolls.</li><li><strong>Leporine Senses</strong> Proficiency in Perception.</li><li><strong>Lucky Footwork</strong> When failing a Dexterity save, react to add d4 if standing and your speed is above zero.</li><li><strong>Rabbit Hop</strong> Jump five times proficiency bonus feet as a bonus action without opportunity attacks. Requires speed above zero. Proficiency uses per long rest.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "harengon",
+        "book": "MPMM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 22
+      },
+      "contentLocale": {
+        "name": "Зайцегон (MPMM)",
+        "description": "<p>Переиздание особенностей зайцегона и выбора размера из «Света ведьм» с общими правилами книги для прибавок и языков.</p><p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий.</p><ul><li><strong>Заячья реакция</strong> Прибавляйте бонус владения к броскам инициативы.</li><li><strong>Заячьи чувства</strong> Владение Восприятием.</li><li><strong>Счастливая поступь</strong> При провале спасброска Ловкости можно реакцией добавить к4, если вы стоите и скорость выше нуля.</li><li><strong>Кроличий прыжок</strong> Бонусным действием прыгните на пять футов за единицу владения без провоцированных атак, если скорость выше нуля. Применений по владению за продолжительный отдых.</li></ul>"
+      }
+    }
+  }
+}

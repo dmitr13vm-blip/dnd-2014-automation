@@ -1,0 +1,38 @@
+{
+  "_id": "DlaRe7e615ffa9fd",
+  "_key": "!items!DlaRe7e615ffa9fd",
+  "name": "Constructed Resilience",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/30.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-warforged-erlw-constructed-resilience",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Resist poison damage and gain advantage against poison. You are immune to disease, need no food, drink or air and cannot be put to sleep by magic.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Стойкость конструкции",
+        "description": "<p>Сопротивление урону ядом и преимущество против отравления. Иммунитет к болезням. Вы не нуждаетесь в еде, питье и воздухе, и магия не может вас усыпить.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "warforged",
+      "speciesSave": {
+        "statuses": [
+          "poisoned"
+        ]
+      },
+      "speciesBlocksMagicSleep": true
+    }
+  }
+}

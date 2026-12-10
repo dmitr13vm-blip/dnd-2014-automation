@@ -1,0 +1,46 @@
+{
+  "_id": "DlaR273184c99cb9",
+  "_key": "!items!DlaR273184c99cb9",
+  "name": "Nimble Escape",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/14.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-goblin-vgm-nimble-escape",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Hide or Disengage as a bonus action.</p>"
+    },
+    "source": {
+      "book": "VGM",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaRc008feacc619": {
+        "_id": "DlaRc008feacc619",
+        "type": "utility",
+        "name": "Nimble Escape",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Проворный побег",
+        "description": "<p>Можно Спрятаться или Отойти бонусным действием.</p>",
+        "activities": {
+          "DlaRc008feacc619": "Проворный побег"
+        }
+      },
+      "speciesFamily": "goblin",
+      "speciesTrait": "nimble-escape"
+    }
+  }
+}

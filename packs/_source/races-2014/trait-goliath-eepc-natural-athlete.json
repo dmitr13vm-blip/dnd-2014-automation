@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR4de3d472d953",
+  "_key": "!items!DlaR4de3d472d953",
+  "name": "Natural Athlete",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/15.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-goliath-eepc-natural-athlete",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You are proficient in Athletics.</p>"
+    },
+    "source": {
+      "book": "EEPC",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Природный атлет",
+        "description": "<p>Вы владеете Атлетикой.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "goliath"
+    }
+  }
+}

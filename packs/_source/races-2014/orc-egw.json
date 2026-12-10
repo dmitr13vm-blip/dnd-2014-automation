@@ -1,0 +1,89 @@
+{
+  "_id": "DlaRd29543b2dc21",
+  "_key": "!items!DlaRd29543b2dc21",
+  "name": "Orc (EGW)",
+  "img": "modules/dnd-2014-automation/assets/races/20.webp",
+  "type": "race",
+  "system": {
+    "identifier": "orc-egw",
+    "type": {
+      "value": "humanoid",
+      "subtype": "orc"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "EGW",
+      "page": 178,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR47b177b0d4dc": {
+        "_id": "DlaR47b177b0d4dc",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR09ab0ec4b3df": {
+        "_id": "DlaR09ab0ec4b3df",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "skills:ani",
+                "skills:ins",
+                "skills:itm",
+                "skills:med",
+                "skills:prc",
+                "skills:sur"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Wildemount printing uses the Eberron orc&#x27;s game traits with its own setting and age description.</p><p>Movement: walk 30 ft.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "orc",
+        "book": "EGW",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 178
+      },
+      "contentLocale": {
+        "name": "Орк (EGW)",
+        "description": "<p>Печатная версия Уайлдмаунта использует игровые особенности Эберрона с собственными сведениями о сеттинге и возрасте.</p><p>Скорости: ходьба 30 футов.</p>"
+      }
+    }
+  }
+}

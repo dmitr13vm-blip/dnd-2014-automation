@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR0c6779976795",
+  "_key": "!items!DlaR0c6779976795",
+  "name": "Primal Connection",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/00.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-human-erlw-primal-connection",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Cast Animal Friendship and Speak with Animals with Wisdom.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Первобытная связь",
+        "description": "<p>Применяйте «Дружбу с животными» и «Разговор с животными» с Мудростью.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "human"
+    }
+  }
+}

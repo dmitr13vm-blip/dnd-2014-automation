@@ -1,0 +1,65 @@
+{
+  "_id": "DlaRba82d0c62a7d",
+  "_key": "!items!DlaRba82d0c62a7d",
+  "name": "Rabbit Hop",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/34.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-harengon-wbtw-rabbit-hop",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Jump five times proficiency bonus feet as a bonus action without opportunity attacks. Requires speed above zero. Proficiency uses per long rest.</p>"
+    },
+    "source": {
+      "book": "WBW",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaRb617db1d4ce0": {
+        "_id": "DlaRb617db1d4ce0",
+        "type": "utility",
+        "name": "Rabbit Hop",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Кроличий прыжок",
+        "description": "<p>Бонусным действием прыгните на пять футов за единицу владения без провоцированных атак, если скорость выше нуля. Применений по владению за продолжительный отдых.</p>",
+        "activities": {
+          "DlaRb617db1d4ce0": "Кроличий прыжок"
+        }
+      },
+      "speciesFamily": "harengon",
+      "speciesTrait": "rabbit-hop"
+    }
+  }
+}

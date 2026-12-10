@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR979424d5019a",
+  "_key": "!items!DlaR979424d5019a",
+  "name": "Decadent Mastery",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/28.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-gith-mtf-decadent-mastery",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Choose an extra language and a skill or tool proficiency.</p>"
+    },
+    "source": {
+      "book": "MTF",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Утончённое мастерство",
+        "description": "<p>Выберите дополнительный язык и владение навыком или инструментом.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "gith"
+    }
+  }
+}

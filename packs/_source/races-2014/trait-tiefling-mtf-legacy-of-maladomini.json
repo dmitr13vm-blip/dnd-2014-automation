@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR7562114db5f0",
+  "_key": "!items!DlaR7562114db5f0",
+  "name": "Legacy of Maladomini",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/07.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-tiefling-mtf-legacy-of-maladomini",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Thaumaturgy, Ray of Sickness at level 3 and Crown of Madness at level 5, with Charisma.</p>"
+    },
+    "source": {
+      "book": "MTF",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Наследие Маладомини",
+        "description": "<p>«Чудотворство», «Луч болезни» с 3-го и «Корона безумия» с 5-го уровня, с Харизмой.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "tiefling"
+    }
+  }
+}

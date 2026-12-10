@@ -1,0 +1,33 @@
+{
+  "_id": "DlaRafbcd0f26bfd",
+  "_key": "!items!DlaRafbcd0f26bfd",
+  "name": "Trance",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-shadar-kai-mpmm-trance",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Meditate for four hours instead of sleeping. Later printings may also grant temporary weapon or tool proficiencies.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Транс",
+        "description": "<p>Медитируйте четыре часа вместо сна. Поздние версии также могут давать временные владения оружием и инструментами.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "shadar-kai",
+      "speciesBlocksMagicSleep": true
+    }
+  }
+}

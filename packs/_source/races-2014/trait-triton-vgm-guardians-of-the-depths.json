@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR58b9b21ed5f7",
+  "_key": "!items!DlaR58b9b21ed5f7",
+  "name": "Guardians of the Depths",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/24.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-triton-vgm-guardians-of-the-depths",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Resist cold damage and handle the pressure of deep water.</p>"
+    },
+    "source": {
+      "book": "VGM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Стражи глубин",
+        "description": "<p>Сопротивление холоду и переносимость давления глубин.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "triton"
+    }
+  }
+}

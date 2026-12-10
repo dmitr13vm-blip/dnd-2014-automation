@@ -1,0 +1,129 @@
+{
+  "_id": "DlaR5276131243f0",
+  "_key": "!items!DlaR5276131243f0",
+  "name": "Bugbear (ERLW)",
+  "img": "modules/dnd-2014-automation/assets/races/11.webp",
+  "type": "race",
+  "system": {
+    "identifier": "bugbear-erlw",
+    "type": {
+      "value": "humanoid",
+      "subtype": "bugbear"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "ERLW",
+      "page": 25,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR7259e0655d70": {
+        "_id": "DlaR7259e0655d70",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 2,
+            "dex": 1,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRc614606f2e45": {
+        "_id": "DlaRc614606f2e45",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRc1ee3e29c7ab": {
+        "_id": "DlaRc1ee3e29c7ab",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:ste",
+            "languages:standard:common",
+            "languages:standard:goblin"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR7dbad8e91a65": {
+        "_id": "DlaR7dbad8e91a65",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR245da57064ec",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR046a3f881a2d",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR9a8adf1ea772",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRbb3db8c72fe0",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>The Eberron printing uses fixed Strength and Dexterity increases and the same surprise condition as VGM.</p><p>Ability scores: STR +2, DEX +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Goblin.</p><ul><li><strong>Long-Limbed</strong> When you make a melee attack on your turn, reach for that attack is 5 feet longer.</li><li><strong>Powerful Build</strong> Count one size larger for carrying capacity and the weight you can push, drag or lift.</li><li><strong>Sneaky</strong> You are proficient in Stealth; in MPMM your body can fit through a Small creature&#x27;s space.</li><li><strong>Surprise Attack</strong> Add 2d6 to qualifying weapon hits. Early printings require a surprised target on your first turn; MPMM checks whether it has taken a turn in this combat.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "bugbear",
+        "book": "ERLW",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 25
+      },
+      "contentLocale": {
+        "name": "Медвежатник (ERLW)",
+        "description": "<p>Эберронская публикация с фиксированными прибавками к Силе и Ловкости и тем же условием внезапной атаки, что в VGM.</p><p>Характеристики: СИЛ +2, ЛОВ +1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Гоблинский.</p><ul><li><strong>Длинные конечности</strong> При рукопашной атаке в свой ход её досягаемость увеличена на 5 футов.</li><li><strong>Могучее телосложение</strong> Для переноски, толкания, перетаскивания и подъёма груза считайтесь на категорию крупнее.</li><li><strong>Скрытный</strong> Владение Скрытностью. В MPMM вы также проходите через проёмы для Маленьких существ.</li><li><strong>Внезапная атака</strong> Добавьте 2к6 к подходящему попаданию. Ранние версии требуют застигнутую врасплох цель в ваш первый ход. MPMM проверяет, ходила ли цель в этом бою.</li></ul>"
+      }
+    }
+  }
+}

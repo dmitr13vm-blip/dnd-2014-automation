@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRe89474a403ae",
+  "_key": "!items!DlaRe89474a403ae",
+  "name": "Healing Touch",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/03.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-halfling-erlw-healing-touch",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Cast Cure Wounds, then also Lesser Restoration from level 3, with Wisdom.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Целительное касание",
+        "description": "<p>Применяйте «Лечение ран», а с 3-го уровня также «Малое восстановление» с Мудростью.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "halfling"
+    }
+  }
+}

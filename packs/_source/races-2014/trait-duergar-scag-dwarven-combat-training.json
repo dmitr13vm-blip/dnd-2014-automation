@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR4d619f59e384",
+  "_key": "!items!DlaR4d619f59e384",
+  "name": "Dwarven Combat Training",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/01.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-duergar-scag-dwarven-combat-training",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Proficiency with battleaxe, handaxe, light hammer and warhammer.</p>"
+    },
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Дварфья боевая подготовка",
+        "description": "<p>Владение боевым и ручным топором, лёгким и боевым молотом.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "duergar"
+    }
+  }
+}

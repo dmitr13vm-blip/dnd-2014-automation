@@ -1,0 +1,40 @@
+{
+  "_id": "DlaRe86cea9a223a",
+  "_key": "!items!DlaRe86cea9a223a",
+  "name": "Gnome Cunning",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/04.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-deep-gnome-eepc-gnome-cunning",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Advantage on Intelligence, Wisdom and Charisma saves against magic.</p>"
+    },
+    "source": {
+      "book": "EEPC",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Гномья хитрость",
+        "description": "<p>Преимущество на спасброски Интеллекта, Мудрости и Харизмы против магии.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "deep-gnome",
+      "speciesSave": {
+        "againstMagic": true,
+        "abilities": [
+          "int",
+          "wis",
+          "cha"
+        ]
+      }
+    }
+  }
+}

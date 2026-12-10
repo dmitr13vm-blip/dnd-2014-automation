@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRb7dd9625f938",
+  "_key": "!items!DlaRb7dd9625f938",
+  "name": "Hammering Horns",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/19.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-minotaur-mpmm-hammering-horns",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Immediately after a melee hit, spend a bonus action to force a Strength save or push an eligible creature up to 10 feet.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Толкающие рога",
+        "description": "<p>Сразу после попадания в ближнем бою бонусным действием потребуйте спасбросок Силы или толкните подходящую цель до 10 футов.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "minotaur"
+    }
+  }
+}

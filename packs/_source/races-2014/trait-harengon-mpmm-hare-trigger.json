@@ -1,0 +1,61 @@
+{
+  "_id": "DlaR034ac8aec89b",
+  "_key": "!items!DlaR034ac8aec89b",
+  "name": "Hare-Trigger",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/34.webp",
+  "effects": [
+    {
+      "_id": "DlaRc7fe41613bc3",
+      "_key": "!items.effects!DlaR034ac8aec89b.DlaRc7fe41613bc3",
+      "name": "Заячья реакция",
+      "img": "modules/dnd-2014-automation/assets/races/34.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.init.bonus",
+            "type": "add",
+            "value": "@prof"
+          }
+        ]
+      }
+    }
+  ],
+  "system": {
+    "identifier": "trait-harengon-mpmm-hare-trigger",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Add proficiency bonus to initiative rolls.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {},
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Заячья реакция",
+        "description": "<p>Прибавляйте бонус владения к броскам инициативы.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "harengon",
+      "speciesTrait": "hare-trigger"
+    }
+  }
+}

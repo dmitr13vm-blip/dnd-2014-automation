@@ -1,0 +1,211 @@
+{
+  "_id": "DlaR71e465bb871e",
+  "_key": "!items!DlaR71e465bb871e",
+  "name": "Hexblood (VRGR)",
+  "img": "modules/dnd-2014-automation/assets/races/26.webp",
+  "type": "race",
+  "system": {
+    "identifier": "hexblood-vrgr",
+    "type": {
+      "value": "fey",
+      "subtype": ""
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "VRGR",
+      "page": 18,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR685199b9b947": {
+        "_id": "DlaR685199b9b947",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgS8d0ed0cf3a",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR35becf19a740": {
+        "_id": "DlaR35becf19a740",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaBgS128df13c1e",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRe29e1c5bb877": {
+        "_id": "DlaRe29e1c5bb877",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR86f628226c68": {
+        "_id": "DlaR86f628226c68",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "sm",
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRea199b70ae3d": {
+        "_id": "DlaRea199b70ae3d",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "skills:*"
+              ]
+            },
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR6bdb87b29af0": {
+        "_id": "DlaR6bdb87b29af0",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR61b26ca55106",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR7b670abd2436",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRe99dba3d799c",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Disguise Self (level 1), Hex (level 1).</p><ul><li><strong>Ancestral Legacy</strong> When changing lineage you can retain skill proficiencies and climbing, flying or swimming speeds from the previous race. Otherwise choose two skills.</li><li><strong>Eerie Token</strong> Create a token from your body to send a message to its carrier or briefly see and hear from its location.</li><li><strong>Hex Magic</strong> Learn Disguise Self and Hex with a chosen mental spellcasting ability. Each has a free casting per long rest and can use spell slots.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "hexblood",
+        "book": "VRGR",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "castingAbility": [
+            "int",
+            "wis",
+            "cha"
+          ],
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ],
+          "ancestralLegacy": true
+        },
+        "spells": {
+          "disguise-self": {
+            "slots": true
+          },
+          "hex": {
+            "slots": true
+          }
+        },
+        "expanded": {},
+        "sourcePage": 18
+      },
+      "contentLocale": {
+        "name": "Ведьмовская кровь (VRGR)",
+        "description": "<p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Маскировка (уровень 1), Сглаз (уровень 1).</p><ul><li><strong>Наследие предков</strong> При смене происхождения можно сохранить владения навыками и скорости лазания, полёта и плавания. Иначе выберите два навыка.</li><li><strong>Жуткий знак</strong> Создайте знак из части тела, чтобы передать его носителю сообщение или недолго видеть и слышать с его позиции.</li><li><strong>Ведьмовская магия</strong> Изучите «Маскировку» и «Сглаз» с ментальной характеристикой на выбор. Каждое можно сотворить бесплатно раз за продолжительный отдых и с ячейкой.</li></ul>"
+      }
+    }
+  }
+}

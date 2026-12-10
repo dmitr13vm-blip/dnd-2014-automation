@@ -1,0 +1,148 @@
+{
+  "_id": "DlaR2e560245421d",
+  "_key": "!items!DlaR2e560245421d",
+  "name": "Lizardfolk (VGM)",
+  "img": "modules/dnd-2014-automation/assets/races/18.webp",
+  "type": "race",
+  "system": {
+    "identifier": "lizardfolk-vgm",
+    "type": {
+      "value": "humanoid",
+      "subtype": "lizardfolk"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30,
+      "swim": 30
+    },
+    "source": {
+      "book": "VGM",
+      "page": 111,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR70c75dc4a2ee": {
+        "_id": "DlaR70c75dc4a2ee",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 2,
+            "int": 0,
+            "wis": 1,
+            "cha": 0
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR8ed8d1006651": {
+        "_id": "DlaR8ed8d1006651",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRd2c006e4d636": {
+        "_id": "DlaRd2c006e4d636",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common",
+            "languages:standard:draconic"
+          ],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "skills:ani",
+                "skills:nat",
+                "skills:prc",
+                "skills:ste",
+                "skills:sur"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR301ccb0d9ddf": {
+        "_id": "DlaR301ccb0d9ddf",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRdd51499241f0",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR1d205a2af74d",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR4d5b6939f6c9",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRd84e69ad9413",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRae60c1af9ec1",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR271d71c44f60",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>The fixed Constitution and Wisdom version has Cunning Artisan, Hunting Lore and d6 bite. Hungry Jaws grants temporary HP from Constitution.</p><p>Ability scores: CON +2, WIS +1.</p><p>Movement: walk 30 ft, swim 30 ft.</p><p>Languages: Common, Draconic.</p><ul><li><strong>Bite</strong> Your jaws count as a natural weapon for unarmed strikes.</li><li><strong>Cunning Artisan</strong> During a short rest, with a blade and suitable remains, fashion simple weapons, a shield or ammunition from bone and hide.</li><li><strong>Hold Breath</strong> You can hold your breath for an extended time. Use the printed duration for this creature.</li><li><strong>Hunter&#x27;s Lore</strong> Choose two of Animal Handling, Nature, Perception, Stealth and Survival.</li><li><strong>Natural Armor</strong> Your race supplies a native AC formula. Check the armor and shield conditions on the character sheet.</li><li><strong>Hungry Jaws</strong> Make a bonus-action bite. On a hit, gain temporary HP calculated according to the printing.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "lizardfolk",
+        "book": "VGM",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 111
+      },
+      "contentLocale": {
+        "name": "Людоящер (VGM)",
+        "description": "<p>Версия с фиксированными Телосложением и Мудростью, ремеслом, охотничьими навыками и укусом к6. «Голодные челюсти» дают временные хиты от Телосложения.</p><p>Характеристики: ТЕЛ +2, МДР +1.</p><p>Скорости: ходьба 30 футов, плавание 30 футов.</p><p>Языки: Общий, Драконий.</p><ul><li><strong>Укус</strong> Челюсти служат природным оружием для безоружных ударов.</li><li><strong>Хитрый ремесленник</strong> За короткий отдых с клинком и подходящими останками сделайте простое оружие, щит или боеприпасы из кости и шкуры.</li><li><strong>Задержка дыхания</strong> Вы можете задерживать дыхание дольше обычного. Длительность указана для выбранной версии существа.</li><li><strong>Знания охотника</strong> Выберите два владения из Ухода за животными, Природы, Восприятия, Скрытности и Выживания.</li><li><strong>Природный доспех</strong> Раса даёт формулу КД. Условия брони и щита указаны в настройках КД на листе.</li><li><strong>Голодные челюсти</strong> Укусите бонусным действием. При попадании получите временные хиты по правилам выбранной книги.</li></ul>"
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR85c523cdc223",
+  "_key": "!items!DlaR85c523cdc223",
+  "name": "Scribe's Insight",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/04.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-gnome-erlw-scribe-s-insight",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Learn Message, Comprehend Languages and later Magic Mouth with Intelligence.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Проницательность писаря",
+        "description": "<p>«Сообщение», «Понимание языков», а позднее «Волшебные уста», с Интеллектом.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "gnome"
+    }
+  }
+}

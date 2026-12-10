@@ -1,0 +1,226 @@
+{
+  "_id": "DlaR4c38ac755e25",
+  "_key": "!items!DlaR4c38ac755e25",
+  "name": "Tiefling (PHB)",
+  "img": "modules/dnd-2014-automation/assets/races/07.webp",
+  "type": "race",
+  "system": {
+    "identifier": "tiefling-phb",
+    "type": {
+      "value": "humanoid",
+      "subtype": "tiefling"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "PHB",
+      "page": 42,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR869841c44aa7": {
+        "_id": "DlaR869841c44aa7",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00028",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "cha"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 3,
+        "title": ""
+      },
+      "DlaRf71c31900a8f": {
+        "_id": "DlaRf71c31900a8f",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00030",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "cha"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 5,
+        "title": ""
+      },
+      "DlaRf0516b489136": {
+        "_id": "DlaRf0516b489136",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00106",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "cha"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR60e07294b073": {
+        "_id": "DlaR60e07294b073",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 1,
+            "wis": 0,
+            "cha": 2
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRcc586ddf498f": {
+        "_id": "DlaRcc586ddf498f",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRccb5597ee20e": {
+        "_id": "DlaRccb5597ee20e",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common",
+            "languages:exotic:infernal"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR54c922d3523f": {
+        "_id": "DlaR54c922d3523f",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR7c7a2ed8d6ae",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR1b4e1bb9a7c4",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Intelligence +1 and Charisma +2, fire resistance and Infernal Legacy with Hellish Rebuke and Darkness.</p><p>Ability scores: INT +1, CHA +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Infernal.</p><p>Racial spellcasting: Hellish Rebuke (level 3), Darkness (level 5), Thaumaturgy (level 1).</p><ul><li><strong>Hellish Resistance</strong> You resist fire damage.</li><li><strong>Infernal Legacy</strong> You learn Thaumaturgy, Hellish Rebuke at level 3 and Darkness at level 5 with Charisma.</li></ul>"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaR93dcd72d91df",
+      "_key": "!items.effects!DlaR4c38ac755e25.DlaR93dcd72d91df",
+      "name": "Tiefling",
+      "img": "modules/dnd-2014-automation/assets/races/07.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "fire"
+          }
+        ]
+      }
+    }
+  ],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "tiefling",
+        "book": "PHB",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {
+          "hellish-rebuke": {
+            "level": 2
+          }
+        },
+        "expanded": {},
+        "sourcePage": 42
+      },
+      "contentLocale": {
+        "name": "Тифлинг (PHB)",
+        "description": "<p>Интеллект +1, Харизма +2, сопротивление огню и Инфернальное наследие с «Адским возмездием» и «Тьмой».</p><p>Характеристики: ИНТ +1, ХАР +2.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Инфернальный.</p><p>Расовые заклинания: Адское возмездие (уровень 3), Тьма (уровень 5), Чудотворство (уровень 1).</p><ul><li><strong>Адское сопротивление</strong> Сопротивление урону огнём.</li><li><strong>Инфернальное наследие</strong> Вы знаете «Чудотворство», «Адское возмездие» с 3-го и «Тьму» с 5-го уровня с Харизмой.</li></ul>"
+      }
+    }
+  }
+}

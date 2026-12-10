@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR0eeae29d592e",
+  "_key": "!items!DlaR0eeae29d592e",
+  "name": "Mingle with the Wind",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-genasi-mpmm-mingle-with-the-wind",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Grants the air genasi spell list from the selected book. The early version grants Levitate immediately.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Слияние с ветром",
+        "description": "<p>Даёт заклинания воздушного генази из выбранной книги. Ранняя версия сразу даёт «Левитацию».</p>",
+        "activities": {}
+      },
+      "speciesFamily": "genasi"
+    }
+  }
+}

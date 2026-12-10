@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR5f8e912d6402",
+  "_key": "!items!DlaR5f8e912d6402",
+  "name": "Hellfire",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/07.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-tiefling-scag-hellfire",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Burning Hands replaces Hellish Rebuke in your legacy spell list.</p>"
+    },
+    "source": {
+      "book": "SCAG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Адское пламя",
+        "description": "<p>«Огненные ладони» заменяют «Адское возмездие» в списке наследия.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "tiefling"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "_id": "DlaR574be1de5fcc",
+  "_key": "!items!DlaR574be1de5fcc",
+  "name": "Starlight Step",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-astral-elf-aag-starlight-step",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Teleport as a bonus action to a visible space within 30 feet. Proficiency uses per long rest.</p>"
+    },
+    "source": {
+      "book": "AAG",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaR220da79f66e8": {
+        "_id": "DlaR220da79f66e8",
+        "type": "utility",
+        "name": "Starlight Step",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Звёздный шаг",
+        "description": "<p>Бонусным действием телепортируйтесь в видимое свободное пространство в 30 футах. Применений по владению за продолжительный отдых.</p>",
+        "activities": {
+          "DlaR220da79f66e8": "Звёздный шаг"
+        }
+      },
+      "speciesFamily": "astral-elf",
+      "speciesTrait": "starlight-step"
+    }
+  }
+}

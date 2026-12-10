@@ -1,0 +1,64 @@
+{
+  "_id": "DlaR1c311720ae6d",
+  "_key": "!items!DlaR1c311720ae6d",
+  "name": "Hobgoblin (ERLW)",
+  "img": "modules/dnd-2014-automation/assets/races/27.webp",
+  "type": "race",
+  "system": {
+    "identifier": "hobgoblin-erlw",
+    "type": {
+      "value": "humanoid",
+      "subtype": "hobgoblin"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "ERLW",
+      "page": 26,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRc61856a65a4b": {
+        "_id": "DlaRc61856a65a4b",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>The Eberron hobgoblin uses Volo&#x27;s mechanical traits, including Martial Training and Saving Face.</p><p>Movement: walk 30 ft.</p>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "hobgoblin",
+        "book": "ERLW",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 26
+      },
+      "contentLocale": {
+        "name": "Хобгоблин (ERLW)",
+        "description": "<p>Хобгоблин Эберрона использует механики Воло, включая Воинскую подготовку и «Сохранить лицо».</p><p>Скорости: ходьба 30 футов.</p>"
+      }
+    }
+  }
+}

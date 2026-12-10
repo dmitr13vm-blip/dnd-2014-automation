@@ -1,0 +1,100 @@
+{
+  "_id": "DlaR15b323bb19fc",
+  "_key": "!items!DlaR15b323bb19fc",
+  "name": "Acid Spit",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-simic-hybrid-ggr-acid-spit",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>A creature within 30 feet makes a Dexterity save or takes 2d10 acid damage. Increases to 3d10 at level 11 and 4d10 at 17. Constitution modifier uses per long rest, at least one.</p>"
+    },
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaR3668c0f29ec7": {
+        "_id": "DlaR3668c0f29ec7",
+        "name": "Acid Spit",
+        "type": "save",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "range": {
+          "override": true,
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "type": "creature",
+            "count": "1"
+          }
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "8 + @abilities.con.mod + @prof"
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(2 + floor((@details.level + 1) / 6) - 1)d10"
+              },
+              "types": [
+                "acid"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "max(1, @abilities.con.mod)",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Кислотный плевок",
+        "description": "<p>Существо в 30 футах совершает спасбросок Ловкости против 2к10 кислоты. На 11-м уровне 3к10, на 17-м 4к10. Применений по модификатору Телосложения, минимум одно, за продолжительный отдых.</p>",
+        "activities": {
+          "DlaR3668c0f29ec7": "Кислотный плевок"
+        }
+      },
+      "speciesFamily": "simic-hybrid",
+      "speciesActivity": "breath"
+    }
+  }
+}

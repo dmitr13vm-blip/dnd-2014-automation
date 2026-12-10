@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR3e9a48ca675c",
+  "_key": "!items!DlaR3e9a48ca675c",
+  "name": "Thri-kreen Telepathy",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/18.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-thri-kreen-aag-thri-kreen-telepathy",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Speak with willing visible creatures telepathically within 120 feet. The creature must know a language.</p>"
+    },
+    "source": {
+      "book": "AAG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Телепатия три-крина",
+        "description": "<p>Говорите телепатически с согласными видимыми существами в 120 футах. Существо должно знать язык.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "thri-kreen"
+    }
+  }
+}

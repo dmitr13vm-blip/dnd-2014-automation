@@ -1,0 +1,43 @@
+{
+  "_id": "DlaRa215a272baf2",
+  "_key": "!items!DlaRa215a272baf2",
+  "name": "Relentless Endurance",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/05.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-half-orc-erlw-relentless-endurance",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>When reduced to 0 HP without being killed outright, optionally drop to 1 HP instead. Once per long rest.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {},
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Непоколебимая стойкость",
+        "description": "<p>Когда хиты падают до 0 без мгновенной смерти, можно остаться с 1 хитом. Раз за продолжительный отдых.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "half-orc",
+      "speciesTrait": "relentless-endurance"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRa1020c6b4c97",
+  "_key": "!items!DlaRa1020c6b4c97",
+  "name": "Incisive Sense",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-elf-egw-incisive-sense",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Advantage on Investigation and Insight checks.</p>"
+    },
+    "source": {
+      "book": "EGW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Проницательное чутьё",
+        "description": "<p>Преимущество на Расследование и Проницательность.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "elf"
+    }
+  }
+}

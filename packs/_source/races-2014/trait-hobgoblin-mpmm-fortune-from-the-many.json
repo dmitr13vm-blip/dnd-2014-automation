@@ -1,0 +1,56 @@
+{
+  "_id": "DlaRb5d74a14750d",
+  "_key": "!items!DlaRb5d74a14750d",
+  "name": "Fortune from the Many",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/27.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-hobgoblin-mpmm-fortune-from-the-many",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>On a failed attack, check or save, add the number of visible allies within 30 feet up to +3. Proficiency uses per long rest.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaR10b911817e1b": {
+        "_id": "DlaR10b911817e1b",
+        "type": "utility",
+        "name": "Fortune from the Many",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Удача от многих",
+        "description": "<p>При провале атаки, проверки или спасброска добавьте число видимых союзников в 30 футах, максимум +3. Применений по владению за продолжительный отдых.</p>",
+        "activities": {
+          "DlaR10b911817e1b": "Удача от многих"
+        }
+      },
+      "speciesFamily": "hobgoblin",
+      "speciesTrait": "fortune-from-the-many"
+    }
+  }
+}

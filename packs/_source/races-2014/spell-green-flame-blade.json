@@ -1,0 +1,59 @@
+{
+  "name": "Green-Flame Blade",
+  "type": "spell",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "effects": [],
+  "system": {
+    "source": {
+      "book": "TCE",
+      "rules": "2014"
+    },
+    "level": 0,
+    "school": "evo",
+    "properties": [
+      "somatic",
+      "material"
+    ],
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      }
+    },
+    "range": {
+      "units": "self"
+    },
+    "duration": {
+      "units": "inst"
+    },
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "activities": {
+      "DlaR60a0d8221d89": {
+        "_id": "DlaR60a0d8221d89",
+        "type": "utility",
+        "consumption": {
+          "spellSlot": true,
+          "targets": []
+        }
+      }
+    },
+    "identifier": "green-flame-blade",
+    "description": {
+      "value": "<p>Make a melee attack with the weapon. On a hit flame can leap to a second creature nearby. Fire damage scales with level.</p>"
+    }
+  },
+  "_id": "DlaR3e755b17d09f",
+  "_key": "!items!DlaR3e755b17d09f",
+  "flags": {
+    "dnd-2014-automation": {
+      "originSpell": true,
+      "contentLocale": {
+        "name": "Клинок зелёного пламени",
+        "description": "<p>Атакуйте оружием в ближнем бою. При попадании огонь может перескочить на соседнее существо. Урон огнём растёт с уровнем.</p>"
+      }
+    }
+  }
+}

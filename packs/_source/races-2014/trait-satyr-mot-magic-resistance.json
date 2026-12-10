@@ -1,0 +1,35 @@
+{
+  "_id": "DlaR9f8e48c347b2",
+  "_key": "!items!DlaR9f8e48c347b2",
+  "name": "Magic Resistance",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/21.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-satyr-mot-magic-resistance",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>This printing grants saving throw advantage against spells and other magical effects.</p>"
+    },
+    "source": {
+      "book": "MOT",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Сопротивление магии",
+        "description": "<p>Преимущество на спасброски против заклинаний и других магических эффектов.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "satyr",
+      "speciesSave": {
+        "againstMagic": true
+      }
+    }
+  }
+}

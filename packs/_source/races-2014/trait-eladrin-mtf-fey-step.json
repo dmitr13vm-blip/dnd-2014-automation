@@ -1,0 +1,65 @@
+{
+  "_id": "DlaR6c4af56f6b9e",
+  "_key": "!items!DlaR6c4af56f6b9e",
+  "name": "Fey Step",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-eladrin-mtf-fey-step",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Teleport 30 feet to a visible vacant space. In seasonal printings, level 3 unlocks the selected season&#x27;s rider.</p>"
+    },
+    "source": {
+      "book": "MTF",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaRaaf7677ae43d": {
+        "_id": "DlaRaaf7677ae43d",
+        "type": "utility",
+        "name": "Fey Step",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Шаг феи",
+        "description": "<p>Телепортируйтесь на 30 футов в видимое свободное место. У сезонных эладринов с 3-го уровня действует эффект выбранного сезона.</p>",
+        "activities": {
+          "DlaRaaf7677ae43d": "Шаг феи"
+        }
+      },
+      "speciesFamily": "eladrin",
+      "speciesTrait": "fey-step"
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "_id": "DlaRa30659170958",
+  "_key": "!items!DlaRa30659170958",
+  "name": "Astral Elf (AAG)",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "type": "race",
+  "system": {
+    "identifier": "astral-elf-aag",
+    "type": {
+      "value": "humanoid",
+      "subtype": "astral-elf"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "AAG",
+      "page": 10,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaRa97537ef68ca": {
+        "_id": "DlaRa97537ef68ca",
+        "type": "ItemChoice",
+        "configuration": {
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "allowDrops": false,
+          "type": "spell",
+          "pool": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0004"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00101"
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.paladin-spells-2014.Item.DlaPalSpell00104"
+            }
+          ],
+          "restriction": {
+            "level": "0"
+          },
+          "spell": {
+            "ability": [
+              "int"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR3e31612bd3cb": {
+        "_id": "DlaR3e31612bd3cb",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 2,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR64df784037d7": {
+        "_id": "DlaR64df784037d7",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR9faa26fb3f62": {
+        "_id": "DlaR9faa26fb3f62",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:prc",
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRd32170a14792": {
+        "_id": "DlaRd32170a14792",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRd3bce2ae5e1e",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR65c0fcd84ecd",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR95a6a3e264c6",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR574be1de5fcc",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR88c44492751c",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Cantrip of your choice (level 1).</p><ul><li><strong>Astral Fire</strong> Choose Dancing Lights, Light or Sacred Flame with Intelligence, Wisdom or Charisma.</li><li><strong>Fey Ancestry</strong> You have advantage on saving throws against charm. The ability to resist magical sleep applies when the printing grants it.</li><li><strong>Keen Senses</strong> You are proficient in Perception.</li><li><strong>Starlight Step</strong> Teleport as a bonus action to a visible space within 30 feet. Proficiency uses per long rest.</li><li><strong>Astral Trance</strong> Meditate for four hours for a long rest. Choose up to two temporary weapon or tool proficiencies, and magic cannot put you to sleep.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "astral-elf",
+        "book": "AAG",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {
+          "castingAbility": [
+            "int",
+            "wis",
+            "cha"
+          ],
+          "abilityPatterns": [
+            "2-1",
+            "1-1-1"
+          ]
+        },
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 10
+      },
+      "contentLocale": {
+        "name": "Астральный эльф (AAG)",
+        "description": "<p>Прибавки к характеристикам на выбор: +2/+1 или +1/+1/+1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий.</p><p>Расовые заклинания: Заговор на выбор (уровень 1).</p><ul><li><strong>Астральный огонь</strong> Выберите «Пляшущие огоньки», «Свет» или «Священное пламя» с Интеллектом, Мудростью или Харизмой.</li><li><strong>Наследие фей</strong> Преимущество против очарования. Защита от магического сна действует в версиях, где она указана.</li><li><strong>Обострённые чувства</strong> Вы владеете Восприятием.</li><li><strong>Звёздный шаг</strong> Бонусным действием телепортируйтесь в видимое свободное пространство в 30 футах. Применений по владению за продолжительный отдых.</li><li><strong>Астральный транс</strong> Медитация четыре часа даёт продолжительный отдых. Выберите до двух временных владений оружием или инструментами. Магия не может вас усыпить.</li></ul>"
+      }
+    }
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "_id": "DlaR35a61eadf635",
+  "_key": "!items!DlaR35a61eadf635",
+  "name": "Warforged (ERLW)",
+  "img": "modules/dnd-2014-automation/assets/races/30.webp",
+  "type": "race",
+  "system": {
+    "identifier": "warforged-erlw",
+    "type": {
+      "value": "humanoid",
+      "subtype": "warforged"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": null
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "ERLW",
+      "page": 35,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR798104927aae": {
+        "_id": "DlaR798104927aae",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 2,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 1,
+          "points": 1,
+          "locked": [
+            "con"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR13d7c83dcdd4": {
+        "_id": "DlaR13d7c83dcdd4",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaRa4ef65a61597": {
+        "_id": "DlaRa4ef65a61597",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "skills:*"
+              ]
+            },
+            {
+              "count": 1,
+              "pool": [
+                "languages:standard:*"
+              ]
+            },
+            {
+              "count": 1,
+              "pool": [
+                "tool:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR0b98994dee84": {
+        "_id": "DlaR0b98994dee84",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRe7e615ffa9fd",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR9a07707e078c",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR263a6f2eb067",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRe7c4938c567a",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Ability scores: CON +2, 1 choice(s) at +1.</p><p>Movement: walk 30 ft.</p><p>Languages: Common.</p><ul><li><strong>Constructed Resilience</strong> Resist poison damage and gain advantage against poison. You are immune to disease, need no food, drink or air and cannot be put to sleep by magic.</li><li><strong>Sentry&#x27;s Rest</strong> Spend at least six hours motionless while remaining aware during a long rest.</li><li><strong>Integrated Protection</strong> AC +1. Attaching or removing armor takes one hour, and it cannot be removed against your will while you live.</li><li><strong>Specialized Design</strong> Choose proficiencies in the skill and tool categories offered in advancement.</li></ul>"
+    }
+  },
+  "effects": [
+    {
+      "_id": "DlaR76c5e141676d",
+      "_key": "!items.effects!DlaR35a61eadf635.DlaR76c5e141676d",
+      "name": "Warforged",
+      "img": "modules/dnd-2014-automation/assets/races/30.webp",
+      "type": "base",
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "type": "add",
+            "value": "poisoned"
+          },
+          {
+            "key": "system.traits.ci.value",
+            "type": "add",
+            "value": "diseased"
+          }
+        ]
+      }
+    }
+  ],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "warforged",
+        "book": "ERLW",
+        "option": null,
+        "label": "",
+        "labelRu": "",
+        "traits": {},
+        "spells": {},
+        "expanded": {},
+        "sourcePage": 35
+      },
+      "contentLocale": {
+        "name": "Кованый (ERLW)",
+        "description": "<p>Характеристики: ТЕЛ +2, выбор 1 на +1.</p><p>Скорости: ходьба 30 футов.</p><p>Языки: Общий.</p><ul><li><strong>Стойкость конструкции</strong> Сопротивление урону ядом и преимущество против отравления. Иммунитет к болезням. Вы не нуждаетесь в еде, питье и воздухе, и магия не может вас усыпить.</li><li><strong>Часовой отдых</strong> Во время продолжительного отдыха проведите минимум шесть часов неподвижно, сохраняя сознание.</li><li><strong>Встроенная защита</strong> КД +1. Присоединение или снятие доспехов занимает час. Пока вы живы, их не снимут против вашей воли.</li><li><strong>Специализированная конструкция</strong> Выберите владения навыками или инструментами, предложенные в окне развития.</li></ul>"
+      }
+    }
+  }
+}

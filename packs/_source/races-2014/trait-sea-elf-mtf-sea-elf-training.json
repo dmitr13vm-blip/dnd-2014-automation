@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRa114208f4c3b",
+  "_key": "!items!DlaRa114208f4c3b",
+  "name": "Sea Elf Training",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-sea-elf-mtf-sea-elf-training",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Proficiency with spear, trident, light crossbow and net.</p>"
+    },
+    "source": {
+      "book": "MTF",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Подготовка морского эльфа",
+        "description": "<p>Владение копьём, трезубцем, лёгким арбалетом и сетью.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "sea-elf"
+    }
+  }
+}

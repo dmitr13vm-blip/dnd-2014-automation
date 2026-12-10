@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR209583ac4936",
+  "_key": "!items!DlaR209583ac4936",
+  "name": "Firearms Mastery",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/15.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-giff-aag-firearms-mastery",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Proficiency with all firearms. Ignore loading and long range disadvantage for them.</p>"
+    },
+    "source": {
+      "book": "AAG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Мастерство огнестрельного оружия",
+        "description": "<p>Владение огнестрельным оружием. Для него игнорируйте перезарядку и помеху из-за предельной дальности.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "giff"
+    }
+  }
+}

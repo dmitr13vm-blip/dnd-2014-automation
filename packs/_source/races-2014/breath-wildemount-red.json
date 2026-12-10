@@ -1,0 +1,107 @@
+{
+  "_id": "DlaRf30b0e27c0ea",
+  "_key": "!items!DlaRf30b0e27c0ea",
+  "name": "Red Draconic Ancestry",
+  "img": "modules/dnd-2014-automation/assets/races/08.webp",
+  "type": "feat",
+  "effects": [],
+  "system": {
+    "identifier": "breath-wildemount-red",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Exhale fire damage in a 15-foot cone. The save DC is 8 + Constitution modifier + proficiency, for half damage on a success. The initial 2d6 increases at higher levels.</p><p>Use an action. Recover on a short or long rest.</p>"
+    },
+    "source": {
+      "book": "EGW",
+      "rules": "2014"
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "activities": {
+      "DlaR139995423741": {
+        "_id": "DlaR139995423741",
+        "name": "Breath Weapon",
+        "type": "save",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "8 + @abilities.con.mod + @prof"
+          }
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        },
+        "range": {
+          "units": "self",
+          "override": true
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "type": "creature"
+          },
+          "template": {
+            "type": "cone",
+            "size": "15",
+            "width": "",
+            "units": "ft"
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(2 + floor(max(@details.level - 1, 0) / 5))d6"
+              },
+              "types": [
+                "fire"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Красный драконий предок",
+        "description": "<p>Дыхание наносит урон типа «огонь» в конусе 15 футов. Сл равна 8 + Телосложение + владение. Успешный спасбросок уменьшает урон вдвое. Базовый урон 2к6 растёт с уровнем.</p><p>Дыхание занимает действие и восстанавливается за короткий или продолжительный отдых.</p>",
+        "activities": {
+          "DlaR139995423741": "Дыхание"
+        }
+      },
+      "speciesActivity": "breath",
+      "speciesBreath": {
+        "damage": "fire",
+        "group": "wildemount"
+      }
+    }
+  }
+}

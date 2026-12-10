@@ -1,0 +1,65 @@
+{
+  "_id": "DlaR3d34125d368a",
+  "_key": "!items!DlaR3d34125d368a",
+  "name": "Celestial Revelation",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/10.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-aasimar-mpmm-celestial-revelation",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>At level 3 gain a one-minute transformation as a bonus action. Your chosen form provides a unique rider and once-per-turn damage equal to proficiency. Recover on a long rest.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaR9f78dbc497e3": {
+        "_id": "DlaR9f78dbc497e3",
+        "type": "utility",
+        "name": "Celestial Revelation",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Небесное откровение",
+        "description": "<p>С 3-го уровня бонусным действием примите выбранный облик на минуту. Его дополнительный урон равен владению раз за ход. Восстанавливается за продолжительный отдых.</p>",
+        "activities": {
+          "DlaR9f78dbc497e3": "Небесное откровение"
+        }
+      },
+      "speciesFamily": "aasimar",
+      "speciesTrait": "celestial-revelation"
+    }
+  }
+}

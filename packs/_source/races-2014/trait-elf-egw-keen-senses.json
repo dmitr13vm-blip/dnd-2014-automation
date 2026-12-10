@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR1bdb4b6ccc85",
+  "_key": "!items!DlaR1bdb4b6ccc85",
+  "name": "Keen Senses",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-elf-egw-keen-senses",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>You are proficient in Perception.</p>"
+    },
+    "source": {
+      "book": "EGW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Обострённые чувства",
+        "description": "<p>Вы владеете Восприятием.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "elf"
+    }
+  }
+}

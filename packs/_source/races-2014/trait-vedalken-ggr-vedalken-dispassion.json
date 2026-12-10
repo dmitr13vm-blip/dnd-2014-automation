@@ -1,0 +1,39 @@
+{
+  "_id": "DlaRca99c710f081",
+  "_key": "!items!DlaRca99c710f081",
+  "name": "Vedalken Dispassion",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/32.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-vedalken-ggr-vedalken-dispassion",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Advantage on Intelligence, Wisdom and Charisma saves.</p>"
+    },
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Хладнокровие ведалкена",
+        "description": "<p>Преимущество на спасброски Интеллекта, Мудрости и Харизмы.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "vedalken",
+      "speciesSave": {
+        "abilities": [
+          "int",
+          "wis",
+          "cha"
+        ]
+      }
+    }
+  }
+}

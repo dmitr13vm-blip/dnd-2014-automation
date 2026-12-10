@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR3bfcf4e7a1e0",
+  "_key": "!items!DlaR3bfcf4e7a1e0",
+  "name": "Built for Success",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/30.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-autognome-aag-built-for-success",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>After rolling an attack, ability check or save, add d4 before the outcome is resolved. Proficiency uses per long rest.</p>"
+    },
+    "source": {
+      "book": "AAG",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Созданный для успеха",
+        "description": "<p>После броска атаки, проверки или спасброска добавьте к4 до объявления результата. Число применений равно владению за продолжительный отдых.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "autognome"
+    }
+  }
+}

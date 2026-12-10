@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR65b67071cfe7",
+  "_key": "!items!DlaR65b67071cfe7",
+  "name": "Fierce",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/29.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-shifter-erlw-fierce",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Your shifting form grants a bonus-action bite and Intimidation proficiency.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Свирепость",
+        "description": "<p>Облик даёт укус бонусным действием и владение Запугиванием.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "shifter"
+    }
+  }
+}

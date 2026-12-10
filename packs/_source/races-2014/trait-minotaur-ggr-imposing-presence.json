@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRbb71cbcb569d",
+  "_key": "!items!DlaRbb71cbcb569d",
+  "name": "Imposing Presence",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/19.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-minotaur-ggr-imposing-presence",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Proficiency in Intimidation or Persuasion.</p>"
+    },
+    "source": {
+      "book": "GGR",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Внушительное присутствие",
+        "description": "<p>Владение Запугиванием или Убеждением.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "minotaur"
+    }
+  }
+}

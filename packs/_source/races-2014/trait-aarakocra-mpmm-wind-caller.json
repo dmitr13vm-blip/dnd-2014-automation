@@ -1,0 +1,33 @@
+{
+  "_id": "DlaRed3d01b6e048",
+  "_key": "!items!DlaRed3d01b6e048",
+  "name": "Wind Caller",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/09.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-aarakocra-mpmm-wind-caller",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>From level 3 cast Gust of Wind once per long rest without material components, also using your slots.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Призывающий ветер",
+        "description": "<p>С 3-го уровня применяйте «Порыв ветра» раз за продолжительный отдых без материалов, также за ячейки.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "aarakocra",
+      "speciesTrait": "wind-caller"
+    }
+  }
+}

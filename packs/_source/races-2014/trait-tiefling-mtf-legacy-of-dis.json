@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRa1ae0fdb29d0",
+  "_key": "!items!DlaRa1ae0fdb29d0",
+  "name": "Legacy of Dis",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/07.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-tiefling-mtf-legacy-of-dis",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Thaumaturgy, Disguise Self at level 3 and Detect Thoughts at level 5, with Charisma.</p>"
+    },
+    "source": {
+      "book": "MTF",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Наследие Диса",
+        "description": "<p>«Чудотворство», «Маскировка» с 3-го и «Обнаружение мыслей» с 5-го уровня, с Харизмой.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "tiefling"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR8a0d28dbc459",
+  "_key": "!items!DlaR8a0d28dbc459",
+  "name": "Extra Language",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-sea-elf-mtf-extra-language",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Choose one additional language in the advancement step.</p>"
+    },
+    "source": {
+      "book": "MTF",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Дополнительный язык",
+        "description": "<p>Выберите один дополнительный язык в окне развития.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "sea-elf"
+    }
+  }
+}

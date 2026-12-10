@@ -1,0 +1,83 @@
+{
+  "name": "Mind Sliver",
+  "type": "spell",
+  "img": "modules/dnd-2014-automation/assets/races/31.webp",
+  "effects": [],
+  "system": {
+    "source": {
+      "book": "TCE",
+      "rules": "2014"
+    },
+    "level": 0,
+    "school": "enc",
+    "properties": [
+      "vocal"
+    ],
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "1"
+      }
+    },
+    "range": {
+      "units": "ft",
+      "value": "60"
+    },
+    "duration": {
+      "units": "inst"
+    },
+    "activation": {
+      "type": "action",
+      "value": 1
+    },
+    "activities": {
+      "DlaR2188694ea4e9": {
+        "_id": "DlaR2188694ea4e9",
+        "type": "save",
+        "consumption": {
+          "spellSlot": true,
+          "targets": []
+        },
+        "save": {
+          "ability": [
+            "int"
+          ],
+          "dc": {
+            "calculation": "spellcasting"
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 6,
+              "types": [
+                "psychic"
+              ],
+              "scaling": {
+                "mode": "whole",
+                "number": 1
+              }
+            }
+          ]
+        }
+      }
+    },
+    "identifier": "mind-sliver",
+    "description": {
+      "value": "<p>A creature that fails its Intelligence save takes psychic damage and subtracts d4 from the next saving throw it makes before the end of your next turn.</p>"
+    }
+  },
+  "_id": "DlaR031680b90866",
+  "_key": "!items!DlaR031680b90866",
+  "flags": {
+    "dnd-2014-automation": {
+      "originSpell": true,
+      "contentLocale": {
+        "name": "Осколок разума",
+        "description": "<p>Цель при провале спасброска Интеллекта получает психический урон и вычитает к4 из следующего спасброска до конца вашего следующего хода.</p>"
+      }
+    }
+  }
+}

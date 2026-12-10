@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR4f1a8bab0335",
+  "_key": "!items!DlaR4f1a8bab0335",
+  "name": "Skill Versatility",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/06.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-half-elf-erlw-skill-versatility",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Choose two skills to gain proficiency in.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Универсальность навыков",
+        "description": "<p>Выберите два навыка для владения.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "half-elf"
+    }
+  }
+}

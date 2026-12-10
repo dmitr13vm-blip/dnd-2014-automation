@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRa25f7554dc97",
+  "_key": "!items!DlaRa25f7554dc97",
+  "name": "Fairy Magic",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/26.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-fairy-wbtw-fairy-magic",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Druidcraft immediately, Faerie Fire at level 3 and Enlarge/Reduce at level 5. Select a mental casting ability.</p>"
+    },
+    "source": {
+      "book": "WBW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Магия фей",
+        "description": "<p>«Искусство друидов» сразу, «Огонь фей» с 3-го и «Увеличение/уменьшение» с 5-го. Выберите ментальную характеристику.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "fairy"
+    }
+  }
+}

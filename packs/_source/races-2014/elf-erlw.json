@@ -1,0 +1,209 @@
+{
+  "_id": "DlaR62a3675a860a",
+  "_key": "!items!DlaR62a3675a860a",
+  "name": "Elf (ERLW)",
+  "img": "modules/dnd-2014-automation/assets/races/02.webp",
+  "type": "race",
+  "system": {
+    "identifier": "elf-erlw",
+    "type": {
+      "value": "humanoid",
+      "subtype": "elf"
+    },
+    "senses": {
+      "units": "ft",
+      "darkvision": 60
+    },
+    "movement": {
+      "units": "ft",
+      "walk": 30
+    },
+    "source": {
+      "book": "ERLW",
+      "page": 49,
+      "rules": "2014"
+    },
+    "advancement": {
+      "DlaR50811c0bc719": {
+        "_id": "DlaR50811c0bc719",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.feats-2014.Item.DlaF48fce45f4035",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "cha"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 3,
+        "title": ""
+      },
+      "DlaRf56f18092cd2": {
+        "_id": "DlaRf56f18092cd2",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.origins-2014.Item.DlaOriginSpl0011",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "cha"
+            ],
+            "method": "innate",
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR1863299ab436": {
+        "_id": "DlaR1863299ab436",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 2,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 1
+          },
+          "cap": 2,
+          "points": 0,
+          "locked": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR9a9acf975780": {
+        "_id": "DlaR9a9acf975780",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR7f311aa930cf": {
+        "_id": "DlaR7f311aa930cf",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:prc",
+            "languages:standard:common",
+            "languages:standard:elvish"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      },
+      "DlaR82891f185124": {
+        "_id": "DlaR82891f185124",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR1dcb8a1343d8",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR068d48c39849",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRa68ea942a41c",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR81b6f9694925",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR1171a0c9d1d5",
+              "optional": false
+            }
+          ],
+          "optional": false
+        },
+        "value": {},
+        "level": 0,
+        "title": ""
+      }
+    },
+    "description": {
+      "value": "<p>Mark of Shadow, a character option from ERLW.</p><p>Selected: Mark of Shadow</p><p>Ability scores: DEX +2, CHA +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Elvish.</p><p>Racial spellcasting: Invisibility (level 3), Minor Illusion (level 1).</p><p><strong>Spells of the Mark</strong></p><p>Level 1: Disguise Self, Silent Image.</p><p>Level 2: Darkness, Pass without Trace.</p><p>Level 3: Clairvoyance, Major Image.</p><p>Level 4: Greater Invisibility, Hallucinatory Terrain.</p><p>Level 5: Mislead.</p><ul><li><strong>Keen Senses</strong> You are proficient in Perception.</li><li><strong>Fey Ancestry</strong> You have advantage on saving throws against charm. The ability to resist magical sleep applies when the printing grants it.</li><li><strong>Trance</strong> Meditate for four hours instead of sleeping. Later printings may also grant temporary weapon or tool proficiencies.</li><li><strong>Cunning Intuition</strong> Add d4 to Performance and Stealth checks.</li><li><strong>Shape Shadows</strong> Learn Minor Illusion and at level 3 Invisibility, using Charisma.</li></ul>"
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd-2014-automation": {
+      "speciesEdition": {
+        "family": "elf",
+        "book": "ERLW",
+        "option": "mark-of-shadow",
+        "label": "Mark of Shadow",
+        "labelRu": "Метка Тени",
+        "traits": {},
+        "spells": {},
+        "expanded": {
+          "s1": [
+            "disguise-self",
+            "silent-image"
+          ],
+          "s2": [
+            "darkness",
+            "pass-without-trace"
+          ],
+          "s3": [
+            "clairvoyance",
+            "major-image"
+          ],
+          "s4": [
+            "greater-invisibility",
+            "hallucinatory-terrain"
+          ],
+          "s5": [
+            "mislead"
+          ]
+        },
+        "sourcePage": 49
+      },
+      "contentLocale": {
+        "name": "Эльф (ERLW)",
+        "description": "<p>Метка Тени, вариант из ERLW.</p><p>Выбрано: Метка Тени</p><p>Характеристики: ЛОВ +2, ХАР +1.</p><p>Скорости: ходьба 30 футов. Тёмное зрение 60 футов.</p><p>Языки: Общий, Эльфийский.</p><p>Расовые заклинания: Невидимость (уровень 3), Малая иллюзия (уровень 1).</p><p><strong>Заклинания метки</strong></p><p>1-й круг: Маскировка, Безмолвный образ.</p><p>2-й круг: Тьма, Бесследное передвижение.</p><p>3-й круг: Подсматривание, Большой образ.</p><p>4-й круг: Высшая невидимость, Воображаемая местность.</p><p>5-й круг: Дезориентация.</p><ul><li><strong>Обострённые чувства</strong> Вы владеете Восприятием.</li><li><strong>Наследие фей</strong> Преимущество против очарования. Защита от магического сна действует в версиях, где она указана.</li><li><strong>Транс</strong> Медитируйте четыре часа вместо сна. Поздние версии также могут давать временные владения оружием и инструментами.</li><li><strong>Хитрая интуиция</strong> Добавьте к4 к Выступлению и Скрытности.</li><li><strong>Сотворение теней</strong> Изучите «Малую иллюзию» и с 3-го уровня «Невидимость», используя Харизму.</li></ul>"
+      }
+    }
+  }
+}

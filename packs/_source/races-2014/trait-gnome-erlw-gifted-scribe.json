@@ -1,0 +1,33 @@
+{
+  "_id": "DlaRd1128f913b0f",
+  "_key": "!items!DlaRd1128f913b0f",
+  "name": "Gifted Scribe",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/04.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-gnome-erlw-gifted-scribe",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Add d4 on History checks and checks using calligrapher&#x27;s supplies.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Одарённый писарь",
+        "description": "<p>Добавьте к4 к Истории и проверкам инструментов каллиграфа.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "gnome",
+      "speciesTrait": "gifted-scribe"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "_id": "DlaR43383905a6d2",
+  "_key": "!items!DlaR43383905a6d2",
+  "name": "Forceful Presence",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/08.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-dragonborn-egw-forceful-presence",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Gain advantage on one Intimidation or Persuasion check per long rest.</p>"
+    },
+    "source": {
+      "book": "EGW",
+      "rules": "2014"
+    },
+    "activities": {
+      "DlaR69fcbc82e841": {
+        "_id": "DlaR69fcbc82e841",
+        "type": "utility",
+        "name": "Forceful Presence",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    }
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Властное присутствие",
+        "description": "<p>Раз за продолжительный отдых получите преимущество на Запугивание или Убеждение.</p>",
+        "activities": {
+          "DlaR69fcbc82e841": "Властное присутствие"
+        }
+      },
+      "speciesFamily": "dragonborn",
+      "speciesTrait": "forceful-presence"
+    }
+  }
+}

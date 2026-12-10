@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRb755bb9657a5",
+  "_key": "!items!DlaRb755bb9657a5",
+  "name": "Charge",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/12.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-centaur-mpmm-charge",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Move at least 30 feet straight to a target, hit with a melee weapon on the same turn and optionally make a hoof strike as a bonus action.</p>"
+    },
+    "source": {
+      "book": "MPMM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Наскок",
+        "description": "<p>Переместитесь к цели по прямой минимум на 30 футов, попадите в тот же ход рукопашным оружием и при желании ударьте копытами бонусным действием.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "centaur"
+    }
+  }
+}

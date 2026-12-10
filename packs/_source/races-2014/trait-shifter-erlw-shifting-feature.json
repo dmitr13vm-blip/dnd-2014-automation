@@ -1,0 +1,32 @@
+{
+  "_id": "DlaRf6e28f4df132",
+  "_key": "!items!DlaRf6e28f4df132",
+  "name": "Shifting Feature",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/29.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-shifter-erlw-shifting-feature",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Your chosen form grants a temporary benefit for the duration of shifting.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Свойство превращения",
+        "description": "<p>Выбранная форма даёт временное преимущество, пока длится превращение.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "shifter"
+    }
+  }
+}

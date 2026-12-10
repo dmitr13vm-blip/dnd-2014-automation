@@ -1,0 +1,32 @@
+{
+  "_id": "DlaR671a9b9bb889",
+  "_key": "!items!DlaR671a9b9bb889",
+  "name": "Innate Spellcasting",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/18.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-yuan-ti-pureblood-vgm-innate-spellcasting",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Access to Poison Spray, Animal Friendship for snakes, and Suggestion from level 3.</p>"
+    },
+    "source": {
+      "book": "VGM",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Врождённое сотворение заклинаний",
+        "description": "<p>«Ядовитые брызги», «Дружба с животными» для змей и «Внушение» с 3-го уровня.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "yuan-ti-pureblood"
+    }
+  }
+}

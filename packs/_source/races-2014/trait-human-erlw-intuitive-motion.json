@@ -1,0 +1,33 @@
+{
+  "_id": "DlaRa343de415d67",
+  "_key": "!items!DlaRa343de415d67",
+  "name": "Intuitive Motion",
+  "type": "feat",
+  "img": "modules/dnd-2014-automation/assets/races/00.webp",
+  "effects": [],
+  "system": {
+    "identifier": "trait-human-erlw-intuitive-motion",
+    "type": {
+      "value": "race"
+    },
+    "description": {
+      "value": "<p>Add d4 to Acrobatics and checks to operate land vehicles.</p>"
+    },
+    "source": {
+      "book": "ERLW",
+      "rules": "2014"
+    },
+    "activities": {}
+  },
+  "flags": {
+    "dnd-2014-automation": {
+      "contentLocale": {
+        "name": "Интуитивное движение",
+        "description": "<p>Добавьте к4 к Акробатике и проверкам управления наземным транспортом.</p>",
+        "activities": {}
+      },
+      "speciesFamily": "human",
+      "speciesTrait": "intuitive-motion"
+    }
+  }
+}
