@@ -7,23 +7,15 @@ import { dedicateWeapon, registerProgression } from "./progression.mjs";
 import { installRollChoices, registerReactions } from "./reactions.mjs";
 import { registerMonkSpells } from "./spells.mjs";
 import { installMartialArts, registerStrikes } from "./strikes.mjs";
-import { activeToken, artwork, effectOn, feature, hasArmor, hasEffect, isIncapacitated, ki, kiAvailable, MODULE,
-  monkLevel, monkText, optional, turnKey } from "./rules.mjs";
+import { registerMovement } from "./movement.mjs";
+import { activeToken, artwork, effectOn, feature, hasEffect, isIncapacitated, ki, kiAvailable, MODULE,
+  monkLevel, monkRule, monkSave, monkText, optional, turnKey } from "./rules.mjs";
 
 function registerDodge() {
   const id="dlaMonkDodge";
   const data={ name:monkText("Dodge"), img:artwork("open-hand") };
   CONFIG.DND5E.conditionTypes[id]=data;
   CONFIG.statusEffects[id]={...data,id,_id:dnd5e.utils.staticID(`dnd5e${id}`)};
-}
-
-function installMovement(Effect) {
-  const old=Object.getOwnPropertyDescriptor(Effect.prototype,"isSuppressed");
-  if (!old?.get) return;
-  Object.defineProperty(Effect.prototype,"isSuppressed",{...old,get(){
-    if(old.get.call(this))return true;
-    return this.item?.getFlag(MODULE,"monkFeature")==="unarmored-movement"&&hasArmor(this.actor);
-  }});
 }
 
 function rollAid(config,isSave) {
@@ -63,21 +55,24 @@ async function trance(actor) {
   if(!item)return;
   await effectOn(actor,item,"tranquility");
   const effect=hasEffect(actor,"tranquility");
-  if(effect)await effect.setFlag(MODULE,"spellEffect",{key:"sanctuary",source:actor.uuid,dc:8+actor.system.attributes.prof+actor.system.abilities.wis.mod,item:item.uuid});
+  if(effect)await effect.setFlag(MODULE,"spellEffect",{key:"sanctuary",source:actor.uuid,
+    dc:monkSave(item,"wis").dc,item:item.uuid});
 }
 
 async function perfectSelf(combatant) {
   const actor=combatant.actor;
-  if(!actor?.isOwner||!feature(actor,"perfect-self")||combatant.getFlag(MODULE,"perfectSelf")||kiAvailable(actor))return;
+  const item=feature(actor,"perfect-self");
+  if(!actor?.isOwner||!item||combatant.getFlag(MODULE,"perfectSelf")||kiAvailable(actor))return;
   const pool=ki(actor);
   if(!pool)return;
-  await pool.update({"system.uses.spent":Math.max(0,pool.system.uses.max-4)});
+  await pool.update({"system.uses.spent":Math.max(0,pool.system.uses.max-monkRule(item,"kiRestored"))});
   await combatant.setFlag(MODULE,"perfectSelf",true);
 }
 
 export function registerMonk(legacy,waitForAttack) {
   const supported=()=>legacy()&&automationEnabled("monk");
   registerProgression(supported);
+  registerMovement(supported);
   registerStrikes(supported);
   registerActions(supported,waitForAttack,dedicateWeapon);
   registerMonkSpells(supported);
@@ -86,7 +81,6 @@ export function registerMonk(legacy,waitForAttack) {
     if(game.system.id!=="dnd5e")return;
     registerDodge();
     installMartialArts(CONFIG.DND5E.activityTypes.attack.documentClass,supported);
-    installMovement(CONFIG.ActiveEffect.documentClass);
     installRollChoices(CONFIG.Actor.documentClass,CONFIG.Dice.D20Roll,supported);
   });
   Hooks.on("dnd5e.preRollSavingThrowV2",config=>{if(supported())rollAid(config,true);});

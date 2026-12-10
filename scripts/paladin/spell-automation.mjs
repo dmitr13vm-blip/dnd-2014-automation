@@ -4,6 +4,7 @@ import { automationEnabled, passesRule, requirementMode, ruleValue } from "../ru
 import { inheritedRollMode } from "../chat-mode.mjs";
 import { measureWithin, toSceneDistance } from "../geometry.mjs";
 import { attackHits } from "../weapon-combat.mjs";
+import { resolveWorkflowSave } from "../workflow-rules.mjs";
 import { activeToken, confirmRule, enqueue, escape, form, local, noTotalCover, paladinSaveDC, readDocument, registerMovementRule, runOnce,
   select, sendNotice, targetDescriptor, targetTokens, warn } from "./foundry.mjs";
 import { applyDamageWithChoices } from "./reactions.mjs";
@@ -554,9 +555,11 @@ async function sanctuaryTargets(source, targets, message, activity) {
       allowed.push(target);
       continue;
     }
-    const roll = await rollSpellSave(attacker, { ability: "wis", dc: spell.dc, origin: message, activity,
+    const wardItem = readDocument(spell.item) ?? readDocument(spell.activity)?.item;
+    const { ability, dc } = resolveWorkflowSave("sanctuary", wardItem, { ability: "wis", dc: spell.dc });
+    const roll = await rollSpellSave(attacker, { ability, dc, origin: message, activity,
       phase: `sanctuary.${target.uuid}` });
-    if (roll?.total >= spell.dc) allowed.push(target);
+    if (roll?.total >= dc) allowed.push(target);
     else if (await confirmRule(false, "SanctuaryBlocked", { target: target.name }, activity?.item)) allowed.push(target);
     else await sendNotice(source, `<p>${escape(local("SanctuaryBlocked", { target: target.name }))}</p>`, message?.whisper);
   }

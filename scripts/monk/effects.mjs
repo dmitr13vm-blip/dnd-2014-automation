@@ -3,28 +3,30 @@ import { activeToken, escape, noTotalCover, readDocument, targetDescriptor } fro
 import { inheritedRollMode } from "../chat-mode.mjs";
 import { rollSpellSave } from "../paladin/spell-saves.mjs";
 import { chooseValue, planMovement, targetsFor } from "../barbarian/effects.mjs";
-import { monkEffects, flag, dcFor, feature, MODULE, monkText } from "./rules.mjs";
+import { monkEffects, flag, feature, MODULE, monkRollData, monkRule, monkSave, monkText } from "./rules.mjs";
 
 export const creatureOptions = (actor, range, predicate) => targetsFor(actor, range, predicate);
 
-export async function rollEffects(item, target, formula, type, origin) {
-  const roll = await new Roll(formula, item.actor.getRollData()).evaluate();
+export async function rollEffects(item, target, formula, type, origin, data) {
+  const roll = await new Roll(formula, monkRollData(item.actor, data)).evaluate();
   await roll.toMessage({ flavor: item.name, speaker: ChatMessage.getSpeaker({ actor: item.actor }) },
     { messageMode: origin ? inheritedRollMode(origin) : CONFIG.Dice.BasicRoll.getMessageMode() });
   return roll.total;
 }
 
 export async function deal(item, token, formula, type, {
-  save, half=false, origin, ability, damageProperties=[]
+  save, half=false, origin, damageProperties=[], data
 }={}) {
   if (!token?.actor?.isOwner) return;
-  const dc = dcFor(item.actor);
-  const outcome = save ? await rollSpellSave(token, { ability: save, dc, origin, ruleDocument: item }) : null;
+  const config = save ? monkSave(item, save, { half, data }) : {};
+  const { ability, dc, half: halfDamage } = config;
+  const outcome = save ? await rollSpellSave(token, { ability, dc, origin, ruleDocument: item }) : null;
   if (save && !outcome) return;
   const success = !!save && outcome.total >= dc;
-  const evasion = save === "dex" && half && feature(token.actor, "monk-evasion");
-  if ((success && (!half || evasion))) return { success, amount: 0 };
-  const total = await rollEffects(item, token, formula, type, origin);
+  const evasion = ability === "dex" && halfDamage && feature(token.actor, "monk-evasion");
+  if (success && (!halfDamage || evasion)) return { success, amount: 0 };
+  type = monkRule(item, "damageType", type);
+  const total = await rollEffects(item, token, monkRule(item, "damage", formula), type, origin, data);
   const amount = Math.max(0, Math.floor(total * (success || evasion ? .5 : 1)));
   if (amount) await token.actor.applyDamage([{ type, value: amount, properties: new Set(damageProperties) }],
     { isDelta: true, originatingMessage: origin, dlaMonkOrigin: activeToken(item.actor)?.uuid });
@@ -33,7 +35,7 @@ export async function deal(item, token, formula, type, {
 
 export async function healing(item, target, formula) {
   if (!target?.isOwner) return;
-  const amount = Math.max(0, await rollEffects(item, activeToken(target), formula, "healing"));
+  const amount = Math.max(0, await rollEffects(item, activeToken(target), monkRule(item, "healing", formula), "healing"));
   if (amount) await target.applyDamage([{ type: "healing", value: amount }], { only: "healing" });
   return amount;
 }
@@ -75,7 +77,7 @@ export async function shadowTeleport(token, item, approveLight) {
   const grid = token.parent.grid;
   if (!await approveLight(shadowAt(token.parent, token.getCenterPoint(), token))) return false;
   const plan = await token.object.planMovement({ allowedActions: ["blink"], direct: true,
-    maxDistance: toSceneDistance(grid, 60), preventDrop: true });
+    maxDistance: toSceneDistance(grid, monkRule(item, "range")), preventDrop: true });
   if (!plan) return false;
   const destination = token.getCenterPoint(plan.destination);
   if (!await approveLight(shadowAt(token.parent, destination, token))) return false;

@@ -29,23 +29,5 @@
       }
     }
   },
-  "effects": [
-    {
-      "_id": "DlaMb5f89bc9e0c9",
-      "_key": "!items.effects!DlaMdac89e445442.DlaMb5f89bc9e0c9",
-      "name": "Unarmored Movement",
-      "img": "modules/dnd-2014-automation/assets/monk/ki.webp",
-      "type": "base",
-      "transfer": true,
-      "system": {
-        "changes": [
-          {
-            "key": "system.attributes.movement.walk",
-            "value": "@scale.monk.unarmored-movement",
-            "type": "add"
-          }
-        ]
-      }
-    }
-  ]
+  "effects": []
 }

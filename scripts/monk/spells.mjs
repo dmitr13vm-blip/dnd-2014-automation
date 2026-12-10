@@ -2,7 +2,7 @@ import { automationEnabled } from "../rule-config.mjs";
 import { runOnce } from "../paladin/foundry.mjs";
 import { chooseValue } from "../barbarian/effects.mjs";
 import { addItem, monkDocument } from "./progression.mjs";
-import { classItem, ki, kiAvailable, monkLevel, monkText, MODULE, optionalKiCap, turnKey, isOwnTurn } from "./rules.mjs";
+import { classItem, feature, ki, kiAvailable, kiCost, monkLevel, monkRule, monkText, MODULE, optionalKiCap, turnKey, isOwnTurn } from "./rules.mjs";
 
 const SHADOW = new Set(["darkness", "darkvision", "pass-without-trace", "silence"]);
 
@@ -21,7 +21,8 @@ export async function castMonkSpell(actor, key, { cost, scaling=0, bonus=false, 
 }
 
 export async function castDiscipline(item) {
-  const { spell, cost } = item.getFlag(MODULE, "monkDiscipline");
+  const { spell, cost: base } = item.getFlag(MODULE, "monkDiscipline");
+  const cost = kiCost(item, base, "monk-discipline");
   const pool = kiAvailable(item.actor);
   if (pool < cost) {
     ui.notifications.warn(monkText("NotEnoughKi", { amount: cost }));
@@ -29,7 +30,7 @@ export async function castDiscipline(item) {
   }
   const spellItem = await monkDocument(spell);
   if (!spellItem) return;
-  const max = Math.max(cost, Math.min(pool, optionalKiCap(monkLevel(item.actor))));
+  const max = Math.max(cost, Math.min(pool, monkRule(item, "maxKi", optionalKiCap(monkLevel(item.actor)), "monk-discipline")));
   const eligible = spellItem.system.properties.has("scaling") || spellItem.system.activities.some(a =>
     a.type === "save" && (a.damage.parts.some(d => d.scaling?.mode) || String(a.target.affects.count).includes("@")));
   const selection = eligible && max > cost ? await chooseValue(item.name, Array.from({ length: max - cost + 1 }, (_, i) =>
@@ -43,7 +44,7 @@ export function registerMonkSpells(supported) {
     const { item, actor } = activity;
     if (!supported() || !monkSpell(item) || !classItem(actor)) return;
     const source = item.system.identifier;
-    if (SHADOW.has(source)) usage.dlaMonkCast = { cost: 2, recordAction: true };
+    if (SHADOW.has(source)) usage.dlaMonkCast = { cost: kiCost(feature(actor, "shadow-arts"), 2), recordAction: true };
     if (source !== "minor-illusion" && !usage.dlaMonkCast) {
       ui.notifications.warn(monkText("UseDiscipline"));
       return false;

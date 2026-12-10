@@ -1,5 +1,6 @@
 <section class="standard-form scrollable dla-rules" aria-label="{{title}}">
   <p>{{intro}}</p>
+  <input type="search" data-rule-search placeholder="{{searchLabel}}" aria-label="{{searchLabel}}">
   {{#if itemSettings}}
     <div class="form-group">
       <label for="dla-enabled">{{enabledLabel}}</label>
@@ -22,7 +23,7 @@
       <summary>{{sectionsLabel}}</summary>
       {{#each sections}}
         <div class="form-group">
-          <label for="{{name}}">{{label}}</label>
+          <label>{{label}}</label>
           <div class="form-fields">
             <input id="{{name}}" type="checkbox" name="{{name}}" {{checked enabled}}>
           </div>
@@ -30,26 +31,58 @@
       {{/each}}
     </details>
   {{/if}}
+  {{#each panels}}
+    <details data-rule-searchable>
+      <summary>{{title}}</summary>
+      {{#each records}}
+        <details class="dla-native-rule">
+          <summary>{{name}}</summary>
+          <dl>
+            {{#each rows}}
+              <dt>{{label}}</dt><dd>{{value}}</dd>
+            {{/each}}
+          </dl>
+          <div class="form-footer">
+            {{#if edit}}
+              <button type="button" data-action="editNative" data-uuid="{{id}}">{{../../editNative}}</button>
+            {{/if}}
+            {{#if movement}}
+              <button type="button" data-action="movement">{{../../editNative}}</button>
+            {{/if}}
+            {{#if useTemplate}}
+              <button type="button" data-action="saveProfile" data-uuid="{{id}}">{{../../saveTemplate}}</button>
+            {{/if}}
+            {{#if resetTemplate}}
+              <button type="button" data-action="resetProfile" data-profile="{{profileKey}}">{{../../resetTemplate}}</button>
+            {{/if}}
+          </div>
+          {{#if useTemplate}}<p class="hint">{{../../profileIntro}}</p>{{/if}}
+        </details>
+      {{/each}}
+    </details>
+  {{/each}}
   {{#each groups}}
-    <details {{#if ../itemSettings}}open{{/if}}>
+    <details data-rule-searchable data-rule-group="{{key}}" {{#if ../itemSettings}}open{{/if}}>
       <summary>{{title}}</summary>
       {{#each fields}}
         <div class="form-group">
-          <label for="{{name}}">{{label}}</label>
+          <label for="{{id}}">{{label}}</label>
           <div class="form-fields">
             {{#if choices}}
-              <select id="{{name}}" name="{{name}}">
+              <select id="{{id}}" name="{{name}}">
                 {{selectOptions choices selected=value}}
               </select>
             {{else}}
-              <input id="{{name}}" type="{{input}}" name="{{name}}" value="{{value}}" placeholder="{{placeholder}}"
-                {{#if number}}min="{{min}}" max="{{max}}" step="any"{{else}}maxlength="200"{{/if}}>
+              <input id="{{id}}" type="{{input}}" name="{{name}}" value="{{value}}" placeholder="{{placeholder}}"
+                {{#if number}}min="{{min}}" max="{{max}}" step="{{step}}"{{else}}maxlength="200"{{/if}}>
             {{/if}}
           </div>
+          <p class="hint">{{source}}</p>
         </div>
       {{/each}}
     </details>
   {{/each}}
+  <p class="hint">{{ruleHelp}}</p>
   <footer class="form-footer">
     <button type="submit"><i class="fa-solid fa-save" inert></i> {{save}}</button>
   </footer>

@@ -2,6 +2,17 @@ import { automationEnabled, requirementMode, ruleValue } from "../rule-config.mj
 import { confirmRule, escape, form, local, readDocument, select, warn } from "./foundry.mjs";
 import { creatureKind, isMeleeWeapon, MODULE, paladinLevel, smiteDice, spellSlots } from "./rules.mjs";
 
+export function attackModeOf(attack) {
+  const modes = [attack.rolls?.[0]?.options?.attackMode, attack.system?.mode];
+  return modes.find(mode => typeof mode === "string" && (mode === "ranged" || mode.startsWith("thrown")))
+    ?? modes.find(Boolean);
+}
+
+export function isRangedAttack(attack, activity) {
+  const mode = attackModeOf(attack);
+  return mode === "ranged" || mode?.startsWith("thrown") || activity.getActionType(mode)?.startsWith("r");
+}
+
 export async function offerDivineSmite(attack, activity, targets, { untargeted=false }={}) {
   const actor = activity.actor ?? attack.getAssociatedActor?.();
   const feature = actor?.itemTypes?.feat?.find(item => item.system.identifier === "divine-smite");
@@ -12,7 +23,9 @@ export async function offerDivineSmite(attack, activity, targets, { untargeted=f
   const mode = requirementMode(document);
   const unarmed = activity.item?.type === "weapon" && (activity.item.system.identifier === "unarmed-strike"
     || ["natural", "unarmed"].includes(activity.item.system.type?.value));
-  const isMelee = activity.getActionType(attack.system.mode) === "mwak";
+  const ranged = isRangedAttack(attack, activity);
+  if (ranged && !rule("allowRanged")) return;
+  const isMelee = !ranged && activity.getActionType(attack.system.mode) === "mwak";
   const allowedWeapon = (isMelee && isMeleeWeapon(activity.item)) || (isMelee && unarmed && rule("allowUnarmed"))
     || (!isMelee && activity.item?.type === "weapon" && rule("allowRanged"));
   const qualified = paladinLevel(actor) >= rule("minimumLevel");

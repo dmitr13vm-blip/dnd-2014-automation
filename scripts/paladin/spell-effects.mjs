@@ -4,6 +4,8 @@ import { toSceneDistance } from "../geometry.mjs";
 import { MODULE, isMeleeWeapon } from "./rules.mjs";
 import { activeToken, form, local, readDocument, select, sendNotice, targetTokens, warn } from "./foundry.mjs";
 import { rollSpellSave } from "./spell-saves.mjs";
+import { attackModeOf, isRangedAttack } from "./smite.mjs";
+import { resolveWorkflowSave } from "../workflow-rules.mjs";
 
 const SMITES = {
   "searing-smite": { type: "fire", sides: 6, base: 1, scaling: true },
@@ -54,8 +56,9 @@ export async function resolveCompelledDuel(activity, message, target, concentrat
   if (!effect?.statuses.has(CONFIG.specialStatusEffects.CONCENTRATING) || !target.actor.isOwner
     || !source || target === source || source.parent !== target.parent) return;
   if (!message.getFlag(MODULE, "ruleTargets") && !passesRule(targetTokens(source, radius).includes(target), item)) return;
-  const dc = actor.classes?.paladin?.spellcasting?.save ?? actor.system.abilities.cha.dc;
-  const save = await rollSpellSave(target, { ability: "wis", dc, origin: message, activity });
+  const { ability, dc } = resolveWorkflowSave("compelled-duel", item, { ability: "wis",
+    dc: actor.classes?.paladin?.spellcasting?.save ?? actor.system.abilities.cha.dc });
+  const save = await rollSpellSave(target, { ability, dc, origin: message, activity });
   if (!save) return;
   if (save.total >= dc) await actor.endConcentration(effect.id);
   else await targetEffect(target, actor, {
@@ -75,7 +78,8 @@ function pendingSmite(message, untargeted) {
   const rule = SMITES[pending?.spell];
   if (!rule || pending.expires <= game.time.worldTime || !actor.effects.has(pending.effect)
     || !automationEnabled("spells", readDocument(pending.item) ?? actor)) return null;
-  if (!rule.ranged && (!isMeleeWeapon(activity.item) || activity.getActionType(message.system.mode) !== "mwak")) return null;
+  if (!rule.ranged && (!isMeleeWeapon(activity.item) || isRangedAttack(message, activity)
+    || activity.getActionType(attackModeOf(message)) !== "mwak")) return null;
   const resolution = message.getFlag(MODULE, "paladinAttackResolution");
   const targets = (message.system.evaluatedTargets ?? []).filter(target => !resolution?.misses.includes(target.token)
     && (!target.isMiss || resolution?.hits.includes(target.token)));
@@ -124,18 +128,21 @@ function resolvedEffect(pending, actor, name, status) {
   };
 }
 
-function spellRider(pending, rule) {
+function spellRider(actor, pending, rule) {
   if (!rule.type) return;
   const dice = rule.base + (rule.scaling ? pending.scaling : 0);
-  return { parts: [`${dice}d${rule.sides}`], data: {},
-    options: { type: rule.type, types: [rule.type], properties: ["mgc"] } };
+  const item = readDocument(pending.item) ?? actor;
+  const type = ruleValue(pending.spell, "damageType", item, rule.type);
+  const formula = ruleValue(pending.spell, "hitDamage", item, `${dice}d${rule.sides}`);
+  return { parts: [formula], data: { ...actor.getRollData(), dice, scaling: pending.scaling },
+    options: { type, types: [type], properties: ["mgc"] } };
 }
 
 export function prepareSpellRider(attack, targets, { untargeted=false }={}) {
   const data = pendingSmite(attack, untargeted);
   if (!data || (targets.length !== 1 && !untargeted)) return;
   const target = targets[0];
-  return { ...data, target, roll: spellRider(data.pending, data.rule) };
+  return { ...data, target, roll: spellRider(data.actor, data.pending, data.rule) };
 }
 
 export async function resolveSpellHit(message, victim) {
@@ -161,9 +168,10 @@ export async function resolveSpellHit(message, victim) {
   if (!rule.save) return;
   const large = ["lg", "huge", "grg"].includes(victim.system.traits.size);
   const advantage = pending.spell === "ensnaring-strike" && large;
-  const save = await rollSpellSave(target, { ability: rule.save, dc: pending.dc, origin: message, ruleDocument: item, advantage });
+  const { ability, dc } = resolveWorkflowSave(pending.spell, item ?? actor, { ability: rule.save, dc: pending.dc });
+  const save = await rollSpellSave(target, { ability, dc, origin: message, ruleDocument: item, advantage });
   if (!save) return;
-  if (save.total < pending.dc) {
+  if (save.total < dc) {
     if (rule.status === "prone") {
       await victim.toggleStatusEffect("prone", { active: true });
       await sendNotice(actor, `<p>${local("ThunderPush")}</p>`);
@@ -201,7 +209,7 @@ export async function processSpellTurn(actor) {
   for (const effect of spellMarks(actor)) {
     const mark = effect.getFlag(MODULE, "spellMark");
     const caster = readDocument(mark.actor);
-    if (!caster?.effects.has(mark.effect) || game.time.worldTime >= mark.expires) {
+    if (effect.duration?.expired || !caster?.effects.has(mark.effect) || game.time.worldTime >= mark.expires) {
       await actor.deleteEmbeddedDocuments("ActiveEffect", [effect.id]);
       continue;
     }
@@ -209,10 +217,11 @@ export async function processSpellTurn(actor) {
     if (mark.spell === "searing-smite") {
       const token = activeToken(actor);
       const combat = game.combats.active;
-      const save = token ? await rollSpellSave(token, { ability: "con", dc: mark.dc, ruleDocument: item, phase:
+      const { ability, dc } = resolveWorkflowSave(mark.spell, item, { ability: "con", dc: mark.dc });
+      const save = token ? await rollSpellSave(token, { ability, dc, ruleDocument: item, phase:
         `${effect.id}.${combat?.id}.${combat?.round}.${combat?.turn}` }) : null;
       if (!save) continue;
-      if (save.total >= mark.dc) {
+      if (save.total >= dc) {
         await actor.deleteEmbeddedDocuments("ActiveEffect", [effect.id]);
         await caster.endConcentration(mark.effect);
         continue;
@@ -220,11 +229,12 @@ export async function processSpellTurn(actor) {
       const formula = ruleValue(mark.spell, "burn", item);
       const damage = await new Roll(formula, caster.getRollData()).evaluate();
       await damage.toMessage({ flavor: local("SpellEffect.searing-smite") });
-      await actor.applyDamage([{ type: "fire", value: damage.total }], { only: "damage" });
+      await actor.applyDamage([{ type: ruleValue(mark.spell, "damageType", item), value: damage.total }], { only: "damage" });
     } else if (mark.spell === "ensnaring-strike") {
-      const damage = await new Roll(`${1 + mark.scaling}d6`).evaluate();
+      const formula = ruleValue(mark.spell, "ongoingDamage", item, `${1 + mark.scaling}d6`);
+      const damage = await new Roll(formula, { ...caster.getRollData(), scaling: mark.scaling }).evaluate();
       await damage.toMessage({ flavor: local("SpellEffect.ensnaring-strike") });
-      await actor.applyDamage([{ type: "piercing", value: damage.total }], { only: "damage" });
+      await actor.applyDamage([{ type: ruleValue(mark.spell, "damageType", item), value: damage.total }], { only: "damage" });
     }
   }
 }
@@ -235,9 +245,11 @@ export async function endSpellTurn(actor) {
     if (data.spell === "blinding-smite") {
       const token = activeToken(actor);
       const combat = game.combats.active;
-      const save = token ? await rollSpellSave(token, { ability: "con", dc: data.dc, ruleDocument: readDocument(data.item), phase:
+      const item = readDocument(data.item);
+      const { ability, dc } = resolveWorkflowSave(data.spell, item, { ability: "con", dc: data.dc });
+      const save = token ? await rollSpellSave(token, { ability, dc, ruleDocument: item, phase:
         `${effect.id}.${combat?.id}.${combat?.round}.${combat?.turn}` }) : null;
-      if (save?.total >= data.dc) await effect.delete();
+      if (save?.total >= dc) await effect.delete();
     }
     if (data.spell === "staggering-smite") {
       if (data.passedTurn) await effect.delete();

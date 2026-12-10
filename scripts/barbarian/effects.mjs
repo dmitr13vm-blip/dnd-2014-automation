@@ -3,6 +3,8 @@ import { MODULE } from "../paladin/rules.mjs";
 import { rollSpellSave } from "../paladin/spell-saves.mjs";
 import { measureWithin, toSceneDistance } from "../geometry.mjs";
 import { inheritedRollMode } from "../chat-mode.mjs";
+import { resolveWorkflowSave } from "../workflow-rules.mjs";
+import { ruleValue } from "../rule-config.mjs";
 import { saveDC, setting, statusEffect } from "./rules.mjs";
 
 export function targetsFor(actor, radius, predicate=()=>true) {
@@ -58,15 +60,21 @@ export async function featRollMark(item, token, key, value, changes=[], statuses
   return (await token.actor.createEmbeddedDocuments("ActiveEffect", [data]))[0];
 }
 
-export async function damageRoll(item, token, formula, type, { save, ability="con", half=false, origin }={}) {
+export function barbarianSave(item, ability, { dcAbility="con", half, group=item.system.identifier }={}) {
+  return resolveWorkflowSave(group, item, { ability, dc: saveDC(item.actor, dcAbility), half });
+}
+
+export async function damageRoll(item, token, formula, type, { save, ability="con", half=false, origin, group=item.system.identifier }={}) {
   const actor = item.actor;
-  const roll = await new Roll(formula, actor.getRollData()).evaluate();
+  const roll = await new Roll(ruleValue(group, "damage", item, formula), actor.getRollData()).evaluate();
+  type = ruleValue(group, "damageType", item, type);
   const mode = origin ? inheritedRollMode(origin) : CONFIG.Dice.BasicRoll.getMessageMode();
   await roll.toMessage({ flavor: item.name, speaker: ChatMessage.getSpeaker({ actor }) }, { messageMode: mode });
-  const check = save && await rollSpellSave(token, { ability: save, dc: saveDC(actor, ability), origin, ruleDocument: item });
+  const checkConfig = save && barbarianSave(item, save, { dcAbility: ability, half, group });
+  const check = save && await rollSpellSave(token, { ability: checkConfig.ability, dc: checkConfig.dc, origin, ruleDocument: item });
   if (save && !check) return 0;
-  const saved = save && check.total >= saveDC(actor, ability);
-  const damage = Math.floor(roll.total * (saved ? half ? 0.5 : 0 : 1));
+  const saved = save && check.total >= checkConfig.dc;
+  const damage = Math.floor(roll.total * (saved ? checkConfig.half ? 0.5 : 0 : 1));
   if (damage > 0) await token.actor.applyDamage([{ type, value: damage }], { isDelta: true, originatingMessage: origin, dlaBarbarianSecondary: true });
   return damage;
 }

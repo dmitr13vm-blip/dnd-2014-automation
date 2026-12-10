@@ -1,4 +1,5 @@
 import { automationEnabled, requirementMode, ruleValue } from "../rule-config.mjs";
+import { resolveWorkflowSave } from "../workflow-rules.mjs";
 import { moduleText } from "../content-language.mjs";
 import { activeToken, escape, form, sendNotice } from "../paladin/foundry.mjs";
 import { MODULE } from "../paladin/rules.mjs";
@@ -9,7 +10,8 @@ import { isIncapacitated, isOwnTurn, turnKey } from "../barbarian/rules.mjs";
 export { MODULE, isIncapacitated, isOwnTurn, turnKey, activeToken, noteSpent };
 export const PACK = `${MODULE}.monk-2014`;
 export const monkText = (key, data) => moduleText(`Monk.${key}`, data);
-export const monkRule = (item, name, native) => ruleValue("monk", name, item, native);
+export const monkRule = (item, name, native, group=item?.system.identifier) => ruleValue(group, name, item, native);
+export const kiCost = (item, native, group) => monkRule(item, "kiCost", native, group);
 export const artwork = (key="ki") => `modules/${MODULE}/assets/monk/${key}.webp`;
 
 export function classItem(actor) {
@@ -28,13 +30,25 @@ export function feature(actor, key) {
 
 export const ki = actor => feature(actor, "ki");
 export const kiAvailable = actor => Math.max(0, ki(actor)?.system.uses?.value ?? 0);
-export const dcFor = actor => 8 + actor.system.attributes.prof + actor.system.abilities.wis.mod;
+export function monkRollData(actor, extra={}) {
+  return { ...actor.getRollData(), monkLevel: monkLevel(actor), martialArtsDie: maDie(actor), ...extra };
+}
+
+export function monkSave(item, ability, { half, abilityField, data }={}) {
+  const actor = item.actor;
+  const dcAbility = monkRule(item, "dcAbility", "wis");
+  return resolveWorkflowSave(item.system.identifier, item, {
+    ability, dc: 8 + actor.system.attributes.prof + actor.system.abilities[dcAbility].mod,
+    half, abilityField, data: monkRollData(actor, data)
+  });
+}
 export const actionData = activity => activity.item.getFlag(MODULE, "monkActions")?.[activity.id];
 export const optionalKiCap = level => level >= 17 ? 6 : level >= 13 ? 5 : level >= 9 ? 4 : level >= 5 ? 3 : 0;
 
 export function maDie(actor) {
   const level = monkLevel(actor);
-  const size = Number(actor.system.scale?.monk?.["martial-arts"]);
+  const scale = actor.system.scale?.monk?.["martial-arts"];
+  const size = Number(scale?.value ?? scale);
   return size || (level >= 17 ? 10 : level >= 11 ? 8 : level >= 5 ? 6 : 4);
 }
 
@@ -43,6 +57,11 @@ export function hasArmor(actor) {
 }
 
 export const weaponKey = item => item?.system.type?.baseItem || item?.system.identifier;
+export const standardWeapon = item => item.type === "weapon" && !!item.system.identifier
+  && item.getFlag(MODULE, "legacyWeapon") === item.system.identifier && item.system.identifier !== "unarmed-strike";
+export const dedicatedCandidate = item => ["simpleM", "simpleR", "martialM", "martialR"].includes(item.system.type?.value)
+  && item.system.proficiencyMultiplier > 0 && !item.getFlag(MODULE, "monkWeapon")
+  && !item.system.properties?.has("hvy") && !item.system.properties?.has("spc");
 export const unarmed = item => ["unarmed-strike", "monk-unarmed-strike", "astral-arms-strike"].includes(item?.system.identifier);
 export const kensei = (actor, item) => (actor?.getFlag(MODULE, "kenseiWeapons") ?? []).includes(weaponKey(item));
 

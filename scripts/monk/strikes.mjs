@@ -3,8 +3,8 @@ import { inheritedRollMode } from "../chat-mode.mjs";
 import { escape, readDocument, runOnce } from "../paladin/foundry.mjs";
 import { rollSpellSave } from "../paladin/spell-saves.mjs";
 import { deal, shove, visibleAdjacent } from "./effects.mjs";
-import { activeToken, dcFor, effectOn, feature, flag, hasEffect, isOwnTurn, kensei, kiAvailable, maDie, MODULE,
-  monkEffects, monkLevel, monkText, optional, spendKi, statusChange, turnKey, unarmed, useMartialArts } from "./rules.mjs";
+import { activeToken, effectOn, feature, flag, hasEffect, isOwnTurn, kensei, kiAvailable, kiCost, maDie, MODULE,
+  monkEffects, monkLevel, monkRollData, monkRule, monkSave, monkText, optional, spendKi, statusChange, turnKey, unarmed, useMartialArts } from "./rules.mjs";
 
 const DRAGON_TYPES = ["acid","cold","fire","lightning","poison"];
 const flags = context => ({ [MODULE]: { monkAttack: context } });
@@ -26,7 +26,7 @@ export function recordMonkAttack(attack, activity) {
     if (!parry || !unarmed(activity.item) || !actor.itemTypes.weapon.some(item => item.system.equipped
       && item.system.type.value.endsWith("M") && kensei(actor, item))) return;
     await effectOn(actor, parry, "agile-parry", { phase: "start", seconds: 6,
-      changes: [statusChange("system.attributes.ac.bonus", 2)] });
+      changes: [statusChange("system.attributes.ac.bonus", monkRule(parry, "ac"))] });
   });
 }
 
@@ -121,18 +121,19 @@ export async function resolveMonkMiss(attack, activity, records, total) {
     if (result?.length) return [];
   }
   const focus = feature(actor, "focused-aim");
-  const pool = Math.min(3, kiAvailable(actor));
+  const pool = Math.min(monkRule(focus, "maxKi", 3), kiAvailable(actor));
+  const bonus = monkRule(focus, "bonus", 2);
   if (!focus || !pool || natural === 1) return [];
   const amount = Number(await chooseValue(focus.name, Array.from({ length: pool }, (_, i) =>
-    [String(i+1), monkText("FocusChoice", { cost:i+1, bonus:2*(i+1), total:total+2*(i+1) })])));
+    [String(i+1), monkText("FocusChoice", { cost:i+1, bonus:bonus*(i+1), total:total+bonus*(i+1) })])));
   if (!amount || !await spendKi(actor, amount, context.activation ?? "action")) return [];
-  const hits = misses.filter(row => total + 2*amount >= row.ac).map(row => row.token);
-  await attack.setFlag(MODULE, "monkFocus", { amount, total: total + 2*amount });
+  const hits = misses.filter(row => total + bonus*amount >= row.ac).map(row => row.token);
+  await attack.setFlag(MODULE, "monkFocus", { amount, total: total + bonus*amount });
   return hits;
 }
 
-function rider(formula, type, properties=[]) {
-  return { parts: [formula], data: {}, options: { type, types: [type], properties } };
+function rider(formula, type, properties=[], data={}) {
+  return { parts: [formula], data, options: { type, types: [type], properties } };
 }
 
 export async function monkRiders(attack, activity, targets, untargeted) {
@@ -140,7 +141,7 @@ export async function monkRiders(attack, activity, targets, untargeted) {
   if (!feature(actor, "martial-arts") || (!targets.length && !untargeted)) return { rolls: [] };
   const context = attack.getFlag(MODULE, "monkAttack") ?? {};
   const turn = turnKey(actor);
-  const die = maDie(actor);
+  const rollData = monkRollData(actor);
   const isUnarmed = unarmed(item);
   const astral = item.system.identifier === "astral-arms-strike" && hasEffect(actor, "astral-arms");
   const magic = feature(actor, "ki-empowered-strikes") ? ["mgc"] : [];
@@ -158,31 +159,35 @@ export async function monkRiders(attack, activity, targets, untargeted) {
   let charge = 0;
   let events = [];
   const eligible = key => actor.getFlag(MODULE, `monkOnce.${key}`) !== turn;
-  const available = () => kiAvailable(actor) > charge;
+  const available = cost => kiAvailable(actor) >= charge + cost;
   const fangs = isUnarmed && feature(actor, "fangs-of-the-fire-snake");
-  if (fangs && hasEffect(actor, "fire-fangs") && available() && await optional(fangs, "ExtraFire")) {
-    rolls.push(rider("1d10", "fire", magic));
-    charge++;
+  const fangsCost = monkRule(fangs, "extraCost", 1);
+  if (fangs && hasEffect(actor, "fire-fangs") && available(fangsCost) && await optional(fangs, "ExtraFire")) {
+    rolls.push(rider(monkRule(fangs,"damage"), monkRule(fangs,"damageType"), magic, rollData));
+    charge += fangsCost;
   }
   if (kensei(actor, item) && activity.getActionType(attack.system.mode) === "rwak" && hasEffect(actor, "kensei-shot")) {
-    rolls.push(rider("1d4", baseType));
+    rolls.push(rider(monkRule(feature(actor,"path-of-the-kensei"),"damage","1d4"), baseType, [], rollData));
   }
   const blade = feature(actor, "one-with-the-blade");
-  if (blade && kensei(actor, item) && eligible("deft") && available() && await optional(blade, "Deft")) {
-    rolls.push(rider(`1d${die}`, baseType, ["mgc"]));
+  const bladeCost = kiCost(blade, 1);
+  if (blade && kensei(actor, item) && eligible("deft") && available(bladeCost) && await optional(blade, "Deft")) {
+    rolls.push(rider(monkRule(blade,"damage"), baseType, ["mgc"], rollData));
     keys.push("deft");
-    charge++;
+    charge += bladeCost;
   }
-  if (astral && isOwnTurn(actor) && hasEffect(actor, "astral-visage") && feature(actor, "body-of-astral-self") && eligible("astralBody")) {
-    rolls.push(rider(`1d${die}`, "force", magic));
+  const body = feature(actor, "body-of-astral-self");
+  if (astral && isOwnTurn(actor) && hasEffect(actor, "astral-visage") && body && eligible("astralBody")) {
+    rolls.push(rider(monkRule(body,"damage"), monkRule(body,"damageType"), magic, rollData));
     keys.push("astralBody");
   }
   const harm = feature(actor, "hand-of-harm");
   const free = context.flurry && feature(actor, "flurry-of-healing-and-harm");
-  if (harm && isUnarmed && eligible("harm") && (free || available()) && await optional(harm, "Harm")) {
-    rolls.push(rider(`1d${die} + ${actor.system.abilities.wis.mod}`, "necrotic", magic));
+  const harmCost = kiCost(harm, 1);
+  if (harm && isUnarmed && eligible("harm") && (free || available(harmCost)) && await optional(harm, "Harm")) {
+    rolls.push(rider(monkRule(harm,"damage"), monkRule(harm,"damageType"), magic, rollData));
     keys.push("harm");
-    if (!free) charge++;
+    if (!free) charge += harmCost;
     if (feature(actor, "physicians-touch") && targets[0]) events.push({ key: "mercy-poison", token: targets[0].token });
   }
   return { rolls, replace, async commit() {
@@ -205,13 +210,13 @@ export async function handleMonkHit(attack, activity, targets) {
   const key = { token: target.token };
   const events = [];
   const stun = feature(actor, "stunning-strike");
-  if (stun && activity.getActionType(attack.system.mode) === "mwak" && kiAvailable(actor)
-    && await optional(stun, "StunTarget", { target: target.name }) && await spendKi(actor, 1, context.activation ?? "action")) {
+  if (stun && activity.getActionType(attack.system.mode) === "mwak" && kiAvailable(actor)>=kiCost(stun)
+    && await optional(stun, "StunTarget", { target: target.name }) && await spendKi(actor, kiCost(stun), context.activation ?? "action")) {
     events.push({ ...key, key: "stun" });
   }
   const palm = feature(actor, "quivering-palm");
-  if (palm && unarmed(activity.item) && kiAvailable(actor)>=3 && await optional(palm, "MarkPalm", { target: target.name })
-    && await spendKi(actor, 3, context.activation ?? "action")) events.push({ ...key, key: "palm" });
+  if (palm && unarmed(activity.item) && kiAvailable(actor)>=kiCost(palm) && await optional(palm, "MarkPalm", { target: target.name })
+    && await spendKi(actor, kiCost(palm), context.activation ?? "action")) events.push({ ...key, key: "palm" });
   const technique = feature(actor, "open-hand-technique");
   if (technique && context.flurry) {
     const selected = await chooseValue(technique.name, ["prone","push","no-reactions"].map(key => [key, monkText(`OpenHand.${key}`)]));
@@ -246,10 +251,11 @@ async function processHitEffects(attack) {
       const mark = await effectOn(target.actor,item,"quivering-palm",{seconds:86400*monkLevel(actor),fields:{token}});
       if (mark) await actor.setFlag(MODULE, "monkPalm", target.uuid);
     } else if (key === "stun" || key === "prone" || key === "push") {
-      const dc = dcFor(actor);
-      const save = await rollSpellSave(target, { ability: key==="stun" ? "con" : key==="prone" ? "dex" : "str", dc, origin:attack, ruleDocument:item });
+      const { ability, dc } = monkSave(item, key==="stun" ? "con" : key==="prone" ? "dex" : "str",
+        { abilityField: key==="stun" ? "saveAbility" : `${key}Ability` });
+      const save = await rollSpellSave(target, { ability, dc, origin:attack, ruleDocument:item });
       if (!save || save.total >= dc) continue;
-      if (key === "push") await shove(source, target, 15, false, item.name);
+      if (key === "push") await shove(source, target, monkRule(item,"distance"), false, item.name);
       else {
         const status = key==="stun" ? "stunned" : "prone";
         if (!target.actor.system.traits.ci.value.has(status)) {

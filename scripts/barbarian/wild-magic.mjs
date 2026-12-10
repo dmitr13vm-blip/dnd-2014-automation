@@ -1,11 +1,12 @@
+import { ruleValue } from "../rule-config.mjs";
 import { measureWithin } from "../geometry.mjs";
 import { activeToken, availableUses, escape, readDocument, runOnce, sendNotice, spendUses } from "../paladin/foundry.mjs";
 import { MODULE } from "../paladin/rules.mjs";
 import { rollSpellSave } from "../paladin/spell-saves.mjs";
-import { chooseValue, chooseTarget, chooseTargets, damageRoll, featRollMark, planMovement, targetsFor, temporaryHP } from "./effects.mjs";
+import { barbarianSave, chooseValue, chooseTarget, chooseTargets, damageRoll, featRollMark, planMovement, targetsFor, temporaryHP } from "./effects.mjs";
 import { enchantThrown } from "./paths.mjs";
 import { attainedRageState } from "./rage.mjs";
-import { add, feature, rageState, saveDC, setting, statusEffect, turnKey } from "./rules.mjs";
+import { add, feature, rageState, setting, statusEffect, turnKey } from "./rules.mjs";
 
 export const SURGES = [1, 2, 3, 4, 5, 6, 7, 8];
 const AWARENESS = "barbarianAwareness";
@@ -45,15 +46,15 @@ export async function triggerWildSurge(item, result=rageState(item.actor)?.surge
   const source = activeToken(actor);
   if (!source || repeat && ![2, 3, 8].includes(result)) return;
   if (result === 1) {
-    const targets = await chooseTargets(item, targetsFor(actor, 30, token => token !== source), Number.POSITIVE_INFINITY);
-    for (const token of targets) if (token.actor.isOwner) await damageRoll(item, token, "1d12", "necrotic", { save: "con" });
-    const extra = await new Roll("1d12").evaluate();
+    const targets = await chooseTargets(item, targetsFor(actor, ruleValue("wild-tendrils", "range", item), token => token !== source), Number.POSITIVE_INFINITY);
+    for (const token of targets) if (token.actor.isOwner) await damageRoll(item, token, "1d12", "necrotic", { save: "con", group: "wild-tendrils" });
+    const extra = await new Roll(ruleValue("wild-tendrils", "tempHP", item), actor.getRollData()).evaluate();
     await extra.toMessage({ flavor: item.name }, { messageMode: CONFIG.Dice.BasicRoll.getMessageMode() });
     await temporaryHP(actor, extra.total);
   } else if (result === 2) {
     await planMovement(source, 30, { allowedActions: ["blink"], name: item.name });
   } else if (result === 3) {
-    const target = await chooseTarget(item, 30);
+    const target = await chooseTarget(item, ruleValue("wild-spirit", "range", item));
     if (target) {
       const { x, y } = target.getCenterPoint();
       await attainedRageState(actor, { wildBurst: { x, y, elevation: target.elevation, scene: source.parent.id, turn: turnKey(actor) } });
@@ -67,12 +68,12 @@ export async function triggerWildSurge(item, result=rageState(item.actor)?.surge
       await enchantThrown(weapon, item, state, { light: true });
     }
   } else if (result === 8) {
-    const token = await chooseTarget(item, 30, target => target !== source);
+    const token = await chooseTarget(item, ruleValue("wild-light", "range", item), target => target !== source);
     if (!token?.actor?.isOwner) return;
-    const dc = saveDC(actor, "con");
-    const save = await rollSpellSave(token, { ability: "con", dc, ruleDocument: item });
+    const { ability, dc } = barbarianSave(item, "con", { group: "wild-light" });
+    const save = await rollSpellSave(token, { ability, dc, ruleDocument: item });
     if (save && save.total < dc) {
-      await damageRoll(item, token, "1d6", "radiant");
+      await damageRoll(item, token, "1d6", "radiant", { group: "wild-light" });
       if (!token.actor.system.traits.ci.value.has("blinded")) {
         await featRollMark(item, token, "barbarianWildBlind", {}, [], ["blinded"]);
       }
@@ -89,8 +90,8 @@ export async function burstAtTurnEnd(actor, source) {
   const center = { ...burst, parent: source.parent, getCenterPoint: () => burst,
     getSize: () => ({ width: 0, height: 0 }), getOccupiedGridSpaceOffsets: () => [] };
   for (const token of source.parent.tokens) {
-    if (token.actor?.isOwner && measureWithin(center, token, 5)) {
-      await damageRoll(item, token, "1d6", "force", { save: "dex" });
+    if (token.actor?.isOwner && measureWithin(center, token, ruleValue("wild-spirit", "radius", item))) {
+      await damageRoll(item, token, "1d6", "force", { save: "dex", group: "wild-spirit" });
     }
   }
 }
@@ -177,6 +178,6 @@ export function wildThorns(victim, attacker, message) {
   const item = feature(victim.actor, "wild-surge");
   const state = rageState(victim.actor);
   if (item && state?.surge === 5 && attacker?.actor?.isOwner && attacker !== victim) {
-    return damageRoll(item, attacker, "1d6", "force", { origin: message });
+    return damageRoll(item, attacker, "1d6", "force", { origin: message, group: "wild-retribution" });
   }
 }

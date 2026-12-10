@@ -2,6 +2,7 @@ import { registerActivityVisuals } from "./activity-visuals.mjs";
 import { registerTurnActions } from "./paladin/turn-actions.mjs";
 import { registerCastingRequirements } from "./paladin/casting-components.mjs";
 import { registerRuleSettings } from "./rule-settings.mjs";
+import { registerEffectProfiles } from "./effect-profiles.mjs";
 import { automationEnabled, requirementMode } from "./rule-config.mjs";
 import { registerGearDetails } from "./gear-details.mjs";
 import { registerAppearanceHooks } from "./item-appearance.mjs";
@@ -167,6 +168,7 @@ Hooks.once("init", () => {
     refreshGraphics();
     saveSheets.queue();
   });
+  registerEffectProfiles();
   registerChatModeCompatibility();
   Hooks.on("dnd5e.preRollSavingThrowV2", (config, _dialog, message) => {
     if (!enabled()) return;

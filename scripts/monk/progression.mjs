@@ -2,7 +2,7 @@ import { contentLanguage } from "../content-language.mjs";
 import { openNativeSubclass } from "../paladin/starting-options.mjs";
 import { form, runOnce } from "../paladin/foundry.mjs";
 import { chooseValue } from "../barbarian/effects.mjs";
-import { classItem, feature, MODULE, monkLevel, monkText, PACK, weaponKey } from "./rules.mjs";
+import { classItem, dedicatedCandidate, feature, MODULE, monkLevel, monkText, PACK, standardWeapon, weaponKey } from "./rules.mjs";
 
 const ARMOR = "unarmoredMonk";
 const GEAR = `${MODULE}.equipment-2014`;
@@ -52,8 +52,8 @@ async function grantGear(actor) {
   const dart = withKey("dart");
   const kits = ["dungeoneers-pack", "explorers-pack"].map(withKey).filter(Boolean);
   if (!sword || !dart || !kits.length) return;
-  const weapons = documents.filter(item => item.type === "weapon" && ["simpleM", "simpleR"].includes(item.system.type.value)
-    && item.system.identifier !== "unarmed-strike").sort((a, b) => a.name.localeCompare(b.name, contentLanguage()));
+  const weapons = documents.filter(item => standardWeapon(item) && ["simpleM", "simpleR"].includes(item.system.type.value))
+    .sort((a, b) => a.name.localeCompare(b.name, contentLanguage()));
   const weaponId = await chooseValue(monkText("GearWeapon"), [sword, ...weapons].map(item => [item.id, item.name]));
   if (!weaponId) return;
   const packId = await chooseValue(monkText("GearPack"), kits.map(item => [item.id, item.name]));
@@ -92,17 +92,20 @@ async function offerOptions(actor) {
 export async function dedicateWeapon(actor) {
   const item = feature(actor, "dedicated-weapon");
   if (!item) return;
-  const choices = actor.itemTypes.weapon.filter(weapon => weapon.system.proficiency?.hasProficiency && !weapon.getFlag(MODULE, "monkWeapon")
-    && !weapon.system.properties.has("hvy") && !weapon.system.properties.has("spc")
-    && ["simpleM", "simpleR", "martialM", "martialR"].includes(weapon.system.type.value));
+  const current = actor.getFlag(MODULE, "monkDedicatedWeapon");
+  const choices = actor.itemTypes.weapon.filter(weapon => dedicatedCandidate(weapon) && weapon.id !== current);
+  if (!choices.length) {
+    ui.notifications.info(monkText("NoDedicatedWeapons"));
+    return;
+  }
   const selected = await chooseValue(item.name, choices.map(item => [item.id, item.name]));
   if (selected) await actor.setFlag(MODULE, "monkDedicatedWeapon", selected);
 }
 
-async function chooseKenseiWeapons(actor, reset=false) {
+async function chooseKenseiWeapons(actor) {
   const item = feature(actor, "path-of-the-kensei");
   if (!item) return;
-  const weapons = (await game.packs.get(GEAR)?.getDocuments() ?? []).filter(weapon => weapon.type === "weapon"
+  const weapons = (await game.packs.get(GEAR)?.getDocuments() ?? []).filter(weapon => standardWeapon(weapon)
     && !weapon.system.properties.has("spc") && (!weapon.system.properties.has("hvy") || weaponKey(weapon) === "longbow")
     && !["unarmed-strike", "net"].includes(weapon.system.identifier));
   const picks = [...(actor.getFlag(MODULE, "kenseiWeapons") ?? [])];
@@ -117,9 +120,8 @@ async function chooseKenseiWeapons(actor, reset=false) {
     await actor.setFlag(MODULE, "kenseiWeapons", picks.slice());
   }
   if (picks.length) {
-    const type = key => weapons.find(weapon => weaponKey(weapon) === key)?.system.type.value;
     const profs = [...actor.system.traits.weaponProf.value];
-    const extra = picks.map(key => `${type(key)?.startsWith("simple") ? "sim" : "mar"}:${key}`);
+    const extra = picks.filter(key => weapons.some(weapon => weaponKey(weapon) === key));
     if (extra.some(key => !profs.includes(key))) await actor.update({ "system.traits.weaponProf.value": [...new Set([...profs, ...extra])] });
   }
 }

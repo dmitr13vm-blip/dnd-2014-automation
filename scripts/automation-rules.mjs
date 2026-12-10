@@ -1,4 +1,22 @@
+import { DISCIPLINE_PROFILE, MONK_RULES } from "./monk/rule-profiles.mjs";
+
+const spellSave = ability => ({
+  saveAbility: { type: "ability", default: ability },
+  dcAbility: { type: "ability", default: null },
+  saveDC: { type: "formulaNumber", default: null }
+});
+const smiteDamage = type => ({
+  hitDamage: { type: "formula", default: null },
+  damageType: { type: "damage", default: type }
+});
+const damageRule = (formula, type) => ({
+  damage: { type: "formula", default: formula },
+  damageType: { type: "damage", default: type }
+});
+
 export const AUTOMATION_RULES = {
+  ...MONK_RULES,
+  "monk-discipline": DISCIPLINE_PROFILE,
   ancestry: { teleportDistance: { type: "number", min: 0, max: 120, default: 30 } },
   "elemental-adept": {
     minimum: { type: "number", min: 1, max: 12, default: 2 },
@@ -35,6 +53,21 @@ export const AUTOMATION_RULES = {
     spikedDamage: { type: "number", min: 0, max: 100, default: 3 },
     spiritShield: { type: "formula", default: null }
   },
+  "infectious-fury": { ...damageRule("2d12", "psychic"), ...spellSave("wis") },
+  "intimidating-presence": spellSave("wis"),
+  "totem-14-elk": { ...damageRule("1d12 + @abilities.str.mod", "bludgeoning"), ...spellSave("str") },
+  "storm-desert": damageRule(null, "fire"),
+  "storm-sea": { ...damageRule(null, "lightning"), ...spellSave("dex"), halfOnSave: { type: "boolean", default: true } },
+  "storm-retaliation": { ...damageRule(null, "fire"), ...spellSave("dex") },
+  "storm-sea-retaliation": spellSave("str"),
+  "storm-tundra": spellSave("str"),
+  "wild-tendrils": { ...damageRule("1d12", "necrotic"), ...spellSave("con"),
+    range: { type: "number", min: 0, max: 1000, default: 30 }, tempHP: { type: "formula", default: "1d12" } },
+  "wild-spirit": { ...damageRule("1d6", "force"), ...spellSave("dex"),
+    range: { type: "number", min: 0, max: 1000, default: 30 }, radius: { type: "number", min: 0, max: 1000, default: 5 } },
+  "wild-light": { ...damageRule("1d6", "radiant"), ...spellSave("con"),
+    range: { type: "number", min: 0, max: 1000, default: 30 } },
+  "wild-retribution": damageRule("1d6", "force"),
   "vampire": {
     "escapeDC": {
       "type": "number",
@@ -458,12 +491,23 @@ export const AUTOMATION_RULES = {
     }
   },
   "searing-smite": {
+    ...spellSave("con"),
+    ...smiteDamage("fire"),
     "burn": {
       "type": "formula",
       "default": "1d6"
     }
   },
+  "thunderous-smite": { ...spellSave("str"), ...smiteDamage("thunder") },
+  "wrathful-smite": { ...spellSave("wis"), ...smiteDamage("psychic") },
+  "branding-smite": { ...smiteDamage("radiant") },
+  "ensnaring-strike": { ...spellSave("str"), ongoingDamage: { type: "formula", default: null },
+    damageType: { type: "damage", default: "piercing" } },
+  "blinding-smite": { ...spellSave("con"), ...smiteDamage("radiant") },
+  "staggering-smite": { ...spellSave("wis"), ...smiteDamage("psychic") },
+  sanctuary: spellSave("wis"),
   "banishing-smite": {
+    ...smiteDamage("force"),
     "threshold": {
       "type": "number",
       "default": 50.0,
@@ -472,6 +516,7 @@ export const AUTOMATION_RULES = {
     }
   },
   "compelled-duel": {
+    ...spellSave("wis"),
     "radius": {
       "type": "number",
       "default": null,

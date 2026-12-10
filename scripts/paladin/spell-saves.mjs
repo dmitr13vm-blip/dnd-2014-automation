@@ -24,9 +24,11 @@ function canRoll(request, actor, user) {
 function verifyRequest(message, request) {
   const token = readDocument(request.token);
   const origin = game.messages.get(request.origin);
-  const source = origin?.getAssociatedActor?.();
+  const document = readDocument(request.ruleDocument);
+  const source = origin?.getAssociatedActor?.() ?? document?.actor;
   const author = message.author;
-  const validAuthor = author && (author.isGM || source?.testUserPermission(author, "OWNER") && author.id === origin.author?.id);
+  const validAuthor = author && (author.isGM || source?.testUserPermission(author, "OWNER")
+    && (!origin || author.id === origin.author?.id));
   if (!validAuthor || !canRoll(request, token?.actor, game.user)
     || !tests(request.kind)[request.ability] || !Number.isFinite(request.dc)
     || token?.actor?.uuid !== request.actor) return;
@@ -82,7 +84,7 @@ async function requestRoll(token, { ability, dc, origin, activity, ruleDocument,
   }
   const key = requestKey(origin, token, ability, phase);
   const request = { key, token: token.uuid, actor: token.actor.uuid, recipient: recipient.id, origin: origin?.id,
-    ability, dc, activity: activity?.uuid, advantage, disadvantage, kind };
+    ability, dc, activity: activity?.uuid, ruleDocument: document?.uuid, advantage, disadvantage, kind };
   for (const message of game.messages) {
     const previous = matchedRoll(message, request, token);
     if (previous) return previous;
@@ -91,7 +93,7 @@ async function requestRoll(token, { ability, dc, origin, activity, ruleDocument,
   let resolve;
   const result = new Promise(callback => { resolve = callback; });
   pending.set(key, { request, token, resolve, result });
-  const title = origin?.getAssociatedItem?.()?.name ?? activity?.item?.name ?? local("SpellSavingThrow");
+  const title = origin?.getAssociatedItem?.()?.name ?? document?.name ?? local("SpellSavingThrow");
   try {
     if (!game.messages.some(message => message.getFlag(MODULE, "spellSaveRequest")?.key === key)) {
       await ChatMessage.create({

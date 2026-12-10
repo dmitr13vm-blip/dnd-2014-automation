@@ -25,27 +25,40 @@ export function normalizeRuleValue(definition, value) {
     if (value === false || value === "false") return false;
     return undefined;
   }
-  if (definition.type === "number") {
+  if (definition.type === "number" || definition.type === "integer") {
     const number = typeof value === "number" ? value : typeof value === "string" && value.trim() ? Number(value) : NaN;
-    return Number.isFinite(number) && number >= definition.min && number <= definition.max ? number : undefined;
+    return Number.isFinite(number) && (definition.type !== "integer" || Number.isInteger(number))
+      && number >= definition.min && number <= definition.max ? number : undefined;
   }
   if (typeof value !== "string" || !value.trim() || value.length > 200) return undefined;
+  if (definition.type === "ability" && !["str", "dex", "con", "int", "wis", "cha"].includes(value)) return undefined;
   if (definition.type === "damage" && globalThis.CONFIG?.DND5E?.damageTypes
     && !Object.hasOwn(CONFIG.DND5E.damageTypes, value)) return undefined;
-  if (definition.type === "formula" && globalThis.Roll?.validate && !Roll.validate(value)) return undefined;
+  if (["formula", "formulaNumber"].includes(definition.type) && globalThis.Roll?.validate) {
+    if (!Roll.validate(value)) return undefined;
+    if (definition.type === "formulaNumber" && !new Roll(value.replace(/@[\w.-]+/g, "0")).isDeterministic) return undefined;
+  }
   return value.trim();
 }
 
-export function ruleValue(group, field, document, nativeValue) {
+export function resolvedRule(group, field, document, nativeValue, { inherit=false }={}) {
   const definition = AUTOMATION_RULES[group]?.[field];
-  if (!definition) return nativeValue;
+  if (!definition) return { value: nativeValue, source: "Native" };
   const item = document?.item ?? document;
   const key = `${group}.${field}`;
-  for (const settings of [flag(item), flag(item?.actor), worldRules()]) {
+  const isActor = item?.documentName === "Actor";
+  const levels = [[isActor ? "Actor" : "Item", inherit ? undefined : flag(item)],
+    ["Actor", flag(item?.actor)], ["World", worldRules()]];
+  for (const [source, settings] of levels) {
     const value = normalizeRuleValue(definition, settings?.values?.[key]);
-    if (value !== undefined) return value;
+    if (value !== undefined) return { value, source };
   }
-  return normalizeRuleValue(definition, nativeValue) ?? definition.default;
+  const value = normalizeRuleValue(definition, nativeValue);
+  return value === undefined ? { value: definition.default, source: "Default" } : { value, source: "Native" };
+}
+
+export function ruleValue(group, field, document, nativeValue) {
+  return resolvedRule(group, field, document, nativeValue).value;
 }
 
 export function automationEnabled(section, document) {

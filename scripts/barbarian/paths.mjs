@@ -5,7 +5,7 @@ import { MODULE } from "../paladin/rules.mjs";
 import { rollSpellSave } from "../paladin/spell-saves.mjs";
 import { chooseFor } from "../paladin/decisions.mjs";
 import {
-  chooseTarget, chooseTargets, chooseValue, damageRoll, featRollMark, planMovement, rollMelee, targetsFor, temporaryHP
+  barbarianSave, chooseTarget, chooseTargets, chooseValue, damageRoll, featRollMark, planMovement, rollMelee, targetsFor, temporaryHP
 } from "./effects.mjs";
 import { lastFailedSave } from "./combat.mjs";
 import { addFeature, grantRitual } from "./progression.mjs";
@@ -263,11 +263,11 @@ export async function stormPulse(item, key) {
   const selected = key !== "desert" && (key === "tundra"
     ? await chooseTargets(item, all, all.length) : [await chooseTarget(item, rule(item, "barbarian-paths", "stormRadius", 10), t => t !== source)].filter(Boolean));
   if (key === "desert") {
-    for (const token of others) if (token.actor.isOwner) await damageRoll(item, token, String(stormScaling(level)), "fire");
+    for (const token of others) if (token.actor.isOwner) await damageRoll(item, token, String(stormScaling(level)), "fire", { group: "storm-desert" });
   } else if (key === "tundra") {
     for (const target of selected) await temporaryHP(target.actor, stormScaling(level));
   } else if (selected[0]?.actor.isOwner) {
-    await damageRoll(item, selected[0], `${stormScaling(level, "sea")}d6`, "lightning", { save: "dex", half: true });
+    await damageRoll(item, selected[0], `${stormScaling(level, "sea")}d6`, "lightning", { save: "dex", half: true, group: "storm-sea" });
   }
   if (feature(actor, "shielding-storm")) {
     const guards = await chooseTargets(feature(actor, "shielding-storm"), others, others.length);
@@ -277,8 +277,8 @@ export async function stormPulse(item, key) {
   if (raging) {
     const target = await chooseTarget(raging, rule(item, "barbarian-paths", "stormRadius", 10), token => token !== source);
     if (!target?.actor.isOwner) return;
-    const dc = saveDC(actor, "con");
-    const save = await rollSpellSave(target, { ability: "str", dc, ruleDocument: raging });
+    const { ability, dc } = barbarianSave(raging, "str", { group: "storm-tundra" });
+    const save = await rollSpellSave(target, { ability, dc, ruleDocument: raging });
     if (save && save.total < dc) {
       await featRollMark(raging, target, "barbarianStormSlow", { rage: state.id },
         Object.keys(CONFIG.DND5E.movementTypes).map(type => override(`system.attributes.movement.${type}`, 0)));
@@ -297,8 +297,8 @@ async function intimidate(item, message) {
   }
   const frightened = target.actor.getFlag(MODULE, "barbarianIntimidationImmune")?.[actor.id];
   if (frightened > game.time.worldTime) return notify(actor, "IntimidationImmune", { target: target.name });
-  const dc = saveDC(actor, "cha");
-  const save = await rollSpellSave(target, { ability: "wis", dc, origin: message, ruleDocument: item });
+  const { ability, dc } = barbarianSave(item, "wis", { dcAbility: "cha" });
+  const save = await rollSpellSave(target, { ability, dc, origin: message, ruleDocument: item });
   if (!save) return;
   if (save.total < dc && !target.actor.system.traits.ci?.value.has("frightened")) {
     await featRollMark(item, target, "barbarianIntimidation", { turn: turnKey(actor) }, [], ["frightened"], 24);
@@ -349,8 +349,9 @@ async function knockDown(item, token, forced) {
   if (token?.actor?.isOwner && !token.actor.system.traits.ci.value.has("prone")
     && SIZES.indexOf(token.actor.system.traits.size) <= SIZES.indexOf("lg")) {
     if (!forced) return token.actor.toggleStatusEffect("prone", { active: true });
-    const check = await rollSpellSave(token, { ability: "str", dc: saveDC(item.actor, "str"), ruleDocument: item });
-    if (check?.total < saveDC(item.actor, "str")) {
+    const { ability, dc } = barbarianSave(item, "str", { dcAbility: "str" });
+    const check = await rollSpellSave(token, { ability, dc, ruleDocument: item });
+    if (check?.total < dc) {
       await token.actor.toggleStatusEffect("prone", { active: true });
       await damageRoll(item, token, "1d12 + @abilities.str.mod", "bludgeoning");
     }

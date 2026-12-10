@@ -11,7 +11,7 @@ import { isPaladinSpell } from "./paladin/progression.mjs";
 import { prepareSpellRider } from "./paladin/spell-effects.mjs";
 import { adjustAttack, applyDamageWithChoices } from "./paladin/reactions.mjs";
 import { offerClaws } from "./vampire-spawn.mjs";
-import { offerDivineSmite } from "./paladin/smite.mjs";
+import { attackModeOf, offerDivineSmite } from "./paladin/smite.mjs";
 import { inheritedRollMode } from "./chat-mode.mjs";
 import { measureWithin } from "./geometry.mjs";
 import { activeToken, confirmRule, enqueue, local, noTotalCover, readDocument, runOnce, warn } from "./paladin/foundry.mjs";
@@ -140,7 +140,8 @@ export async function rollWeaponDamage(attack, activity) {
   const originRiders = await backgroundAttackRiders(attack, activity, targets);
   const featRiders = [...await featDamageRiders(attack, activity, targets, untargeted), ...await speciesRiders(activity, targets)];
   if (!featRiders.length && !untargeted && !smite && !spell && !originRiders.length && !barbarian.rolls.length && !monk.rolls.length && !monk.replace && !autoWeaponDamage()) return;
-  const { ability, ammunitionItem: ammunition, mode: attackMode } = attack.system;
+  const { ability, ammunitionItem: ammunition } = attack.system;
+  const attackMode = attackModeOf(attack);
   const flags = { automaticDamage: { attack: attack.id, kind: "weapon" } };
   const damage = { ability, ammunition, attackMode, isCritical: Boolean(attack.rolls[0]?.isCritical) };
 

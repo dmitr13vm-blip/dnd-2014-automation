@@ -6,11 +6,11 @@ import { chooseFor } from "../paladin/decisions.mjs";
 import { reactionAvailable } from "../paladin/combat.mjs";
 import { rollSpellSave } from "../paladin/spell-saves.mjs";
 import { inheritedRollMode } from "../chat-mode.mjs";
-import { chooseValue, damageRoll, featRollMark, movedToward, readMessageSource } from "./effects.mjs";
+import { barbarianSave, chooseValue, damageRoll, featRollMark, movedToward, readMessageSource } from "./effects.mjs";
 import { chooseWeaponAttack } from "./paths.mjs";
 import {
   barbarianLevel, damageBonus, feature, isIncapacitated, isOwnTurn, rageEffect, rageState, rule,
-  saveDC, setting, turnKey
+  setting, turnKey
 } from "./rules.mjs";
 import { rollWildSurge, wildThorns } from "./wild-magic.mjs";
 
@@ -84,8 +84,8 @@ async function infectiousFury(item, target, attack) {
   const actor = item.actor;
   const choice = await chooseFor(actor, "barbarian-infectious-fury", { target: target.name });
   if (!choice || !await spendUses(item, 1)) return;
-  const dc = saveDC(actor, "con");
-  const save = await rollSpellSave(target, { ability: "wis", dc, origin: attack, ruleDocument: item });
+  const { ability, dc } = barbarianSave(item, "wis");
+  const save = await rollSpellSave(target, { ability, dc, origin: attack, ruleDocument: item });
   if (!save || save.total >= dc) return;
   const mode = await chooseValue(item.name, [["damage", setting("FuryPsychic")], ["attack", setting("FuryAttack")]]);
   if (mode === "damage" && target.actor.isOwner) return damageRoll(item, target, "2d12", "psychic", { origin: attack });
@@ -117,7 +117,7 @@ async function processTargetedAttack(attack, activity, source, targets, recorded
     const storm = feature(victim.actor, "raging-storm");
     if (storm && rageState(victim.actor)?.environment === "desert" && measureWithin(source, victim, 10)
       && await chooseFor(victim.actor, "barbarian-desert-retort", { target: source.name }, { reaction: true })) {
-      await damageRoll(storm, source, String(Math.floor(barbarianLevel(victim.actor) / 2)), "fire", { save: "dex", origin: attack });
+      await damageRoll(storm, source, String(Math.floor(barbarianLevel(victim.actor) / 2)), "fire", { save: "dex", origin: attack, group: "storm-retaliation" });
     }
     const retaliation = melee && feature(victim.actor, "spiked-retribution");
     if (retaliation && hasSpikes(victim.actor) && rageEffect(victim.actor) && !isIncapacitated(victim.actor)
@@ -128,8 +128,8 @@ async function processTargetedAttack(attack, activity, source, targets, recorded
   const storm = feature(actor, "raging-storm");
   if (storm && rageState(actor)?.environment === "sea" && measureWithin(source, target, 10)
     && await chooseFor(actor, "barbarian-sea-retort", { target: target.name }, { reaction: true })) {
-    const dc = saveDC(actor, "con");
-    const save = await rollSpellSave(target, { ability: "str", dc, origin: attack, ruleDocument: storm });
+    const { ability, dc } = barbarianSave(storm, "str", { group: "storm-sea-retaliation" });
+    const save = await rollSpellSave(target, { ability, dc, origin: attack, ruleDocument: storm });
     if (save && save.total < dc && target.actor.isOwner) await target.actor.toggleStatusEffect("prone", { active: true });
   }
 }

@@ -770,6 +770,45 @@
       },
       "ancestry": {
         "teleportDistance": "Teleportation distance"
+      },
+      "flurry-of-blows": {
+        "Title": "Flurry of Blows"
+      },
+      "patient-defense": {
+        "Title": "Patient Defense"
+      },
+      "step-of-the-wind": {
+        "Title": "Step of the Wind"
+      },
+      "monk-discipline": {
+        "Title": "Elemental Discipline"
+      },
+      "storm-desert": {
+        "Title": "Storm Aura · Desert"
+      },
+      "storm-sea": {
+        "Title": "Storm Aura · Sea"
+      },
+      "storm-retaliation": {
+        "Title": "Raging Storm · Desert"
+      },
+      "storm-sea-retaliation": {
+        "Title": "Raging Storm · Sea"
+      },
+      "storm-tundra": {
+        "Title": "Raging Storm · Tundra"
+      },
+      "wild-tendrils": {
+        "Title": "Wild Surge · Tendrils"
+      },
+      "wild-spirit": {
+        "Title": "Wild Surge · Spirit"
+      },
+      "wild-light": {
+        "Title": "Wild Surge · Bolt of Light"
+      },
+      "wild-retribution": {
+        "Title": "Wild Surge · Retribution"
       }
     },
     "Rules": {
@@ -777,7 +816,7 @@
       "Button": "Configure automation",
       "Hint": "Edit the module’s rules. Blank fields inherit the native value or a default.",
       "Intro": "These settings apply throughout this world. Empty fields use the activity, item, or default rule.",
-      "ItemIntro": "Overrides apply to this document. Clear a value to inherit from the world. Edit native activity damage, duration, and effects on the document itself.",
+      "ItemIntro": "Review the native configuration and override the parameters used by module scripts. A blank field inherits from the actor, the world, or the feature itself.",
       "ModeTitle": "Check rule requirements",
       "ModeHint": "Controls how the module handles an action that fails a rule requirement.",
       "Inherit": "Inherit",
@@ -807,6 +846,79 @@
         "barbarian": "Barbarian",
         "monk": "Monk",
         "feats": "Feats (2014)"
+      },
+      "Search": "Search automation rules",
+      "NativeActor": "Actor settings",
+      "NativeActivities": "Foundry activities",
+      "NativeEffects": "Foundry effects",
+      "LiveEffects": "Generated effects on actors and items",
+      "SavedEffects": "Templates for future applications",
+      "EditNative": "Open Foundry configuration",
+      "SaveTemplate": "Use as a template",
+      "ResetTemplate": "Reset to the original template",
+      "LiveEffectHelp": "Edit the effect in its Foundry sheet. Then choose which parts to reuse the next time this ability applies it.",
+      "ProfileIntro": "Choose which parts of this effect to use in future applications. The selected values are copied as shown, including those calculated for the current target.",
+      "LocalSource": "Override in this configuration",
+      "SourceItem": "From the item",
+      "SourceActor": "From the actor",
+      "SourceWorld": "From world rules",
+      "SourceNative": "From the Foundry document or class calculation",
+      "SourceDefault": "Module default",
+      "Activation": "Activation",
+      "Resources": "Resource consumption",
+      "Range": "Range",
+      "Area": "Area and shape",
+      "Targets": "Targets",
+      "Chosen": "chosen",
+      "Duration": "Duration",
+      "Damage": "Damage or healing",
+      "SaveAbility": "Saving throw ability",
+      "SaveDC": "Saving throw DC",
+      "OnSave": "On a successful save",
+      "Effects": "Linked effects",
+      "Statuses": "Conditions",
+      "Changes": "Changes",
+      "Movement": "Movement",
+      "MovementBonus": "Movement bonus",
+      "FormulaHelp": "Formulas use Foundry roll data, for example 8 + @prof + @abilities.wis.mod. Monk formulas also have @monkLevel, @martialArtsDie, and, for scaled damage, @kiSpent and @damageDice. A custom DC uses a number or a formula without dice.",
+      "Fields": {
+        "kiCost": "Ki cost",
+        "extraCost": "Extra ki cost",
+        "combinedCost": "Ki cost when used together",
+        "maxKi": "Ki spending limit",
+        "kiRestored": "Ki restored",
+        "projectionCost": "Astral projection ki cost",
+        "reduction": "Damage reduction formula",
+        "healing": "Healing formula",
+        "damage": "Damage formula",
+        "damageType": "Damage type",
+        "saveAbility": "Target’s saving throw ability",
+        "dcAbility": "Ability used to calculate the DC",
+        "saveDC": "Custom saving throw DC formula",
+        "halfOnSave": "Half damage on a successful save",
+        "proneAbility": "Save against being knocked prone",
+        "pushAbility": "Save against being pushed",
+        "range": "Range (ft)",
+        "radius": "Radius (ft)",
+        "distance": "Forced movement (ft)",
+        "cone": "Cone length (ft)",
+        "line": "Line length (ft)",
+        "enhancedCone": "Enhanced cone length (ft)",
+        "enhancedLine": "Enhanced line length (ft)",
+        "attacks": "Number of attacks",
+        "bonus": "Bonus",
+        "ac": "Armor Class bonus",
+        "bright": "Bright light (ft)",
+        "dim": "Dim light (ft)",
+        "hitDamage": "On-hit damage formula",
+        "ongoingDamage": "Recurring damage formula",
+        "tempHP": "Temporary hit point formula"
+      },
+      "Profile": {
+        "appearance": "Name, image and description",
+        "duration": "Duration and expiry",
+        "statuses": "Conditions",
+        "changes": "Changes and applicability"
       }
     },
     "Barbarian": {
@@ -952,6 +1064,7 @@
       "BattleragerDwarf": "In the 2014 rules, the Path of the Battlerager is restricted to dwarves."
     },
     "Monk": {
+      "NoDedicatedWeapons": "Your inventory has no other eligible weapon with which you are proficient.",
       "Options": "Tasha’s optional monk features",
       "OptionsHint": "Offer optional features during 2014 monk advancement.",
       "Tradition": "Monastic Tradition",
