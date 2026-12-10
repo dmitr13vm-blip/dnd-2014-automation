@@ -1,3 +1,4 @@
+import { automationEnabled } from "./rule-config.mjs";
 import { availableUses, escape, form, local, readDocument, runOnce, select, sendNotice, spendUses } from "./paladin/foundry.mjs";
 import { isMeleeWeapon, MODULE } from "./paladin/rules.mjs";
 import { rollSpellSave } from "./paladin/spell-saves.mjs";
@@ -12,7 +13,7 @@ const giants = {
 };
 
 function feature(actor, key) {
-  return actor?.itemTypes?.feat?.find(item => item.system.identifier === key && item.getFlag(MODULE, "originFeature"));
+  return actor?.itemTypes?.feat?.find(item => item.system.identifier === key && item.getFlag(MODULE, "originFeature") && automationEnabled("origins", item));
 }
 
 function currentTurn() {

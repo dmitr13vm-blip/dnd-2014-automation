@@ -10,7 +10,7 @@ import { isIncapacitated, isOwnTurn, turnKey } from "../barbarian/rules.mjs";
 export { MODULE, isIncapacitated, isOwnTurn, turnKey, activeToken, noteSpent };
 export const PACK = `${MODULE}.monk-2014`;
 export const monkText = (key, data) => moduleText(`Monk.${key}`, data);
-export const monkRule = (item, name, native, group=item?.system.identifier) => ruleValue(group, name, item, native);
+export const monkRule = (item, name, native, group=item?.system?.identifier) => ruleValue(group, name, item, native);
 export const kiCost = (item, native, group) => monkRule(item, "kiCost", native, group);
 export const artwork = (key="ki") => `modules/${MODULE}/assets/monk/${key}.webp`;
 

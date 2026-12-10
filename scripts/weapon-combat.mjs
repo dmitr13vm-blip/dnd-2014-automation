@@ -1,3 +1,4 @@
+import { attackWorkflows, hasAttackWorkflows } from "./workflows/runtime.mjs";
 import { empowerBite, speciesRiders } from "./species/riders.mjs";
 import { offerGreatWeapon } from "./feats/bonus-attacks.mjs";
 import { sentinelHit } from "./feats/advanced-combat.mjs";
@@ -117,6 +118,29 @@ function rolledDamage(attack) {
   });
 }
 
+function damageFromWorkflow(studio) {
+  return studio.damage.map(rider => ({
+    parts: [rider.formula], data: rider.data, options: { type: rider.type, types: [rider.type], properties: rider.magical ? ["mgc"] : [] }
+  }));
+}
+
+async function resolveWorkflowAttack(attack, activity, targets, untargeted) {
+  const hits = new Set(attackHits(attack).map(row => row.token));
+  const misses = (attack.system.evaluatedTargets ?? []).filter(row => !hits.has(row.token));
+  if (misses.length) await attackWorkflows(attack, activity, misses, { miss: true });
+  if (targets.length || untargeted) return attackWorkflows(attack, activity, targets, { untargeted });
+  return { damage: [] };
+}
+
+async function studioAttackOutsideAutomation(attack, activity) {
+  const targets = attackHits(attack);
+  const studio = await resolveWorkflowAttack(attack, activity, targets, untargetedHit(attack));
+  if (!studio.damage.length) return;
+  await activity.rollDamage({ ability: attack.system.ability, ammunition: attack.system.ammunitionItem,
+    attackMode: attackModeOf(attack), isCritical: Boolean(attack.rolls[0]?.isCritical), rolls: damageFromWorkflow(studio) },
+  { configure: true }, { rollMode: inheritedRollMode(attack), data: { system: { origin: attack.id, targets } } });
+}
+
 export async function rollWeaponDamage(attack, activity) {
   const untargeted = untargetedHit(attack);
   const attackType = activity?.type === "attack" && automationEnabled("weapons", activity.item);
@@ -125,6 +149,7 @@ export async function rollWeaponDamage(attack, activity) {
   await adjustAttack(attack, activity);
   if (attack.getFlag(MODULE, "monkReplacedAttack")) return;
   let targets = targetsForWeapon(attack, activity);
+  const studio = await resolveWorkflowAttack(attack, activity, targets, untargeted);
   if (!targets.length && !untargeted) return;
 
   if (targets.length && await offerClaws(attack, activity, targets[0])) return;
@@ -139,7 +164,7 @@ export async function rollWeaponDamage(attack, activity) {
   const spell = prepareSpellRider(attack, targets, { untargeted });
   const originRiders = await backgroundAttackRiders(attack, activity, targets);
   const featRiders = [...await featDamageRiders(attack, activity, targets, untargeted), ...await speciesRiders(activity, targets)];
-  if (!featRiders.length && !untargeted && !smite && !spell && !originRiders.length && !barbarian.rolls.length && !monk.rolls.length && !monk.replace && !autoWeaponDamage()) return;
+  if (!studio.damage.length && !featRiders.length && !untargeted && !smite && !spell && !originRiders.length && !barbarian.rolls.length && !monk.rolls.length && !monk.replace && !autoWeaponDamage()) return;
   const { ability, ammunitionItem: ammunition } = attack.system;
   const attackMode = attackModeOf(attack);
   const flags = { automaticDamage: { attack: attack.id, kind: "weapon" } };
@@ -157,6 +182,7 @@ export async function rollWeaponDamage(attack, activity) {
   if (originRiders.length) (damage.rolls ??= []).push(...originRiders.map(rider => rider.roll));
   if (barbarian.rolls.length) (damage.rolls ??= []).push(...barbarian.rolls);
   if (monk.rolls.length) (damage.rolls ??= []).push(...monk.rolls);
+  if (studio.damage.length) (damage.rolls ??= []).push(...damageFromWorkflow(studio));
   if (featRiders.length) (damage.rolls ??= []).push(...featRiders.map(entry => entry.roll));
   if (monk.replace) damage.dlaMonkDamageType = monk.replace;
   try {
@@ -276,11 +302,15 @@ export function registerWeaponCombat(supported) {
   });
   Hooks.on("dnd5e.postRollAttack", (rolls, { subject }) => {
     const attack = rolls[0]?.parent;
-    if (!supported() || attack?.type !== "attack" || !subject?.actor || attack.author?.id !== game.user.id
-      || pendingAttacks.has(attack.id)) return;
-    const pending = enqueue(attackQueues, subject.actor.uuid,
-      () => runOnce(`${attack.id}.weapon-damage`, () => weaponAttack(subject) || untargetedHit(attack)
-        ? rollWeaponDamage(attack, subject) : adjustAttack(attack, subject)));
+    if (attack?.type !== "attack" || !subject?.actor || attack.author?.id !== game.user.id || pendingAttacks.has(attack.id)) return;
+    const legacy = supported();
+    const studio = hasAttackWorkflows(subject.actor, subject);
+    if (!legacy && !studio) return;
+    const pending = enqueue(attackQueues, subject.actor.uuid, () => runOnce(`${attack.id}.weapon-damage`, async () => {
+      if (legacy && !netAttack(subject) && (weaponAttack(subject) || untargetedHit(attack))) return rollWeaponDamage(attack, subject);
+      if (legacy) await adjustAttack(attack, subject);
+      if (studio) await studioAttackOutsideAutomation(attack, subject);
+    }));
     pendingAttacks.set(attack.id, pending);
     void pending.finally(() => pendingAttacks.delete(attack.id));
   });

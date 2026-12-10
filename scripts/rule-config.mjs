@@ -1,3 +1,4 @@
+import { hasReplacement } from "./workflows/store.mjs";
 import { AUTOMATION_RULES } from "./automation-rules.mjs";
 
 export const MODULE = "dnd-2014-automation";
@@ -64,7 +65,7 @@ export function ruleValue(group, field, document, nativeValue) {
 export function automationEnabled(section, document) {
   if (section && worldRules().sections?.[section] === false) return false;
   const item = document?.item ?? document;
-  return flag(item)?.enabled !== false && flag(item?.actor)?.enabled !== false;
+  return !hasReplacement(item) && flag(item)?.enabled !== false && flag(item?.actor)?.enabled !== false;
 }
 
 export function requirementMode(document) {

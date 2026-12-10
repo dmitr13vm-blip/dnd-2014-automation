@@ -35,7 +35,7 @@ function verifyRequest(message, request) {
   return { token, origin };
 }
 
-function rollFor(token, ability, dc, origin, context, receipt, advantage=false, kind, disadvantage=false) {
+function rollFor(token, ability, dc, origin, context, receipt, advantage=false, kind, disadvantage=false, workflow=false) {
   const mode = origin ? inheritedRollMode(origin) : CONFIG.Dice.BasicRoll.getMessageMode();
   const skill = kind === "skill";
   const roll = skill ? token.actor.rollSkill : token.actor.rollSavingThrow;
@@ -46,7 +46,7 @@ function rollFor(token, ability, dc, origin, context, receipt, advantage=false, 
     data: {
       speaker: ChatMessage.getSpeaker({ actor: token.actor, token, scene: token.parent }),
       system: { ...context, origin: origin?.id },
-      flags: { [MODULE]: { spellSaveReceipt: receipt, spellSave: { item: context.item?.uuid } } }
+      flags: { [MODULE]: { spellSaveReceipt: receipt, spellSave: { item: context.item?.uuid }, ...(workflow ? { workflowSave: true } : {}) } }
     }
   });
 }
@@ -69,22 +69,22 @@ export function rollSkillCheck(token, { skill, origin, phase, advantage=false })
   return requestRoll(token, { ability: skill, dc: 0, origin, phase, advantage, kind: "skill" });
 }
 
-async function requestRoll(token, { ability, dc, origin, activity, ruleDocument, phase="cast", advantage=false, kind }) {
+async function requestRoll(token, { ability, dc, origin, activity, ruleDocument, phase="cast", advantage=false, disadvantage: forcedDisadvantage=false, workflow=false, kind }) {
   if (!token?.actor || !ability || !Number.isFinite(dc)) return;
   const document = ruleDocument ?? activity?.item;
   if (document && requirementMode(document) === "effects") return { total: dc - 1 };
   const magic = kind === "skill" ? null : magicFrom(origin);
   if (magic?.key === "careful" && phase === "cast" && magic.targets?.includes(token.uuid)) return { total: dc };
-  const disadvantage = magic?.key === "heightened" && phase === "cast" && magic.targets?.includes(token.uuid);
+  const disadvantage = forcedDisadvantage || (magic?.key === "heightened" && phase === "cast" && magic.targets?.includes(token.uuid));
   const recipient = controller(token.actor);
   const context = activity?.messageSources ?? {};
   if (recipient.id === game.user.id) {
-    const [roll] = await rollFor(token, ability, dc, origin, context, undefined, advantage, kind, disadvantage) ?? [];
+    const [roll] = await rollFor(token, ability, dc, origin, context, undefined, advantage, kind, disadvantage, workflow) ?? [];
     return roll;
   }
   const key = requestKey(origin, token, ability, phase);
   const request = { key, token: token.uuid, actor: token.actor.uuid, recipient: recipient.id, origin: origin?.id,
-    ability, dc, activity: activity?.uuid, ruleDocument: document?.uuid, advantage, disadvantage, kind };
+    ability, dc, activity: activity?.uuid, ruleDocument: document?.uuid, advantage, disadvantage, workflow, kind };
   for (const message of game.messages) {
     const previous = matchedRoll(message, request, token);
     if (previous) return previous;
@@ -118,7 +118,7 @@ async function performRequest(message, request, button) {
     const activity = origin?.getAssociatedActivity?.() ?? readDocument(request.activity);
     if (button) button.disabled = true;
     try {
-      await rollFor(token, request.ability, request.dc, origin, activity?.messageSources ?? {}, request.key, request.advantage, request.kind, request.disadvantage);
+      await rollFor(token, request.ability, request.dc, origin, activity?.messageSources ?? {}, request.key, request.advantage, request.kind, request.disadvantage, request.workflow);
     } finally {
       if (button) button.disabled = game.messages.some(card => matchedRoll(card, request, token));
     }

@@ -1,0 +1,170 @@
+.dla-studio-app .window-content {
+  min-height: 0;
+}
+
+.dla-studio {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  padding: .5rem;
+  height: 100%;
+  min-height: 0;
+}
+
+.dla-studio-top p {
+  margin: 0 0 .45rem;
+}
+
+.dla-studio-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  align-items: center;
+  margin-bottom: .6rem;
+}
+
+.dla-studio-toolbar span {
+  margin-inline-end: auto;
+  color: var(--color-text-secondary);
+}
+
+.dla-studio-layout {
+  display: grid;
+  grid-template-columns: minmax(9rem, 11rem) minmax(0, 1fr);
+  gap: .8rem;
+  flex: 1;
+  min-height: 0;
+}
+
+.dla-studio-sidebar,
+.dla-studio-workspace {
+  overflow: auto;
+  min-width: 0;
+  scrollbar-gutter: stable;
+}
+
+.dla-studio-sidebar {
+  padding-inline-end: .55rem;
+  border-inline-end: 1px solid var(--color-border-light-2);
+}
+
+.dla-studio-rules,
+.dla-studio-branch {
+  display: grid;
+  gap: .35rem;
+}
+
+.dla-studio-rules {
+  margin-top: .65rem;
+}
+
+.dla-studio-sidebar > button,
+.dla-studio-rules > button {
+  width: 100%;
+  justify-content: flex-start;
+}
+
+.dla-studio-rules [aria-current=true] {
+  border-color: var(--color-border-highlight);
+  box-shadow: inset .18rem 0 var(--color-border-highlight);
+}
+
+.dla-studio-rules small {
+  margin-inline-start: auto;
+  opacity: .8;
+}
+
+.dla-studio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: .4rem .6rem;
+  min-width: 0;
+  padding: .25rem 0;
+}
+
+.dla-studio-field {
+  display: grid;
+  gap: .22rem;
+  min-width: 0;
+}
+
+.dla-studio-field > span {
+  font-size: .85rem;
+  font-weight: 600;
+}
+
+.dla-studio-field input:not([type=checkbox]),
+.dla-studio-field textarea,
+.dla-studio-field select {
+  width: 100%;
+  min-width: 0;
+}
+
+.dla-studio-field [type=checkbox] {
+  justify-self: start;
+}
+
+.dla-studio-step,
+.dla-studio-nested,
+.dla-studio-conditions {
+  border: 1px solid var(--color-border-light-2);
+  border-radius: .25rem;
+  padding: .4rem .55rem;
+  margin: .2rem 0;
+}
+
+.dla-studio-step summary {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.dla-studio-step summary span {
+  flex: 1;
+}
+
+.dla-studio-step[open] summary {
+  margin-bottom: .4rem;
+}
+
+.dla-studio-invalid {
+  color: var(--color-level-error);
+}
+
+.dla-studio-operations,
+.dla-studio-add,
+.dla-studio-check,
+.dla-studio-sheet-buttons {
+  display: flex;
+  gap: .3rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.dla-studio-check > .dla-studio-grid {
+  flex: 1;
+}
+
+.dla-studio-add select {
+  flex: 1;
+  min-width: 7rem;
+}
+
+.dla-studio-wide {
+  grid-column: 1 / -1;
+}
+
+.dla-studio-formula {
+  font-family: var(--font-mono);
+}
+
+@media (max-width: 700px) {
+  .dla-studio-layout {
+    grid-template-columns: minmax(7rem, 8rem) minmax(0, 1fr);
+  }
+  .dla-studio-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

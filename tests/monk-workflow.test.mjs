@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import test from "node:test";
 
 import { effectProfileKey, applyEffectProfile } from "../scripts/effect-profiles.mjs";
-import { dedicatedCandidate, standardWeapon } from "../scripts/monk/rules.mjs";
+import { dedicatedCandidate, monkRule, standardWeapon } from "../scripts/monk/rules.mjs";
 import { isRangedAttack } from "../scripts/paladin/smite.mjs";
 import { MODULE, resolvedRule } from "../scripts/rule-config.mjs";
 import { resolveWorkflowSave } from "../scripts/workflow-rules.mjs";
@@ -20,6 +20,7 @@ test("monk catalog lists standard weapons and dedication can use the actor's pro
   const dagger = packWeapon("dagger");
   const variant = packWeapon("background-fallen-comrades-dagger");
   const shortbow = packWeapon("shortbow");
+  assert.equal(monkRule(false, "extraCost", 1), 1);
   assert.equal(standardWeapon(dagger), true);
   assert.equal(standardWeapon(variant), false);
   assert.equal(dedicatedCandidate(variant), true);

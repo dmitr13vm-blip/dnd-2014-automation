@@ -1,3 +1,5 @@
+import { registerWorkflowRuntime } from "./workflows/runtime.mjs";
+import { registerWorkflowStudio } from "./workflows/studio.mjs";
 import { registerActivityVisuals } from "./activity-visuals.mjs";
 import { registerTurnActions } from "./paladin/turn-actions.mjs";
 import { registerCastingRequirements } from "./paladin/casting-components.mjs";
@@ -164,6 +166,8 @@ Hooks.once("init", () => {
 
   if (game.system.id !== "dnd5e") return;
   registerContentLanguage();
+  registerWorkflowRuntime(supported);
+  registerWorkflowStudio();
   registerRuleSettings(() => {
     refreshGraphics();
     saveSheets.queue();
