@@ -77,10 +77,10 @@ export function registerMonk(legacy,waitForAttack) {
   registerActions(supported,waitForAttack,dedicateWeapon);
   registerMonkSpells(supported);
   registerReactions(supported);
+  installMartialArts(CONFIG.DND5E?.activityTypes?.attack?.documentClass, supported);
   Hooks.once("setup",()=>{
     if(game.system.id!=="dnd5e")return;
     registerDodge();
-    installMartialArts(CONFIG.DND5E.activityTypes.attack.documentClass,supported);
     installRollChoices(CONFIG.Actor.documentClass,CONFIG.Dice.D20Roll,supported);
   });
   Hooks.on("dnd5e.preRollSavingThrowV2",config=>{if(supported())rollAid(config,true);});
@@ -120,7 +120,7 @@ export function registerMonk(legacy,waitForAttack) {
   Hooks.on("dnd5e.restCompleted",(actor,result)=>{
     if(!supported()||!actor?.isOwner||!monkLevel(actor))return;
     void runOnce(`${actor.uuid}.monk-rest`,async()=>{
-      await dedicateWeapon(actor);
+      await dedicateWeapon(actor,{notifyEmpty:false});
       if(!result.longRest)return;
       if(actor.getFlag(MODULE,"monkDragonPresence"))await actor.unsetFlag(MODULE,"monkDragonPresence");
       await trance(actor);

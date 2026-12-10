@@ -30,22 +30,62 @@ export function recordMonkAttack(attack, activity) {
   });
 }
 
-function monkAbilityOptions(activity, options) {
+function extraAttackAbilities(activity) {
   const { actor, item } = activity;
+  if (!feature(actor, "martial-arts") || !item || activity.attack.ability === "none") return [];
   const key = item.system.identifier;
-  const dex = (key === "radiant-bolt" && feature(actor, "radiant-sun-bolt"))
-    || (key === "astral-arms-strike" && hasEffect(actor, "astral-arms")) || useMartialArts(actor, item);
-  const choices = Array.from(options);
-  if (dex && !choices.some(choice => choice.value === "dex")) choices.push({ value: "dex", label: CONFIG.DND5E.abilities.dex.label });
-  if (key === "astral-arms-strike" && !choices.some(choice => choice.value === "str")) choices.push({ value: "str", label: CONFIG.DND5E.abilities.str.label });
-  return choices.sort((a, b) => (actor?.system.abilities[b.value]?.mod ?? 0) - (actor?.system.abilities[a.value]?.mod ?? 0));
+  if (key === "astral-arms-strike" && hasEffect(actor, "astral-arms")) return ["str", "dex"];
+  if (key === "radiant-bolt" && feature(actor, "radiant-sun-bolt")) return ["dex"];
+  const configured = activity.attack.ability;
+  if (activity.attack.type.classification !== "weapon" || (configured && !["str", "dex"].includes(configured))) return [];
+  return useMartialArts(actor, item) ? ["dex"] : [];
+}
+
+function attackAbilityOrder(actor, left, right) {
+  return (actor.system.abilities[right]?.mod ?? 0) - (actor.system.abilities[left]?.mod ?? 0);
+}
+
+function wrapAttackGetter(prototype, field, wrap) {
+  let base = prototype;
+  while (base && !Object.hasOwn(base, field)) base = Object.getPrototypeOf(base);
+  const getter = base && Object.getOwnPropertyDescriptor(base, field)?.get;
+  if (getter) Object.defineProperty(prototype, field, { configurable: true, get() {
+    return wrap(this, getter.call(this));
+  } });
 }
 
 export function installMartialArts(Attack, supported) {
-  const options = Attack.prototype._getAbilityOptions;
-  Attack.prototype._getAbilityOptions = function (...args) {
-    const items = options.apply(this, args);
-    return supported() && this.actor && feature(this.actor, "martial-arts") ? monkAbilityOptions(this, items) : items;
+  const prototype = Attack?.prototype;
+  if (!prototype) return;
+  const extra = activity => supported() ? extraAttackAbilities(activity) : [];
+  wrapAttackGetter(prototype, "availableAbilities", (activity, native) => {
+    const additional = extra(activity);
+    return additional.length ? new Set([...(native ?? []), ...additional]) : native;
+  });
+  wrapAttackGetter(prototype, "ability", (activity, native) => {
+    if (activity.attack.ability || !extra(activity).length) return native;
+    return [...activity.availableAbilities].sort((a, b) => attackAbilityOrder(activity.actor, a, b))[0] ?? native;
+  });
+
+  const getOptions = prototype._getAbilityOptions;
+  prototype._getAbilityOptions = function (...args) {
+    const options = getOptions.apply(this, args);
+    const additional = extra(this);
+    if (!additional.length) return options;
+    const choices = new Map(options.map(option => [option.value, option]));
+    for (const value of additional) if (!choices.has(value)) choices.set(value, {
+      value, label: CONFIG.DND5E.abilities[value].label
+    });
+    return [...choices.values()].sort((a, b) => attackAbilityOrder(this.actor, a.value, b.value));
+  };
+
+  const rollAttack = prototype.rollAttack;
+  prototype.rollAttack = function (config={}, dialog={}, message={}) {
+    if (config.ability == null && !this.attack.ability && extra(this).length) {
+      // The weapon may still remember a Strength roll from before it became a monk weapon.
+      config = { ...config, ability: this.ability };
+    }
+    return rollAttack.call(this, config, dialog, message);
   };
 }
 

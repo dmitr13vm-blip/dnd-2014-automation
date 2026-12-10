@@ -2,7 +2,8 @@ import { contentLanguage } from "../content-language.mjs";
 import { openNativeSubclass } from "../paladin/starting-options.mjs";
 import { form, runOnce } from "../paladin/foundry.mjs";
 import { chooseValue } from "../barbarian/effects.mjs";
-import { classItem, dedicatedCandidate, feature, MODULE, monkLevel, monkText, PACK, standardWeapon, weaponKey } from "./rules.mjs";
+import { blockingWeapon, classItem, dedicatedWeapons, feature, hasArmor, MODULE, monkLevel, monkText, PACK,
+  standardWeapon, weaponKey } from "./rules.mjs";
 
 const ARMOR = "unarmoredMonk";
 const GEAR = `${MODULE}.equipment-2014`;
@@ -89,17 +90,22 @@ async function offerOptions(actor) {
   }
 }
 
-export async function dedicateWeapon(actor) {
+export async function dedicateWeapon(actor, { notifyEmpty=true }={}) {
   const item = feature(actor, "dedicated-weapon");
   if (!item) return;
-  const current = actor.getFlag(MODULE, "monkDedicatedWeapon");
-  const choices = actor.itemTypes.weapon.filter(weapon => dedicatedCandidate(weapon) && weapon.id !== current);
+  const choices = dedicatedWeapons(actor);
   if (!choices.length) {
-    ui.notifications.info(monkText("NoDedicatedWeapons"));
+    if (notifyEmpty) ui.notifications.info(monkText("NoDedicatedWeapons"));
     return;
   }
-  const selected = await chooseValue(item.name, choices.map(item => [item.id, item.name]));
-  if (selected) await actor.setFlag(MODULE, "monkDedicatedWeapon", selected);
+  const selected = await chooseValue(item.name, choices.map(weapon => [weapon.id, weapon.name]));
+  if (!selected) return;
+  const weapon = dedicatedWeapons(actor).find(candidate => candidate.id === selected);
+  if (!weapon) return ui.notifications.info(monkText("NoDedicatedWeapons"));
+  await actor.setFlag(MODULE, "monkDedicatedWeapon", selected);
+  const other = blockingWeapon(actor);
+  const message = hasArmor(actor) ? "DedicatedArmor" : other ? "DedicatedOtherWeapon" : "DedicatedReady";
+  ui.notifications.info(monkText(message, { weapon: weapon.name, other: other?.name }));
 }
 
 async function chooseKenseiWeapons(actor) {

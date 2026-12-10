@@ -1064,7 +1064,10 @@
       "BattleragerDwarf": "In the 2014 rules, the Path of the Battlerager is restricted to dwarves."
     },
     "Monk": {
-      "NoDedicatedWeapons": "Your inventory has no other eligible weapon with which you are proficient.",
+      "NoDedicatedWeapons": "You have no eligible weapon that does not already count as a monk weapon.",
+      "DedicatedReady": "{weapon} now counts as a monk weapon.",
+      "DedicatedArmor": "{weapon} now counts as a monk weapon. Armor or a shield currently prevents you from using Martial Arts.",
+      "DedicatedOtherWeapon": "{weapon} now counts as a monk weapon. The equipped {other} currently prevents you from using Martial Arts.",
       "Options": "Tasha’s optional monk features",
       "OptionsHint": "Offer optional features during 2014 monk advancement.",
       "Tradition": "Monastic Tradition",

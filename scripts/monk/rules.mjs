@@ -60,7 +60,7 @@ export const weaponKey = item => item?.system.type?.baseItem || item?.system.ide
 export const standardWeapon = item => item.type === "weapon" && !!item.system.identifier
   && item.getFlag(MODULE, "legacyWeapon") === item.system.identifier && item.system.identifier !== "unarmed-strike";
 export const dedicatedCandidate = item => ["simpleM", "simpleR", "martialM", "martialR"].includes(item.system.type?.value)
-  && item.system.proficiencyMultiplier > 0 && !item.getFlag(MODULE, "monkWeapon")
+  && item.system.quantity !== 0 && item.system.proficiencyMultiplier > 0 && !item.getFlag(MODULE, "monkWeapon")
   && !item.system.properties?.has("hvy") && !item.system.properties?.has("spc");
 export const unarmed = item => ["unarmed-strike", "monk-unarmed-strike", "astral-arms-strike"].includes(item?.system.identifier);
 export const kensei = (actor, item) => (actor?.getFlag(MODULE, "kenseiWeapons") ?? []).includes(weaponKey(item));
@@ -75,10 +75,17 @@ export function monkWeapon(actor, item) {
     || kensei(actor, item);
 }
 
+export function dedicatedWeapons(actor) {
+  return actor.itemTypes.weapon.filter(weapon => dedicatedCandidate(weapon) && !monkWeapon(actor, weapon));
+}
+
+export function blockingWeapon(actor) {
+  return actor.itemTypes.weapon.find(weapon => weapon.system.equipped && weapon.system.quantity !== 0
+    && !monkWeapon(actor, weapon) && weapon.system.identifier !== "radiant-bolt");
+}
+
 export function useMartialArts(actor, item) {
-  if (!feature(actor, "martial-arts") || hasArmor(actor) || !monkWeapon(actor, item)) return false;
-  return !actor.itemTypes.weapon.some(weapon => weapon.system.equipped && !monkWeapon(actor, weapon)
-    && !["radiant-bolt"].includes(weapon.system.identifier));
+  return !!feature(actor, "martial-arts") && monkWeapon(actor, item) && !hasArmor(actor) && !blockingWeapon(actor);
 }
 
 export function monkEffects(actor, key) {
