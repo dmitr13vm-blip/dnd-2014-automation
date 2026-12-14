@@ -1,6 +1,12 @@
 # D&D 2014 Automation
 
-This first prototype targets Foundry VTT 14.369 and D&D 5e 6.1.2 with the 2014 (Legacy) rules. It ships its own 2014 Paladin class and shows Aura of Protection in the standard saving throw workflow and character sheet. English and Russian UI translations are provided.
+This module targets Foundry VTT 14.369 and D&D 5e 6.1.2 with the 2014 (Legacy) rules. It ships its own 2014 Paladin class and shows Aura of Protection in the standard saving throw workflow and character sheet. English and Russian UI translations are provided.
+
+## Changes in 0.0.30
+
+Hits on the same actor wait for pending defensive choices. The GM can resolve a player's pending save or skill check from the chat request. The first valid result counts. Spell areas check movement paths, and compendium weapons check reach and range.
+
+In **Ability studio**, select a draft rule and click **Test rule**. Try different save totals, targets and incoming damage. The preview lists costs and effects without checking resource availability, posting messages or changing documents. An empty or fully disabled replacement leaves the original ability active.
 
 ## Monk (2014)
 

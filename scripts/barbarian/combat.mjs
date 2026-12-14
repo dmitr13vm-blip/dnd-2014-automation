@@ -1,3 +1,4 @@
+import { afterDamage, deferDamage } from "../damage.mjs";
 import { measureWithin } from "../geometry.mjs";
 import { activeToken, form, escape, noTotalCover, readDocument, runOnce } from "../paladin/foundry.mjs";
 import { MODULE, isMeleeWeapon } from "../paladin/rules.mjs";
@@ -231,21 +232,20 @@ export function registerCombat(supported, { damaged, spellSlotReset }) {
   Hooks.on("dnd5e.postBuildDamageRollConfig", (...args) => { if (supported()) addRageDamage(...args); });
   Hooks.on("dnd5e.preCalculateDamage", (actor, parts, options) => {
     if (!supported()) return;
-    if (!options[RAW_DAMAGE] && feature(actor, "relentless-rage") && rageEffect(actor)) options[RAW_DAMAGE] = parts.map(part => ({ ...part }));
+    if (!options[RELENTLESS] && feature(actor, "relentless-rage") && rageEffect(actor)) options[RAW_DAMAGE] = parts.map(part => ({ ...part }));
   });
   Hooks.on("dnd5e.preApplyDamage", (actor, amount, changes, options) => {
     if (!supported()) return;
     if (options[RELENTLESS] === "success") changes["system.attributes.hp.value"] = 1;
     if (options[RELENTLESS] || amount <= 0 || !options[RAW_DAMAGE] || changes["system.attributes.hp.value"] !== 0) return;
     const hp = actor.system.attributes.hp;
-    if (hp.value <= 0 || amount >= hp.value + hp.temp + (hp.effectiveMax ?? hp.max)) return;
-    void runOnce(`${actor.uuid}.relentless-rage`, () => relentless(actor, amount, options, changes));
-    return false;
+    if (!actor.isOwner || hp.value <= 0 || amount >= hp.value + hp.temp + (hp.effectiveMax ?? hp.max)) return;
+    return deferDamage(actor, options, () => relentless(actor, amount, options, changes));
   });
   Hooks.on("dnd5e.applyDamage", (actor, amount, options) => {
     if (!supported() || amount <= 0) return;
     void runOnce(`${actor.uuid}.rage-evidence`, () => rageEvidence(actor));
-    if (game.user.isActiveGM) void runOnce(`${actor.uuid}.barbarian-damaged`, () => damaged(actor, amount, options));
+    if (game.user.isActiveGM) afterDamage(actor, "barbarian-damaged", () => damaged(actor, amount, options));
   });
   Hooks.on("dnd5e.restCompleted", (actor, result) => {
     if (!supported() || !actor.isOwner) return;

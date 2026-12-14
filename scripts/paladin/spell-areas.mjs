@@ -1,6 +1,6 @@
 import { automationEnabled, ruleValue } from "../rule-config.mjs";
-import { measureWithin, toSceneDistance } from "../geometry.mjs";
-import { activeToken, enqueue, escape, form, local, noTotalCover, readDocument, runOnce, select,
+import { measureDistance, toSceneDistance } from "../geometry.mjs";
+import { activeToken, enqueue, escape, form, isTeleportAction, local, noTotalCover, readDocument, runOnce, select,
   targetTokens } from "./foundry.mjs";
 import { MODULE } from "./rules.mjs";
 import { rollSpellSave } from "./spell-saves.mjs";
@@ -21,16 +21,41 @@ function information(effect) {
 
 function inArea(data, token, position) {
   const source = readDocument(data.source);
-  if (!source || source.parent !== token.parent || !noTotalCover(source, token)) return false;
+  if (!source || source.parent !== token.parent) return false;
   if (data.spared?.includes(token.uuid) || source === token && data.key === "spirit-guardians") return false;
-  if (data.key !== "spirit-guardians") return tokenInTemplate(token, readDocument(data.template), position);
+  if (data.key !== "spirit-guardians") {
+    return tokenInTemplate(token, readDocument(data.template), position) && noTotalCover(source, token, position);
+  }
   const item = readDocument(data.activity)?.item;
   const radius = ruleValue(data.key, "radius", item, Number(item?.system.target?.template?.size || 15));
-  if (!position) return measureWithin(source, token, radius);
-  const point = token.getMovementOrigin(position);
-  const origin = source.getCenterPoint();
-  const pixels = toSceneDistance(token.parent.grid, radius) * token.parent.grid.size / token.parent.grid.distance;
-  return Math.hypot(point.x - origin.x, point.y - origin.y) <= pixels;
+  return measureDistance(source, token, { to: position }) <= toSceneDistance(token.parent.grid, radius) + 1e-6
+    && noTotalCover(source, token, position);
+}
+
+// A single drag may cross the whole area or leave and re-enter it. Inspect
+// completed segments only. Teleportation tests the arrival but skips the path.
+export function entersArea(movement, destination, grid, contains) {
+  const waypoints = movement.passed?.waypoints ?? [];
+  const origin = movement.origin ?? waypoints[0];
+  if (!origin) return contains(destination);
+  let from = { ...destination, ...origin };
+  let inside = contains(from);
+  for (const point of [...waypoints, destination]) {
+    const to = { ...from, ...point };
+    const dx = to.x - from.x, dy = to.y - from.y, dz = (to.elevation ?? 0) - (from.elevation ?? 0);
+    const cells = Math.max(Math.hypot(dx, dy) / (grid.size || 1), Math.abs(dz) / (grid.distance || 1));
+    const jump = isTeleportAction(point.action ?? movement.action) || to.level !== from.level;
+    const steps = jump ? 1 : Math.min(256, Math.max(1, Math.ceil(cells * 4)));
+    for (let n = 1; n <= steps; n++) {
+      const t = n / steps;
+      const next = contains(n === steps ? to : { ...from, x: from.x + dx * t, y: from.y + dy * t,
+        elevation: (from.elevation ?? 0) + dz * t });
+      if (next && !inside) return true;
+      inside = next;
+    }
+    from = to;
+  }
+  return false;
 }
 
 export async function chooseAreaOptions(activity, usage, dialog, message) {
@@ -93,9 +118,8 @@ function tickKey(combat) {
   return combat?.started ? `${combat.id}.${combat.round}.${combat.turn}` : `time.${game.time.worldTime}`;
 }
 
-async function damageFromArea(token, area, combat) {
+async function damageFromArea(token, area, turn) {
   const { actor } = token;
-  const turn = tickKey(combat);
   const receipt = actor.getFlag(MODULE, `areaTurns.${area.cast}`);
   if (receipt === turn || receipt?.turn === turn || receipt?.failed || actor.statuses.has("dead")) return;
   const activity = readDocument(area.activity);
@@ -168,14 +192,25 @@ async function speed(token, areas) {
   }
 }
 
-async function processToken(token, combat, movement) {
+function scheduleAreas(token, combat, movement) {
   if (!token?.actor?.isOwner || !token.parent) return;
+  const turn = tickKey(combat);
+  const destination = { x: token.x, y: token.y, elevation: token.elevation, level: token.level };
+  const path = movement && { origin: movement.origin && { ...movement.origin }, action: movement.action,
+    passed: { waypoints: movement.passed?.waypoints?.map(point => ({ ...point })) } };
+  void enqueue(queues, token.uuid, () => runOnce(token.uuid + ".spell-area",
+    () => processToken(token, turn, path, destination)));
+}
+
+async function processToken(token, turn, movement, destination) {
   const areas = currentAreas(token.parent);
   await speed(token, areas);
   for (const area of areas) {
-    const origin = movement?.origin;
-    if (origin && inArea(area, token, origin)) continue;
-    if (inArea(area, token)) await damageFromArea(token, area, combat);
+    if (area.spared?.includes(token.uuid) || (area.source === token.uuid && area.key === "spirit-guardians")) continue;
+    const inside = position => inArea(area, token, position);
+    if (movement ? entersArea(movement, destination, token.parent.grid, inside) : inside(destination)) {
+      await damageFromArea(token, area, turn);
+    }
   }
   if (movement && areas.some(area => area.source === token.uuid && area.key === "spirit-guardians")) {
     for (const other of token.parent.tokens) if (other !== token && other.actor?.isOwner) await speed(other, areas);
@@ -184,17 +219,13 @@ async function processToken(token, combat, movement) {
 
 export function registerAreaSpells(supported) {
   Hooks.on("moveToken", (token, movement) => {
-    if (supported() && game.user.isActiveGM) {
-      void enqueue(queues, token.uuid, () => runOnce(`${token.uuid}.spell-area`,
-        () => processToken(token, game.combats.active, movement)));
-    }
+    if (supported() && game.user.isActiveGM) scheduleAreas(token, game.combats.active, movement);
   });
   Hooks.on("combatTurnChange", (combat, previous, current) => {
     if (!supported() || !game.user.isActiveGM || !current?.round
       || (previous?.combatantId === current.combatantId && previous.round === current.round)) return;
     const token = combat.combatants.get(current.combatantId)?.token;
-    if (token) void enqueue(queues, token.uuid, () => runOnce(`${token.uuid}.spell-area`,
-      () => processToken(token, combat)));
+    if (token) scheduleAreas(token, combat);
   });
   Hooks.on("deleteActiveEffect", effect => {
     const area = effect.getFlag(MODULE, "spellArea");

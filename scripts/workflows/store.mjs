@@ -31,7 +31,11 @@ export function abilityProgram(document) {
   return readProgram(document.uuid) ?? readProgram(document._stats?.compendiumSource);
 }
 
-export const hasReplacement = document => abilityProgram(document)?.policy === "replace";
+export function isReplacing(program) {
+  return program?.policy === "replace" && program.workflows.some(rule => rule.enabled && rule.steps.length);
+}
+
+export const hasReplacement = document => isReplacing(abilityProgram(document));
 
 export function exactProgram(document) {
   return readProgram(document?.uuid);

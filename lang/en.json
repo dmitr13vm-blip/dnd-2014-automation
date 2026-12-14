@@ -1,6 +1,16 @@
 {
   "DLA": {
     "UnsupportedRules": "D&D 2014 Automation requires the D&D 5e system with 2014 (Legacy) rules.",
+    "SpeciesDecisions": {
+      "species-defend": {
+        "title": "Defensive reaction",
+        "prompt": "Use {name} against {amount} incoming damage?"
+      },
+      "species-endurance": {
+        "title": "Endurance",
+        "prompt": "Use {name} to stay at 1 hit point?"
+      }
+    },
     "Aura": {
       "Show": "Show auras on this client",
       "Hide": "Hide auras on this client",
@@ -176,6 +186,8 @@
       "NoWeaponQuantity": "You have none of this weapon remaining.",
       "OneWeaponTarget": "Select one target for this attack.",
       "NeedAmmunition": "Add compatible ammunition to your inventory first.",
+      "OutOfWeaponRange": "The target is beyond the reach or maximum range of this attack.",
+      "OfferThrow": "The target is out of melee reach. Throw the weapon? This may consume it from inventory.",
       "TargetHasCover": "The target has total cover.",
       "DamageApplied": "Damage applied to the target.",
       "NetRestrained": "Restrained by a net",
@@ -338,6 +350,8 @@
       "BackgroundHouse": "Choose your dragonmarked house",
       "SpellSavingThrow": "Spell saving throw",
       "SpellSaveRequest": "{target} must make a saving throw against {spell}.",
+      "TakeOverSave": "On behalf of player — {roll}",
+      "OwnerDisconnected": "The owner of {target} disconnected. You can roll for them from the chat request.",
       "SpellSaveButton": "Roll {ability} save (DC {dc})",
       "CommandWord": "Enter one word for a custom command",
       "CommandTurn": "{target} must obey the command «{order}» this turn.",

@@ -1,3 +1,4 @@
+import { isOwnTurn } from "../barbarian/rules.mjs";
 import { inheritedRollMode } from "../chat-mode.mjs";
 import { measureWithin, toSceneDistance } from "../geometry.mjs";
 import { reactionAvailable, reserveReaction } from "../paladin/combat.mjs";
@@ -161,7 +162,7 @@ async function spendUnlocked(state, step) {
   }
   if (step.resource === "action" || step.resource === "bonus") {
     const status = step.resource === "action" ? "dlaActionSpent" : "dlaBonusSpent";
-    if (actor.statuses.has(status) && requirementMode(state.item) === "strict") {
+    if ((actor.statuses.has(status) || !isOwnTurn(actor, state.self.token)) && requirementMode(state.item) === "strict") {
       ui.notifications.warn(uiText("resourceUnavailable"));
       return false;
     }

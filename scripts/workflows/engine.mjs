@@ -1,3 +1,4 @@
+import { reduceParts } from "../damage.mjs";
 import { ABILITIES, DAMAGE_TYPES, MAX_TARGETS } from "./schema.mjs";
 
 const HALT = Symbol("workflow halted");
@@ -131,8 +132,12 @@ const operations = {
   },
   async reduceDamage(step, state) {
     const value = Math.max(0, await amount(state, step.formula, { show: true }));
-    state.result.reductions.push({ amount: value, type: resolvedOption(state, step.damageType, ["all", ...DAMAGE_TYPES]) });
-    state.event.remaining = Math.max(0, state.event.remaining - value);
+    const type = resolvedOption(state, step.damageType, ["all", ...DAMAGE_TYPES]);
+    const matchesType = type === "all" || !state.event.damageTypes || state.event.damageTypes.includes(type);
+    const maximum = matchesType ? Math.min(value, state.event.remaining) : 0;
+    const used = state.event.damageParts ? reduceParts(state.event.damageParts, maximum, type) : maximum;
+    if (used > 0) state.result.reductions.push({ amount: used, type });
+    state.event.remaining -= used;
   },
   async spend(step, state) {
     if (!await state.services.spend(state, step)) return HALT;
@@ -151,7 +156,9 @@ async function runSteps(steps, state) {
   for (const step of steps) {
     if (--state.remaining <= 0) throw new Error("Workflow execution limit exceeded");
     state.result.steps++;
-    if (await operations[step.type](step, state) === HALT) return HALT;
+    const status = await operations[step.type](step, state);
+    state.services.trace?.(state, step, status === HALT);
+    if (status === HALT) return HALT;
   }
 }
 
@@ -159,7 +166,7 @@ export async function executeWorkflow(item, rule, context, services) {
   const allowedTargets = (context.targets ?? []).slice(0, MAX_TARGETS);
   const state = {
     item, rule, services, context, self: { actor: item.actor, token: context.self },
-    source: context.source, target: allowedTargets[0], event: { ...context.event },
+    source: context.source, target: allowedTargets[0], event: { ...context.event, damageParts: context.event?.damageParts?.map(part => ({ ...part })) },
     vars: Object.create(null),
     lists: Object.assign(Object.create(null), { targets: allowedTargets }),
     remaining: MAX_EXECUTED, result: { damage: [], reductions: [], steps: 0, matched: false }

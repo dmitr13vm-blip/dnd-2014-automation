@@ -1,3 +1,4 @@
+import { queueDamage, reduceParts, rememberDamage } from "../damage.mjs";
 import { attackModeOf } from "../paladin/smite.mjs";
 import { activeToken, enqueue, readDocument } from "../paladin/foundry.mjs";
 import { MODULE, ownRules } from "../rule-config.mjs";
@@ -42,16 +43,20 @@ async function runRules(actor, context, entries) {
   const run = async () => {
     const result = noResults();
     let remaining = context.event.remaining;
+    const damageParts = context.event.damageParts?.map(part => ({ ...part }));
     for (const { item, rule } of entries) {
       const key = `${item.uuid}:${rule.id}`;
       if (!canUse(item) || chain.includes(key)) continue;
       try {
         const outcome = await executeWorkflow(item, rule, {
-          ...context, chain: [...chain,key], event: { ...context.event, remaining }
+          ...context, chain: [...chain,key], event: { ...context.event, remaining, damageParts }
         }, foundryActions);
         result.damage.push(...outcome.damage);
         result.reductions.push(...outcome.reductions);
-        for (const reduction of outcome.reductions) remaining = Math.max(0, remaining - reduction.amount);
+        for (const reduction of outcome.reductions) {
+          if (damageParts) reduceParts(damageParts, reduction.amount, reduction.type);
+          remaining = Math.max(0, remaining - reduction.amount);
+        }
       } catch (error) {
         console.error("D&D 2014 Automation | Ability workflow", item.uuid, rule.id, error);
         ui.notifications.error(uiText("executionError", { name: rule.name || item.name }));
@@ -181,24 +186,18 @@ function calcDamageEvent(actor, options, value, parts) {
   };
 }
 
-function reduceNativeDamage(damages, reductions) {
-  for (const { amount, type } of reductions) {
-    let remaining = amount;
-    for (const part of damages) {
-      if (part.value <= 0 || !remaining || (type !== "all" && part.type !== type)) continue;
-      const used = Math.min(remaining, part.value);
-      remaining -= used;
-      part.value -= used;
-      damages.amount -= used;
-    }
-  }
-}
-
 function installDamage(Actor) {
   const original = Actor?.prototype.applyDamage;
   if (!original) return;
-  Actor.prototype.applyDamage = async function (damage, options={}) {
-    const skip = !supported() || !this.isOwner || options[PROCESSED];
+  Actor.prototype.applyDamage = function (damage, options={}) {
+    if (!supported() || !this.isOwner) return original.call(this, damage, options);
+    // Workflow continuations may return to an actor awaiting this very rule.
+    const nested = options[WORKFLOW_DAMAGE]?.chain?.length;
+    return queueDamage(this, options, current => apply.call(this, damage, current), nested);
+  };
+
+  async function apply(damage, options) {
+    const skip = options[PROCESSED];
     const before = !skip && rulesFor(this, "beforeDamage");
     const after = !skip && rulesFor(this, "damageTaken");
     if (!before?.length && !after?.length) return original.call(this, damage, options);
@@ -210,19 +209,25 @@ function installDamage(Actor) {
     const starting = (hp?.value ?? 0) + (hp?.temp ?? 0);
     const calculated = this.calculateDamage(raw, { ...options, ...(typeof damage === "number" ? { ignore: true } : {}) });
     const data = calcDamageEvent(this, options, Math.max(0, calculated?.amount ?? 0), raw);
+    if (Array.isArray(calculated)) data.event.damageParts = calculated.map(({ type, value }) => ({ type, value }));
     const result = data.event.amount && before.length ? await runRules(this, contextFor(this, "beforeDamage", data), before)
       : noResults();
-    const out = await original.call(this, damage, { ...options, [PROCESSED]: true, [REDUCTIONS]: result.reductions });
+    const out = await queueDamage(this, { ...options, [PROCESSED]: true, [REDUCTIONS]: result.reductions },
+      current => original.call(this, damage, current));
     const current = this.system.attributes?.hp;
     const lost = starting - (current?.value ?? 0) - (current?.temp ?? 0);
     if (lost > 0 && after.length) {
+      delete data.event.damageParts;
       data.event.amount = data.event.remaining = lost;
       await runRules(this, contextFor(this, "damageTaken", data), after);
     }
     return out;
-  };
+  }
   Hooks.on("dnd5e.calculateDamage", (_actor, damages, options) => {
-    if (options[REDUCTIONS]?.length) reduceNativeDamage(damages, options[REDUCTIONS]);
+    rememberDamage(damages, options);
+    for (const { amount, type } of options[REDUCTIONS] ?? []) {
+      damages.amount -= reduceParts(damages, Math.min(amount, Math.max(0, damages.amount)), type);
+    }
   });
 }
 

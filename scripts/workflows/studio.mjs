@@ -1,7 +1,8 @@
 import { MODULE } from "../rule-config.mjs";
-import { activateManual } from "./runtime.mjs";
+import { showPreview } from "./preview.mjs";
+import { activateManual, selectedSubjects } from "./runtime.mjs";
 import { CHANGE, CONDITION, EVENTS, OPTION, newStep, newWorkflow, normalizeProgram, STEP_TYPES, STEPS } from "./schema.mjs";
-import { abilityProgram, exactProgram, writeProgram } from "./store.mjs";
+import { abilityProgram, exactProgram, isReplacing, writeProgram } from "./store.mjs";
 import { PRESETS } from "./presets.mjs";
 import { uiText } from "./text.mjs";
 
@@ -131,12 +132,13 @@ export function registerWorkflowStudio() {
       toolbar.append(badge, button("import", () => this.importProgram(), "file-import"),
         button("export", () => this.exportProgram(), "file-export"),
         button("save", () => this.save(), "floppy-disk"));
+      if (this.draft.workflows.length) toolbar.append(button("preview", () => this.preview(), "flask"));
       if (exactProgram(this.item)) toolbar.append(button("restore", () => this.restore(), "rotate-left"));
       header.append(toolbar, labeled(uiText("policy"), selection(
         ["replace", "append"].map(value => [value, uiText(value)]), this.draft.policy, value => {
           this.draft.policy = value;
           this.change();
-        })), element("p", uiText(this.draft.policy === "replace" ? "replaceHint" : "appendHint"), "hint"));
+        })), element("p", uiText(this.draft.policy !== "replace" ? "appendHint" : isReplacing(this.draft) ? "replaceHint" : "inactiveHint"), "hint"));
 
       const layout = element("div", "", "dla-studio-layout");
       const list = element("nav", "", "dla-studio-sidebar");
@@ -176,7 +178,7 @@ export function registerWorkflowStudio() {
       const enabled = element("input");
       enabled.type = "checkbox";
       enabled.checked = rule.enabled;
-      enabled.addEventListener("change", () => { rule.enabled = enabled.checked; this.mark(); });
+      enabled.addEventListener("change", () => { rule.enabled = enabled.checked; this.change(); });
       settings.append(labeled(uiText("name"), textInput(rule.name, value => { rule.name = value; this.mark(); }, { max: 120 })),
         labeled(uiText("event"), selection(EVENTS.map(value => [value, eventLabel(value)]), rule.event, value => {
           rule.event = value;
@@ -326,6 +328,13 @@ export function registerWorkflowStudio() {
         root.append(labeled(uiText(key === "use" && kind === "activity" ? "useResource" : key), control));
       }
       return root;
+    }
+
+    async preview() {
+      const current = this.draft.workflows[this.index];
+      const { program, errors } = normalizeProgram({ ...this.draft, workflows: [current] }, value => Roll.validate(value));
+      if (!program) return ui.notifications.warn(uiText("invalid", { fields: errors.join(", ") }));
+      return showPreview(this.item, program.workflows[0], selectedSubjects());
     }
 
     async save() {

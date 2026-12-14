@@ -5,6 +5,12 @@ import { escape, local, readDocument, runOnce } from "./foundry.mjs";
 import { MODULE } from "./rules.mjs";
 
 const pending = new Map();
+const resolved = new Set();
+
+function markResolved(key) {
+  resolved.add(key);
+  if (resolved.size > 512) resolved.delete(resolved.values().next().value);
+}
 const tests = (kind) => kind === "skill" ? CONFIG.DND5E.skills : CONFIG.DND5E.abilities;
 
 function controller(actor) {
@@ -78,26 +84,31 @@ async function requestRoll(token, { ability, dc, origin, activity, ruleDocument,
   const disadvantage = forcedDisadvantage || (magic?.key === "heightened" && phase === "cast" && magic.targets?.includes(token.uuid));
   const recipient = controller(token.actor);
   const context = activity?.messageSources ?? {};
-  if (recipient.id === game.user.id) {
-    const [roll] = await rollFor(token, ability, dc, origin, context, undefined, advantage, kind, disadvantage, workflow) ?? [];
-    return roll;
-  }
   const key = requestKey(origin, token, ability, phase);
   const request = { key, token: token.uuid, actor: token.actor.uuid, recipient: recipient.id, origin: origin?.id,
     ability, dc, activity: activity?.uuid, ruleDocument: document?.uuid, advantage, disadvantage, workflow, kind };
-  for (const message of game.messages) {
-    const previous = matchedRoll(message, request, token);
-    if (previous) return previous;
-  }
   if (pending.has(key)) return pending.get(key).result;
+  const previousRequest = origin?.id && game.messages.find(message => message.getFlag(MODULE, "spellSaveRequest")?.key === key)
+    ?.getFlag(MODULE, "spellSaveRequest");
+  if (previousRequest) {
+    for (const message of game.messages) {
+      const previous = matchedRoll(message, previousRequest, token);
+      if (previous) return previous;
+    }
+  }
+  if (recipient.id === game.user.id) {
+    const [roll] = await rollFor(token, ability, dc, origin, context, previousRequest?.key, advantage, kind, disadvantage, workflow) ?? [];
+    return roll;
+  }
+  if (previousRequest) request.recipient = previousRequest.recipient;
   let resolve;
   const result = new Promise(callback => { resolve = callback; });
   pending.set(key, { request, token, resolve, result });
   const title = origin?.getAssociatedItem?.()?.name ?? document?.name ?? local("SpellSavingThrow");
   try {
-    if (!game.messages.some(message => message.getFlag(MODULE, "spellSaveRequest")?.key === key)) {
+    if (!previousRequest) {
       await ChatMessage.create({
-        whisper: [recipient.id], content: `<p>${escape(local(kind === "skill" ? "ContestedSkillRequest" : "SpellSaveRequest",
+        whisper: [...new Set([recipient.id, game.users.activeGM?.id].filter(Boolean))], content: `<p>${escape(local(kind === "skill" ? "ContestedSkillRequest" : "SpellSaveRequest",
           { target: token.name, spell: title, skill: tests(kind)[ability]?.label }))}</p>`,
         flags: { [MODULE]: { spellSaveRequest: request } }
       });
@@ -134,11 +145,20 @@ function addButton(message, html, request) {
   button.dataset.dlaSavingThrow = request.key;
   const ability = tests(request.kind)[request.ability].label;
   button.textContent = local(request.kind === "skill" ? "ContestedSkillButton" : "SpellSaveButton", { ability, dc: request.dc });
+  if (game.user.isActiveGM && request.recipient !== game.user.id) {
+    button.textContent = local("TakeOverSave", { roll: button.textContent });
+  }
   button.addEventListener("click", () => void performRequest(message, request, button));
   (html.querySelector(".message-content") ?? html).append(button);
 }
 
 export function registerSpellSaves(supported, resume) {
+  Hooks.on("userConnected", (user, connected) => {
+    if (connected || !supported() || !game.user.isActiveGM) return;
+    for (const { request, token } of pending.values()) {
+      if (request.recipient === user.id) ui.notifications.warn(local("OwnerDisconnected", { target: token.name }));
+    }
+  });
   Hooks.on("renderChatMessageHTML", (message, html) => {
     const request = message.getFlag(MODULE, "spellSaveRequest");
     if (supported() && request) addButton(message, html, request);
@@ -148,11 +168,12 @@ export function registerSpellSaves(supported, resume) {
     const incoming = message.getFlag(MODULE, "spellSaveRequest");
     if (incoming?.recipient === game.user.id) void performRequest(message, incoming);
     const key = message.getFlag(MODULE, "spellSaveReceipt");
-    if (!key) return;
+    if (!key || resolved.has(key)) return;
     const entry = pending.get(key);
     if (entry) {
       const roll = matchedRoll(message, entry.request, entry.token);
       if (roll) {
+        markResolved(key);
         pending.delete(key);
         entry.resolve(roll);
       }
@@ -160,7 +181,12 @@ export function registerSpellSaves(supported, resume) {
       const request = game.messages.find(card => card.getFlag(MODULE, "spellSaveRequest")?.key === key)
         ?.getFlag(MODULE, "spellSaveRequest");
       const token = request && readDocument(request.token);
-      if (token && matchedRoll(message, request, token)) resume(game.messages.get(request.origin));
+      if (token && matchedRoll(message, request, token)) {
+        markResolved(key);
+        if (!game.messages.some(card => card.id !== message.id && matchedRoll(card, request, token))) {
+          resume(game.messages.get(request.origin));
+        }
+      }
     }
   });
 }

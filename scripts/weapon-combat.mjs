@@ -14,7 +14,8 @@ import { adjustAttack, applyDamageWithChoices } from "./paladin/reactions.mjs";
 import { offerClaws } from "./vampire-spawn.mjs";
 import { attackModeOf, offerDivineSmite } from "./paladin/smite.mjs";
 import { inheritedRollMode } from "./chat-mode.mjs";
-import { measureWithin } from "./geometry.mjs";
+import { measureDistance, measureWithin, toSceneDistance } from "./geometry.mjs";
+import { feat } from "./feats/data.mjs";
 import { activeToken, confirmRule, enqueue, local, noTotalCover, readDocument, runOnce, warn } from "./paladin/foundry.mjs";
 import { MODULE } from "./paladin/rules.mjs";
 
@@ -69,7 +70,37 @@ function targetsForWeapon(attack, activity) {
   return activity.item.getFlag(MODULE, "legacyWeapon") ? hits.slice(0, 1) : hits;
 }
 
-export function configureLegacyWeapon(process, _dialog, message) {
+function rangedMode(item, mode) {
+  return mode === "ranged" || mode?.startsWith("thrown") || ["simpleR", "martialR"].includes(item.system.type?.value);
+}
+
+export function weaponDistance(item, mode, source, target) {
+  if (!source || !target || source.parent !== target.parent) return {};
+  const range = item.system.range;
+  if (!range || (range.units && !["ft", "m"].includes(range.units))) return {};
+  const grid = source.parent.grid;
+  const distance = measureDistance(source, target);
+  if (!Number.isFinite(distance)) return {};
+  const feet = value => range.units === "m" ? value / 0.3 : Number(value);
+  const beyond = limit => distance > toSceneDistance(grid, limit) + 1e-6;
+  if (!rangedMode(item, mode)) {
+    const reach = range.reach > 0 ? feet(range.reach) : item.system.properties?.has("rch") ? 10 : 5;
+    return { outside: beyond(reach), long: false };
+  }
+  if (!(range.value > 0)) return {};
+  const normal = feet(range.value);
+  const maximum = Math.max(normal, feet(range.long) || 0);
+  return { outside: beyond(maximum), long: beyond(normal) && !beyond(maximum) };
+}
+
+function attackMode(item, activity, config) {
+  const preferred = config.rolls?.[0]?.options?.attackMode ?? config.attackMode
+    ?? item.getFlag("dnd5e", "last." + activity.id + ".attackMode");
+  const modes = item.system.attackModes;
+  return !modes?.length || modes.some(row => row.value === preferred) ? preferred : modes[0].value;
+}
+
+export function configureLegacyWeapon(process, dialog, message) {
   const item = process.subject?.item;
   const weapon = item?.getFlag(MODULE, "legacyWeapon");
   if (!weapon || !automationEnabled("weapons", item)) return;
@@ -83,7 +114,18 @@ export function configureLegacyWeapon(process, _dialog, message) {
   const target = targets.length && readDocument(targets[0].token);
   if (!source || !target || source.parent !== target.parent) return;
   if (!noTotalCover(source, target) && requirementMode(item) === "strict") return warn("TargetHasCover");
-  if (weapon === "lance" && measureWithin(source, target, 5)) {
+  const mode = attackMode(item, process.subject, process);
+  const distance = weaponDistance(item, mode, source, target);
+  if (requirementMode(item) === "strict") {
+    if (distance.outside) return warn("OutOfWeaponRange");
+    // Prevent switching back to a melee mode in the native dialog when only a throw is legal.
+    if (dialog?.options?.attackModeOptions?.length > 1) {
+      dialog.options.attackModeOptions = dialog.options.attackModeOptions.filter(row =>
+        !weaponDistance(item, row.value, source, target).outside);
+    }
+  }
+  if ((weapon === "lance" && measureWithin(source, target, 5))
+    || (distance.long && !feat(item.actor, "sharpshooter"))) {
     for (const roll of process.rolls) roll.options.disadvantage = true;
   }
 }
@@ -94,14 +136,28 @@ function installWeaponChecks(supported) {
   Attack.prototype.rollAttack = async function (config={}, dialog={}, message={}) {
     const item = this.item;
     if (supported() && item?.getFlag(MODULE, "legacyWeapon") && automationEnabled("weapons", item)
-      && requirementMode(item) === "warn") {
+      && requirementMode(item) !== "effects") {
       const targets = message.data?.system?.targets?.map(target => readDocument(target.token))
         ?? [...game.user.targets].map(target => target.document ?? target);
       const source = sourceToken(message.data?.speaker) ?? activeToken(this.actor);
+      const mode = attackMode(item, this, config);
+      const outside = targets.length === 1 && weaponDistance(item, mode, source, targets[0]).outside;
+      if (requirementMode(item) === "strict") {
+        // A thrown attack may consume the item. Never switch modes silently.
+        const alternative = outside && !rangedMode(item, mode) && item.system.attackModes?.find(row =>
+          row.value?.startsWith("thrown") && weaponDistance(item, row.value, source, targets[0]).outside === false);
+        if (alternative) {
+          if (!await foundry.applications.api.DialogV2.confirm({ window: { title: item.name },
+            content: local("OfferThrow"), modal: true, rejectClose: false })) return [];
+          config = { ...config, attackMode: alternative.value };
+          if (config.rolls?.[0]?.options) config.rolls[0].options.attackMode = alternative.value;
+        }
+        return original.call(this, config, dialog, message);
+      }
       const covered = source && targets[0]?.parent === source.parent && !noTotalCover(source, targets[0]);
       const noAmmo = item.system.ammunition?.type && !item.system.ammunitionOptions?.some(ammo => !ammo.disabled);
       const issue = item.system.quantity < 1 ? "NoWeaponQuantity" : targets.length > 1 ? "OneWeaponTarget"
-        : noAmmo ? "NeedAmmunition" : covered ? "TargetHasCover" : null;
+        : noAmmo ? "NeedAmmunition" : covered ? "TargetHasCover" : outside ? "OutOfWeaponRange" : null;
       if (issue && !await confirmRule(false, issue, undefined, item)) return [];
       if (covered) {
         message = foundry.utils.mergeObject(message, { data: { flags: { [MODULE]: { weaponCoverOverride: true } } } });

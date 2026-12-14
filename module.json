@@ -1,8 +1,8 @@
 {
   "id": "dnd-2014-automation",
   "title": "D&D 2014 Automation",
-  "description": "Independent 2014 rules compendiums and automation for paladins, spells, Half-Elf, backgrounds, and encounters.",
-  "version": "0.0.29",
+  "description": "D&D 2014 compendiums and automation for paladins, barbarians, monks, spells, species, feats, equipment and encounters. Includes an ability editor.",
+  "version": "0.0.30",
   "compatibility": {
     "minimum": "14.369"
   },

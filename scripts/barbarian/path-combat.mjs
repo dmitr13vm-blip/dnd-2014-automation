@@ -1,3 +1,4 @@
+import { deferDamage, reduceIncoming, resistPart, transferDamage } from "../damage.mjs";
 import { automationEnabled } from "../rule-config.mjs";
 import { measureWithin } from "../geometry.mjs";
 import { activeToken, availableUses, noTotalCover, readDocument, runOnce, spendUses } from "../paladin/foundry.mjs";
@@ -216,12 +217,7 @@ function secondaryResistance(actor, damages, options) {
   }).filter(Boolean);
   if (!ancestors && !guards?.length) return;
   for (const part of damages) {
-    if (!(part.type in CONFIG.DND5E.damageTypes) || part.active?.resistance || part.value <= 0) continue;
-    if (ancestors || guards.includes(part.type)) {
-      const half = Math.floor(part.value / 2);
-      damages.amount -= part.value - half;
-      part.value = half;
-    }
+    if (part.type in CONFIG.DND5E.damageTypes && (ancestors || guards.includes(part.type))) resistPart(damages, part);
   }
 }
 
@@ -236,16 +232,18 @@ async function resolveSpiritShield(actor, amount, options, guards) {
     const roll = await new Roll(formula).evaluate();
     await roll.toMessage({ flavor: item.name, speaker: ChatMessage.getSpeaker({ actor: source.actor }) },
       { messageMode: damageMessage(options) ? inheritedRollMode(damageMessage(options)) : CONFIG.Dice.BasicRoll.getMessageMode() });
-    reduction = Math.min(roll.total, amount);
+    reduction = Math.max(0, roll.total);
     guard = source;
     break;
   }
-  await actor.applyDamage(options[RAW], { ...options, [SHIELD]: reduction });
+  const reduced = reduceIncoming(options[RAW], options, reduction);
+  reduction = reduced.used;
+  await actor.applyDamage(reduced.parts, { ...options, [SHIELD]: reduction });
   if (guard && reduction && feature(guard.actor, "vengeful-ancestors")) {
     const message = damageMessage(options);
     const attacker = readMessageSource(message, options);
     if (message?.getOriginatingMessage?.()?.type === "attack" && attacker?.actor.isOwner) {
-      await attacker.actor.applyDamage([{ type: "force", value: reduction }], { isDelta: true, dlaBarbarianSecondary: true });
+      await transferDamage(options, attacker.actor, [{ type: "force", value: reduction }], { isDelta: true, dlaBarbarianSecondary: true });
     }
   }
 }
@@ -271,21 +269,19 @@ export function registerPathCombat(supported) {
     void runOnce(`${attack.id}.barbarian-hit`, () => processTargetedAttack(attack, activity, origin, targets, hit.turn));
   });
   Hooks.on("dnd5e.preCalculateDamage", (actor, parts, options) => {
-    if (supported() && !options[RAW] && actor.isOwner && !options.dlaBarbarianSecondary && spiritGuards(actor).length) {
+    if (supported() && options[SHIELD] === undefined && actor.isOwner && !options.dlaBarbarianSecondary && spiritGuards(actor).length) {
       options[RAW] = parts.map(part => ({ ...part }));
     }
   });
   Hooks.on("dnd5e.calculateDamage", (actor, damages, options) => {
     if (!supported()) return;
     secondaryResistance(actor, damages, options);
-    if (options[SHIELD] > 0) damages.amount = Math.max(0, damages.amount - options[SHIELD]);
   });
   Hooks.on("dnd5e.preApplyDamage", (actor, amount, changes, options) => {
     if (!supported() || amount <= 0 || options[SHIELD] !== undefined || !options[RAW]) return;
     const guards = spiritGuards(actor);
     if (!guards.length) return;
-    void runOnce(`${actor.uuid}.spirit-shield`, () => resolveSpiritShield(actor, amount, options, guards));
-    return false;
+    return deferDamage(actor, options, () => resolveSpiritShield(actor, amount, options, guards));
   });
 }
 

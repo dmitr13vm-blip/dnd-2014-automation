@@ -61,6 +61,11 @@ test("replacement is bound to the item and can switch from a reaction to manual 
   const item = { uuid: "Actor.example.Item.feat", documentName: "Item", isOwner: true };
   const sibling = { ...item, uuid: "Actor.example.Item.other" };
   assert.equal(automationEnabled("monk", item), true);
+  for (const draft of [[], [workflow("manual", [])], [{ ...workflow("manual", [step("heal")]), enabled: false }]]) {
+    await writeProgram(item, { version: 1, policy: "replace", workflows: draft });
+    assert.equal(hasReplacement(item), false);
+    assert.equal(automationEnabled("monk", item), true);
+  }
   await writeProgram(item, program(workflow("beforeDamage", [step("reduceDamage")])));
   assert.equal(hasReplacement(item), true);
   assert.equal(automationEnabled("monk", item), false);
@@ -76,4 +81,42 @@ test("replacement is bound to the item and can switch from a reaction to manual 
   await writeProgram(item, null);
   assert.equal(automationEnabled("monk", item), true);
   delete globalThis.game;
+});
+
+test("preview follows save branches without posting rolls, spending slots or modifying targets", async () => {
+  const { previewRule } = await import("../scripts/workflows/preview.mjs");
+  const actor = { name: "Caster", getRollData: () => ({}), system: {}, statuses: [] };
+  const target = { actor: { ...actor, name: "Target" } };
+  const rule = workflow("manual", [
+    step("spend", { resource: "slot", slot: "spell1" }),
+    step("save", { ability: "wis", dc: "12", as: "check" }),
+    step("if", { left: "@vars.check.failed", operator: "truthy",
+      then: [step("damage", { formula: "9", damageType: "fire" }), step("effect", { name: "Burn" })],
+      otherwise: [step("message", { message: "Saved" })] })
+  ]);
+  globalThis.CONFIG = { DND5E: { damageTypes: { fire: { label: "Fire" } } } };
+  globalThis.Roll = class {
+    constructor(formula) { this.isDeterministic = true; this.total = Number(formula); }
+    async evaluate() { return this; }
+    async toMessage() { assert.fail("Posted a roll"); }
+  };
+  try {
+    const preview = async total => (await previewRule({ actor }, rule, { targets: [target], event: {} }, total)).join(" ");
+    const failed = await preview(11);
+    assert.match(failed, /spell1.*Target.*9.*Fire.*Burn/);
+    assert.doesNotMatch(failed, /Saved/);
+    const success = await preview(12);
+    assert.match(success, /Saved/);
+    assert.doesNotMatch(success, /Burn/);
+  } finally { delete globalThis.Roll; delete globalThis.CONFIG; }
+});
+
+test("inapplicable reduction cannot unlock a later step using remaining damage", async () => {
+  const actor = { getRollData: () => ({}), system: {}, statuses: [] };
+  const result = await executeWorkflow({ actor }, workflow("beforeDamage", [
+    step("reduceDamage", { damageType: "fire", formula: "10" }),
+    step("if", { left: "@event.remaining", operator: "lte", right: "2",
+      then: [step("reduceDamage", { damageType: "cold", formula: "2" })] })
+  ]), { event: { amount: 12, remaining: 12, damageTypes: ["cold"] } }, { evaluate: async formula => Number(formula) });
+  assert.deepEqual(result.reductions, []);
 });

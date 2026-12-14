@@ -68,7 +68,7 @@ test("a player-owned target rolls its own spell save and the GM receives the res
     const result = rollSpellSave(token, { ability: "wis", dc: 15, origin });
     await tick();
     const request = game.messages.find(message => message.getFlag(MODULE, "spellSaveRequest"));
-    assert.deepEqual(request.whisper, [player.id]);
+    assert.deepEqual(request.whisper, [player.id, gm.id]);
     assert.equal(request.getFlag(MODULE, "spellSaveRequest.ability"), "wis");
     assert.equal(rolls, 0);
     const saved = card({ flags: { [MODULE]: { spellSaveReceipt: request.getFlag(MODULE, "spellSaveRequest.key") } } },
@@ -125,4 +125,46 @@ test("Warding Bond copies the target's final damage once when the target's owner
     await tick();
     assert.equal(caster.system.attributes.hp.value, 35);
   } finally { cleanup(); }
+});
+
+test("the GM can finish a disconnected player's save once, without an automatic failure or a late duplicate", async () => {
+  const { gm, player, game, fire, documents, card, cleanup } = setup();
+  let resumed = 0, warned = 0, click, button;
+  try {
+    const target = { uuid: "Actor.fallback", testUserPermission: user => [gm.id, player.id].includes(user.id) };
+    const token = { uuid: "Token.fallback", name: "Fallback", actor: target };
+    documents.set(token.uuid, token);
+    const origin = card({}, { id: "fallback", type: "usage", author: gm });
+    game.messages.set(origin.id, origin);
+    globalThis.ui = { notifications: { warn() { warned++; } } };
+    globalThis.document = { createElement: () => ({ dataset: {}, addEventListener: (_, fn) => { click = fn; } }) };
+    registerSpellSaves(() => true, () => { resumed++; });
+    const options = { ability: "wis", dc: 15, origin };
+    const pending = rollSpellSave(token, options);
+    await tick();
+    const request = game.messages.find(message => message.getFlag(MODULE, "spellSaveRequest"));
+    const receipt = request.getFlag(MODULE, "spellSaveRequest.key");
+    const save = (user, total) => {
+      const saved = card({ flags: { [MODULE]: { spellSaveReceipt: receipt } } },
+        { type: "save", author: user, getAssociatedActor: () => target, rolls: [{ total }] });
+      game.messages.set(saved.id, saved);
+      fire("createChatMessage", saved);
+    };
+    target.rollSavingThrow = async (_config, _dialog, msg) => {
+      assert.equal(msg.data.flags[MODULE].spellSaveReceipt, receipt);
+      save(gm, 16);
+    };
+    player.active = false;
+    fire("userConnected", player, false);
+    assert.equal(warned, 1);
+    fire("renderChatMessageHTML", request, { querySelector: () => null, append: el => { button = el; } });
+    assert.match(button.textContent, /behalf/);
+    click();
+    await tick();
+    assert.deepEqual(await pending, { total: 16 });
+    assert.ok(button.disabled);
+    save(player, 4);
+    assert.equal(resumed, 0);
+    assert.deepEqual(await rollSpellSave(token, options), { total: 16 });
+  } finally { delete globalThis.ui; delete globalThis.document; cleanup(); }
 });

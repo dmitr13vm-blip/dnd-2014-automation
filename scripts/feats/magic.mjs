@@ -4,8 +4,8 @@ import { abilities, identifier, PACK, rules, selected, text } from "./data.mjs";
 import { invocations } from "./invocations.mjs";
 
 const attackCantrips = {
-  bard: "thunderclap", cleric: "", druid: "produce-flame thorn-whip primal-savagery",
-  sorcerer: "chill-touch fire-bolt ray-of-frost shocking-grasp chromatic-orb",
+  druid: "produce-flame thorn-whip primal-savagery",
+  sorcerer: "chill-touch fire-bolt ray-of-frost shocking-grasp",
   wizard: "chill-touch fire-bolt ray-of-frost shocking-grasp", warlock: "chill-touch eldritch-blast magic-stone"
 };
 const rituals = {
@@ -55,10 +55,11 @@ export async function pickMagic(actor, item, value, pick) {
   const cantrip = text("Cantrip", "Заговор");
   const spell = text("Spell", "Заклинание");
   const rowAbility = abilities.slice(3).map(id => [id, CONFIG.DND5E.abilities[id].label]);
-  const classRows = table => Object.keys(table).filter(id => table[id])
+  const candidates = (pool, valid) => [...new Set(pool.split(" "))].filter(id => catalog.has(id) && valid(catalog.get(id)));
+  const classRows = (table, count, valid) => Object.keys(table).filter(id => candidates(table[id], valid).length >= count)
     .map(id => [id, CONFIG.DND5E.classIds?.[id]?.label ?? id]);
   const choose = (pool, property, label, count=1, valid=()=>true) =>
-    pick(item, label, [...new Set(pool.split(" "))].filter(id => catalog.has(id) && valid(catalog.get(id)))
+    pick(item, label, candidates(pool, valid)
       .map(id => [id, catalog.get(id).name]), count, original[property]);
   const auto = (ability, spells, rest="lr", withSlots=false, extras={}) =>
     ({ ...value, magic: { ability, spells, rest, withSlots, ...extras } });
@@ -75,11 +76,13 @@ export async function pickMagic(actor, item, value, pick) {
     const sniper = key === "spell-sniper";
     const book = value.invocation === "book-of-ancient-secrets";
     const table = sniper ? attackCantrips : rituals;
-    const [cls] = book ? ["warlock"] : await pick(item, text("Class", "Класс"), classRows(table), 1, [original.magic?.classId]) ?? [];
+    const count = sniper ? 1 : 2;
+    const valid = doc => sniper ? doc.system.level === 0
+      && [...doc.system.activities.values()].some(activity => activity.type === "attack") : doc.system.properties.has("ritual");
+    const [cls] = book ? ["warlock"] : await pick(item, text("Class", "Класс"), classRows(table, count, valid), 1, [original.magic?.classId]) ?? [];
     if (!cls) return;
     const choices = await choose(book ? Object.values(rituals).join(" ") : table[cls], "spells",
-      sniper ? cantrip : spell, sniper ? 1 : 2, doc => sniper ? doc.system.level === 0
-        && [...doc.system.activities.values()].some(activity => activity.type === "attack") : doc.system.properties.has("ritual"));
+      sniper ? cantrip : spell, count, valid);
     if (choices) return auto(casterAbility[cls], choices, "lr", false, { ritual: !sniper, classId: cls });
     return;
   }

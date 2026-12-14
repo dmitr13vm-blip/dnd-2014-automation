@@ -1,3 +1,4 @@
+import { afterDamage, deferDamage, transferDamage } from "../damage.mjs";
 import { guardWithFeat } from "../feats/hits.mjs";
 import { inheritedRollMode } from "../chat-mode.mjs";
 import { tryBeastTail } from "../barbarian/path-combat.mjs";
@@ -15,7 +16,6 @@ import { isMeleeWeapon, legacyFeature, MODULE, paladinLevel } from "./rules.mjs"
 const HANDLED = Symbol("paladinDamageHandled");
 const SENTINEL = Symbol("undyingSentinel");
 const RAW_DAMAGE = Symbol("paladinRawDamage");
-const OFFERING = Symbol("paladinDamageOffer");
 
 function hpOf(actor) {
   return actor.system.attributes?.hp;
@@ -191,7 +191,7 @@ function coveringPaladins(actor) {
   const token = activeToken(actor);
   if (!token?.parent) return [];
   return [...token.parent.tokens].flatMap(source => {
-    if (source === token || !canAct(source.actor) || !reactionAvailable(source)) return [];
+    if (source === token || source.actor === actor || !canAct(source.actor) || !reactionAvailable(source)) return [];
     const feature = offeredProtection(source, token);
     return feature ? [{ source, feature }] : [];
   });
@@ -214,7 +214,7 @@ export async function applyDamageWithChoices(actor, damages, options={}) {
     for (const { source: guard, feature } of guards) {
       const chosen = await chooseFor(guard.actor, feature, { target: actor.name, amount }, { reaction: true });
       if (!chosen) continue;
-      await guard.actor.applyDamage(amount, { ignore: true, isDelta: true, [HANDLED]: true });
+      await transferDamage(options, guard.actor, amount, { ignore: true, isDelta: true, [HANDLED]: true });
       return actor.applyDamage([{ type: "untyped", value: 0 }], { ...options, [HANDLED]: true });
     }
     if (couldStayStanding(actor, amount) && await chooseFor(actor, "undying-sentinel", { amount },
@@ -231,11 +231,7 @@ function manualDamageChoices(actor, amount, changes, options) {
   }
   if (options[HANDLED] || options.ignore === true || options.dlaRedemptionReturn || amount <= 0
     || !options[RAW_DAMAGE] || (!couldStayStanding(actor, amount) && !coveringPaladins(actor).length)) return;
-  if (!options[OFFERING]) {
-    options[OFFERING] = true;
-    void runOnce(`${actor.uuid}.manual-paladin-damage`, () => applyDamageWithChoices(actor, options[RAW_DAMAGE], options));
-  }
-  return false;
+  return deferDamage(actor, options, () => applyDamageWithChoices(actor, options[RAW_DAMAGE], options));
 }
 
 async function savingChoices(message) {
@@ -314,8 +310,8 @@ export function registerLateReactions(supported) {
   Hooks.on("dnd5e.preApplyDamage", (...args) => { if (supported()) return manualDamageChoices(...args); });
   Hooks.on("dnd5e.applyDamage", (actor, amount, options) => {
     if (!supported() || !actor.isOwner || amount <= 0) return;
-    void runOnce(`${actor.uuid}.mortal-banish`, () => mortalBanish(actor, amount, options));
-    if (game.user.isActiveGM) void runOnce(`${actor.uuid}.violent-rebuke`, () => violentRebuke(actor, amount, options));
+    afterDamage(actor, "mortal-banish", () => mortalBanish(actor, amount, options));
+    if (game.user.isActiveGM) afterDamage(actor, "violent-rebuke", () => violentRebuke(actor, amount, options));
   });
   Hooks.on("createChatMessage", message => {
     if (!supported()) return;

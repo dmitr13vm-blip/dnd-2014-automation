@@ -1,7 +1,9 @@
+import { deferDamage, reduceIncoming } from "../damage.mjs";
 import { featRollMark, planMovement, targetsFor } from "../barbarian/effects.mjs";
 import { measureWithin } from "../geometry.mjs";
 import { inheritedRollMode } from "../chat-mode.mjs";
-import { reactionAvailable, reserveReaction } from "../paladin/combat.mjs";
+import { chooseFor } from "../paladin/decisions.mjs";
+import { reactionAvailable } from "../paladin/combat.mjs";
 import { activeToken, availableUses, escape, form, readDocument, runOnce, select, spendUses } from "../paladin/foundry.mjs";
 import { rollSpellSave } from "../paladin/spell-saves.mjs";
 import { automationEnabled, MODULE, ruleValue } from "../rule-config.mjs";
@@ -9,7 +11,6 @@ import { edition, tr } from "./choices.mjs";
 
 const RAW = Symbol("species damage parts");
 const MODS = Symbol("species damage modifications");
-const PENDING = Symbol("species damage pending");
 const mental = ["int", "wis", "cha"];
 const incapacitated = ["unconscious", "incapacitated", "dead", "stunned", "paralyzed", "petrified"];
 const option = actor => actor?.itemTypes?.race?.[0]?.getFlag(MODULE, "speciesChoices");
@@ -115,28 +116,14 @@ function precalc(actor, parts, options) {
   }
 }
 
-function calculated(_actor, damages, options) {
-  const mod = options[MODS];
-  if (!mod?.reduction || damages.amount <= 0) return;
-  let left = Math.min(damages.amount, mod.reduction);
-  damages.amount -= left;
-  for (const damage of damages) {
-    if (damage.value <= 0 || !left) continue;
-    const reduction = Math.min(left, damage.value);
-    damage.value -= reduction;
-    left -= reduction;
-  }
-}
-
 async function protect(actor, amount, options) {
   const token = activeToken(actor);
   const mod = { reduction: 0 };
   for (const [key, formula] of [["stone-s-endurance", "1d12 + @abilities.con.mod"], ["hadozee-dodge", "1d6 + @prof"]]) {
     const item = speciesTrait(actor, key);
     if (!item || !availableUses(item) || !reactionAvailable(token)) continue;
-    const response = await form(item.name, `<p>${escape(tr(`Use a reaction against ${amount} damage?`,
-      `Потратить реакцию против ${amount} урона?`))}</p>`, { modal: true, cancelLabel: tr("Take damage", "Получить урон") });
-    if (!response || !await reserveReaction(token, item) || !await spendUses(item, 1)) continue;
+    if (!notDisabled(actor) || !await chooseFor(actor, "species-defend", { name: item.name, amount }, { reaction: true })
+      || !await spendUses(item, 1)) continue;
     const reduction = await new Roll(formula, actor.getRollData()).evaluate();
     await reduction.toMessage({ flavor: item.name, speaker: ChatMessage.getSpeaker({ actor }) },
       { messageMode: inheritedRollMode(options.originatingMessage) });
@@ -145,12 +132,13 @@ async function protect(actor, amount, options) {
   }
   const hp = actor.system.attributes.hp;
   const endurance = speciesTrait(actor, "relentless-endurance");
-  const remaining = amount - mod.reduction;
+  const reduced = reduceIncoming(options[RAW], options, mod.reduction);
+  const remaining = endurance && reduced.used
+    ? actor.calculateDamage(reduced.parts, { ...options, [MODS]: mod })?.amount ?? amount : amount;
   if (endurance && hp.value > 0 && availableUses(endurance) && remaining >= hp.value + hp.temp
     && remaining < hp.value + hp.temp + (hp.effectiveMax ?? hp.max)
-    && await form(endurance.name, `<p>${tr("Stay at 1 hit point?", "Остаться с 1 хитом?")}</p>`,
-      { modal: true, cancelLabel: tr("Take damage", "Получить урон") }) && await spendUses(endurance, 1)) mod.endurance = true;
-  await actor.applyDamage(options[RAW], { ...options, [MODS]: mod });
+    && await chooseFor(actor, "species-endurance", { name: endurance.name }) && await spendUses(endurance, 1)) mod.endurance = true;
+  await actor.applyDamage(reduced.parts, { ...options, [MODS]: mod });
 }
 
 function damageGuard(actor, amount, changes, options) {
@@ -162,14 +150,10 @@ function damageGuard(actor, amount, changes, options) {
   const reaction = activeToken(actor);
   const end = speciesTrait(actor, "relentless-endurance");
   const hp = actor.system.attributes.hp;
-  const lethal = hp.value > 0 && amount >= hp.value + hp.temp && amount < hp.value + hp.temp + hp.effectiveMax;
+  const lethal = hp.value > 0 && amount >= hp.value + hp.temp && amount < hp.value + hp.temp + (hp.effectiveMax ?? hp.max);
   const guard = ["stone-s-endurance", "hadozee-dodge"].some(key => availableUses(speciesTrait(actor, key)));
   if (!(guard && reactionAvailable(reaction)) && !(end && availableUses(end) && lethal)) return;
-  if (!options[PENDING]) {
-    options[PENDING] = true;
-    void runOnce(`${actor.uuid}.species-damage`, () => protect(actor, amount, options));
-  }
-  return false;
+  return deferDamage(actor, options, () => protect(actor, amount, options));
 }
 
 async function status(item, target, key, data, changes=[], statuses=[], seconds=6) {
@@ -350,7 +334,6 @@ export function registerSpeciesTraits(supported) {
   Hooks.on("dnd5e.postBuildToolCheckRollConfig", (...args) => { if (supported()) toolRules(...args); });
   Hooks.on("dnd5e.preRollAttackV2", (...args) => { if (supported()) attacks(...args); });
   Hooks.on("dnd5e.preCalculateDamage", (...args) => { if (supported()) precalc(...args); });
-  Hooks.on("dnd5e.calculateDamage", (...args) => { if (supported()) calculated(...args); });
   Hooks.on("dnd5e.preApplyDamage", (...args) => { if (supported()) return damageGuard(...args); });
   Hooks.on("dnd5e.postUseActivity", (activity, _usage, result) => {
     const item = activity.actor?.items.get(activity.item.id);

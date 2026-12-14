@@ -54,6 +54,7 @@ def build_release(repository, tag, output, update_base_url=None):
         "README.md",
         "README.en.md",
         "CHANGELOG.md",
+        "docs/ABILITY-STUDIO.md",
         "docs/AUDIT.md",
         "docs/DESIGN.md",
         "docs/UPDATES.md",

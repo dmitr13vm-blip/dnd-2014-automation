@@ -49,8 +49,12 @@ const movementRules = [];
 
 export function teleportMovement(move) {
   const waypoints = move?.passed?.waypoints?.length ? move.passed.waypoints : move?.pending?.waypoints;
-  return waypoints?.some(({ action }) => !["displace", "fall"].includes(action)
-    && (CONFIG.Token?.movement?.actions?.[action]?.teleport || ["blink", "teleport"].includes(action)));
+  return waypoints?.some(({ action }) => isTeleportAction(action));
+}
+
+export function isTeleportAction(action) {
+  return !["displace", "fall"].includes(action)
+    && (globalThis.CONFIG?.Token?.movement?.actions?.[action]?.teleport || ["blink", "teleport"].includes(action));
 }
 
 export function registerMovementRule(supported, check) {
@@ -126,14 +130,14 @@ function crossesWall(origin, target, [x1, y1, x2, y2]) {
   return ray > 0 && ray < 1 && wall >= 0 && wall <= 1;
 }
 
-function coverPoints(token) {
+function coverPoints(token, position) {
   const grid = token.parent.grid;
   const occupied = !grid?.isGridless && token.getOccupiedGridSpaceOffsets
-    ? Array.from(token.getOccupiedGridSpaceOffsets()) : [];
-  return occupied.length > 1 ? occupied.map(cell => grid.getCenterPoint(cell)) : [token.getCenterPoint()];
+    ? Array.from(token.getOccupiedGridSpaceOffsets(position)) : [];
+  return occupied.length > 1 ? occupied.map(cell => grid.getCenterPoint(cell)) : [token.getCenterPoint(position)];
 }
 
-export function noTotalCover(source, target) {
+export function noTotalCover(source, target, position) {
   if (source === target) return true;
   if (!source?.parent || source.parent !== target?.parent || target.actor?.statuses?.has("coverTotal")) return false;
 
@@ -142,7 +146,7 @@ export function noTotalCover(source, target) {
     && (wall.move || wall.sight === (CONST.WALL_SENSE_TYPES?.NORMAL ?? 20)));
   if (!walls.length) return true;
   const origins = coverPoints(source);
-  const destinations = coverPoints(target);
+  const destinations = coverPoints(target, position);
   return origins.some(origin => destinations.some(destination =>
     !walls.some(wall => crossesWall(origin, destination, wall.c))));
 }

@@ -1,3 +1,4 @@
+import { afterDamage, deferDamage, reduceIncoming, resistPart } from "../damage.mjs";
 import { measureWithin } from "../geometry.mjs";
 import { chooseValue, temporaryHP } from "../barbarian/effects.mjs";
 import { chooseFor } from "../paladin/decisions.mjs";
@@ -12,7 +13,6 @@ import { activeToken, feature, flag, hasEffect, isIncapacitated, kiAvailable, ki
 
 const RAW = Symbol("monkRawDamage");
 const HANDLED = Symbol("monkDamageHandled");
-const REDUCE = Symbol("monkReduction");
 const SURVIVE = Symbol("monkMastery");
 const WAS_ALIVE = Symbol("monkBeforeDamage");
 const DIAMOND = Symbol("diamondSoulRetry");
@@ -75,28 +75,16 @@ async function preventDamage(actor, amount, options, item) {
     reduction=Math.max(0, await rollEffects(item,activeToken(actor),monkRule(item,"reduction"),"untyped",messageOf(options)));
   }
   const hp=actor.system.attributes.hp;
-  const current=Math.max(0,amount-reduction);
+  const reduced = reduceIncoming(options[RAW], options, reduction, energyOnly ? elements : undefined);
+  const current = reduced.used ? actor.calculateDamage(reduced.parts, { ...options, [HANDLED]: true })?.amount ?? amount : amount;
   const mastery=feature(actor,"mastery-of-death");
   const survive=mastery && hp.value>0 && current>=hp.value+hp.temp && kiAvailable(actor)>=kiCost(mastery)
     && await chooseFor(actor,"monk-mastery",{name:mastery.name}) && await spendKi(actor,kiCost(mastery));
-  await actor.applyDamage(options[RAW],{...options,[HANDLED]:true,[REDUCE]:{amount:reduction,energyOnly},[SURVIVE]:!!survive});
-  if (kind==="deflect-missiles" && reduction>=amount && source) await returnMissile(actor,source);
+  await actor.applyDamage(reduced.parts, { ...options, [HANDLED]: true, [SURVIVE]: !!survive });
+  if (kind==="deflect-missiles" && reduced.used > 0 && current <= 0 && source) await returnMissile(actor,source);
 }
 
 function modifyDamage(actor, damages, options) {
-  const reduction=options[REDUCE];
-  if(reduction?.amount) {
-    let left=reduction.amount;
-    for(const part of damages) {
-      if(part.value<=0 || reduction.energyOnly&&!elements.includes(part.type) || !(part.type in CONFIG.DND5E.damageTypes) &&
-        ![undefined,"untyped"].includes(part.type))continue;
-      const cut=Math.min(part.value,left);
-      part.value-=cut;
-      damages.amount-=cut;
-      left-=cut;
-      if(!left)break;
-    }
-  }
   if(damages.amount<=0||options.ignore===true)return;
   const token=activeToken(actor);
   if(!token)return;
@@ -105,11 +93,7 @@ function modifyDamage(actor, damages, options) {
     return item && source.disposition===token.disposition && measureWithin(source,token,monkRule(item,"radius"));
   });
   const resistance=new Set(sources.map(source=>flag(hasEffect(source.actor,"wyrm"))?.type).filter(type=>type&&type!=="fear"));
-  for(const part of damages) if(part.value>0&&resistance.has(part.type)&&!part.active?.resistance) {
-    const half=Math.floor(part.value/2);
-    damages.amount-=part.value-half;
-    part.value=half;
-  }
+  for (const part of damages) if (resistance.has(part.type)) resistPart(damages, part);
 }
 
 async function touchOfDeath(victim,amount,options) {
@@ -218,22 +202,21 @@ export function registerReactions(supported) {
   Hooks.on("dnd5e.preCalculateDamage",(actor,parts,options)=>{
     if(!supported())return;
     const eligible=feature(actor,"slow-fall")||feature(actor,"deflect-missiles")||feature(actor,"body-of-astral-self")||feature(actor,"mastery-of-death");
-    if(eligible&&actor.isOwner&&!options[HANDLED]&&!options[RAW])options[RAW]=parts.map(part=>({...part}));
+    if(eligible&&actor.isOwner&&!options[HANDLED])options[RAW]=parts.map(part=>({...part}));
   });
   Hooks.on("dnd5e.calculateDamage",(actor,damages,options)=>{ if(supported())modifyDamage(actor,damages,options); });
   Hooks.on("dnd5e.preApplyDamage",(actor,amount,changes,options)=>{
     if(!supported()||amount<=0)return;
     options[WAS_ALIVE]=actor.system.attributes.hp.value>0;
-    if(options[SURVIVE])changes["system.attributes.hp.value"]=1;
+    if(options[SURVIVE] && changes["system.attributes.hp.value"]===0)changes["system.attributes.hp.value"]=1;
     if(options[HANDLED]||!options[RAW])return;
     const item=physicalReaction(actor,options);
     const mastery=feature(actor,"mastery-of-death");
     const canSurvive=mastery&&kiAvailable(actor)>=kiCost(mastery)&&changes["system.attributes.hp.value"]===0&&options[WAS_ALIVE];
     if(!item&&!canSurvive)return;
-    void runOnce(`${actor.uuid}.monk-damage`,()=>preventDamage(actor,amount,options,item));
-    return false;
+    return deferDamage(actor, options, () => preventDamage(actor,amount,options,item));
   });
   Hooks.on("dnd5e.applyDamage",(actor,amount,options)=>{
-    if(supported()&&actor.isOwner)void runOnce(`${actor.uuid}.monk-touch-of-death`,()=>touchOfDeath(actor,amount,options));
+    if(supported()&&actor.isOwner)afterDamage(actor, "monk-touch-of-death",()=>touchOfDeath(actor,amount,options));
   });
 }
