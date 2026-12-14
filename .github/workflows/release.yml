@@ -2,6 +2,8 @@ name: Publish Foundry module
 
 on:
   push:
+    branches:
+      - main
     tags:
       - "v*"
 
@@ -14,14 +16,35 @@ concurrency:
 
 jobs:
   publish:
+    # A tag push or a deliberate "Release vX.Y.Z" commit on main. Never publish an ordinary change.
+    if: github.ref_type == 'tag' || (github.ref == 'refs/heads/main' && startsWith(github.event.head_commit.message, 'Release v'))
     runs-on: ubuntu-latest
     permissions:
       contents: write
     steps:
-      - name: Check out the release tag
+      - name: Check out the release commit
         uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
         with:
           persist-credentials: false
+
+      - name: Match the requested release to module.json
+        run: |
+          python3 - <<'PY'
+          import json, os, re
+          from pathlib import Path
+          tag = "v" + json.loads(Path("module.json").read_text())["version"]
+          if not re.fullmatch(r"v[0-9]+\.[0-9]+\.[0-9]+", tag):
+              raise SystemExit("Invalid module version")
+          if os.environ["GITHUB_REF_TYPE"] == "tag":
+              if os.environ["GITHUB_REF_NAME"] != tag:
+                  raise SystemExit("Tag does not match module.json")
+          else:
+              event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
+              if event["head_commit"]["message"].splitlines()[0] != f"Release {tag}":
+                  raise SystemExit("Release request does not match module.json")
+          with open(os.environ["GITHUB_ENV"], "a") as out:
+              print(f"RELEASE_TAG={tag}", file=out)
+          PY
 
       - name: Set up Node.js
         uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5
@@ -38,11 +61,38 @@ jobs:
       - name: Package release assets
         env:
           FOUNDRY_UPDATE_BASE_URL: ${{ vars.FOUNDRY_UPDATE_BASE_URL }}
-        run: python3 tools/build-release.py --repository "$GITHUB_REPOSITORY" --tag "$GITHUB_REF_NAME"
+        run: python3 tools/build-release.py --repository "$GITHUB_REPOSITORY" --tag "$RELEASE_TAG"
 
       - name: Publish the release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "$GITHUB_REF_NAME" dist/module.json dist/dnd-2014-automation.zip \
+          if [[ "$GITHUB_REF_TYPE" == "branch" ]]; then
+            gh api --method POST "repos/$GITHUB_REPOSITORY/git/refs" \
+              -f ref="refs/tags/$RELEASE_TAG" -f sha="$GITHUB_SHA"
+          fi
+          gh release create "$RELEASE_TAG" dist/module.json dist/dnd-2014-automation.zip \
             --repo "$GITHUB_REPOSITORY" --verify-tag --generate-notes
+
+      - name: Verify the public Foundry update
+        if: github.event.repository.private == false && vars.FOUNDRY_UPDATE_BASE_URL == ''
+        run: |
+          python3 - <<'PY'
+          import json, time, urllib.request
+          from pathlib import Path
+          manifest = Path("dist/module.json").read_bytes()
+          archive = Path("dist/dnd-2014-automation.zip").read_bytes()
+          links = json.loads(manifest)
+          for key, expected in (("manifest", manifest), ("download", archive)):
+              for attempt in range(8):
+                  try:
+                      with urllib.request.urlopen(links[key], timeout=30) as response:
+                          if response.read(len(expected) + 1) != expected:
+                              raise ValueError(f"{key} does not match this build")
+                      print(f"Verified {key} for {links['version']} ({len(expected)} bytes)")
+                      break
+                  except (OSError, ValueError):
+                      if attempt == 7:
+                          raise
+                      time.sleep(8)
+          PY
