@@ -1,3 +1,4 @@
+import { sourceAllowed } from "./sources.mjs";
 import { form, local, runOnce, select, warn } from "./paladin/foundry.mjs";
 import { MODULE } from "./paladin/rules.mjs";
 
@@ -61,7 +62,7 @@ async function spellDocuments() {
     catalogue = undefined;
     throw error;
   });
-  return catalogue;
+  return new Map([...(await catalogue)].filter(([, item]) => sourceAllowed(item)));
 }
 
 async function pickKeys(feat, label, rows, count=1) {
@@ -204,7 +205,7 @@ async function finishFeat(feat) {
 
 export function registerBackgroundMagic(supported) {
   const handle = feat => {
-    if (feat?.isOwner && feat.actor?.type === "character" && isMagicFeat(feat)) {
+    if (feat?.isOwner && feat.actor?.type === "character" && sourceAllowed(feat) && isMagicFeat(feat)) {
       void runOnce(`${feat.uuid}.background-magic`, () => finishFeat(feat));
     }
   };

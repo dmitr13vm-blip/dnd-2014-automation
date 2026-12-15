@@ -1,3 +1,5 @@
+import { registerPassiveCleanup } from "./passives.mjs";
+import { registerSources } from "./source-settings.mjs";
 import { registerWorkflowRuntime } from "./workflows/runtime.mjs";
 import { registerWorkflowStudio } from "./workflows/studio.mjs";
 import { registerActivityVisuals } from "./activity-visuals.mjs";
@@ -150,7 +152,7 @@ Hooks.once("init", () => {
     name: "DLA.Paladin.OptionSetting",
     hint: "DLA.Paladin.OptionHint",
     scope: "world",
-    config: true,
+    config: false,
     type: Boolean,
     default: true
   });
@@ -166,6 +168,8 @@ Hooks.once("init", () => {
 
   if (game.system.id !== "dnd5e") return;
   registerContentLanguage();
+  registerSources(supported);
+  registerPassiveCleanup(supported);
   registerWorkflowRuntime(supported);
   registerWorkflowStudio();
   registerRuleSettings(() => {

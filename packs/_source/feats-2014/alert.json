@@ -35,23 +35,5 @@
       "originFeature": true
     }
   },
-  "effects": [
-    {
-      "_id": "DlaF70f5d02a0551",
-      "_key": "!items.effects!DlaF8f1dba76b561.DlaF70f5d02a0551",
-      "type": "base",
-      "name": "Alert",
-      "img": "modules/dnd-2014-automation/assets/monk/ki.webp",
-      "transfer": true,
-      "system": {
-        "changes": [
-          {
-            "key": "system.attributes.init.bonus",
-            "value": "5",
-            "type": "add"
-          }
-        ]
-      }
-    }
-  ]
+  "effects": []
 }

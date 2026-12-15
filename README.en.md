@@ -2,6 +2,16 @@
 
 This module targets Foundry VTT 14.369 and D&D 5e 6.1.2 with the 2014 (Legacy) rules. It ships its own 2014 Paladin class and shows Aura of Protection in the standard saving throw workflow and character sheet. English and Russian UI translations are provided.
 
+## Sources and optional rules in 0.0.31
+
+Open **Game Settings → D&D 2014 Automation → Sources and optional rules → Configure** as GM. Choose books, individual feats and Tasha’s options by class. To enable only Dedicated Weapon for monks, enable TCE and Monk, click **Clear all** inside Monk, select Dedicated Weapon and save. Disabling TCE preserves your selections. The module reads earlier class switches until the first save.
+
+The menu covers 36 bundled books, additional registered sources and 105 feats. The bundled classes are barbarian, monk and paladin. Other classes require compatible 2014 identifiers, such as `deft-explorer`, `favored-foe` or `primal-companion` for ranger. Shared features need a class identifier. Unmarked content and independent scripts from other modules may bypass these controls. Previously assigned ability scores, proficiencies and inventory remain intact.
+
+Choose origin swaps when adding a race, or use **Ancestry choices** on the race sheet. Each increase retains its size, must use a distinct ability and cannot raise it above 20. Options native to the race remain available without TCE.
+
+Choose starting gear through the dnd5e advancement manager. Finish all choices to receive the equipment. Alert and aasimar resistances are calculated directly on the sheet. When a GM joins, recognized legacy effects with their original changes are removed. Existing feature items remain in place.
+
 ## Changes in 0.0.30
 
 Hits on the same actor wait for pending defensive choices. The GM can resolve a player's pending save or skill check from the chat request. The first valid result counts. Spell areas check movement paths, and compendium weapons check reach and range.

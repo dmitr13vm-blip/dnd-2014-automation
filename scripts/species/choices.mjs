@@ -1,3 +1,4 @@
+import { customizeOrigin, originOptions } from "./custom-origin.mjs";
 import { contentLanguage } from "../content-language.mjs";
 import { heritageManager } from "../half-elf.mjs";
 import { escape, form, runOnce, select } from "../paladin/foundry.mjs";
@@ -9,7 +10,8 @@ export const tr = (en, ru) => contentLanguage() === "ru" ? ru : en;
 const variants = item => item.getFlag(MODULE, "speciesVariants");
 const requiresChoice = item => {
   const traits = edition(item)?.traits;
-  return variants(item) || traits?.abilityPatterns || traits?.castingAbility || traits?.feral || traits?.season || traits?.ancestralLegacy;
+  return variants(item) || traits?.abilityPatterns || traits?.castingAbility || traits?.feral || traits?.season || traits?.ancestralLegacy
+    || originOptions(item.toObject()).length > 0;
 };
 
 const abilityKeys = ["str", "dex", "con", "int", "wis", "cha"];
@@ -167,17 +169,19 @@ async function resolveSpecies(actor, item, existing) {
     if (old && ![old.en, old.ru].includes(source.system.description.value)) data.system.description = source.system.description;
     if (flags.automationRules) data.flags[MODULE].automationRules = flags.automationRules;
   }
+  if (!await customizeOrigin(actor, data, existing) || actor.itemTypes.race[0]?.id !== existing?.id) return;
   heritageManager(actor, data, existing).render(true);
 }
 
 function showChoiceButton(sheet, html, actor, item) {
   const config = edition(item);
-  if (!config || !actor.isOwner || !item.getFlag(MODULE, "speciesResolved") || !html?.querySelector
+  if (!config || !actor.isOwner || !automationEnabled("origins", item) || !html?.querySelector
     || html.querySelector("[data-dla-species-choice]")) return;
   const header = html.querySelector(".sheet-header, .window-header") ?? html.querySelector("header");
   const source = item._stats.compendiumSource;
   if (!header || !source?.startsWith(`Compendium.${PACK}.`)) return;
-  if (!item.getFlag(MODULE, "speciesChoices")?.variant && !Object.keys(originalChoices(item)).some(key => key !== "variant")) return;
+  if (!originalChoices(item).variant && !Object.keys(originalChoices(item)).some(key => key !== "variant")
+    && !originOptions(item.toObject()).length && !item.getFlag(MODULE, "customOrigin")) return;
   const button = header.ownerDocument.createElement("button");
   button.type = "button";
   button.dataset.dlaSpeciesChoice = "";
@@ -187,7 +191,7 @@ function showChoiceButton(sheet, html, actor, item) {
   button.title = [config.book, selected, season && tr(...season)].filter(Boolean).join(" · ");
   if (sheet.isEditable !== false) button.addEventListener("click", () => void runOnce(`${actor.uuid}.species`, async () => {
     const template = await game.packs.get(PACK)?.getDocument(source.split(".").at(-1));
-    if (template && requiresChoice(template)) await resolveSpecies(actor, template, item);
+    if (template && (requiresChoice(template) || item.getFlag(MODULE, "customOrigin"))) await resolveSpecies(actor, template, item);
   }));
   header.append(button);
 }
@@ -212,7 +216,7 @@ export function registerSpeciesChoices(supported) {
   });
   Hooks.on("dnd5e.preAdvancementManagerRender", manager => {
     if (!eligible(manager.actor)) return;
-    const item = manager.clone.itemTypes.race.find(template);
+    const item = manager.clone.itemTypes.race.find(candidate => !manager.actor.items.has(candidate.id) && template(candidate));
     if (!item) return;
     const source = item._stats?.compendiumSource ?? item.getFlag("dnd5e", "sourceId");
     if (!source?.startsWith(`Compendium.${PACK}.`)) return;

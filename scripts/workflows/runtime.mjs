@@ -1,3 +1,5 @@
+import { obsoleteEffect } from "../passives.mjs";
+import { sourceAllowed } from "../sources.mjs";
 import { queueDamage, reduceParts, rememberDamage } from "../damage.mjs";
 import { attackModeOf } from "../paladin/smite.mjs";
 import { activeToken, enqueue, readDocument } from "../paladin/foundry.mjs";
@@ -20,7 +22,7 @@ let supported = () => false;
 const noResults = () => ({ damage: [], reductions: [] });
 
 function canUse(item) {
-  return item?.actor?.isOwner && ownRules(item).enabled !== false && ownRules(item.actor).enabled !== false;
+  return item?.actor?.isOwner && sourceAllowed(item) && sourceAllowed(item.actor) && ownRules(item).enabled !== false && ownRules(item.actor).enabled !== false;
 }
 
 function sourceOf(message) {
@@ -235,7 +237,8 @@ function installNativePassives(Effect) {
   const original = Effect && Object.getOwnPropertyDescriptor(Effect.prototype, "isSuppressed");
   if (!original?.get) return;
   Object.defineProperty(Effect.prototype, "isSuppressed", { ...original, get() {
-    return original.get.call(this) || (supported() && this.transfer && hasReplacement(this.parent));
+    return original.get.call(this) || (supported() && this.transfer
+      && (obsoleteEffect(this) || !sourceAllowed(this.parent) || hasReplacement(this.parent)));
   } });
 }
 

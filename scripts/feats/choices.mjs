@@ -1,3 +1,4 @@
+import { fighterOption, metamagicAllowed, sourceAllowed } from "../sources.mjs";
 import { availableUses, escape, form, runOnce, select } from "../paladin/foundry.mjs";
 import { automationEnabled, MODULE, requirementMode } from "../rule-config.mjs";
 import { elements, giants, identifier, issues, localizedRows, metamagic, PACK, rules, selected, text } from "./data.mjs";
@@ -101,7 +102,7 @@ export async function prepareSelection(actor, item) {
         break;
       }
       case "metamagic": out.metamagic = await chosen(key, text("Metamagic option", "Вариант метамагии"),
-        localizedRows(metamagic), 2); break;
+        localizedRows(metamagic).filter(([id]) => metamagicAllowed(id)), 2); break;
       case "invocation": out.invocation = await one(key, text("Eldritch Invocation", "Таинство"), invocationOptions(actor, item)); break;
       case "giant": out.giant = await one(key, text("Giant strike", "Удар великанов"), localizedRows(giants)); break;
       case "planarResistance": out.planarResistance = await one(key, text("Planar resistance", "Сопротивление плану"),
@@ -122,14 +123,14 @@ export async function prepareSelection(actor, item) {
           .map(([id, label]) => [`skill/${id}`, label]),
         ...tools().filter(([id]) => !knownTool(id) || original.skilled?.includes(`tool/${id}`))
           .map(([id, label]) => [`tool/${id}`, label])], 3); break;
-      case "maneuvers": out.maneuvers = await chosen(key, text("Maneuver", "Боевой приём"), localizedRows(maneuvers), 2); break;
+      case "maneuvers": out.maneuvers = await chosen(key, text("Maneuver", "Боевой приём"), localizedRows(maneuvers).filter(([id]) => fighterOption(id)), 2); break;
       case "style": {
         const used = actor.itemTypes.feat.filter(other => other.id !== item.id)
           .flatMap(other => [other.getFlag(MODULE, "paladinStyle"), selected(other)?.style, identifier(other)]);
         out.style = await one(key, text("Fighting style", "Боевой стиль"), localizedRows(styles).filter(([id]) =>
-          !used.includes(id) && !used.includes(`fighting-style-${id}`)));
+          fighterOption(id) && !used.includes(id) && !used.includes(`fighting-style-${id}`)));
         if (out.style === "superior-technique") {
-          out.maneuvers = await chosen("maneuvers", text("Maneuver", "Боевой приём"), localizedRows(maneuvers), 1);
+          out.maneuvers = await chosen("maneuvers", text("Maneuver", "Боевой приём"), localizedRows(maneuvers).filter(([id]) => fighterOption(id)), 1);
           if (!out.maneuvers) return;
         }
         break;
@@ -209,7 +210,7 @@ async function featDocuments() {
   const pack = game.packs.get(PACK);
   if (!pack) return [];
   documents ??= pack.getDocuments({ type: "feat" }).catch(error => { documents = undefined; throw error; });
-  return (await documents).filter(rules);
+  return (await documents).filter(item => rules(item) && sourceAllowed(item));
 }
 
 async function pickNative(flow) {

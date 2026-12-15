@@ -80,15 +80,29 @@ test("paladin equipment is offered once, owned, equipped and packed without usin
   };
   let opens = 0;
   let id = 0;
+  const callbacks = new Map();
+  actor.system.details.level = 1;
   await scopedGlobals({
-    foundry: {
-      utils: { randomID: () => String(++id).padStart(16, "0") },
-      applications: { instances: new Map(), api: { DialogV2: { wait: async () => {
-        opens++;
-        return new Map([["first", "longbow"], ["second", "shield"], ["simple", "javelins"],
-          ["pack", "priests-pack"]]);
-      } } } }
-    },
+    foundry: { utils: { randomID: () => String(++id).padStart(16, "0") }, applications: { instances: new Map() } },
+    Hooks: { on: (key, fn) => callbacks.set(key, fn), off: key => callbacks.delete(key) },
+    dnd5e: { applications: { advancement: { AdvancementManager: {
+      forNewItem(subject, picker) {
+        assert.equal(subject, actor);
+        const steps = Object.values(picker.system.advancement);
+        assert.equal(steps.length, 4);
+        return { steps: steps.map(flow => ({ flow })), render() {
+          opens++;
+          for (const [i, key] of ["longbow", "shield", "javelin", "priests-pack"].entries()) {
+            const uuid = gear.find(doc => (doc.flags[MODULE]?.gearKey ?? doc.flags[MODULE]?.legacyWeapon) === key).uuid;
+            assert.equal(steps[i].type, "ItemChoice");
+            assert.ok(steps[i].configuration.pool.some(entry => entry.uuid === uuid));
+            steps[i].value = { added: { 1: { selected: uuid } } };
+          }
+          assert.equal(callbacks.get("dnd5e.preAdvancementManagerComplete")(this, {}, [picker]), false);
+          assert.equal(callbacks.size, 0);
+        } };
+      }
+    } } } },
     game: { i18n: { lang: "en", localize: key => key },
       packs: new Map([[`${MODULE}.equipment-2014`, { getDocuments: async () => gear }]]) }
   }, async () => {

@@ -1,6 +1,8 @@
+import { pickEquipment } from "../native-equipment.mjs";
+import { sourceAllowed } from "../sources.mjs";
 import { contentLanguage } from "../content-language.mjs";
 import { OATH_ADVANCEMENT, oathDocuments } from "./actions.mjs";
-import { escape, form, local, runOnce, select, warn } from "./foundry.mjs";
+import { local, runOnce, warn } from "./foundry.mjs";
 import { MODULE, paladinLevel } from "./rules.mjs";
 
 const EQUIPMENT_PACK = `${MODULE}.equipment-2014`;
@@ -32,11 +34,13 @@ export async function startingEquipment(actor) {
   if (!startingPaladin(actor) || actor.getFlag(MODULE, "startingGear")) return;
   const pack = game.packs.get(EQUIPMENT_PACK);
   if (!pack) return warn("GearUnavailable");
-  const items = await pack.getDocuments();
+  if (!sourceAllowed(actor.classes.paladin)) return;
+  const items = (await pack.getDocuments()).filter(item => sourceAllowed(item));
   const byKey = new Map(items.flatMap(item => {
     const key = item.getFlag(MODULE, "gearKey") ?? item.getFlag(MODULE, "legacyWeapon");
     return key ? [[key, item]] : [];
   }));
+  if (!["priests-pack", "explorers-pack", "chain-mail", "emblem", "unarmed-strike", "shield", "javelin"].every(key => byKey.has(key))) return warn("GearUnavailable");
   function choices(types) {
     return [...byKey].filter(([, item]) => types.includes(item.system.type?.value))
       .map(([key, item]) => [key, item.name])
@@ -47,12 +51,13 @@ export async function startingEquipment(actor) {
   if (longsword > 0) martial.unshift(...martial.splice(longsword, 1));
   const simple = choices(["simpleM"]).filter(([key]) => key !== "unarmed-strike");
   const bundle = ["priests-pack", "explorers-pack"].map(key => [key, byKey.get(key).name]);
-  const choice = await form(local("StartingEquipment"),
-    `<p>${escape(local("StartingEquipmentHint"))}</p>`
-    + select("first", local("FirstWeapon"), martial)
-    + select("second", local("SecondWeapon"), [["shield", byKey.get("shield").name], ...martial])
-    + select("simple", local("SimpleWeapon"), [["javelins", local("FiveJavelins")], ...simple])
-    + select("pack", local("EquipmentPack"), bundle));
+  const gearRows = rows => rows.map(([key]) => [key, byKey.get(key)]);
+  const choice = await pickEquipment(actor, [
+    ["first", local("FirstWeapon"), gearRows(martial)],
+    ["second", local("SecondWeapon"), [["shield", byKey.get("shield")], ...gearRows(martial)]],
+    ["simple", local("SimpleWeapon") + " · " + local("FiveJavelins"), [["javelins", byKey.get("javelin")], ...gearRows(simple)]],
+    ["pack", local("EquipmentPack"), gearRows(bundle)]
+  ]);
   if (!choice || actor.getFlag(MODULE, "startingGear")) return;
 
   const first = byKey.get(choice.get("first"));
@@ -108,7 +113,7 @@ export async function openNativeSubclass(flow, html, advancementId, label, loadC
   const advancement = flow.advancement;
   const placeholder = html?.querySelector('[data-action="browse"]');
   if (!actor?.isOwner || advancement?.id !== advancementId || advancement.value?.uuid || !placeholder) return;
-  const choices = await loadChoices();
+  const choices = (await loadChoices()).filter(item => sourceAllowed(item));
   if (!choices.length || advancement.value?.uuid || !placeholder.isConnected) return;
 
   const field = placeholder.ownerDocument.createElement("select");

@@ -1,3 +1,5 @@
+import { pickEquipment } from "../native-equipment.mjs";
+import { optionAllowed, sourceAllowed } from "../sources.mjs";
 import { contentLanguage } from "../content-language.mjs";
 import { form, runOnce } from "../paladin/foundry.mjs";
 import { MODULE } from "../paladin/rules.mjs";
@@ -44,19 +46,18 @@ async function nativeUnarmoredDefense(actor) {
 }
 
 function optionsAllowed() {
-  return game.settings.get(MODULE, "barbarianOptions");
+  return optionAllowed("barbarian");
 }
 
 async function optionalSkills(actor, level) {
-  const record = actor.getFlag(MODULE, "barbarianSkills") ?? {};
+  const record = { ...actor.getFlag(MODULE, "barbarianSkills") };
   for (const tier of [3, 10].filter(tier => level >= tier && !Object.hasOwn(record, tier))) {
-    const choices = PRIMAL.filter(skill => (actor.system.skills[skill]?.value ?? 0) < 1).map(skill =>
+    const choices = PRIMAL.filter(skill => (actor.system.skills[skill]?.value ?? 0) < 1 && !Object.values(record).includes(skill)).map(skill =>
       [skill, CONFIG.DND5E.skills[skill].label]);
     const selected = await chooseValue(setting("PrimalKnowledge"), choices);
     record[tier] = selected ?? null;
     if (selected) {
       if (!feature(actor, "primal-knowledge")) await addFeature(actor, "primal-knowledge");
-      await actor.update({ [`system.skills.${selected}.value`]: 1 });
     }
   }
   await actor.setFlag(MODULE, "barbarianSkills", record);
@@ -65,10 +66,10 @@ async function optionalSkills(actor, level) {
 async function optionalFeatures(actor) {
   if (!actor.isOwner || !optionsAllowed() || !barbarianClass(actor)) return;
   const level = barbarianLevel(actor);
-  if ([3, 10].some(tier => level >= tier && !Object.hasOwn(actor.getFlag(MODULE, "barbarianSkills") ?? {}, tier))) {
+  if (optionAllowed("barbarian", "primal-knowledge") && [3, 10].some(tier => level >= tier && !Object.hasOwn(actor.getFlag(MODULE, "barbarianSkills") ?? {}, tier))) {
     await optionalSkills(actor, level);
   }
-  if (level >= 7 && actor.getFlag(MODULE, "instinctivePounce") === undefined && !feature(actor, "instinctive-pounce")) {
+  if (optionAllowed("barbarian", "instinctive-pounce") && level >= 7 && actor.getFlag(MODULE, "instinctivePounce") === undefined && !feature(actor, "instinctive-pounce")) {
     const source = await classDocument("instinctive-pounce");
     const result = await form(source.name, source.system.description.value, { modal: true });
     if (result) await addFeature(actor, "instinctive-pounce");
@@ -88,7 +89,7 @@ function moduleGear(items, key) {
 
 async function equipment(actor) {
   if (!isPrimary(actor) || actor.getFlag(MODULE, "barbarianGear")) return;
-  const items = await game.packs.get(EQUIPMENT)?.getDocuments() ?? [];
+  const items = (await game.packs.get(EQUIPMENT)?.getDocuments() ?? []).filter(item => sourceAllowed(item));
   const weapon = (type, excluded) => items.filter(item => item.type === "weapon" && item.system.type.value === type && item.system.identifier !== excluded)
     .map(item => [item.id, item.name]).sort((a, b) => a[1].localeCompare(b[1], contentLanguage()));
   const axe = moduleGear(items, "greataxe");
@@ -96,9 +97,15 @@ async function equipment(actor) {
   const backpack = moduleGear(items, "explorers-pack");
   const javelin = moduleGear(items, "javelin");
   if (![axe, handaxe, backpack, javelin].every(Boolean)) return;
-  const first = await chooseValue(setting("StartingWeapons"), [[axe.id, axe.name], ...weapon("martialM", "greataxe")]);
-  if (!first) return;
-  const second = await chooseValue(setting("StartingBackup"), [["two-handaxes", setting("Handaxes")], ...weapon("simpleM", "unarmed-strike")]);
+  const rows = weapons => weapons.map(([id]) => [id, items.find(item => item.id === id)]);
+  const choice = await pickEquipment(actor, [
+    ["first", setting("StartingWeapons"), [[axe.id, axe], ...rows(weapon("martialM", "greataxe"))]],
+    ["second", setting("StartingBackup") + " · " + setting("Handaxes"),
+      [["two-handaxes", handaxe], ...rows(weapon("simpleM", "unarmed-strike")), ...rows(weapon("simpleR"))]]
+  ]);
+  if (!choice) return;
+  const first = choice.get("first");
+  const second = choice.get("second");
   if (!second || actor.getFlag(MODULE, "barbarianGear")) return;
   const build = (item, quantity, container=null, equipped=false) => {
     const data = item.toObject();
@@ -172,7 +179,7 @@ async function updatePathSpells(actor) {
 
 export function registerProgression(supported, { chooseDevelopment, chooseRest }) {
   game.settings.register(MODULE, "barbarianOptions", {
-    name: "DLA.Barbarian.Options", hint: "DLA.Barbarian.OptionsHint", scope: "world", config: true, type: Boolean, default: true
+    name: "DLA.Barbarian.Options", hint: "DLA.Barbarian.OptionsHint", scope: "world", config: false, type: Boolean, default: true
   });
   game.settings.register(MODULE, "battleragerAncestry", {
     name: "DLA.Barbarian.BattleragerAncestry", hint: "DLA.Barbarian.BattleragerAncestryHint",

@@ -1,3 +1,4 @@
+import { optionAllowed, sourceAllowed } from "../sources.mjs";
 import { noteSpent } from "./turn-actions.mjs";
 import { requirementMode, ruleValue } from "../rule-config.mjs";
 import { styleItem, MODULE, equipped, legacyFeature, paladinLevel } from "./rules.mjs";
@@ -8,13 +9,14 @@ import {
 } from "./foundry.mjs";
 
 export function paladinOptions() {
-  return game.settings.get(MODULE, "paladinOptions");
+  return optionAllowed("paladin");
 }
 
 const spellPack = () => game.packs.get(`${MODULE}.paladin-spells-2014`);
 
 export async function blessedWarrior(actor) {
-  const documents = (await spellPack()?.getDocuments() ?? []).filter(spell => spell.getFlag(MODULE, "blessedWarriorSpell"));
+  if (!optionAllowed("paladin", "blessed-warrior")) return;
+  const documents = (await spellPack()?.getDocuments() ?? []).filter(spell => sourceAllowed(spell) && spell.getFlag(MODULE, "blessedWarriorSpell"));
   const old = actor.itemTypes.spell.filter(spell => spell.getFlag(MODULE, "blessedWarriorPrepared"));
   const existing = new Set(old.map(spell => spell.system.identifier));
   const level = paladinLevel(actor);
@@ -44,7 +46,7 @@ export async function blessedWarrior(actor) {
 }
 
 export async function ensureHarness(actor) {
-  if (!paladinOptions() || !actor.isOwner || paladinLevel(actor) < 3 || legacyFeature(actor, "harness-divine-power")) return;
+  if (!optionAllowed("paladin", "harness-divine-power") || !actor.isOwner || paladinLevel(actor) < 3 || legacyFeature(actor, "harness-divine-power")) return;
   const documents = await paladinDocuments({ type: "feat" });
   const feature = documents.find(item => item.system.identifier === "harness-divine-power");
   if (!feature) return;
@@ -57,13 +59,13 @@ export async function ensureHarness(actor) {
 export async function offerTashaOptions(actor, replaceStyle) {
   if (!paladinOptions() || !actor.isOwner) return;
   const level = paladinLevel(actor);
-  if (level >= 2 && actor.getFlag(MODULE, "tashaExpandedSpells") === undefined) {
+  if (optionAllowed("paladin", "additional-spells") && level >= 2 && actor.getFlag(MODULE, "tashaExpandedSpells") === undefined) {
     const accepted = await form(local("TashaExpanded"), `<p>${escape(local("TashaExpandedPrompt"))}</p>`,
       { modal: true, cancelLabel: local("SkipChoice") });
     await actor.setFlag(MODULE, "tashaExpandedSpells", !!accepted);
   }
 
-  if (level >= 3 && !legacyFeature(actor, "harness-divine-power") && actor.getFlag(MODULE, "tashaHarness") === undefined) {
+  if (optionAllowed("paladin", "harness-divine-power") && level >= 3 && !legacyFeature(actor, "harness-divine-power") && actor.getFlag(MODULE, "tashaHarness") === undefined) {
     const accepted = await form(local("HarnessDivinePower"), `<p>${escape(local("HarnessChoice"))}</p>`,
       { modal: true, cancelLabel: local("SkipChoice") });
     if (accepted) await ensureHarness(actor);
@@ -74,7 +76,7 @@ export async function offerTashaOptions(actor, replaceStyle) {
     && actor.getFlag(MODULE, "blessedWarriorLevel") !== level) await blessedWarrior(actor);
 
   const styles = actor.itemTypes.feat.some(item => item.getFlag(MODULE, "paladinStyle"));
-  if (![4, 8, 12, 16, 19].includes(level) || !styles
+  if (!optionAllowed("paladin", "martial-versatility") || ![4, 8, 12, 16, 19].includes(level) || !styles
     || (actor.getFlag(MODULE, "tashaVersatilityOffered") ?? []).includes(level)) return;
   await actor.setFlag(MODULE, "tashaVersatilityOffered", [...(actor.getFlag(MODULE, "tashaVersatilityOffered") ?? []), level]);
   const decision = await form(local("MartialVersatility"), `<p>${escape(local("MartialVersatilityPrompt"))}</p>`,
@@ -152,7 +154,7 @@ export async function interception(actor) {
 
 export function reduceInterceptedDamage(actor, damages, options) {
   const message = options.originatingMessage;
-  if (!message || options.only === "healing" || !paladinOptions()) return;
+  if (!message || options.only === "healing" || !optionAllowed("paladin", "interception")) return;
   const token = readDocument(message.system.targets?.find(target => target.actor === actor.uuid)?.token);
   if (!token) return;
 

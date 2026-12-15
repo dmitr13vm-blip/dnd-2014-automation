@@ -1,0 +1,52 @@
+<div class="standard-form">
+  <p class="hint">{{hint}}</p>
+  <div class="dla-sources scrollable" style="overflow-y:auto; max-height:510px">
+    <details open>
+      <summary><strong>{{booksTitle}}</strong></summary>
+      <fieldset>
+      <div class="flexrow">
+        <button type="button" data-bulk="on">{{on}}</button>
+        <button type="button" data-bulk="off">{{off}}</button>
+      </div>
+      {{#each books}}
+      <label class="flexrow"><input type="checkbox" name="book.{{code}}" {{checked this.checked}}><span><b>{{code}}</b> · {{name}}</span></label>
+      {{/each}}
+      </fieldset>
+    </details>
+    <details>
+      <summary>{{featsTitle}}</summary>
+      <section data-group="feats">
+        <label class="flexrow"><input type="checkbox" data-toggle name="group.feats" {{checked allowFeats}}><strong>{{featsTitle}}</strong></label>
+        <fieldset>
+          <div class="flexrow">
+            <button type="button" data-bulk="on">{{on}}</button>
+            <button type="button" data-bulk="off">{{off}}</button>
+          </div>
+          {{#each feats}}
+          <label class="flexrow"><input type="checkbox" data-book="{{book}}" name="feat.{{id}}" {{checked this.checked}}><span>{{name}} · {{book}}</span></label>
+          {{/each}}
+        </fieldset>
+      </section>
+    </details>
+    <strong>TCoE</strong>
+    <p class="hint">{{classesHint}}</p>
+    {{#each groups}}
+    <details {{#if common}}open{{/if}}>
+      <summary>{{name}}</summary>
+      <section data-group="{{group}}">
+      <label class="flexrow"><input type="checkbox" data-toggle name="group.{{group}}" {{checked this.checked}}><strong>{{name}}</strong></label>
+      <fieldset>
+        <div class="flexrow">
+          <button type="button" data-bulk="on">{{../on}}</button>
+          <button type="button" data-bulk="off">{{../off}}</button>
+        </div>
+        {{#each options}}
+        <label class="flexrow"><input type="checkbox" name="option.{{../group}}.{{key}}" {{checked this.checked}}><span>{{name}}</span></label>
+        {{/each}}
+      </fieldset>
+      </section>
+    </details>
+    {{/each}}
+  </div>
+  <button type="submit"><i class="fa-solid fa-floppy-disk"></i>{{save}}</button>
+</div>

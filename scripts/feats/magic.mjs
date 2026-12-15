@@ -1,3 +1,4 @@
+import { sourceAllowed } from "../sources.mjs";
 import { featSpellData } from "../background-magic.mjs";
 import { MODULE } from "../rule-config.mjs";
 import { abilities, identifier, PACK, rules, selected, text } from "./data.mjs";
@@ -42,9 +43,9 @@ let catalog;
 export function featSpells() {
   catalog ??= Promise.all(["origins-2014", "paladin-spells-2014", "monk-2014", "barbarian-2014", "feats-2014"]
     .map(name => game.packs.get(name === "feats-2014" ? PACK : `${MODULE}.${name}`)?.getDocuments({ type: "spell" }) ?? []))
-    .then(results => new Map(results.reverse().flat().filter(item => item.type === "spell").map(item => [identifier(item), item])))
+    .then(results => results.reverse().flat().filter(item => item.type === "spell"))
     .catch(error => { catalog = undefined; throw error; });
-  return catalog;
+  return catalog.then(items => new Map(items.filter(item => sourceAllowed(item)).map(item => [identifier(item), item])));
 }
 
 export async function pickMagic(actor, item, value, pick) {
@@ -176,7 +177,7 @@ function invocationMagic(value) {
 
 export async function synchronizeMagic(item, value) {
   const casting = value.magic ?? invocationMagic(value);
-  const issued = item.actor.itemTypes.spell.filter(spell => spell.getFlag(MODULE, "featSpell")?.feat === item.id);
+  const issued = item.actor.itemTypes.spell.filter(spell => sourceAllowed(spell) && spell.getFlag(MODULE, "featSpell")?.feat === item.id);
   const entries = new Map();
   if (casting) {
     const catalog = await featSpells();

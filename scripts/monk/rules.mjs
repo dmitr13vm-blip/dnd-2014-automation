@@ -24,7 +24,6 @@ export const monkLevel = actor => classItem(actor)?.system.levels ?? 0;
 export function feature(actor, key) {
   const item = actor?.itemTypes?.feat?.find(item => item.getFlag(MODULE, "monkFeature") === key);
   if (!item || !automationEnabled("monk", item)) return;
-  if (item.getFlag(MODULE, "monkOptional") && game.settings.get(MODULE, "monkOptions") === false) return;
   return item;
 }
 

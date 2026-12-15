@@ -162,10 +162,6 @@
         "configuration": {
           "items": [
             {
-              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR9ee28f1274b1",
-              "optional": false
-            },
-            {
               "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR5544677c5c1c",
               "optional": false
             }
@@ -181,30 +177,7 @@
       "value": "<p>Dungeon Master&#x27;s Workshop example. Wisdom +1 and Charisma +2. Light, Lesser Restoration at 3 and Daylight at 5. Celestial resistance and darkvision.</p><p>Ability scores: WIS +1, CHA +2.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Celestial.</p><p>Racial spellcasting: Lesser Restoration (level 3), Daylight (level 5), Light (level 1).</p><ul><li><strong>Celestial Resistance</strong> You resist necrotic and radiant damage.</li><li><strong>Celestial Legacy</strong> Light is available immediately, Lesser Restoration at level 3 and Daylight at level 5. Charisma is the casting ability.</li></ul>"
     }
   },
-  "effects": [
-    {
-      "_id": "DlaR50632c26320e",
-      "_key": "!items.effects!DlaR98e082f2bc22.DlaR50632c26320e",
-      "name": "Aasimar",
-      "img": "modules/dnd-2014-automation/assets/races/10.webp",
-      "type": "base",
-      "transfer": true,
-      "system": {
-        "changes": [
-          {
-            "key": "system.traits.dr.value",
-            "type": "add",
-            "value": "necrotic"
-          },
-          {
-            "key": "system.traits.dr.value",
-            "type": "add",
-            "value": "radiant"
-          }
-        ]
-      }
-    }
-  ],
+  "effects": [],
   "flags": {
     "dnd-2014-automation": {
       "speciesEdition": {

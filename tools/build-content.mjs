@@ -42,4 +42,4 @@ const messages = { en: (await read("lang/en.json")).DLA, ru: (await read("lang/r
 const output = new URL("scripts/generated/", root);
 await mkdir(output, { recursive: true });
 await writeFile(new URL("content.mjs", output),
-  `// Generated from the compendium sources and language files by tools/build-content.mjs.\nexport const content = ${JSON.stringify(content)};\nexport const messages = ${JSON.stringify(messages)};\n`);
+  `// Generated from the compendium sources and language files by tools/build-content.mjs.\nexport const books = ${JSON.stringify(manifest.flags.dnd5e.sourceBooks)};\nexport const content = ${JSON.stringify(content)};\nexport const messages = ${JSON.stringify(messages)};\n`);

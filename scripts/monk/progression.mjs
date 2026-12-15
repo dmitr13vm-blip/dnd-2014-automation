@@ -1,3 +1,5 @@
+import { pickEquipment } from "../native-equipment.mjs";
+import { optionAllowed, sourceAllowed } from "../sources.mjs";
 import { contentLanguage } from "../content-language.mjs";
 import { openNativeSubclass } from "../paladin/starting-options.mjs";
 import { form, runOnce } from "../paladin/foundry.mjs";
@@ -47,7 +49,7 @@ function primary(actor) {
 
 async function grantGear(actor) {
   if (!primary(actor) || actor.getFlag(MODULE, "monkGear")) return;
-  const documents = await game.packs.get(GEAR)?.getDocuments() ?? [];
+  const documents = (await game.packs.get(GEAR)?.getDocuments() ?? []).filter(item => sourceAllowed(item));
   const withKey = key => documents.find(item => (item.getFlag(MODULE, "gearKey") ?? item.system.identifier) === key);
   const sword = withKey("shortsword");
   const dart = withKey("dart");
@@ -55,9 +57,14 @@ async function grantGear(actor) {
   if (!sword || !dart || !kits.length) return;
   const weapons = documents.filter(item => standardWeapon(item) && ["simpleM", "simpleR"].includes(item.system.type.value))
     .sort((a, b) => a.name.localeCompare(b.name, contentLanguage()));
-  const weaponId = await chooseValue(monkText("GearWeapon"), [sword, ...weapons].map(item => [item.id, item.name]));
-  if (!weaponId) return;
-  const packId = await chooseValue(monkText("GearPack"), kits.map(item => [item.id, item.name]));
+  const byId = item => [item.id, item];
+  const choice = await pickEquipment(actor, [
+    ["weapon", monkText("GearWeapon"), [sword, ...weapons].map(byId)],
+    ["pack", monkText("GearPack"), kits.map(byId)]
+  ]);
+  if (!choice) return;
+  const weaponId = choice.get("weapon");
+  const packId = choice.get("pack");
   if (!packId || actor.getFlag(MODULE, "monkGear")) return;
   const kit = kits.find(item => item.id === packId);
   function copy(item, quantity=item.system.quantity, container=null) {
@@ -76,13 +83,13 @@ async function grantGear(actor) {
 }
 
 async function offerOptions(actor) {
-  if (!game.settings.get(MODULE, "monkOptions")) return;
+  if (!optionAllowed("monk")) return;
   const level = monkLevel(actor);
   const previous = actor.getFlag(MODULE, "monkOptionalChoices") ?? {};
   for (const [key, unlock] of OPTIONAL) {
-    if (level < unlock || Object.hasOwn(previous, key) || feature(actor, key)) continue;
+    if (!optionAllowed("monk", key) || level < unlock || Object.hasOwn(previous, key) || feature(actor, key)) continue;
     const source = await monkDocument(key);
-    if (!source) continue;
+    if (!source || !sourceAllowed(source)) continue;
     const answer = await form(source.name, source.system.description.value, { modal: true });
     if (answer) await addItem(actor, key);
     previous[key] = !!answer;
@@ -111,7 +118,7 @@ export async function dedicateWeapon(actor, { notifyEmpty=true }={}) {
 async function chooseKenseiWeapons(actor) {
   const item = feature(actor, "path-of-the-kensei");
   if (!item) return;
-  const weapons = (await game.packs.get(GEAR)?.getDocuments() ?? []).filter(weapon => standardWeapon(weapon)
+  const weapons = (await game.packs.get(GEAR)?.getDocuments() ?? []).filter(weapon => sourceAllowed(weapon) && standardWeapon(weapon)
     && !weapon.system.properties.has("spc") && (!weapon.system.properties.has("hvy") || weaponKey(weapon) === "longbow")
     && !["unarmed-strike", "net"].includes(weapon.system.identifier));
   const picks = [...(actor.getFlag(MODULE, "kenseiWeapons") ?? [])];
@@ -154,7 +161,7 @@ async function syncTradition(actor) {
 }
 
 export function registerProgression(supported) {
-  game.settings.register(MODULE, "monkOptions", { name: "DLA.Monk.Options", hint: "DLA.Monk.OptionsHint", scope: "world", config: true, type: Boolean, default: true });
+  game.settings.register(MODULE, "monkOptions", { name: "DLA.Monk.Options", hint: "DLA.Monk.OptionsHint", scope: "world", config: false, type: Boolean, default: true });
   Hooks.on("renderSubclassFlow", (flow, html) => {
     if (supported()) void openNativeSubclass(flow, html, "DlaMonasticPath1", monkText("Tradition"),
       async () => (await monkDocuments()).filter(item => item.type === "subclass"));

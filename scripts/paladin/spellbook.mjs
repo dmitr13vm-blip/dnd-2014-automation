@@ -1,3 +1,4 @@
+import { optionAllowed, sourceAllowed } from "../sources.mjs";
 import { extraRacialSpells } from "../species/spells.mjs";
 import { automationEnabled } from "../rule-config.mjs";
 import { MODULE, paladinLevel, preparationLimit } from "./rules.mjs";
@@ -75,15 +76,17 @@ export function availablePaladinSpells(documents, actor) {
   const level = paladinLevel(actor);
   const maxLevel = level < 2 ? 0 : Math.min(5, Math.ceil(level / 4));
   const subclass = actor.itemTypes.subclass.find(item => item.system.classIdentifier === "paladin");
-  const oath = OATH_SPELLS[subclass?.system.identifier];
+  const oath = sourceAllowed(subclass) ? OATH_SPELLS[subclass?.system.identifier] : undefined;
   const oathKeys = new Set((oath ?? []).flatMap((tier, i) => level >= [3, 5, 9, 13, 17][i] ? tier : []));
-  const marks = actor.itemTypes.race?.[0]?.getFlag(MODULE, "speciesEdition")?.expanded;
+  const marks = sourceAllowed(actor.itemTypes.race?.[0]) && actor.itemTypes.race?.[0]?.getFlag(MODULE, "speciesEdition")?.expanded;
   const expanded = new Set(Object.values(marks ?? {}).flat());
   return new Map(documents.flatMap(spell => {
+    if (!sourceAllowed(spell)) return [];
     const key = spell.system.identifier;
     if (oathKeys.has(key)) return [[key, { spell, always: true }]];
-    if ((spell.getFlag(MODULE, "paladinSpell") || expanded.has(key)) && spell.system.level > 0 && spell.system.level <= maxLevel
-      && !(spell.getFlag(MODULE, "paladinTceSpell") && actor.getFlag?.(MODULE, "tashaExpandedSpells") === false)) {
+    if (expanded.has(key) && spell.system.level > 0 && spell.system.level <= maxLevel) return [[key, { spell, always: false, mark: true }]];
+    if (spell.getFlag(MODULE, "paladinSpell") && spell.system.level > 0 && spell.system.level <= maxLevel
+      && !(spell.getFlag(MODULE, "paladinTceSpell") && (!optionAllowed("paladin", "additional-spells") || actor.getFlag?.(MODULE, "tashaExpandedSpells") === false))) {
       return [[key, { spell, always: false }]];
     }
     return [];
@@ -99,6 +102,7 @@ async function updateSpellbook(actor) {
   const retired = [];
   const updates = [];
   for (const known of current) {
+    if (!sourceAllowed(known) || (known.getFlag(MODULE, "paladinTceSpell") && !optionAllowed("paladin", "additional-spells"))) continue;
     const entry = available.get(known.system.identifier);
     if (!entry && known.getFlag(MODULE, "paladinCatalogue")) {
       retired.push(known.id);
@@ -107,9 +111,12 @@ async function updateSpellbook(actor) {
     }
   }
   const items = [];
-  for (const [key, { spell, always }] of available) {
+  for (const [key, { spell, always, mark }] of available) {
     const known = existing.get(key);
     if (known) {
+      if (known.getFlag(MODULE, "paladinCatalogue") && !!known.getFlag(MODULE, "paladinMarkSpell") !== !!mark) {
+        updates.push({ _id: known.id, [`flags.${MODULE}.paladinMarkSpell`]: !!mark });
+      }
       if (always && (known.system.prepared !== 2 || !known.getFlag(MODULE, "paladinOathSpell"))) {
         updates.push({ _id: known.id, "system.prepared": 2, [`flags.${MODULE}.paladinOathSpell`]: true });
       }
@@ -118,10 +125,15 @@ async function updateSpellbook(actor) {
     const data = spellData(spell, always ? 2 : 0);
     data.flags[MODULE].paladinCatalogue = true;
     if (always) data.flags[MODULE].paladinOathSpell = true;
+    if (mark) data.flags[MODULE].paladinMarkSpell = true;
     items.push(data);
   }
   if (retired.length) await actor.deleteEmbeddedDocuments("Item", retired);
-  if (updates.length) await actor.updateEmbeddedDocuments("Item", updates);
+  if (updates.length) {
+    const byId = new Map();
+    for (const update of updates) byId.set(update._id, { ...byId.get(update._id), ...update });
+    await actor.updateEmbeddedDocuments("Item", [...byId.values()]);
+  }
   if (items.length) await actor.createEmbeddedDocuments("Item", items);
 }
 
@@ -157,6 +169,10 @@ export async function preparePaladinSpells(actor) {
     const desired = selected.has(spell.system.identifier) ? 1 : 0;
     return desired !== spell.system.prepared ? [{ _id: spell.id, "system.prepared": desired }] : [];
   });
-  if (updates.length) await actor.updateEmbeddedDocuments("Item", updates);
+  if (updates.length) {
+    const byId = new Map();
+    for (const update of updates) byId.set(update._id, { ...byId.get(update._id), ...update });
+    await actor.updateEmbeddedDocuments("Item", [...byId.values()]);
+  }
   ui.notifications.info(local("SpellsPrepared", { count: selected.size, limit }));
 }

@@ -1,3 +1,4 @@
+import { optionAllowed, sourceAllowed } from "../sources.mjs";
 import { noteSpent } from "./turn-actions.mjs";
 import { passesRule, requirementMode, ruleValue } from "../rule-config.mjs";
 import { activePower, lateRule } from "./progression.mjs";
@@ -226,13 +227,13 @@ export async function chooseStyle(actor) {
   const optional = paladinOptions();
   const oldStyle = actor.itemTypes.feat.find(item => item.flags?.[MODULE]?.paladinStyle);
   const replacements = actor.getFlag(MODULE, "martialVersatility") ?? [];
-  if (oldStyle && (!optional || ![4, 8, 12, 16, 19].includes(level) || replacements.includes(level))) {
+  if (oldStyle && (!optionAllowed("paladin", "martial-versatility") || ![4, 8, 12, 16, 19].includes(level) || replacements.includes(level))) {
     return warn("StyleAlreadyChosen");
   }
   const owned = new Set(actor.itemTypes.feat.map(item => item.system.identifier));
   const documents = (await paladinDocuments({ type: "feat" })).filter(item => {
     const style = item.getFlag(MODULE, "paladinStyle");
-    return style && (STYLES.includes(style) || optional) && !owned.has(item.system.identifier);
+    return sourceAllowed(item) && style && (STYLES.includes(style) || optional) && !owned.has(item.system.identifier);
   });
   if (!documents.length) return warn("StyleAlreadyChosen");
   const choice = await form(local("FightingStyle"), select("style", local("FightingStyle"),

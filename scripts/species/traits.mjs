@@ -1,3 +1,4 @@
+import { preparePassives } from "../passives.mjs";
 import { deferDamage, reduceIncoming } from "../damage.mjs";
 import { featRollMark, planMovement, targetsFor } from "../barbarian/effects.mjs";
 import { measureWithin } from "../geometry.mjs";
@@ -285,7 +286,9 @@ function installActor(supported) {
   if (!original) return;
   Model.prototype.prepareDerivedData = function (...args) {
     const actor = this.parent;
-    if (!supported() || !automationEnabled("origins", actor)) return original.apply(this, args);
+    if (!supported()) return original.apply(this, args);
+    preparePassives(this);
+    if (!automationEnabled("origins", actor)) return original.apply(this, args);
     const ac = this.attributes.ac;
     const wearingHeavy = actor.itemTypes.equipment?.some(item => item.system.equipped && item.system.type.value === "heavy");
     if (ac && !wearingHeavy && origins(actor).some(item => item.getFlag(MODULE, "speciesCarapace"))) {

@@ -113,10 +113,6 @@
         "configuration": {
           "items": [
             {
-              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR5c7d657e0c21",
-              "optional": false
-            },
-            {
               "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRde73a8e05daf",
               "optional": false
             },
@@ -152,30 +148,7 @@
       "value": "<p>Choose the ancestry or heritage for this book when adding the race.</p><h3>Radiant Soul</h3><p>Small or Medium, selectable ability increases, Healing Hands rolls a number of d4s equal to proficiency, and level-3 Celestial Revelation uses a bonus action with bonus damage tied to proficiency.</p><p>Selected: Radiant Soul</p><p>The transformation grants flying speed equal to walking speed and deals radiant bonus damage.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Light (level 1).</p><ul><li><strong>Celestial Resistance</strong> You resist necrotic and radiant damage.</li><li><strong>Healing Hands</strong> As an action touch a creature and restore HP by rolling proficiency bonus d4s. Once per long rest.</li><li><strong>Light Bearer</strong> You know the Light cantrip.</li><li><strong>Celestial Revelation</strong> At level 3 gain a one-minute transformation as a bonus action. Your chosen form provides a unique rider and once-per-turn damage equal to proficiency. Recover on a long rest.</li></ul><h3>Radiant Consumption</h3><p>Small or Medium, selectable ability increases, Healing Hands rolls a number of d4s equal to proficiency, and level-3 Celestial Revelation uses a bonus action with bonus damage tied to proficiency.</p><p>Selected: Radiant Consumption</p><p>The transformation sheds light and burns nearby creatures at the end of your turns. The extra damage is radiant.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Light (level 1).</p><ul><li><strong>Celestial Resistance</strong> You resist necrotic and radiant damage.</li><li><strong>Healing Hands</strong> As an action touch a creature and restore HP by rolling proficiency bonus d4s. Once per long rest.</li><li><strong>Light Bearer</strong> You know the Light cantrip.</li><li><strong>Celestial Revelation</strong> At level 3 gain a one-minute transformation as a bonus action. Your chosen form provides a unique rider and once-per-turn damage equal to proficiency. Recover on a long rest.</li></ul><h3>Necrotic Shroud</h3><p>Small or Medium, selectable ability increases, Healing Hands rolls a number of d4s equal to proficiency, and level-3 Celestial Revelation uses a bonus action with bonus damage tied to proficiency.</p><p>Selected: Necrotic Shroud</p><p>The transformation can frighten nearby creatures other than your allies and adds necrotic damage.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Light (level 1).</p><ul><li><strong>Celestial Resistance</strong> You resist necrotic and radiant damage.</li><li><strong>Healing Hands</strong> As an action touch a creature and restore HP by rolling proficiency bonus d4s. Once per long rest.</li><li><strong>Light Bearer</strong> You know the Light cantrip.</li><li><strong>Celestial Revelation</strong> At level 3 gain a one-minute transformation as a bonus action. Your chosen form provides a unique rider and once-per-turn damage equal to proficiency. Recover on a long rest.</li></ul>"
     }
   },
-  "effects": [
-    {
-      "_id": "DlaR890c3bcd7ee7",
-      "_key": "!items.effects!DlaR82e40d930bb4.DlaR890c3bcd7ee7",
-      "name": "Aasimar",
-      "img": "modules/dnd-2014-automation/assets/races/10.webp",
-      "type": "base",
-      "transfer": true,
-      "system": {
-        "changes": [
-          {
-            "key": "system.traits.dr.value",
-            "type": "add",
-            "value": "necrotic"
-          },
-          {
-            "key": "system.traits.dr.value",
-            "type": "add",
-            "value": "radiant"
-          }
-        ]
-      }
-    }
-  ],
+  "effects": [],
   "flags": {
     "dnd-2014-automation": {
       "speciesEdition": {
@@ -315,10 +288,6 @@
                 "configuration": {
                   "items": [
                     {
-                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR5c7d657e0c21",
-                      "optional": false
-                    },
-                    {
                       "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRde73a8e05daf",
                       "optional": false
                     },
@@ -354,30 +323,7 @@
               "value": "<p>Small or Medium, selectable ability increases, Healing Hands rolls a number of d4s equal to proficiency, and level-3 Celestial Revelation uses a bonus action with bonus damage tied to proficiency.</p><p>Selected: Radiant Soul</p><p>The transformation grants flying speed equal to walking speed and deals radiant bonus damage.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Light (level 1).</p><ul><li><strong>Celestial Resistance</strong> You resist necrotic and radiant damage.</li><li><strong>Healing Hands</strong> As an action touch a creature and restore HP by rolling proficiency bonus d4s. Once per long rest.</li><li><strong>Light Bearer</strong> You know the Light cantrip.</li><li><strong>Celestial Revelation</strong> At level 3 gain a one-minute transformation as a bonus action. Your chosen form provides a unique rider and once-per-turn damage equal to proficiency. Recover on a long rest.</li></ul>"
             }
           },
-          "effects": [
-            {
-              "_id": "DlaR890c3bcd7ee7",
-              "_key": "!items.effects!DlaR82e40d930bb4.DlaR890c3bcd7ee7",
-              "name": "Aasimar",
-              "img": "modules/dnd-2014-automation/assets/races/10.webp",
-              "type": "base",
-              "transfer": true,
-              "system": {
-                "changes": [
-                  {
-                    "key": "system.traits.dr.value",
-                    "type": "add",
-                    "value": "necrotic"
-                  },
-                  {
-                    "key": "system.traits.dr.value",
-                    "type": "add",
-                    "value": "radiant"
-                  }
-                ]
-              }
-            }
-          ],
+          "effects": [],
           "flags": {
             "speciesEdition": {
               "family": "aasimar",
@@ -517,10 +463,6 @@
                 "configuration": {
                   "items": [
                     {
-                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR5c7d657e0c21",
-                      "optional": false
-                    },
-                    {
                       "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRde73a8e05daf",
                       "optional": false
                     },
@@ -556,30 +498,7 @@
               "value": "<p>Small or Medium, selectable ability increases, Healing Hands rolls a number of d4s equal to proficiency, and level-3 Celestial Revelation uses a bonus action with bonus damage tied to proficiency.</p><p>Selected: Radiant Consumption</p><p>The transformation sheds light and burns nearby creatures at the end of your turns. The extra damage is radiant.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Light (level 1).</p><ul><li><strong>Celestial Resistance</strong> You resist necrotic and radiant damage.</li><li><strong>Healing Hands</strong> As an action touch a creature and restore HP by rolling proficiency bonus d4s. Once per long rest.</li><li><strong>Light Bearer</strong> You know the Light cantrip.</li><li><strong>Celestial Revelation</strong> At level 3 gain a one-minute transformation as a bonus action. Your chosen form provides a unique rider and once-per-turn damage equal to proficiency. Recover on a long rest.</li></ul>"
             }
           },
-          "effects": [
-            {
-              "_id": "DlaR2a0198153a94",
-              "_key": "!items.effects!DlaR82e40d930bb4.DlaR2a0198153a94",
-              "name": "Aasimar",
-              "img": "modules/dnd-2014-automation/assets/races/10.webp",
-              "type": "base",
-              "transfer": true,
-              "system": {
-                "changes": [
-                  {
-                    "key": "system.traits.dr.value",
-                    "type": "add",
-                    "value": "necrotic"
-                  },
-                  {
-                    "key": "system.traits.dr.value",
-                    "type": "add",
-                    "value": "radiant"
-                  }
-                ]
-              }
-            }
-          ],
+          "effects": [],
           "flags": {
             "speciesEdition": {
               "family": "aasimar",
@@ -719,10 +638,6 @@
                 "configuration": {
                   "items": [
                     {
-                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR5c7d657e0c21",
-                      "optional": false
-                    },
-                    {
                       "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaRde73a8e05daf",
                       "optional": false
                     },
@@ -758,30 +673,7 @@
               "value": "<p>Small or Medium, selectable ability increases, Healing Hands rolls a number of d4s equal to proficiency, and level-3 Celestial Revelation uses a bonus action with bonus damage tied to proficiency.</p><p>Selected: Necrotic Shroud</p><p>The transformation can frighten nearby creatures other than your allies and adds necrotic damage.</p><p>Ability increases are selectable: +2/+1 or +1/+1/+1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common.</p><p>Racial spellcasting: Light (level 1).</p><ul><li><strong>Celestial Resistance</strong> You resist necrotic and radiant damage.</li><li><strong>Healing Hands</strong> As an action touch a creature and restore HP by rolling proficiency bonus d4s. Once per long rest.</li><li><strong>Light Bearer</strong> You know the Light cantrip.</li><li><strong>Celestial Revelation</strong> At level 3 gain a one-minute transformation as a bonus action. Your chosen form provides a unique rider and once-per-turn damage equal to proficiency. Recover on a long rest.</li></ul>"
             }
           },
-          "effects": [
-            {
-              "_id": "DlaR782c8e2b5499",
-              "_key": "!items.effects!DlaR82e40d930bb4.DlaR782c8e2b5499",
-              "name": "Aasimar",
-              "img": "modules/dnd-2014-automation/assets/races/10.webp",
-              "type": "base",
-              "transfer": true,
-              "system": {
-                "changes": [
-                  {
-                    "key": "system.traits.dr.value",
-                    "type": "add",
-                    "value": "necrotic"
-                  },
-                  {
-                    "key": "system.traits.dr.value",
-                    "type": "add",
-                    "value": "radiant"
-                  }
-                ]
-              }
-            }
-          ],
+          "effects": [],
           "flags": {
             "speciesEdition": {
               "family": "aasimar",

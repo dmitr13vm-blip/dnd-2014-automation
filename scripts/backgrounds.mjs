@@ -1,5 +1,7 @@
+import { sourceAllowed } from "./sources.mjs";
+import { pickEquipment } from "./native-equipment.mjs";
 import { automationEnabled, ruleValue } from "./rule-config.mjs";
-import { escape, form, local, runOnce, select, warn } from "./paladin/foundry.mjs";
+import { form, local, runOnce, select, warn } from "./paladin/foundry.mjs";
 import { MODULE } from "./paladin/rules.mjs";
 
 const ORIGINS = `${MODULE}.origins-2014`;
@@ -96,11 +98,13 @@ async function loadout(background, recipe, documents, origins) {
   const needsChoice = options.some(group => group.length > 1);
   let formData;
   if (needsChoice) {
-    const selectors = options.map((group, i) => group.length < 2 ? "" : select(`gear-${i}`, local("BackgroundEquipment"),
-      group.map(({ item, quantity, bonus }) => [item.id, `${item.name}${quantity > 1 ? ` × ${quantity}` : ""}`
-        + (bonus ? ` + ${bonus.map(({ item }) => item.name).join(" + ")}` : "")])));
-    formData = await form(background.name, `<p>${escape(local("BackgroundGearChoices"))}</p>${selectors.join("")}`,
-      { modal: true });
+    const groups = options.flatMap((group, i) => {
+      if (group.length < 2) return [];
+      const extras = group.filter(row => row.quantity > 1 || row.bonus).map(({ item, quantity, bonus }) =>
+        item.name + (quantity > 1 ? " × " + quantity : "") + (bonus ? " + " + bonus.map(row => row.item.name).join(" + ") : ""));
+      return [["gear-" + i, [local("BackgroundEquipment"), ...extras].join(" · "), group.map(({ item }) => [item.id, item])]];
+    });
+    formData = await pickEquipment(background.actor, groups, background.name);
     if (!formData) return;
   }
   const picked = options.map((group, i) => group.length === 1 ? group[0]
@@ -123,7 +127,7 @@ export async function grantBackgroundEquipment(actor) {
     || background.getFlag(MODULE, "rewarded") && actor.getFlag(MODULE, "rewardedEquipment")) return;
   const result = await catalog();
   if (!result) return;
-  const [documents, origins] = result;
+  const [documents, origins] = result.map(items => items.filter(item => sourceAllowed(item)));
   const template = origins.find(item => item.system.identifier === background.system.identifier);
   const recipe = background.getFlag(MODULE, "backgroundGear") ?? template?.getFlag(MODULE, "backgroundGear");
   if (!recipe) return;

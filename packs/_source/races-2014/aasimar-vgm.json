@@ -106,10 +106,6 @@
         "configuration": {
           "items": [
             {
-              "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR4fe4bab968bd",
-              "optional": false
-            },
-            {
               "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR287a270f7f3f",
               "optional": false
             },
@@ -145,30 +141,7 @@
       "value": "<p>Choose the ancestry or heritage for this book when adding the race.</p><h3>Fallen</h3><p>Select Protector, Scourge or Fallen. It determines the extra ability increase and the action-based transformation at level 3. Healing Hands restores HP equal to level.</p><p>Selected: Fallen</p><p>Strength +1. At level 3 Necrotic Shroud can frighten nearby creatures and adds necrotic damage once per turn.</p><p>Ability scores: CHA +2, STR +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Celestial.</p><p>Racial spellcasting: Light (level 1).</p><ul><li><strong>Celestial Resistance</strong> You resist necrotic and radiant damage.</li><li><strong>Healing Hands</strong> As an action touch a creature to restore HP equal to your level. Once per long rest.</li><li><strong>Light Bearer</strong> You know the Light cantrip.</li><li><strong>Necrotic Shroud</strong> From level 3, transform and frighten nearby creatures that fail a Charisma save. The transformation adds necrotic damage, with details from this book.</li></ul><h3>Protector</h3><p>Select Protector, Scourge or Fallen. It determines the extra ability increase and the action-based transformation at level 3. Healing Hands restores HP equal to level.</p><p>Selected: Protector</p><p>Wisdom +1. At level 3 Radiant Soul gives flight and radiant damage once per turn.</p><p>Ability scores: CHA +2, WIS +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Celestial.</p><p>Racial spellcasting: Light (level 1).</p><ul><li><strong>Celestial Resistance</strong> You resist necrotic and radiant damage.</li><li><strong>Healing Hands</strong> As an action touch a creature to restore HP equal to your level. Once per long rest.</li><li><strong>Light Bearer</strong> You know the Light cantrip.</li><li><strong>Radiant Soul</strong> From level 3 transform to gain radiant wings and additional radiant damage on one target per turn.</li></ul><h3>Scourge</h3><p>Select Protector, Scourge or Fallen. It determines the extra ability increase and the action-based transformation at level 3. Healing Hands restores HP equal to level.</p><p>Selected: Scourge</p><p>Constitution +1. At level 3 Radiant Consumption deals radiant damage to you and nearby creatures and adds radiant damage to a hit or spell.</p><p>Ability scores: CHA +2, CON +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Celestial.</p><p>Racial spellcasting: Light (level 1).</p><ul><li><strong>Celestial Resistance</strong> You resist necrotic and radiant damage.</li><li><strong>Healing Hands</strong> As an action touch a creature to restore HP equal to your level. Once per long rest.</li><li><strong>Light Bearer</strong> You know the Light cantrip.</li><li><strong>Radiant Consumption</strong> From level 3 transform and emit radiant heat. It can harm you and nearby creatures, and adds radiant damage once per turn.</li></ul>"
     }
   },
-  "effects": [
-    {
-      "_id": "DlaR49212dd37a2d",
-      "_key": "!items.effects!DlaRd8e589a92904.DlaR49212dd37a2d",
-      "name": "Aasimar",
-      "img": "modules/dnd-2014-automation/assets/races/10.webp",
-      "type": "base",
-      "transfer": true,
-      "system": {
-        "changes": [
-          {
-            "key": "system.traits.dr.value",
-            "type": "add",
-            "value": "necrotic"
-          },
-          {
-            "key": "system.traits.dr.value",
-            "type": "add",
-            "value": "radiant"
-          }
-        ]
-      }
-    }
-  ],
+  "effects": [],
   "flags": {
     "dnd-2014-automation": {
       "speciesEdition": {
@@ -290,10 +263,6 @@
                 "configuration": {
                   "items": [
                     {
-                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR4fe4bab968bd",
-                      "optional": false
-                    },
-                    {
                       "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR287a270f7f3f",
                       "optional": false
                     },
@@ -329,30 +298,7 @@
               "value": "<p>Select Protector, Scourge or Fallen. It determines the extra ability increase and the action-based transformation at level 3. Healing Hands restores HP equal to level.</p><p>Selected: Fallen</p><p>Strength +1. At level 3 Necrotic Shroud can frighten nearby creatures and adds necrotic damage once per turn.</p><p>Ability scores: CHA +2, STR +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Celestial.</p><p>Racial spellcasting: Light (level 1).</p><ul><li><strong>Celestial Resistance</strong> You resist necrotic and radiant damage.</li><li><strong>Healing Hands</strong> As an action touch a creature to restore HP equal to your level. Once per long rest.</li><li><strong>Light Bearer</strong> You know the Light cantrip.</li><li><strong>Necrotic Shroud</strong> From level 3, transform and frighten nearby creatures that fail a Charisma save. The transformation adds necrotic damage, with details from this book.</li></ul>"
             }
           },
-          "effects": [
-            {
-              "_id": "DlaR49212dd37a2d",
-              "_key": "!items.effects!DlaRd8e589a92904.DlaR49212dd37a2d",
-              "name": "Aasimar",
-              "img": "modules/dnd-2014-automation/assets/races/10.webp",
-              "type": "base",
-              "transfer": true,
-              "system": {
-                "changes": [
-                  {
-                    "key": "system.traits.dr.value",
-                    "type": "add",
-                    "value": "necrotic"
-                  },
-                  {
-                    "key": "system.traits.dr.value",
-                    "type": "add",
-                    "value": "radiant"
-                  }
-                ]
-              }
-            }
-          ],
+          "effects": [],
           "flags": {
             "speciesEdition": {
               "family": "aasimar",
@@ -474,10 +420,6 @@
                 "configuration": {
                   "items": [
                     {
-                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR4fe4bab968bd",
-                      "optional": false
-                    },
-                    {
                       "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR287a270f7f3f",
                       "optional": false
                     },
@@ -513,30 +455,7 @@
               "value": "<p>Select Protector, Scourge or Fallen. It determines the extra ability increase and the action-based transformation at level 3. Healing Hands restores HP equal to level.</p><p>Selected: Protector</p><p>Wisdom +1. At level 3 Radiant Soul gives flight and radiant damage once per turn.</p><p>Ability scores: CHA +2, WIS +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Celestial.</p><p>Racial spellcasting: Light (level 1).</p><ul><li><strong>Celestial Resistance</strong> You resist necrotic and radiant damage.</li><li><strong>Healing Hands</strong> As an action touch a creature to restore HP equal to your level. Once per long rest.</li><li><strong>Light Bearer</strong> You know the Light cantrip.</li><li><strong>Radiant Soul</strong> From level 3 transform to gain radiant wings and additional radiant damage on one target per turn.</li></ul>"
             }
           },
-          "effects": [
-            {
-              "_id": "DlaRe6604abbe9dd",
-              "_key": "!items.effects!DlaRd8e589a92904.DlaRe6604abbe9dd",
-              "name": "Aasimar",
-              "img": "modules/dnd-2014-automation/assets/races/10.webp",
-              "type": "base",
-              "transfer": true,
-              "system": {
-                "changes": [
-                  {
-                    "key": "system.traits.dr.value",
-                    "type": "add",
-                    "value": "necrotic"
-                  },
-                  {
-                    "key": "system.traits.dr.value",
-                    "type": "add",
-                    "value": "radiant"
-                  }
-                ]
-              }
-            }
-          ],
+          "effects": [],
           "flags": {
             "speciesEdition": {
               "family": "aasimar",
@@ -658,10 +577,6 @@
                 "configuration": {
                   "items": [
                     {
-                      "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR4fe4bab968bd",
-                      "optional": false
-                    },
-                    {
                       "uuid": "Compendium.dnd-2014-automation.races-2014.Item.DlaR287a270f7f3f",
                       "optional": false
                     },
@@ -697,30 +612,7 @@
               "value": "<p>Select Protector, Scourge or Fallen. It determines the extra ability increase and the action-based transformation at level 3. Healing Hands restores HP equal to level.</p><p>Selected: Scourge</p><p>Constitution +1. At level 3 Radiant Consumption deals radiant damage to you and nearby creatures and adds radiant damage to a hit or spell.</p><p>Ability scores: CHA +2, CON +1.</p><p>Movement: walk 30 ft. Darkvision 60 ft.</p><p>Languages: Common, Celestial.</p><p>Racial spellcasting: Light (level 1).</p><ul><li><strong>Celestial Resistance</strong> You resist necrotic and radiant damage.</li><li><strong>Healing Hands</strong> As an action touch a creature to restore HP equal to your level. Once per long rest.</li><li><strong>Light Bearer</strong> You know the Light cantrip.</li><li><strong>Radiant Consumption</strong> From level 3 transform and emit radiant heat. It can harm you and nearby creatures, and adds radiant damage once per turn.</li></ul>"
             }
           },
-          "effects": [
-            {
-              "_id": "DlaR071a68eab14b",
-              "_key": "!items.effects!DlaRd8e589a92904.DlaR071a68eab14b",
-              "name": "Aasimar",
-              "img": "modules/dnd-2014-automation/assets/races/10.webp",
-              "type": "base",
-              "transfer": true,
-              "system": {
-                "changes": [
-                  {
-                    "key": "system.traits.dr.value",
-                    "type": "add",
-                    "value": "necrotic"
-                  },
-                  {
-                    "key": "system.traits.dr.value",
-                    "type": "add",
-                    "value": "radiant"
-                  }
-                ]
-              }
-            }
-          ],
+          "effects": [],
           "flags": {
             "speciesEdition": {
               "family": "aasimar",

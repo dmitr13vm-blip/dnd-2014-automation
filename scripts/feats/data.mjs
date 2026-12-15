@@ -1,10 +1,16 @@
+import { fighterOption, metamagicAllowed } from "../sources.mjs";
 import { automationEnabled, MODULE } from "../rule-config.mjs";
 import { contentLanguage } from "../content-language.mjs";
 
 export const PACK = `${MODULE}.feats-2014`;
 export const identifier = item => item?.system?.identifier;
 export const rules = item => item?.getFlag(MODULE, "featRules");
-export const selected = item => item?.getFlag(MODULE, "featSelection");
+export function selected(item) {
+  const value = item?.getFlag(MODULE, "featSelection");
+  if (!value?.maneuvers && !value?.metamagic) return value;
+  return { ...value, maneuvers: value.maneuvers?.filter(key => fighterOption(key)),
+    metamagic: value.metamagic?.filter(key => metamagicAllowed(key)) };
+}
 export const feat = (actor, key) => actor?.itemTypes?.feat?.find(item =>
   identifier(item) === key && rules(item) && automationEnabled("feats", item));
 export const text = (en, ru) => contentLanguage() === "ru" ? ru : en;

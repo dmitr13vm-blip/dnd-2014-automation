@@ -1,3 +1,5 @@
+import { customizeOrigin } from "./species/custom-origin.mjs";
+import { bookAllowed } from "./sources.mjs";
 import { automationEnabled, ruleValue } from "./rule-config.mjs";
 import { escape, form, local, runOnce, select, warn } from "./paladin/foundry.mjs";
 import { MODULE } from "./paladin/rules.mjs";
@@ -55,7 +57,8 @@ async function chooseHalfElf(actor, item, existing) {
   if (!item || (existing ? !actor.items.has(existing.id) : actor.itemTypes.race.length)) return;
   const separateMarks = game.packs.get(`${MODULE}.races-2014`);
   const chosenMark = existing?.getFlag(MODULE, "halfElfHeritage")?.heritage;
-  const choices = Object.keys(races).filter(key => ruleValue("half-elf", key, existing ?? item)
+  const book = key => key === "standard" ? "PHB" : ["detection", "storm"].includes(key) ? "ERLW" : "SCAG";
+  const choices = Object.keys(races).filter(key => bookAllowed(book(key)) && ruleValue("half-elf", key, existing ?? item)
     && (!separateMarks || !["detection", "storm"].includes(key) || key === chosenMark))
     .map(key => [key, local(`Heritage.${key}`)]);
   if (!choices.length) return warn("NoHeritages");
@@ -84,6 +87,7 @@ async function chooseHalfElf(actor, item, existing) {
     if (!current.system.identifier.startsWith("half-elf-")) data.name = current.name;
   }
   data._stats = { compendiumSource: item.uuid };
+  if (!await customizeOrigin(actor, data, existing) || actor.itemTypes.race[0]?.id !== existing?.id) return;
   heritageManager(actor, data, existing).render(true);
 }
 

@@ -1,3 +1,4 @@
+import { uuidAllowed } from "../sources.mjs";
 import { automationEnabled } from "../rule-config.mjs";
 import { registerHigherSpellHooks } from "./higher-spells.mjs";
 import { registerSpellAutomation } from "./spell-automation.mjs";
@@ -240,7 +241,7 @@ export function registerPaladinHooks(legacy) {
     const extra = ["DlaPalStyle00005", "DlaPalStyle00006", "DlaPalStyle00007"];
     const pool = style.configuration.pool.filter(entry => !extra.includes(entry.uuid.split(".").at(-1)));
     if (paladinOptions()) pool.push(...extra.map(id => ({ uuid: `Compendium.${PALADIN_PACK}.Item.${id}` })));
-    style.configuration.updateSource({ pool });
+    style.configuration.pool = pool.filter(entry => uuidAllowed(entry.uuid));
   });
 
   Hooks.on("closeAdvancementManager", manager => {

@@ -2,7 +2,7 @@
   "id": "dnd-2014-automation",
   "title": "D&D 2014 Automation",
   "description": "D&D 2014 compendiums and automation for paladins, barbarians, monks, spells, species, feats, equipment and encounters. Includes an ability editor.",
-  "version": "0.0.30",
+  "version": "0.0.31",
   "compatibility": {
     "minimum": "14.369"
   },
