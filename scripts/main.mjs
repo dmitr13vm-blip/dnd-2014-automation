@@ -1,3 +1,4 @@
+import { registerClasses } from "./classes/register.mjs";
 import { registerPassiveCleanup } from "./passives.mjs";
 import { registerSources } from "./source-settings.mjs";
 import { registerWorkflowRuntime } from "./workflows/runtime.mjs";
@@ -169,6 +170,7 @@ Hooks.once("init", () => {
   if (game.system.id !== "dnd5e") return;
   registerContentLanguage();
   registerSources(supported);
+  registerClasses(supported);
   registerPassiveCleanup(supported);
   registerWorkflowRuntime(supported);
   registerWorkflowStudio();

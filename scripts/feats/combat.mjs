@@ -1,3 +1,4 @@
+import { styleKnown } from "../classes/passives.mjs";
 import { measureWithin } from "../geometry.mjs";
 import { automationEnabled, MODULE, ruleValue } from "../rule-config.mjs";
 import { activeToken, availableUses, escape, form, readDocument, runOnce, spendUses } from "../paladin/foundry.mjs";
@@ -6,6 +7,7 @@ import { grappleAdvantage } from "./hits.mjs";
 import { activeInvocation } from "./invocations.mjs";
 import { feat, identifier, selected, text } from "./data.mjs";
 
+const classStyleId = { thrown:"thrown-weapon-fighting", "two-weapon":"two-weapon-fighting", unarmed:"unarmed-fighting" };
 const bps = new Set(["bludgeoning", "piercing", "slashing"]);
 const equippedAt = (actor, type) => actor.itemTypes.equipment?.some(item => item.system.equipped && item.system.type.value === type);
 const held = actor => actor.itemTypes.weapon?.filter(item => item.system.equipped && isMeleeWeapon(item)
@@ -37,25 +39,26 @@ function modifyDamage(process, _dialog, message) {
     base.options.types = ["bludgeoning"];
   }
   if (base && power?.item === item.id && feat(actor, power.feat)) base.parts.push(String(power.damage));
-  const style = selected(feat(actor, "fighting-initiate"))?.style;
-  if (base && style === "dueling" && process.attackMode !== "twoHanded" && held(actor).length === 1 && held(actor)[0].id === item.id) {
+  const selectedStyle = selected(feat(actor, "fighting-initiate"))?.style;
+  const knows = key => selectedStyle===key || styleKnown(actor, classStyleId[key] ?? key);
+  if (base && knows("dueling") && process.attackMode !== "twoHanded" && held(actor).length === 1 && held(actor)[0].id === item.id) {
     base.parts.push("2");
   }
-  if (base && style === "great-weapon-fighting" && process.attackMode === "twoHanded" && isMeleeWeapon(item)) {
+  if (base && knows("great-weapon-fighting") && process.attackMode === "twoHanded" && isMeleeWeapon(item)) {
     base.parts[0] = adeptDice(base.parts[0], "ro<=2");
   }
-  if (base && style === "thrown" && process.attackMode?.startsWith("thrown")) base.parts.push("2");
-  if (base && style === "two-weapon" && process.attackMode?.endsWith("offhand") && base.data.mod > 0
+  if (base && knows("thrown") && process.attackMode?.startsWith("thrown")) base.parts.push("2");
+  if (base && knows("two-weapon") && process.attackMode?.endsWith("offhand") && base.data.mod > 0
     && !base.parts.some(part => part.includes("@mod"))) base.parts.push("@mod");
   if (base && activeInvocation(actor, "agonizing-blast") && identifier(item) === "eldritch-blast") base.parts.push("@abilities.cha.mod");
   if (base && has(actor, "tavern-brawler") && identifier(item) === "unarmed-strike" && !actor.classes?.monk
-    && !has(actor, "dragon-hide") && style !== "unarmed") base.parts[0] = "1d4";
+    && !has(actor, "dragon-hide") && !knows("unarmed")) base.parts[0] = "1d4";
   if (base && has(actor, "dragon-hide") && identifier(item) === "unarmed-strike" && !actor.classes?.monk) {
     base.parts[0] = "1d4";
     base.options.type = "slashing";
     base.options.types = ["slashing"];
   }
-  if (base && style === "unarmed" && identifier(item) === "unarmed-strike" && !actor.classes?.monk) {
+  if (base && knows("unarmed") && identifier(item) === "unarmed-strike" && !actor.classes?.monk) {
     base.parts[0] = !held(actor).length && !equippedAt(actor, "shield") ? "1d8" : "1d6";
   }
   if (item.type !== "spell") return;
@@ -93,6 +96,10 @@ function configureAttack(config, _dialog, message) {
   const { actor, item } = config.subject ?? {};
   if (!actor || !item) return;
   grappleAdvantage(config, message);
+  if (item.type==="weapon" && ["simpleR","martialR"].includes(item.system.type?.value)
+    && styleKnown(actor,"archery") && selected(feat(actor,"fighting-initiate"))?.style!=="archery") {
+    for (const roll of rollsOf(config)) roll.parts.push("2");
+  }
   const power = message.data?.flags?.[MODULE]?.featPowerAttack;
   if (power?.item === item.id && feat(actor, power.feat)) for (const roll of rollsOf(config)) roll.parts.push(String(-power.penalty));
   const action = config.subject.getActionType?.(config.attackMode);
@@ -178,17 +185,18 @@ function installArmor(supported) {
     const actor = this.parent;
     if (!supported()) return original.apply(this, args);
     const ac = this.attributes.ac;
-    const style = selected(feat(actor, "fighting-initiate"))?.style;
+    const selectedStyle = selected(feat(actor, "fighting-initiate"))?.style;
+    const knows = key => selectedStyle===key || styleKnown(actor, classStyleId[key] ?? key);
     if (ac?.formulas && has(actor, "dragon-hide")) ac.formulas.push({
       formula: "13 + @abilities.dex.mod", armored: false, label: feat(actor, "dragon-hide").name
     });
-    if (ac?.formulas && style === "defense") ac.formulas.push({
+    if (ac?.formulas && knows("defense")) ac.formulas.push({
       formula: "@attributes.ac.armor + @attributes.ac.clamped.dex + 1", armored: true,
       label: text("Fighting Style: Defense", "Боевой стиль «Оборона»")
     });
     const moderate = has(actor, "medium-armor-master") && equippedAt(actor, "medium");
     if (ac?.formulas && moderate) ac.formulas.push({
-      formula: "@attributes.ac.armor + min(@abilities.dex.mod, 3)" + (style === "defense" ? " + 1" : ""),
+      formula: "@attributes.ac.armor + min(@abilities.dex.mod, 3)" + (knows("defense") ? " + 1" : ""),
       armored: true, label: feat(actor, "medium-armor-master").name
     });
     if (ac) {

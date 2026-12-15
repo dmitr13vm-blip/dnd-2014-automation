@@ -1,3 +1,7 @@
+import { features, has, meta } from "../classes/shared.mjs";
+const resourceFor = actor => feat(actor, "metamagic-adept") ?? has(actor, "sorcerer", "metamagic");
+const optionsFor = item => [...new Set([...(selected(item)?.metamagic ?? []),
+  ...features(item?.actor, "sorcerer", "metamagic").map(i => meta(i).choice)])];
 import { availableUses, escape, form, runOnce, select, spendUses, targetDescriptor } from "../paladin/foundry.mjs";
 import { MODULE } from "../rule-config.mjs";
 import { elementsWithPoison, feat, metamagic, selected, text } from "./data.mjs";
@@ -6,7 +10,7 @@ const delayed = new Set(["empowered", "seeking"]);
 const itemFlag = `flags.${MODULE}.metamagic`;
 const label = key => text(...metamagic[key].slice(0, 2));
 const levelOf = activity => Number(activity.item.system.level) || 0;
-const sorceryPool = actor => actor?.itemTypes?.feat?.find(item => item.system.identifier === "font-of-magic");
+const sorceryPool = actor => has(actor,"sorcerer","font-of-magic") ?? actor?.itemTypes?.feat?.find(item => !meta(item) && item.system.identifier === "font-of-magic");
 const points = item => availableUses(item) + availableUses(sorceryPool(item?.actor));
 
 async function spendPoints(item, cost) {
@@ -29,8 +33,8 @@ const single = activity => activity.target?.affects?.type === "creature" && Numb
 const numericDuration = units => ({ round: 6, minute: 60, hour: 3600, day: 86400 })[units] ?? 0;
 
 export function metamagicOptions(activity) {
-  const item = feat(activity.actor, "metamagic-adept");
-  return (selected(item)?.metamagic ?? []).filter(key => {
+  const item = resourceFor(activity.actor);
+  return optionsFor(item).filter(key => {
     const range = activity.range;
     const duration = activity.duration;
     const cost = key === "twinned" ? Math.max(1, levelOf(activity)) : metamagic[key]?.[2];
@@ -121,7 +125,7 @@ function configure(activity, mark, message) {
 function registerCast(supported) {
   Hooks.on("dnd5e.preUseActivity", (activity, usage, dialog, message) => {
     if (!supported() || activity.item.type !== "spell" || !activity.actor?.isOwner) return;
-    const resource = feat(activity.actor, "metamagic-adept");
+    const resource = resourceFor(activity.actor);
     if (!resource || usage.consume === false) return;
     if (usage.dlaMetamagic && usage.dlaMetamagic.feat === resource.id) {
       configure(activity, usage.dlaMetamagic, message);
@@ -136,8 +140,8 @@ function registerCast(supported) {
   Hooks.on("dnd5e.activityConsumption", (activity, usage, _message, updates) => {
     const mark = usage.dlaMetamagic;
     if (!supported() || !mark || usage.consume === false) return;
-    const item = feat(activity.actor, "metamagic-adept");
-    if (!item || item.id !== mark.feat || !selected(item)?.metamagic?.includes(mark.key)) return false;
+    const item = resourceFor(activity.actor);
+    if (!item || item.id !== mark.feat || !optionsFor(item).includes(mark.key)) return false;
     const cost = mark.key === "twinned" ? Math.max(1, levelOf(activity)) : metamagic[mark.key][2];
     if (points(item) < cost || (mark.key === "twinned" && Number(usage.scaling) > 0
       && ["hold-person", "invisibility", "fly", "banishment", "blindness-deafness", "charm-person"]
@@ -180,11 +184,11 @@ function installRerolls(supported) {
     await rollD20.call(this, rolls, config, message);
     const activity = config.subject;
     if (!supported() || activity?.item?.type !== "spell" || !config.hookNames?.includes("attack")) return;
-    const item = feat(activity.actor, "metamagic-adept");
+    const item = resourceFor(activity.actor);
     const cost = metamagic.seeking[2];
     const targets = message.data?.system?.targets ?? [];
     const roll = rolls[0];
-    if (!roll?.d20?.results?.length || !targets.length || !selected(item)?.metamagic?.includes("seeking") || points(item) < cost
+    if (!roll?.d20?.results?.length || !targets.length || !optionsFor(item).includes("seeking") || points(item) < cost
       || roll.isCritical || !roll.isFumble && targets.every(target => roll.total >= target.ac)) return;
     if (!await form(label("seeking"), `<p>${text("Reroll the missed attack?", "Перебросить промахнувшуюся атаку?")}</p>`,
       { modal: true }) || !await spendPoints(item, cost)) return;
@@ -200,8 +204,8 @@ function installRerolls(supported) {
     await rollDamage.call(this, rolls, config, message);
     const activity = config.subject;
     if (!supported() || activity?.item?.type !== "spell") return;
-    const item = feat(activity.actor, "metamagic-adept");
-    if (!selected(item)?.metamagic?.includes("empowered") || points(item) < 1) return;
+    const item = resourceFor(activity.actor);
+    if (!optionsFor(item).includes("empowered") || points(item) < 1) return;
     const entries = rolls.flatMap(roll => roll.dice.flatMap(die => die.results.filter(r => r.active)
       .map(result => ({ roll, die, result }))));
     if (!entries.length) return;

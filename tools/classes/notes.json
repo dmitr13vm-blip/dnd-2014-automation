@@ -1,0 +1,1678 @@
+{
+  "alchemist": {
+    "3": [
+      "Roll per free elixir at dawn after a long rest. A slot lets you choose the effect.",
+      "После отдыха бросьте за каждый бесплатный эликсир. При трате ячейки эффект выбираете сами."
+    ],
+    "5": [
+      "With supplies add INT once to healing or eligible elemental damage.",
+      "С инструментами прибавьте ИНТ к одному броску лечения или урона кислотой, огнём, ядом либо некротической энергией."
+    ],
+    "9": [
+      "Elixirs grant 2d6 + INT temporary HP. Lesser restoration gains free uses.",
+      "Эликсир даёт 2к6 + ИНТ временных хитов. Доступны бесплатные малые восстановления."
+    ],
+    "15": [
+      "Resist acid and poison. Cast heal and greater restoration once each per long rest.",
+      "Сопротивление кислоте и яду. Исцеление и высшее восстановление по разу за долгий отдых."
+    ]
+  },
+  "armorer": {
+    "3": [
+      "Choose Guardian or Infiltrator when resting. Arcane armor ignores Strength requirements.",
+      "На отдыхе выберите Стража или Лазутчика. Требование доспеха к Силе снимается."
+    ],
+    "5": [
+      "Attack twice with the Attack action.",
+      "Две атаки действием Атака."
+    ],
+    "9": [
+      "Infuse armor parts separately. Two extra infusion slots are reserved for these parts.",
+      "Части доспеха получают отдельные инфузии. Два дополнительных места только для этих частей."
+    ],
+    "15": [
+      "Guardian can pull foes. Infiltrator marks targets with lightning.",
+      "Страж может притянуть врага. Лазутчик отмечает цель молнией."
+    ]
+  },
+  "artillerist": {
+    "3": [
+      "One cannon for an hour. Use a bonus action within 60 ft to activate it.",
+      "Одна пушка на час. Активируйте её бонусным действием в пределах 60 футов."
+    ],
+    "5": [
+      "Add 1d8 to one damage roll of an artificer spell cast through the firearm.",
+      "Добавьте 1к8 к одному броску урона заклинания изобретателя через проводник."
+    ],
+    "9": [
+      "Cannon damage gains 1d8. Detonate within 60 ft for a 20 ft blast.",
+      "Урон пушки растёт на 1к8. Взорвать её можно в пределах 60 футов, радиус 20 футов."
+    ],
+    "15": [
+      "Two cannons can fire together. Allies within 10 ft gain half cover.",
+      "Обе пушки можно активировать вместе. Союзникам в 10 футах даётся половинное укрытие."
+    ]
+  },
+  "battle-smith": {
+    "3": [
+      "Magic weapons can use INT. Command the defender with a bonus action.",
+      "Магическое оружие может использовать ИНТ. Приказ защитнику занимает бонусное действие."
+    ],
+    "5": [
+      "Attack twice with the Attack action.",
+      "Две атаки действием Атака."
+    ],
+    "9": [
+      "Once per turn on a magic weapon or defender hit choose extra force damage or healing within 30 ft.",
+      "Раз в ход при попадании защитника или магического оружия выберите силовой урон либо лечение в 30 футах от цели."
+    ],
+    "15": [
+      "Jolt rises to 4d6. Defender gains 2 AC and can retaliate when deflecting.",
+      "Разряд возрастает до 4к6. Защитник получает +2 КД и наносит ответный урон при отражении."
+    ]
+  },
+  "lore": {
+    "3": [
+      "Use a reaction within 60 ft to subtract inspiration from an enemy attack, check or damage roll.",
+      "Реакцией в 60 футах вычтите вдохновение из атаки, проверки или урона врага."
+    ],
+    "6": [
+      "Two extra secrets from any class do not count against bard spells known.",
+      "Два дополнительных заклинания любых классов сверх лимита барда."
+    ],
+    "14": [
+      "Spend inspiration on your own ability check before the outcome is known.",
+      "Потратьте вдохновение на свою проверку до объявления результата."
+    ]
+  },
+  "valor": {
+    "3": [
+      "The recipient may add inspiration to weapon damage or use a reaction to boost AC against one attack.",
+      "Цель может добавить вдохновение к урону оружия или реакцией к КД против одной атаки."
+    ],
+    "6": [
+      "Attack twice with the Attack action.",
+      "Две атаки действием Атака."
+    ],
+    "14": [
+      "After casting a bard spell as an action, make a bonus weapon attack.",
+      "После заклинания барда действием можно бонусным действием атаковать оружием."
+    ]
+  },
+  "glamour": {
+    "3": [
+      "Grant temporary HP and allow immediate movement by reaction without opportunity attacks.",
+      "Дайте временные хиты и перемещение реакцией без провоцированных атак."
+    ],
+    "6": [
+      "Concentrate for up to a minute to issue a bonus action command each turn.",
+      "До минуты с концентрацией можно каждый ход произносить Приказ бонусным действием."
+    ],
+    "14": [
+      "Activate as a bonus action. Attackers must first pass a Charisma save.",
+      "Активируйте бонусным действием. Для атаки по вам нужен спасбросок Харизмы."
+    ]
+  },
+  "swords": {
+    "3": [
+      "Attack grants 10 ft speed this turn. Spend one die on a flourish after a weapon hit.",
+      "Действие Атака даёт 10 футов скорости до конца хода. При попадании оружием можно потратить кость на росчерк."
+    ],
+    "6": [
+      "Attack twice with the Attack action.",
+      "Две атаки действием Атака."
+    ],
+    "14": [
+      "Replace the inspiration cost of a flourish with a free d6.",
+      "Для росчерка можно взять бесплатную к6 вместо кости вдохновения."
+    ]
+  },
+  "whispers": {
+    "3": [
+      "After a weapon hit on your turn spend inspiration for psychic damage once. Terrify after private conversation.",
+      "Раз в свой ход при попадании оружием потратьте вдохновение на психический урон. Разговор наедине позволяет запугать цель."
+    ],
+    "6": [
+      "Use a reaction to collect a dying humanoid’s shadow for a disguise.",
+      "Реакцией заберите тень умирающего гуманоида для маскировки."
+    ],
+    "14": [
+      "Whisper to a creature within 30 ft. A failed Wisdom save can charm it for 8 hours.",
+      "Шёпот цели в 30 футах. Провал спасброска Мудрости позволяет очаровать её на 8 часов."
+    ]
+  },
+  "creation": {
+    "3": [
+      "Enhance inspiration by roll type. Create a nonmagical object worth up to 20 gp per bard level.",
+      "Усильте вдохновение по типу броска. Создайте немагический предмет ценой до 20 зм за уровень барда."
+    ],
+    "6": [
+      "Animate a Large or smaller nonmagical object within 30 ft for an hour.",
+      "Оживите немагический предмет не крупнее Большого в пределах 30 футов на час."
+    ],
+    "14": [
+      "Ignore the cost limit and create several objects, only one above Small.",
+      "Предел цены снимается. Лишь один из созданных предметов может быть крупнее Маленького."
+    ]
+  },
+  "eloquence": {
+    "3": [
+      "Treat rolls below 10 as 10 on Persuasion and Deception. Spend inspiration to weaken the next save.",
+      "Минимум 10 на к20 для Убеждения и Обмана. Потратьте вдохновение, чтобы ослабить следующий спасбросок цели."
+    ],
+    "6": [
+      "A failed roll keeps the inspiration die. Selected listeners understand you for an hour.",
+      "При провале кость вдохновения сохраняется. Выбранные слушатели понимают вас час."
+    ],
+    "14": [
+      "When inspiration succeeds, use a reaction to inspire another listener for free.",
+      "При успехе с вдохновением реакцией бесплатно вдохновите другого слушателя."
+    ]
+  },
+  "spirits": {
+    "3": [
+      "Spend inspiration to roll a tale. Hold it until using an action to tell it.",
+      "Потратьте вдохновение и бросьте за историю. Сохраните её, пока не расскажете действием."
+    ],
+    "6": [
+      "A one-hour session grants a temporary divination or necromancy spell.",
+      "Часовой сеанс временно даёт заклинание прорицания или некромантии."
+    ],
+    "14": [
+      "Roll twice for a tale and choose either result. Doubles allow any tale.",
+      "Дважды бросьте за историю и выберите результат. Дубль позволяет выбрать любую."
+    ]
+  },
+  "knowledge": {
+    "1": [
+      "Choose two languages and double proficiency in two knowledge skills.",
+      "Выберите два языка и удвойте мастерство в двух навыках знаний."
+    ],
+    "2": [
+      "Gain proficiency in one skill or tool for 10 minutes.",
+      "Получите владение навыком или инструментом на 10 минут."
+    ],
+    "6": [
+      "Read surface thoughts on a failed Wisdom save, then optionally cast suggestion.",
+      "При провале спасброска Мудрости прочтите поверхностные мысли. Затем можно применить Внушение."
+    ],
+    "8": [
+      "Add WIS to damage with cleric cantrips.",
+      "Добавьте МДР к урону заговоров жреца."
+    ],
+    "17": [
+      "Concentrate to uncover recent events involving an object or place.",
+      "Сосредоточьтесь, чтобы узнать прошлое предмета или места."
+    ]
+  },
+  "life": {
+    "1": [
+      "Add 2 + slot level when a leveled spell restores HP.",
+      "Заклинание лечения от 1-го круга восстанавливает ещё 2 + круг ячейки хитов."
+    ],
+    "2": [
+      "Divide the pool within 30 ft. Heal each creature only up to half its maximum HP.",
+      "Распределите запас в 30 футах. Предел лечения каждой цели равен половине её максимума хитов."
+    ],
+    "6": [
+      "Healing another with a leveled spell restores 2 + slot level HP to you.",
+      "Исцеляя другого заклинанием от 1-го круга, восстановите себе 2 + круг ячейки хитов."
+    ],
+    "8": [
+      "Once on your turn add 1d8 on a weapon hit, 2d8 from level 14 (radiant).",
+      "Раз в свой ход при попадании оружием добавьте 1к8, с 14-го уровня 2к8 (излучение)."
+    ],
+    "17": [
+      "Maximize the dice of healing spells.",
+      "Используйте максимум на костях лечения заклинаниями."
+    ]
+  },
+  "light": {
+    "1": [
+      "Use a reaction to hinder an attacker you can see within 30 ft.",
+      "Реакцией создайте помеху видимому атакующему в 30 футах."
+    ],
+    "2": [
+      "Dispel magical darkness and deal radiant damage to hostiles in 30 ft.",
+      "Рассеять магическую тьму и нанести урон излучением врагам в 30 футах."
+    ],
+    "6": [
+      "Your flare can protect a different target.",
+      "Вспышка может защитить другую цель."
+    ],
+    "8": [
+      "Add WIS to damage with cleric cantrips.",
+      "Добавьте МДР к урону заговоров жреца."
+    ],
+    "17": [
+      "Bright light imposes disadvantage on enemy saves against fire or radiant spells.",
+      "В ярком свете враги с помехой спасаются от заклинаний огня и излучения."
+    ]
+  },
+  "nature": {
+    "1": [
+      "Choose a druid cantrip and one nature skill. Gain heavy armor training.",
+      "Выберите заговор друида и навык природы. Получите тяжёлые доспехи."
+    ],
+    "2": [
+      "Charm beasts and plants within 30 ft on a failed Wisdom save.",
+      "Очаровать зверей и растения в 30 футах при провале спасброска Мудрости."
+    ],
+    "6": [
+      "Use a reaction within 30 ft to resist a single instance of elemental damage.",
+      "Реакцией в 30 футах дайте сопротивление одному случаю стихийного урона."
+    ],
+    "8": [
+      "Once on your turn add 1d8 on a weapon hit, 2d8 from level 14 (cold, fire or lightning).",
+      "Раз в свой ход при попадании оружием добавьте 1к8, с 14-го уровня 2к8 (холод, огонь или электричество)."
+    ],
+    "17": [
+      "Issue a bonus action command to beasts and plants charmed by your channel.",
+      "Бонусным действием командуйте зверями и растениями, очарованными вашим каналом."
+    ]
+  },
+  "tempest": {
+    "1": [
+      "After being hit within 5 ft choose lightning or thunder for retaliation.",
+      "После попадания по вам в 5 футах выберите электричество или гром для ответа."
+    ],
+    "2": [
+      "Maximize a lightning or thunder damage roll.",
+      "Используйте максимум броска урона громом или электричеством."
+    ],
+    "6": [
+      "Push a Large or smaller creature 10 ft when dealing lightning damage.",
+      "При уроне электричеством можно оттолкнуть цель не крупнее Большой на 10 футов."
+    ],
+    "8": [
+      "Once on your turn add 1d8 on a weapon hit, 2d8 from level 14 (thunder).",
+      "Раз в свой ход при попадании оружием добавьте 1к8, с 14-го уровня 2к8 (гром)."
+    ],
+    "17": [
+      "Gain flight at walking speed outdoors away from underground areas.",
+      "Вне помещений и подземелий получите полёт со скоростью ходьбы."
+    ]
+  },
+  "trickery": {
+    "1": [
+      "Touch another willing creature to grant advantage on Stealth for an hour.",
+      "Коснитесь согласного союзника, чтобы дать преимущество на Скрытность на час."
+    ],
+    "2": [
+      "Concentrate on a duplicate for a minute. Cast from its position using your senses.",
+      "Поддерживайте двойника концентрацией до минуты. Колдуйте от его позиции, используя свои чувства."
+    ],
+    "6": [
+      "Become invisible until the end of your next turn or until attacking or casting.",
+      "Станьте невидимым до конца своего следующего хода либо до атаки или заклинания."
+    ],
+    "8": [
+      "Once on your turn add 1d8 on a weapon hit, 2d8 from level 14 (poison).",
+      "Раз в свой ход при попадании оружием добавьте 1к8, с 14-го уровня 2к8 (яд)."
+    ],
+    "17": [
+      "Create up to four duplicates and move them together with a bonus action.",
+      "Создайте до четырёх двойников. Одним бонусным действием можно переместить всех."
+    ]
+  },
+  "war": {
+    "1": [
+      "After the Attack action make one weapon attack as a bonus action.",
+      "После действия Атака совершите атаку оружием бонусным действием."
+    ],
+    "2": [
+      "Add 10 to your attack roll before the result is declared.",
+      "Добавьте 10 к своей атаке до объявления результата."
+    ],
+    "6": [
+      "Use a reaction to add 10 to another creature’s attack within 30 ft.",
+      "Реакцией добавьте 10 к атаке другого существа в 30 футах."
+    ],
+    "8": [
+      "Once on your turn add 1d8 on a weapon hit, 2d8 from level 14 (weapon).",
+      "Раз в свой ход при попадании оружием добавьте 1к8, с 14-го уровня 2к8 (тип урона оружия)."
+    ],
+    "17": [
+      "Resist bludgeoning, piercing and slashing damage from nonmagical weapons.",
+      "Сопротивление дробящему, колющему и рубящему урону немагического оружия."
+    ]
+  },
+  "death": {
+    "1": [
+      "A necromancy cantrip can affect two nearby targets within 5 ft of each other.",
+      "Заговор некромантии может поразить две цели в пределах 5 футов друг от друга."
+    ],
+    "2": [
+      "Add necrotic damage after a melee attack hits.",
+      "Добавьте некротический урон при попадании рукопашной атакой."
+    ],
+    "6": [
+      "Cleric spells and channel effects bypass necrotic resistance.",
+      "Заклинания жреца и божественный канал игнорируют сопротивление некротической энергии."
+    ],
+    "8": [
+      "Once on your turn add 1d8 on a weapon hit, 2d8 from level 14 (necrotic).",
+      "Раз в свой ход при попадании оружием добавьте 1к8, с 14-го уровня 2к8 (некротическая энергия)."
+    ],
+    "17": [
+      "Extend the two-target benefit to necromancy spells through level 5.",
+      "Распространите выбор двух целей на некромантию до 5-го круга."
+    ]
+  },
+  "arcana": {
+    "1": [
+      "Learn two wizard cantrips as cleric spells and gain Arcana.",
+      "Два заговора волшебника становятся заклинаниями жреца. Получите Магию."
+    ],
+    "2": [
+      "Turn one eligible extraplanar creature within 30 ft.",
+      "Изгоните подходящее существо с другого плана в пределах 30 футов."
+    ],
+    "6": [
+      "Healing an ally can end one spell up to the healing slot level.",
+      "При лечении союзника можно прекратить одно заклинание до круга потраченной ячейки."
+    ],
+    "8": [
+      "Add WIS to damage with cleric cantrips.",
+      "Добавьте МДР к урону заговоров жреца."
+    ],
+    "17": [
+      "Choose one wizard spell at each level from 6 to 9 as domain spells.",
+      "Добавьте в домен по одному заклинанию волшебника каждого круга с 6-го по 9-й."
+    ]
+  },
+  "forge": {
+    "1": [
+      "After a long rest give a nonmagical weapon or suit of armor +1.",
+      "После долгого отдыха зачаруйте немагическое оружие или доспех на +1."
+    ],
+    "2": [
+      "Transform metal over an hour into a nonmagical object worth up to 100 gp.",
+      "За час превратите металл в немагический предмет ценой до 100 зм."
+    ],
+    "6": [
+      "Resist fire and gain 1 AC in heavy armor.",
+      "Сопротивление огню и +1 КД в тяжёлом доспехе."
+    ],
+    "8": [
+      "Once on your turn add 1d8 on a weapon hit, 2d8 from level 14 (fire).",
+      "Раз в свой ход при попадании оружием добавьте 1к8, с 14-го уровня 2к8 (огонь)."
+    ],
+    "17": [
+      "Become immune to fire. Heavy armor also protects against nonmagical physical attacks.",
+      "Иммунитет к огню. Тяжёлый доспех также защищает от немагических физических атак."
+    ]
+  },
+  "grave": {
+    "1": [
+      "Maximize healing dice on a creature at zero HP. Sense nearby undead.",
+      "Максимум костей лечения по цели с 0 хитов. Можно обнаружить нежить поблизости."
+    ],
+    "2": [
+      "Curse within 30 ft. The next hit causes vulnerability to that attack’s damage.",
+      "Проклятие в 30 футах. Следующее попадание даёт уязвимость к урону этой атаки."
+    ],
+    "6": [
+      "Use a reaction to turn a critical hit within 30 ft into a normal hit.",
+      "Реакцией замените критическое попадание в 30 футах обычным."
+    ],
+    "8": [
+      "Add WIS to damage with cleric cantrips.",
+      "Добавьте МДР к урону заговоров жреца."
+    ],
+    "17": [
+      "When a visible enemy dies within 60 ft, heal a creature for the enemy’s Hit Dice count.",
+      "При смерти видимого врага в 60 футах исцелите цель на число его костей хитов."
+    ]
+  },
+  "order": {
+    "1": [
+      "An ally targeted by a leveled spell can attack with their reaction.",
+      "Союзник под вашим заклинанием от 1-го круга может атаковать реакцией."
+    ],
+    "2": [
+      "Charm nearby creatures and make them drop held objects.",
+      "Очаруйте ближайших существ и заставьте их выронить предметы."
+    ],
+    "6": [
+      "Quicken an eligible enchantment spell to a bonus action.",
+      "Ускорьте подходящее заклинание очарования до бонусного действия."
+    ],
+    "8": [
+      "Once on your turn add 1d8 on a weapon hit, 2d8 from level 14 (psychic).",
+      "Раз в свой ход при попадании оружием добавьте 1к8, с 14-го уровня 2к8 (психическая энергия)."
+    ],
+    "17": [
+      "After Divine Strike the next allied hit can add 2d8 psychic damage.",
+      "После Божественного удара следующее попадание союзника может добавить 2к8 психического урона."
+    ]
+  },
+  "peace": {
+    "1": [
+      "Bond up to proficiency creatures. Add 1d4 once each turn while close to a partner.",
+      "Свяжите число целей до бонуса мастерства. Рядом с напарником добавляйте 1к4 раз в ход."
+    ],
+    "2": [
+      "Move without opportunity attacks and heal each adjacent creature once.",
+      "Переместитесь без провоцированных атак и исцелите каждое соседнее существо один раз."
+    ],
+    "6": [
+      "A bonded ally can teleport by reaction to take damage in your place.",
+      "Связанный союзник может реакцией телепортироваться и принять урон за вас."
+    ],
+    "8": [
+      "Add WIS to damage with cleric cantrips.",
+      "Добавьте МДР к урону заговоров жреца."
+    ],
+    "17": [
+      "Bond range grows to 60 ft and the substitute resists transferred damage.",
+      "Дистанция связи вырастает до 60 футов. Замещающий союзник получает сопротивление перенесённому урону."
+    ]
+  },
+  "twilight": {
+    "1": [
+      "Share darkvision and touch one creature to grant advantage on its next initiative.",
+      "Поделитесь тёмным зрением и касанием дайте преимущество на следующую инициативу."
+    ],
+    "2": [
+      "For a minute at turn end in 30 ft grant 1d6 + cleric level temporary HP or end charm or fear.",
+      "Минуту в радиусе 30 футов в конце хода давайте 1к6 + уровень жреца временных хитов либо снимайте очарование или страх."
+    ],
+    "6": [
+      "In dim light or darkness gain flight for a minute.",
+      "В сумраке или темноте получите полёт на минуту."
+    ],
+    "8": [
+      "Once on your turn add 1d8 on a weapon hit, 2d8 from level 14 (radiant).",
+      "Раз в свой ход при попадании оружием добавьте 1к8, с 14-го уровня 2к8 (излучение)."
+    ],
+    "17": [
+      "Your sanctuary grants half cover to you and your allies.",
+      "Святилище даёт вам и союзникам половинное укрытие."
+    ]
+  },
+  "land": {
+    "2": [
+      "Choose an extra cantrip and terrain. Recover slots on a short rest.",
+      "Выберите дополнительный заговор и местность. На коротком отдыхе восстанавливайте ячейки."
+    ],
+    "6": [
+      "Ignore nonmagical difficult terrain and impediments from ordinary plants.",
+      "Игнорируйте немагическую труднопроходимую местность и помехи от обычных растений."
+    ],
+    "10": [
+      "Immunity to disease and poison. Elementals and fey cannot charm or frighten you.",
+      "Иммунитет к болезням и яду. Феи и элементали не могут очаровать или испугать вас."
+    ],
+    "14": [
+      "Attacking beasts and plants must first pass a Wisdom save.",
+      "Атакующие звери и растения сначала проходят спасбросок Мудрости."
+    ]
+  },
+  "moon": {
+    "2": [
+      "Bonus action transformation. CR 1 until level 6, then one third your level rounded down.",
+      "Превращение бонусным действием. ПО 1 до 6-го уровня, затем треть уровня с округлением вниз."
+    ],
+    "6": [
+      "Beast attacks count as magical for resistance and immunity.",
+      "Атаки зверя считаются магическими для сопротивления и иммунитета."
+    ],
+    "10": [
+      "Spend both uses for an air, earth, fire or water elemental.",
+      "Потратьте два применения на форму элементаля воздуха, земли, огня или воды."
+    ],
+    "14": [
+      "Cast alter self without spending a slot.",
+      "Применяйте Изменение облика без ячейки."
+    ]
+  },
+  "dreams": {
+    "2": [
+      "Spend up to half your level in d6s to heal within 120 ft. Each die adds 1 temporary HP.",
+      "Потратьте до половины уровня костей к6 на лечение в 120 футах. Каждая даёт 1 временный хит."
+    ],
+    "6": [
+      "During a rest create a 30 ft refuge granting +5 to Stealth and Perception.",
+      "На отдыхе создайте убежище радиусом 30 футов с +5 к Скрытности и Восприятию."
+    ],
+    "10": [
+      "Teleport yourself 60 ft as a bonus action or an ally 30 ft as an action.",
+      "Перенесите себя на 60 футов бонусным действием или союзника на 30 действием."
+    ],
+    "14": [
+      "After a short rest choose a dream, vision or return to your last long rest site.",
+      "После короткого отдыха выберите сон, видение или возвращение к месту последнего долгого отдыха."
+    ]
+  },
+  "shepherd": {
+    "2": [
+      "Summon a bear, hawk or unicorn spirit for a minute in a 30 ft aura.",
+      "На минуту призовите дух медведя, ястреба или единорога с аурой 30 футов."
+    ],
+    "6": [
+      "Summoned beasts and fey gain 2 HP per Hit Die and magical natural attacks.",
+      "Призванные звери и феи получают по 2 хита за кость хитов и магические природные атаки."
+    ],
+    "10": [
+      "Summons ending their turn in your aura heal half your druid level.",
+      "Призывы в ауре в конце своего хода лечатся на половину уровня друида."
+    ],
+    "14": [
+      "When incapacitated or reduced to zero, summon four guardian beasts up to CR 2.",
+      "При недееспособности или 0 хитов призовите четырёх зверей-защитников до ПО 2."
+    ]
+  },
+  "spores": {
+    "2": [
+      "Spend Wild Shape for 4 temporary HP per level, stronger spores and 1d6 necrotic melee weapon damage.",
+      "Обменяйте Дикий облик на 4 временных хита за уровень, усиление спор и 1к6 некротического урона рукопашным оружием."
+    ],
+    "6": [
+      "React to a nearby Small or Medium beast or humanoid dying to raise a temporary zombie.",
+      "Реакцией поднимите временного зомби из погибшего поблизости Маленького или Среднего зверя либо гуманоида."
+    ],
+    "10": [
+      "While transformed place spores in a 10 ft cube within 30 ft.",
+      "Во время трансформации разместите споры в кубе 10 футов в пределах 30 футов."
+    ],
+    "14": [
+      "Gain condition immunities. Critical hits become normal unless incapacitated.",
+      "Получите иммунитеты к состояниям. Пока вы дееспособны, критические попадания становятся обычными."
+    ]
+  },
+  "stars": {
+    "2": [
+      "Spend Wild Shape to choose Archer, Chalice or Dragon for 10 minutes.",
+      "Потратьте Дикий облик на Стрельца, Чашу или Дракона на 10 минут."
+    ],
+    "6": [
+      "After resting determine whether your reaction adds or subtracts 1d6.",
+      "После отдыха определите, будет реакция прибавлять или вычитать 1к6."
+    ],
+    "10": [
+      "Change constellation each turn. Archer and Chalice use 2d8, Dragon gains flight.",
+      "Меняйте созвездие каждый ход. Стрелец и Чаша используют 2к8, Дракон получает полёт."
+    ],
+    "14": [
+      "Starry Form resists physical damage.",
+      "В звёздной форме получите сопротивление дробящему, колющему и рубящему урону."
+    ]
+  },
+  "wildfire": {
+    "2": [
+      "Spend Wild Shape to summon a spirit and scorch nearby creatures. Command as a bonus action.",
+      "Потратьте Дикий облик на призыв духа и вспышку огня. Командуйте бонусным действием."
+    ],
+    "6": [
+      "With spirit present add 1d8 to one fire damage or healing roll of a spell.",
+      "В присутствии духа добавьте 1к8 к одному броску огненного урона или лечения заклинанием."
+    ],
+    "10": [
+      "A death near you or the spirit can leave a flame that heals or burns.",
+      "Смерть рядом с вами или духом оставляет пламя, способное исцелить или обжечь."
+    ],
+    "14": [
+      "At zero HP sacrifice the nearby spirit to regain half your maximum.",
+      "При 0 хитов пожертвуйте духом рядом и восстановите половину максимума."
+    ]
+  },
+  "battle-master": {
+    "3": [
+      "Choose three maneuvers. Spend one die per maneuver and normally one maneuver per attack.",
+      "Выберите три приёма. Обычно на одну атаку допускается один приём за одну кость."
+    ],
+    "7": [
+      "Observe for one minute to compare two qualities. Gain another die and two maneuvers.",
+      "Наблюдайте минуту, чтобы сравнить два параметра. Ещё одна кость и два приёма."
+    ],
+    "10": [
+      "Superiority dice become d10s. Learn two maneuvers.",
+      "Кости превосходства становятся к10. Ещё два приёма."
+    ],
+    "15": [
+      "If initiative starts with no dice, recover one. Learn two maneuvers.",
+      "При броске инициативы без костей восстановите одну. Ещё два приёма."
+    ],
+    "18": [
+      "Superiority dice become d12s.",
+      "Кости превосходства становятся к12."
+    ]
+  },
+  "champion": {
+    "3": [
+      "Weapon attacks score critical hits on 19–20.",
+      "Критическое попадание оружием на 19–20."
+    ],
+    "7": [
+      "Add half proficiency rounded up to untrained physical checks. Extend running long jumps.",
+      "Полбонуса мастерства вверх к физическим проверкам без владения. Дальше прыжок с разбега."
+    ],
+    "10": [
+      "Choose a different fighting style.",
+      "Выберите другой боевой стиль."
+    ],
+    "15": [
+      "Weapon critical range expands to 18–20.",
+      "Критическое попадание оружием на 18–20."
+    ],
+    "18": [
+      "Start your turn above zero and at or below half HP to recover 5 + CON.",
+      "В начале хода при положительных хитах до половины максимума восстановите 5 + ТЕЛ."
+    ]
+  },
+  "eldritch-knight": {
+    "3": [
+      "Choose abjuration and evocation plus a free school pick. Bond up to two weapons.",
+      "Выберите ограждение и воплощение плюс одно заклинание любой школы. Свяжитесь с двумя видами оружия."
+    ],
+    "7": [
+      "After casting a cantrip as an action make a bonus weapon attack.",
+      "После заговора действием совершите атаку оружием бонусным действием."
+    ],
+    "10": [
+      "A weapon hit hinders the next save against your spell through your next turn.",
+      "После попадания оружием цель с помехой спасается от следующего вашего заклинания до конца следующего хода."
+    ],
+    "15": [
+      "Teleport up to 30 ft with Action Surge.",
+      "При Всплеске действий переместитесь телепортацией до 30 футов."
+    ],
+    "18": [
+      "War Magic also works with leveled spells.",
+      "Боевая магия работает и с заклинаниями от 1-го круга."
+    ]
+  },
+  "purple-dragon-knight-banneret": {
+    "3": [
+      "Second Wind can also heal up to three allies by your fighter level.",
+      "Второе дыхание также лечит до трёх союзников на уровень воина."
+    ],
+    "7": [
+      "Gain expertise in Persuasion.",
+      "Удвойте мастерство в Убеждении."
+    ],
+    "10": [
+      "Action Surge lets one ally attack as a reaction.",
+      "Всплеск действий позволяет одному союзнику атаковать реакцией."
+    ],
+    "15": [
+      "Share Indomitable with an ally failing the same mental save.",
+      "Поделитесь Несгибаемым с союзником, провалившим тот же ментальный спасбросок."
+    ],
+    "18": [
+      "Action Surge can now inspire two allies.",
+      "Всплеск действий позволяет атаковать двум союзникам."
+    ]
+  },
+  "arcane-archer": {
+    "3": [
+      "Choose two shots. Use at most one per turn with a shortbow or longbow.",
+      "Выберите два выстрела. Применяйте один за ход из короткого или длинного лука."
+    ],
+    "7": [
+      "Arrows can be magical. Redirect a miss toward another target within 60 ft as a bonus action.",
+      "Стрелы могут быть магическими. При промахе бонусным действием перенаправьте стрелу в другую цель в 60 футах от первой."
+    ],
+    "15": [
+      "When rolling initiative with no uses left, recover one shot.",
+      "При броске инициативы без оставшихся выстрелов восстановите один."
+    ]
+  },
+  "cavalier": {
+    "3": [
+      "Mark a creature hit in melee. Stay within 5 ft to hinder attacks against others.",
+      "Отметьте цель рукопашного попадания. Оставайтесь в 5 футах, чтобы мешать атакам по другим."
+    ],
+    "7": [
+      "Use a reaction for +1d8 AC against one hit and resistance if it still hits.",
+      "Реакцией дайте +1к8 КД против одного попадания. Если оно сохранится, дайте сопротивление."
+    ],
+    "10": [
+      "Movement of 5 ft within reach provokes. A landed opportunity attack stops movement.",
+      "Перемещение на 5 футов в досягаемости провоцирует атаку. Попадание останавливает движение."
+    ],
+    "15": [
+      "After moving 10 ft straight toward a target, a hit can knock it prone.",
+      "После движения прямо к цели на 10 футов попадание может сбить её с ног."
+    ],
+    "18": [
+      "Gain a special reaction each other creature’s turn for opportunity attacks only.",
+      "Каждый чужой ход получайте особую реакцию только на провоцированную атаку."
+    ]
+  },
+  "samurai": {
+    "3": [
+      "Bonus action grants temporary HP and advantage on weapon attacks this turn.",
+      "Бонусным действием получите временные хиты и преимущество на атаки оружием до конца хода."
+    ],
+    "7": [
+      "Add Wisdom to Persuasion and gain Wisdom saves or an alternative.",
+      "Добавьте Мудрость к Убеждению и получите спасброски Мудрости либо замену."
+    ],
+    "10": [
+      "At initiative recover one use of Fighting Spirit if empty.",
+      "При инициативе восстановите один Боевой дух, если запас пуст."
+    ],
+    "15": [
+      "Once per turn trade advantage on an attack for an extra weapon attack.",
+      "Раз в ход обменяйте преимущество атаки на дополнительную атаку оружием."
+    ],
+    "18": [
+      "At zero HP use a reaction to act for one extra turn before falling unconscious.",
+      "При 0 хитов реакцией получите дополнительный ход перед потерей сознания."
+    ]
+  },
+  "echo-knight": {
+    "3": [
+      "Manifest the echo within 15 ft. Attack from either space and spend uses for extra melee strikes.",
+      "Создайте эхо в 15 футах. Атакуйте из любой позиции и тратьте применения на дополнительные рукопашные удары."
+    ],
+    "7": [
+      "Use echo senses and extend its range to 1000 ft for 10 minutes.",
+      "Воспринимайте через эхо на расстоянии до 1000 футов 10 минут."
+    ],
+    "10": [
+      "React to divert an attack on another creature to the echo.",
+      "Реакцией перенаправьте атаку по другому существу на эхо."
+    ],
+    "15": [
+      "A destroyed echo can grant 2d6 + CON temporary HP if you have none.",
+      "Уничтожение эха может дать 2к6 + ТЕЛ временных хитов, если их ещё нет."
+    ],
+    "18": [
+      "Maintain two echoes. Recover one Unleash use at initiative if empty.",
+      "Поддерживайте два эха. При инициативе без применений дополнительной атаки восстановите одно."
+    ]
+  },
+  "psi-warrior": {
+    "3": [
+      "Share psionic dice between protection, extra damage and movement of objects.",
+      "Общий запас псионических костей расходуется на защиту, урон и перемещение предметов."
+    ],
+    "7": [
+      "Fly briefly or push and trip a target with Psionic Strike.",
+      "Ненадолго взлетите или толкните либо опрокиньте цель псионического удара."
+    ],
+    "10": [
+      "Resist psychic damage. Spend a die to end charm or fear at turn start.",
+      "Сопротивление психическому урону. В начале хода снимите очарование или страх за кость."
+    ],
+    "15": [
+      "Grant half cover to selected creatures for a minute.",
+      "Дайте выбранным существам половинное укрытие на минуту."
+    ],
+    "18": [
+      "Cast telekinesis and make a bonus weapon attack while concentrating.",
+      "Примените Телекинез. Во время концентрации можно атаковать оружием бонусным действием."
+    ]
+  },
+  "rune-knight": {
+    "3": [
+      "Inscribe two runes. Grow as a bonus action and add damage once per turn.",
+      "Нанесите две руны. Увеличьтесь бонусным действием и добавляйте урон раз в ход."
+    ],
+    "7": [
+      "Reaction forces a reroll of a hit against another creature in 60 ft.",
+      "Реакцией заставьте перебросить попадание по другой цели в 60 футах."
+    ],
+    "10": [
+      "Giant’s Might damage rises to 1d8.",
+      "Урон мощи великана возрастает до 1к8."
+    ],
+    "15": [
+      "Each rune can be invoked twice per rest.",
+      "Каждую руну можно активировать дважды за отдых."
+    ],
+    "18": [
+      "Grow Huge with 5 ft extra reach and 1d10 extra damage.",
+      "Вырастите до Огромного размера. Досягаемость увеличивается на 5 футов, урон до 1к10."
+    ]
+  },
+  "beast-master": {
+    "3": [
+      "Choose a beast up to Medium and CR ¼. TCE can replace this feature with a primal companion.",
+      "Выберите зверя до Среднего размера и ПО ¼. TCE позволяет заменить умение первобытным спутником."
+    ],
+    "7": [
+      "Companion attacks count as magical. Give nonattack commands as a bonus action.",
+      "Атаки спутника считаются магическими. Отдавайте вспомогательные команды бонусным действием."
+    ],
+    "11": [
+      "Companion can attack twice or use Multiattack if available.",
+      "Спутник может атаковать дважды или применить Мультиатаку при наличии."
+    ],
+    "15": [
+      "A self-targeting spell may also affect your companion within 30 ft.",
+      "Заклинание на себя может также затронуть спутника в 30 футах."
+    ]
+  },
+  "hunter": {
+    "3": [
+      "Choose extra damage against wounded prey, a reaction against giants or a strike against a second foe.",
+      "Выберите урон раненой добыче, ответ великану либо атаку второго противника."
+    ],
+    "7": [
+      "Choose protection from opportunity attacks, repeated hits or fear.",
+      "Выберите защиту от провоцированных атак, повторных ударов или страха."
+    ],
+    "11": [
+      "Choose a ranged volley or a melee whirlwind against multiple targets.",
+      "Выберите залп или рукопашную вихревую атаку по нескольким целям."
+    ],
+    "15": [
+      "Choose Evasion, redirecting a miss or Uncanny Dodge.",
+      "Выберите Увёртливость, перенаправление промаха или Невероятное уклонение."
+    ]
+  },
+  "gloom-stalker": {
+    "3": [
+      "Add WIS to initiative. On turn one gain 10 ft speed and one extra attack with 1d8 bonus damage when attacking.",
+      "Добавьте МДР к инициативе. В первый ход +10 футов скорости и ещё одна атака с +1к8 урона в действии Атака."
+    ],
+    "7": [
+      "Gain Wisdom saves or choose Intelligence or Charisma if already proficient.",
+      "Получите спасброски Мудрости. Если уже есть, выберите Интеллект или Харизму."
+    ],
+    "11": [
+      "Once each turn make another weapon attack after missing.",
+      "Раз в свой ход при промахе совершите ещё одну атаку оружием."
+    ],
+    "15": [
+      "Use a reaction to hinder an attack without advantage.",
+      "Реакцией дайте помеху атаке без преимущества."
+    ]
+  },
+  "horizon-walker": {
+    "3": [
+      "Bonus action marks within 30 ft. Convert the next weapon hit this turn to force and add 1d8.",
+      "Бонусное действие на цель в 30 футах. Следующее попадание оружием в этот ход становится силовым с +1к8."
+    ],
+    "7": [
+      "Enter the Ethereal Plane until the end of the current turn.",
+      "Войдите на Эфирный план до конца текущего хода."
+    ],
+    "11": [
+      "Teleport before attacks. Attacking two different targets unlocks a third.",
+      "Телепортируйтесь перед атаками. После атак двух разных целей можно атаковать третью."
+    ],
+    "15": [
+      "React to gain resistance against one attack’s damage.",
+      "Реакцией получите сопротивление урону одной атаки."
+    ]
+  },
+  "monster-slayer": {
+    "3": [
+      "Study defenses or mark prey for 1d6 extra weapon damage on the first hit each turn.",
+      "Изучите защиту либо отметьте добычу. Первое попадание оружием по ней за ход получает +1к6."
+    ],
+    "7": [
+      "Add 1d6 against the prey’s saves and to escaping its grapple.",
+      "Добавьте 1к6 к спасброскам от добычи и попыткам уйти из её захвата."
+    ],
+    "11": [
+      "React within 60 ft to interrupt a spell or teleport on a failed Wisdom save.",
+      "Реакцией в 60 футах сорвите заклинание или телепортацию при провале спасброска Мудрости."
+    ],
+    "15": [
+      "When prey forces a save, react with an attack. A hit makes the save succeed.",
+      "Если добыча требует спасбросок, атакуйте реакцией. При попадании спасбросок успешен."
+    ]
+  },
+  "fey-wanderer": {
+    "3": [
+      "Deal psychic damage once per target per turn. Add WIS to Charisma checks.",
+      "Добавьте психический урон раз за ход по каждой цели. Прибавьте МДР к проверкам Харизмы."
+    ],
+    "7": [
+      "After a successful save against fear or charm redirect the effect as a reaction.",
+      "При успешном спасброске от страха или очарования реакцией обратите эффект на другую цель."
+    ],
+    "11": [
+      "Summon a fey with a free use and an option to trade duration for concentration.",
+      "Бесплатный призыв феи. Можно сократить длительность, чтобы снять требование концентрации."
+    ],
+    "15": [
+      "Gain free misty steps and take a willing neighbor along.",
+      "Бесплатные Туманные шаги позволяют взять согласного соседа с собой."
+    ]
+  },
+  "swarmkeeper": {
+    "3": [
+      "Once each turn after a hit choose 1d6 damage, push the target or shift yourself.",
+      "Раз в ход после попадания выберите 1к6 урона, сдвиг цели или своё перемещение."
+    ],
+    "7": [
+      "Bonus action grants 10 ft hovering flight for one minute.",
+      "Бонусным действием получите полёт 10 футов с парением на минуту."
+    ],
+    "11": [
+      "Swarm damage increases to 1d8. Movement can knock prone or grant half cover.",
+      "Урон возрастает до 1к8. Перемещение позволяет опрокинуть цель или получить половинное укрытие."
+    ],
+    "15": [
+      "Resist incoming damage and teleport up to 30 ft as a reaction.",
+      "Реакцией получите сопротивление урону и телепортируйтесь до 30 футов."
+    ]
+  },
+  "drakewarden": {
+    "3": [
+      "Summon your drake, select its essence and command it with a bonus action.",
+      "Призовите дракончика, выберите его стихию и командуйте бонусным действием."
+    ],
+    "7": [
+      "Drake grows to Medium. Share resistance and ride it on land.",
+      "Дракончик становится Средним. Получите сопротивление его стихии и езду верхом по земле."
+    ],
+    "11": [
+      "You or your drake breathe in a 30 ft cone, Dexterity for half.",
+      "Вы или дракончик выдыхаете конус 30 футов. Ловкость уменьшает урон вдвое."
+    ],
+    "15": [
+      "Drake grows Large and can fly while ridden. Protect one another by reaction.",
+      "Дракон становится Большим и летает со всадником. Реакцией защищайте друг друга."
+    ]
+  },
+  "arcane-trickster": {
+    "3": [
+      "Use an invisible mage hand with Cunning Action. Choose primarily enchantment and illusion spells.",
+      "Управляйте невидимой рукой Хитрым действием. Основные школы — очарование и иллюзия."
+    ],
+    "9": [
+      "A target you are hidden from saves against your spell with disadvantage this turn.",
+      "Если вы скрыты от цели, она спасается от вашего заклинания с помехой в этот ход."
+    ],
+    "13": [
+      "Bonus action grants advantage against a creature within 5 ft of the hand.",
+      "Бонусным действием получите преимущество по цели в 5 футах от руки."
+    ],
+    "17": [
+      "After being targeted, react to negate and potentially steal the spell for 8 hours.",
+      "Реакцией попытайтесь отменить действие заклинания на себя и похитить его на 8 часов."
+    ]
+  },
+  "assassin": {
+    "3": [
+      "Advantage against creatures that have not acted. Hits on surprised creatures are critical.",
+      "Преимущество против ещё не ходивших целей. Попадания по застигнутым врасплох критические."
+    ],
+    "9": [
+      "Spend seven days and 25 gp to establish a false identity.",
+      "Потратьте семь дней и 25 зм на новую личность."
+    ],
+    "13": [
+      "Study for three hours to imitate speech, writing and behavior.",
+      "Изучайте цель три часа, чтобы подражать её речи, почерку и поведению."
+    ],
+    "17": [
+      "A surprised victim failing a Constitution save takes double damage.",
+      "При провале спасброска Телосложения застигнутая врасплох цель получает двойной урон."
+    ]
+  },
+  "thief": {
+    "3": [
+      "Use objects, pick locks or attempt Sleight of Hand as a bonus action. Climbing costs no extra speed.",
+      "Бонусным действием используйте предметы, вскрывайте замки или применяйте Ловкость рук. Лазание без доплаты."
+    ],
+    "9": [
+      "Gain advantage on Stealth after moving no more than half speed this turn.",
+      "Получите преимущество на Скрытность при перемещении не дальше половины скорости."
+    ],
+    "13": [
+      "Ignore class, race and level requirements for magic items.",
+      "Игнорируйте требования магических предметов по классу, расе и уровню."
+    ],
+    "17": [
+      "If not surprised, take a second first-round turn at initiative minus 10.",
+      "Если не застигнуты врасплох, в первом раунде получите второй ход с инициативой на 10 меньше."
+    ]
+  },
+  "inquisitive": {
+    "3": [
+      "Contest Insight against Deception to enable Sneak Attack for one minute without advantage, barring disadvantage.",
+      "Выиграйте Проницательность против Обмана, чтобы минуту применять Скрытую атаку без преимущества, пока нет помехи."
+    ],
+    "9": [
+      "Move no more than half speed for advantage on Perception and Investigation.",
+      "При движении до половины скорости получите преимущество на Восприятие и Анализ."
+    ],
+    "13": [
+      "Detect deception magic within 30 ft without discerning its nature.",
+      "Обнаружьте присутствие обманной магии в 30 футах без определения её сути."
+    ],
+    "17": [
+      "Add 3d6 Sneak Attack against the studied target.",
+      "Добавьте 3к6 к Скрытой атаке против изученной цели."
+    ]
+  },
+  "mastermind": {
+    "3": [
+      "Help as a bonus action. Assist attacks against an enemy within 30 ft who can perceive you.",
+      "Помогайте бонусным действием. Для помощи атаке враг в 30 футах должен вас воспринимать."
+    ],
+    "9": [
+      "After one minute compare two mental scores or class levels.",
+      "После минуты наблюдения сравните два ментальных параметра или уровни классов."
+    ],
+    "13": [
+      "React to redirect an attack to a nearby creature providing cover.",
+      "Реакцией перенаправьте атаку на соседнее существо, дающее вам укрытие."
+    ],
+    "17": [
+      "Block thought reading and mislead magical lie detection.",
+      "Блокируйте чтение мыслей и обманывайте магическое распознавание лжи."
+    ]
+  },
+  "scout": {
+    "3": [
+      "React at the end of a nearby enemy’s turn to move half speed without provoking. Double Nature and Survival proficiency.",
+      "В конце хода соседнего врага реакцией пройдите половину скорости без провокации. Удвойте владение Природой и Выживанием."
+    ],
+    "9": [
+      "Gain 10 ft walking speed and increase existing climbing and swimming speeds.",
+      "Получите 10 футов ходьбы и увеличьте имеющиеся скорости плавания и лазания."
+    ],
+    "13": [
+      "Advantage on initiative. The first target hit in round one grants advantage to attackers.",
+      "Преимущество на инициативу. По первой поражённой цели первого раунда атакуют с преимуществом."
+    ],
+    "17": [
+      "Bonus attack may deal Sneak Attack a second time against a different creature.",
+      "Бонусная атака может повторно нанести Скрытую атаку по другому существу."
+    ]
+  },
+  "swashbuckler": {
+    "3": [
+      "Add CHA to initiative. A lone adjacent enemy may qualify for Sneak Attack. Attacked foes cannot make opportunity attacks against you this turn.",
+      "Добавьте ХАР к инициативе. В дуэли доступна Скрытая атака. Враги, которых вы атаковали вблизи, не проводят по вам провоцированных атак в этот ход."
+    ],
+    "9": [
+      "Contest Persuasion against Insight to distract or charm a listener.",
+      "Проверьте Убеждение против Проницательности, чтобы отвлечь или очаровать слушателя."
+    ],
+    "13": [
+      "Bonus action grants advantage on your next Athletics or Acrobatics check this turn.",
+      "Бонусным действием получите преимущество на следующую Атлетику или Акробатику в этот ход."
+    ],
+    "17": [
+      "Reroll a missed attack with advantage.",
+      "Перебросьте промах с преимуществом."
+    ]
+  },
+  "phantom": {
+    "3": [
+      "After Sneak Attack deal half its dice rounded up to another creature within 30 ft of the victim.",
+      "После Скрытой атаки нанесите половину её костей вверх другой цели в 30 футах от жертвы."
+    ],
+    "9": [
+      "React to a nearby death to create a soul trinket. Limit equals proficiency.",
+      "Реакцией на смерть рядом создайте безделушку души. Предел равен бонусу мастерства."
+    ],
+    "13": [
+      "Assume ghost form for 10 minutes to hover and pass through solid matter.",
+      "Примите призрачную форму на 10 минут для парения и прохождения сквозь материю."
+    ],
+    "17": [
+      "Wails also damage the original victim. Gain a token after resting if empty.",
+      "Вопли задевают и первую цель. После отдыха без жетонов получите один."
+    ]
+  },
+  "soulknife": {
+    "3": [
+      "Use psionic dice on failed proficient checks or telepathy. A second psychic blade uses a d4.",
+      "Тратьте кости на проваленные проверки с владением или телепатию. Второй клинок использует к4."
+    ],
+    "9": [
+      "Improve a missed blade attack or teleport 10 ft per point rolled.",
+      "Усильте промах клинка или телепортируйтесь на 10 футов за единицу броска."
+    ],
+    "13": [
+      "Become invisible for up to one hour. Attacking or forcing a save ends it.",
+      "Станьте невидимым до часа. Атака или вызванный спасбросок прекращает эффект."
+    ],
+    "17": [
+      "A psychic blade Sneak Attack can stun on a failed Wisdom save.",
+      "Скрытая атака клинком может ошеломить при провале спасброска Мудрости."
+    ]
+  },
+  "draconic": {
+    "1": [
+      "Choose an ancestry. Gain 1 HP per sorcerer level and unarmored AC 13 + DEX.",
+      "Выберите предка. Получите 1 хит за уровень чародея и КД без доспеха 13 + ЛОВ."
+    ],
+    "6": [
+      "Add CHA to one matching spell damage roll. Spend one point to resist the element for an hour.",
+      "Добавьте ХАР к одному броску урона соответствующей стихии. За единицу получите сопротивление ей на час."
+    ],
+    "14": [
+      "Manifest wings as a bonus action to fly at walking speed.",
+      "Бонусным действием раскройте крылья для полёта со скоростью ходьбы."
+    ],
+    "18": [
+      "Spend five points to radiate charm or fear within 60 ft with concentration.",
+      "За пять единиц поддерживайте концентрацией ауру очарования или страха в 60 футах."
+    ]
+  },
+  "wild": {
+    "1": [
+      "The GM can call for a surge check after a leveled sorcerer spell. Tides grants advantage on one d20 test.",
+      "После заклинания чародея от 1-го круга мастер может запросить проверку всплеска. Поток даёт преимущество на один бросок к20."
+    ],
+    "6": [
+      "React for two points to adjust another creature’s d20 test by 1d4.",
+      "Реакцией за две единицы измените чужой бросок к20 на 1к4."
+    ],
+    "14": [
+      "Roll twice on the surge table and choose one result.",
+      "Бросьте дважды по таблице всплесков и выберите результат."
+    ],
+    "18": [
+      "Once per turn roll an extra die when spell damage shows its maximum on that die.",
+      "Раз в ход при максимуме на кости урона заклинания бросьте ещё одну такую кость."
+    ]
+  },
+  "divine-soul": {
+    "1": [
+      "Use the cleric spell list. Add 2d4 to a missed attack or failed save.",
+      "Доступен список жреца. При промахе или провале спасброска добавьте 2к4."
+    ],
+    "6": [
+      "Spend one point to reroll any healing dice of a nearby spell once per turn.",
+      "Раз в ход за одну единицу перебросьте выбранные кости лечения заклинанием рядом."
+    ],
+    "14": [
+      "Manifest wings for 30 ft flight.",
+      "Раскройте крылья для полёта 30 футов."
+    ],
+    "18": [
+      "Below half HP regain half your maximum as a bonus action.",
+      "При хитах ниже половины бонусным действием восстановите половину максимума."
+    ]
+  },
+  "shadow": {
+    "1": [
+      "Darkvision 120 ft. At zero HP attempt a Charisma save against DC 5 + damage unless critical or radiant.",
+      "Тёмное зрение 120 футов. При 0 хитов спасбросок Харизмы Сл 5 + урон, кроме критического попадания и излучения."
+    ],
+    "6": [
+      "Spend three points to summon a hound hunting one target.",
+      "За три единицы призовите гончую для преследования одной цели."
+    ],
+    "14": [
+      "Teleport between dim or dark spaces within 120 ft.",
+      "Переместитесь между точками сумрака или тьмы в 120 футах."
+    ],
+    "18": [
+      "Spend six points for a shadow form lasting one minute.",
+      "За шесть единиц примите теневую форму на минуту."
+    ]
+  },
+  "storm": {
+    "1": [
+      "Fly 10 ft without provoking before or after a leveled spell as a bonus action.",
+      "Бонусным действием до или после заклинания от 1-го круга пролетите 10 футов без провокации."
+    ],
+    "6": [
+      "Resist lightning and thunder. Matching spells can damage creatures within 10 ft.",
+      "Сопротивление электричеству и грому. Заклинания этих стихий могут вредить целям в 10 футах."
+    ],
+    "14": [
+      "React to a melee hit with lightning equal to your level and possible knockback.",
+      "Ответьте на рукопашное попадание электричеством в размере уровня и возможным отталкиванием."
+    ],
+    "18": [
+      "Gain 60 ft flight and immunity to lightning and thunder.",
+      "Полёт 60 футов и иммунитет к электричеству и грому."
+    ]
+  },
+  "aberrant-mind": {
+    "1": [
+      "Link minds with a visible creature within 30 ft for minutes equal to your level.",
+      "Установите связь с видимой целью в 30 футах на число минут, равное уровню."
+    ],
+    "6": [
+      "Cast psionic spells with points equal to spell level. Resist psychic damage.",
+      "Применяйте псионические заклинания за единицы по кругу заклинания. Сопротивление психическому урону."
+    ],
+    "14": [
+      "Spend one point per selected bodily adaptation for 10 minutes.",
+      "Потратьте по единице за каждую выбранную адаптацию тела на 10 минут."
+    ],
+    "18": [
+      "Teleport up to 120 ft, dragging nearby creatures toward the departure space.",
+      "Телепортируйтесь до 120 футов, притягивая существ к исходной позиции."
+    ]
+  },
+  "clockwork-soul": {
+    "1": [
+      "Use a reaction within 60 ft to suppress advantage and disadvantage for a roll.",
+      "Реакцией в 60 футах уберите преимущество и помеху на бросок."
+    ],
+    "6": [
+      "Spend up to five points for a ward of that many d8s reducing damage.",
+      "Создайте защиту за 1–5 единиц с таким же количеством к8 уменьшения урона."
+    ],
+    "14": [
+      "For one minute ignore advantage against you and treat low d20 tests as 10.",
+      "Минуту против вас нет преимущества, а низкие результаты к20 считаются десяткой."
+    ],
+    "18": [
+      "Restore up to 100 HP, repair objects and end lower-level magic in a 30 ft cube.",
+      "В кубе 30 футов распределите до 100 хитов лечения, почините предметы и прекратите магию малых кругов."
+    ]
+  },
+  "lunar": {
+    "1": [
+      "Choose a phase after resting. Sacred flame can affect two adjacent targets.",
+      "Выберите фазу после отдыха. Священное пламя может поразить две соседние цели."
+    ],
+    "6": [
+      "Reduce metamagic cost for favored schools. Spend one point to change phase.",
+      "Снижайте цену метамагии для подходящих школ. Смена фазы стоит одну единицу."
+    ],
+    "14": [
+      "Your current phase grants its passive benefit.",
+      "Текущая фаза даёт постоянное преимущество соответствующего типа."
+    ],
+    "18": [
+      "Invoke the current phase’s special effect as a bonus action.",
+      "Бонусным действием вызовите особый эффект текущей фазы."
+    ]
+  },
+  "archfey": {
+    "1": [
+      "Charm or frighten in a 10 ft cube on a failed Wisdom save.",
+      "Очаруйте или испугайте цели в кубе 10 футов при провале спасброска Мудрости."
+    ],
+    "6": [
+      "After taking damage turn invisible and teleport within 60 ft as a reaction.",
+      "После урона станьте невидимым и телепортируйтесь до 60 футов реакцией."
+    ],
+    "10": [
+      "Immunity to charm with a reaction to reflect it.",
+      "Иммунитет к очарованию и возможность обратить его реакцией."
+    ],
+    "14": [
+      "Concentrate on a personal illusion that charms or frightens one creature.",
+      "Поддерживайте иллюзию для одной цели, очаровывая или пугая её."
+    ]
+  },
+  "fiend": {
+    "1": [
+      "Reducing a hostile creature to zero grants temporary HP equal to level + CHA.",
+      "За снижение врага до 0 получите временные хиты в размере уровня + ХАР."
+    ],
+    "6": [
+      "Add 1d10 to an ability check or save before the result is declared.",
+      "Прибавьте 1к10 к проверке или спасброску до объявления результата."
+    ],
+    "10": [
+      "After resting choose one resistance. Magic and silver weapons bypass it.",
+      "После отдыха выберите сопротивление. Магическое и серебряное оружие его игнорирует."
+    ],
+    "14": [
+      "On a hit banish the target until your next turn ends. Non-fiends take 10d10 psychic damage on return.",
+      "При попадании изгоните цель до конца следующего хода. При возвращении все кроме исчадий получают 10к10 психического урона."
+    ]
+  },
+  "great-old-one": {
+    "1": [
+      "Speak telepathically to a visible creature within 30 ft that knows a language.",
+      "Мысленно говорите с видимой целью в 30 футах, знающей хотя бы один язык."
+    ],
+    "6": [
+      "Impose disadvantage on an attack. On a miss gain advantage on your next attack against it.",
+      "Дайте помеху атаке. При промахе получите преимущество на следующую атаку по нападавшему."
+    ],
+    "10": [
+      "Protect thoughts, resist psychic damage and return it to its source.",
+      "Защитите мысли, сопротивляйтесь психическому урону и возвращайте его источнику."
+    ],
+    "14": [
+      "Touch an incapacitated humanoid to charm it and establish a mental link.",
+      "Касанием очаруйте недееспособного гуманоида и установите мысленную связь."
+    ]
+  },
+  "undying": {
+    "1": [
+      "Learn spare the dying. Undead must overcome a safeguard to target you directly.",
+      "Получите Уход за умирающим. Нежити требуется спасбросок для прямой атаки по вам."
+    ],
+    "6": [
+      "Heal 1d8 + CON after passing a death save or stabilizing with spare the dying.",
+      "Восстановите 1к8 + ТЕЛ после успешного спасброска от смерти или стабилизации заговором."
+    ],
+    "10": [
+      "No need for breath, food, drink or sleep. Age slowly.",
+      "Вам не нужны воздух, еда, питьё и сон. Старение замедляется."
+    ],
+    "14": [
+      "Bonus action restores 1d8 + warlock level and can reattach a severed part.",
+      "Бонусным действием восстановите 1к8 + уровень колдуна и при необходимости присоедините отсечённую часть тела."
+    ]
+  },
+  "celestial": {
+    "1": [
+      "Heal a visible creature in 60 ft with up to CHA dice per bonus action.",
+      "Бонусным действием лечите видимую цель в 60 футах, тратя до ХАР костей."
+    ],
+    "6": [
+      "Resist radiant damage. Add CHA to one target of a radiant or fire spell.",
+      "Сопротивление излучению. Прибавьте ХАР к урону огнём или излучением заклинания по одной цели."
+    ],
+    "10": [
+      "After resting grant temporary HP to yourself and up to five allies.",
+      "После отдыха дайте временные хиты себе и до пяти союзникам."
+    ],
+    "14": [
+      "Instead of rolling a death save regain half maximum HP and flare with radiant light.",
+      "Вместо спасброска от смерти восстановите половину максимума и вызовите вспышку излучения."
+    ]
+  },
+  "hexblade": {
+    "1": [
+      "Curse for a minute for proficiency damage and criticals on 19–20. Designate a weapon to use CHA after resting.",
+      "На минуту прокляните цель для бонуса мастерства к урону и критов на 19–20. После отдыха выберите оружие под ХАР."
+    ],
+    "6": [
+      "Bind the spirit of a slain humanoid as a temporary specter.",
+      "Свяжите дух убитого гуманоида в облике временного спектра."
+    ],
+    "10": [
+      "React to a hit by your cursed target. On 4+ on a d6 it misses.",
+      "Реакцией на попадание проклятой цели бросьте к6. На 4+ она промахивается."
+    ],
+    "14": [
+      "After the target dies transfer your curse instead of regaining HP.",
+      "После смерти цели можно перенести проклятие, отказавшись от лечения."
+    ]
+  },
+  "fathomless": {
+    "1": [
+      "Summon a tentacle within 60 ft. Bonus action attack slows on hit. Gain swimming and water breathing.",
+      "Призовите щупальце в 60 футах. Бонусная атака замедляет цель. Получите плавание и дыхание под водой."
+    ],
+    "6": [
+      "Resist cold and react to reduce damage near the tentacle.",
+      "Сопротивление холоду. Реакцией снижайте урон рядом со щупальцем."
+    ],
+    "10": [
+      "Gain black tentacles with temporary HP and protected concentration.",
+      "Получите Чёрные щупальца с временными хитами и защитой концентрации."
+    ],
+    "14": [
+      "Teleport yourself and up to five allies to known water within one mile.",
+      "Перенесите себя и до пяти союзников к знакомому водоёму в пределах мили."
+    ]
+  },
+  "genie": {
+    "1": [
+      "Choose patron type and vessel. Once on your turn add proficiency damage on a hit.",
+      "Выберите вид покровителя и сосуд. Раз в свой ход при попадании добавьте бонус мастерства к урону."
+    ],
+    "6": [
+      "Gain patron resistance and limited hovering flight.",
+      "Получите сопротивление покровителя и ограниченный полёт с парением."
+    ],
+    "10": [
+      "Bring allies inside the vessel for a ten-minute short rest.",
+      "Возьмите союзников внутрь сосуда для короткого отдыха за десять минут."
+    ],
+    "14": [
+      "Request the effect of an action spell through level 6. Recharge after 1d4 long rests.",
+      "Запросите эффект заклинания действием до 6-го круга. Восстановление через 1к4 долгих отдыха."
+    ]
+  },
+  "undead": {
+    "1": [
+      "Transform for a minute for temporary HP, fear immunity and a fear attempt on a hit.",
+      "Превратитесь на минуту для временных хитов, иммунитета к страху и устрашения при попадании."
+    ],
+    "6": [
+      "Change an attack to necrotic damage once per turn. Dread form adds a die.",
+      "Раз в ход преобразуйте урон атаки в некротический. В форме ужаса добавьте кость."
+    ],
+    "10": [
+      "Resist necrotic damage. At zero HP use a reaction to remain at one and erupt.",
+      "Сопротивление некротической энергии. При 0 хитов реакцией останьтесь на 1 и вызовите взрыв."
+    ],
+    "14": [
+      "Project a spirit for up to an hour with concentration.",
+      "Отделите дух от тела на час с концентрацией."
+    ]
+  },
+  "abjuration": {
+    "2": [
+      "Leveled abjuration creates a ward. Later abjurations restore twice their level to it.",
+      "Ограждение от 1-го круга создаёт защиту. Последующие восстанавливают ей удвоенный круг."
+    ],
+    "6": [
+      "Use a reaction to absorb damage to another creature within 30 ft.",
+      "Реакцией поглотите урон по другой цели в 30 футах."
+    ],
+    "10": [
+      "Add proficiency to ability checks made as part of abjuration spells.",
+      "Прибавьте бонус мастерства к проверкам характеристик заклинаний ограждения."
+    ],
+    "14": [
+      "Advantage on saves against spells and resistance to spell damage.",
+      "Преимущество против заклинаний на спасбросках и сопротивление их урону."
+    ]
+  },
+  "conjuration": {
+    "2": [
+      "Create a familiar nonmagical object up to 3 ft and 10 lb for up to an hour.",
+      "Создайте знакомый немагический предмет до 3 футов и 10 фунтов на час."
+    ],
+    "6": [
+      "Teleport 30 ft or swap with a willing ally. Recharge by casting leveled conjuration.",
+      "Телепортируйтесь на 30 футов либо обменяйтесь местами с союзником. Перезарядка заклинанием вызова от 1-го круга."
+    ],
+    "10": [
+      "Damage cannot break concentration on conjuration spells.",
+      "Урон не прерывает концентрацию на заклинаниях вызова."
+    ],
+    "14": [
+      "Creatures summoned by conjuration gain 30 temporary HP.",
+      "Существа из заклинаний вызова получают 30 временных хитов."
+    ]
+  },
+  "divination": {
+    "2": [
+      "After a long rest record two d20 results. Substitute before a visible roll, once per turn.",
+      "После отдыха запишите две к20. Подменяйте видимый бросок до него раз в ход."
+    ],
+    "6": [
+      "Casting divination of level 2+ restores a lower slot up to level 5.",
+      "Прорицание от 2-го круга восстанавливает меньшую ячейку до 5-го круга."
+    ],
+    "10": [
+      "Choose a special sense or ability to read languages until resting.",
+      "Выберите особое чувство или чтение языков до отдыха."
+    ],
+    "14": [
+      "Record three Portent results after a long rest.",
+      "Записывайте три результата Знамения после долгого отдыха."
+    ]
+  },
+  "enchantment": {
+    "2": [
+      "Hypnotize an adjacent creature. Spend actions to maintain while staying close.",
+      "Загипнотизируйте соседнюю цель. Поддерживайте действиями, оставаясь рядом."
+    ],
+    "6": [
+      "Use a reaction to redirect an incoming attack on a failed Wisdom save.",
+      "Реакцией перенаправьте атаку при провале спасброска Мудрости."
+    ],
+    "10": [
+      "Target one extra creature with a leveled single-target enchantment.",
+      "Добавьте цель одноцелевому очарованию от 1-го круга."
+    ],
+    "14": [
+      "Conceal your charm and potentially erase memories of the interval.",
+      "Скройте очарование и попытайтесь стереть воспоминания об этом времени."
+    ]
+  },
+  "evocation": {
+    "2": [
+      "Shield 1 + spell level creatures from eligible evocation saves and half damage.",
+      "Защитите 1 + круг целей от спасброска воплощения и половинного урона."
+    ],
+    "6": [
+      "Successful saves against damaging cantrips still take half damage.",
+      "Успешный спасбросок от заговора всё равно оставляет половину урона."
+    ],
+    "10": [
+      "Add INT to one damage roll of a wizard evocation spell.",
+      "Добавьте ИНТ к одному броску урона воплощения волшебника."
+    ],
+    "14": [
+      "Maximize a damaging wizard spell of level 1–5. Repeated use costs escalating necrotic damage.",
+      "Максимизируйте урон заклинания волшебника 1–5-го круга. Повторы вызывают растущий некротический урон."
+    ]
+  },
+  "illusion": {
+    "2": [
+      "Minor illusion can combine sound and image.",
+      "Малая иллюзия может совмещать звук с изображением."
+    ],
+    "6": [
+      "Use an action to alter an ongoing illusion lasting at least a minute.",
+      "Действием измените существующую иллюзию длительностью от минуты."
+    ],
+    "10": [
+      "React to make an attack automatically miss you.",
+      "Реакцией заставьте атаку автоматически промахнуться."
+    ],
+    "14": [
+      "Make one nonmagical inanimate part of an illusion real for one minute without direct harm.",
+      "На минуту сделайте реальной неживую немагическую часть иллюзии без прямого вреда."
+    ]
+  },
+  "necromancy": {
+    "2": [
+      "Once per turn a leveled spell kill heals twice the spell level, triple for necromancy. Exclude constructs and undead.",
+      "Раз в ход убийство заклинанием лечит на два круга, для некромантии на три. Конструкты и нежить исключены."
+    ],
+    "6": [
+      "Animate one extra corpse. Created undead gain HP and weapon damage.",
+      "Оживите дополнительный труп. Ваша нежить получает хиты и урон оружием."
+    ],
+    "10": [
+      "Resist necrotic damage and protect maximum HP from reduction.",
+      "Сопротивление некротической энергии и защита максимума хитов от снижения."
+    ],
+    "14": [
+      "Force an undead creature within 60 ft to save against your control.",
+      "Подчините нежить в 60 футах при провале спасброска Харизмы."
+    ]
+  },
+  "transmutation": {
+    "2": [
+      "Temporarily change a small object between eligible mundane materials.",
+      "Временно измените материал небольшого предмета на другой допустимый материал."
+    ],
+    "6": [
+      "Create a stone granting one of four benefits. Change it with a transmutation spell.",
+      "Создайте камень с одним из четырёх свойств. Меняйте его заклинанием преобразования."
+    ],
+    "10": [
+      "Transform yourself into a beast up to CR 1 without a slot.",
+      "Превратитесь в зверя до ПО 1 без ячейки."
+    ],
+    "14": [
+      "Destroy the stone to transform, restore, revive or rejuvenate.",
+      "Разрушьте камень для преобразования, лечения, воскрешения или омоложения."
+    ]
+  },
+  "war-magic": {
+    "2": [
+      "Add INT to initiative. React for +2 AC against one attack or +4 on one save, then cantrips only through your next turn.",
+      "Добавьте ИНТ к инициативе. Реакцией +2 КД против атаки или +4 к спасброску. До конца следующего хода доступны только заговоры."
+    ],
+    "6": [
+      "Spend a surge for force damage equal to half your level on a wizard spell.",
+      "Потратьте заряд на силовой урон в половину уровня от заклинания волшебника."
+    ],
+    "10": [
+      "Gain +2 AC and saves while concentrating.",
+      "Во время концентрации +2 КД и к спасброскам."
+    ],
+    "14": [
+      "Deflection can damage up to three creatures within 60 ft.",
+      "Отражение может нанести урон до трёх целей в 60 футах."
+    ]
+  },
+  "chronurgy": {
+    "2": [
+      "Add INT to initiative. React after a roll within 30 ft to force a reroll.",
+      "Добавьте ИНТ к инициативе. Реакцией после броска в 30 футах заставьте перебросить его."
+    ],
+    "6": [
+      "Suspend a Large or smaller creature on a failed Constitution save until damaged or your next turn ends.",
+      "При провале Телосложения остановите цель до Большой до урона либо конца следующего хода."
+    ],
+    "10": [
+      "Store a spell up to level 4 in a bead for one hour.",
+      "Сохраните заклинание до 4-го круга в бусине на час."
+    ],
+    "14": [
+      "Force success or failure within 60 ft for one level of exhaustion.",
+      "Назначьте успех или провал в 60 футах ценой степени истощения."
+    ]
+  },
+  "graviturgy": {
+    "2": [
+      "Concentrate to double or halve weight, adjusting speed and Strength checks.",
+      "С концентрацией удвойте или уменьшите вдвое вес, меняя скорость и проверки Силы."
+    ],
+    "6": [
+      "A spell can move its target 5 ft if willing, hit or failing a save.",
+      "Заклинание сдвигает цель на 5 футов при согласии, попадании или провале спасброска."
+    ],
+    "10": [
+      "React to add 1d10 weapon damage or 2d10 falling damage.",
+      "Реакцией добавьте 1к10 урона оружием или 2к10 урона падением."
+    ],
+    "14": [
+      "Concentrate for a minute to impair movement and deal force damage in 30 ft.",
+      "До минуты с концентрацией затрудняйте движение и наносите силовой урон в 30 футах."
+    ]
+  },
+  "bladesinging": {
+    "2": [
+      "For a minute gain INT to AC and concentration saves, 10 ft speed and advantage on Acrobatics. No shield, medium or heavy armor or two-handed attacks.",
+      "На минуту добавьте ИНТ к КД и концентрации, 10 футов скорости и преимущество на Акробатику. Исключены щит, средний и тяжёлый доспех и атаки двумя руками."
+    ],
+    "6": [
+      "Attack twice and replace one attack with a cantrip.",
+      "Две атаки, одну можно заменить заговором."
+    ],
+    "10": [
+      "While singing react to reduce damage by five per slot level spent.",
+      "Во время песни реакцией уменьшите урон на пять за круг потраченной ячейки."
+    ],
+    "14": [
+      "Add INT to melee weapon damage during Bladesong.",
+      "Во время песни добавляйте ИНТ к урону рукопашным оружием."
+    ]
+  },
+  "scribes": {
+    "2": [
+      "Copy spells in two minutes per level. Swap damage type using another spell of the same slot level in the book.",
+      "Копирование занимает две минуты за круг. Меняйте тип урона по другому заклинанию книги круга ячейки."
+    ],
+    "6": [
+      "Manifest the mind of your spellbook to scout and cast through it.",
+      "Проявите разум книги для разведки и произнесения заклинаний через него."
+    ],
+    "10": [
+      "After a long rest produce an enhanced scroll of level 1 or 2.",
+      "После долгого отдыха создайте усиленный свиток 1-го или 2-го круга."
+    ],
+    "14": [
+      "Sacrifice access to spells temporarily to negate damage while the mind is active.",
+      "Пока разум активен, временно пожертвуйте доступом к заклинаниям для отмены урона."
+    ]
+  }
+}

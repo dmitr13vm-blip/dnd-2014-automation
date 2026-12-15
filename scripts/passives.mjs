@@ -1,3 +1,4 @@
+import { prepareClasses } from "./classes/passives.mjs";
 import { automationEnabled, MODULE } from "./rule-config.mjs";
 
 const alertIds = new Set(["DlaF8f1dba76b561", "DlaBgFdf905058dd"]);
@@ -13,6 +14,7 @@ const aasimar = item => legacy(item) && item.type === "race" &&
 // Called once per preparation after Active Effects and before dnd5e computes totals.
 // Never write back the aggregate: other sources can grant the very same resistance.
 export function preparePassives(system) {
+  prepareClasses(system);
   const actor = system.parent;
   const feats = actor.itemTypes.feat ?? [];
   const roll = system.attributes.init?.roll;

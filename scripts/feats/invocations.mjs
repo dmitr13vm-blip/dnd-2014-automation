@@ -1,3 +1,4 @@
+import { has as classFeature } from "../classes/shared.mjs";
 import { automationEnabled } from "../rule-config.mjs";
 import { feat, identifier, selected, text } from "./data.mjs";
 import { invocationAllowed } from "../sources.mjs";
@@ -15,5 +16,5 @@ export function invocationOptions(actor, item) {
 
 export function activeInvocation(actor, key) {
   const item = feat(actor, "eldritch-adept");
-  return item && automationEnabled("feats", item) && selected(item)?.invocation === key;
+  return !!classFeature(actor, "warlock", key) || (item && automationEnabled("feats", item) && selected(item)?.invocation === key);
 }

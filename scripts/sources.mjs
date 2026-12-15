@@ -168,10 +168,10 @@ function optionalFeature(item, record) {
   if (item.type !== "feat") return;
   const id = system?.identifier || record?.system.identifier;
   if (!id) return;
-  const owner = flags?.paladinStyle || flags?.optionalPaladinFeature ? "paladin"
+  const owner = flags?.legacyClass?.key || (flags?.paladinStyle || flags?.optionalPaladinFeature ? "paladin"
     : flags?.monkFeature ? "monk" : flags?.barbarianFeature ? "barbarian"
     : record?.pack?.split("-")[0] || system?.classIdentifier || system?.sourceItem?.replace(/^class:/, "")
-      || system?.type?.subtype;
+      || system?.type?.subtype);
   const prefix = id.split("-")[0];
   const tagged = Object.hasOwn(groups, prefix) && prefix !== "origin";
   const list = id.match(/^additional-([a-z]+)-spells$/);
@@ -196,11 +196,30 @@ export function sourceAllowed(item, rules=policy()) {
     ["feats-2014", "origins-2014"].includes(record?.pack))) {
     if (rules.groups?.feats === false || rules.options?.feats?.[id] === false) return false;
   }
+  const info = item.flags?.[MODULE]?.legacyClass;
+  if (info && !info.kind && item.type === "feat" && item.actor?.itemTypes?.feat?.some(other => {
+    const alt = other.flags?.[MODULE]?.legacyClass;
+    return alt?.kind === "option" && alt.key === info.key && alt.replaces?.includes(info.id)
+      && item.actor.classes?.[info.key]?.system.levels >= alt.level && optionAllowed(info.key, alt.id, rules)
+      && (!alt.path || info.path === alt.path);
+  })) return false;
   const selection = item.flags?.[MODULE]?.featSelection;
   if (selection?.invocation && !invocationAllowed(selection.invocation, rules)) return false;
   if (selection?.style && !fighterOption(selection.style, rules)) return false;
   if (item.type === "spell") {
     const flags = item.flags?.[MODULE];
+    const grant = flags?.classSpell;
+    if (grant) {
+      if (grant.extra && !optionAllowed(grant.key, "additional-spells", rules)) return false;
+      if (item.actor) {
+        const owner = item.actor.classes?.[grant.key];
+        if (!owner || owner.system.levels < grant.min || !sourceAllowed(owner, rules)) return false;
+        if (grant.path && !item.actor.itemTypes.subclass?.some(s => s.flags?.[MODULE]?.legacyClass?.path === grant.path
+          && sourceAllowed(s, rules))) return false;
+        if (grant.feature && !item.actor.itemTypes.feat?.some(f => f.flags?.[MODULE]?.legacyClass?.key === grant.key
+          && f.system.identifier === grant.feature && sourceAllowed(f, rules))) return false;
+      }
+    }
     const parentId = flags?.featSpell?.feat ?? flags?.backgroundSpell?.feat ?? flags?.speciesInnate?.source;
     const owner = parentId && item.actor?.items?.get?.(parentId);
     if (owner && ["feat", "race"].includes(owner.type) && !sourceAllowed(owner, rules)) return false;

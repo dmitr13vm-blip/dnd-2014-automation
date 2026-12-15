@@ -58,6 +58,8 @@ def build_release(repository, tag, output, update_base_url=None):
         "docs/AUDIT.md",
         "docs/DESIGN.md",
         "docs/UPDATES.md",
+        "docs/CLASSES-2014.md",
+        "docs/ATTRIBUTION.md",
     }
 
     # Include the imported ES modules and other runtime files next to each entry point.

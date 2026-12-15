@@ -1,8 +1,10 @@
+import { classes, title } from "./classes/profiles.mjs";
 import { content, messages } from "./generated/content.mjs";
 import { MODULE } from "./paladin/rules.mjs";
 
 const SETTING = "contentLanguage";
 const packNames = {
+  ...Object.fromEntries(Object.entries(classes).map(([id,[ru]]) => [id+"-2014", {en:title(id)+" (2014)", ru:ru+" (2014)"}])),
   "paladin-2014": { en: "Paladin (2014)", ru: "Паладин (2014)" },
   "barbarian-2014": { en: "Barbarian (2014)", ru: "Варвар (2014)" },
   "monk-2014": { en: "Monk (2014)", ru: "Монах (2014)" },

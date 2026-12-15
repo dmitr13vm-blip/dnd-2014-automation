@@ -1,0 +1,94 @@
+ambush|Add a die to Stealth or initiative while able to act.|Добавьте кость к Скрытности или инициативе, пока дееспособны.
+bait-and-switch|Spend 5 ft to swap with an adjacent ally. One of you gains the die to AC until your next turn.|За 5 футов обменяйтесь местами с соседним союзником. Одному из вас кость к КД до следующего хода.
+brace|React when an enemy enters reach. Add the die to damage on hit.|Атакуйте реакцией при входе врага в досягаемость. Добавьте кость к урону при попадании.
+commanders-strike|Give up one attack and a bonus action. An ally attacks by reaction with the die added to damage.|Откажитесь от одной атаки и бонусного действия. Союзник атакует реакцией с костью к урону.
+commanding-presence|Add the die to Intimidation, Performance or Persuasion.|Добавьте кость к Запугиванию, Выступлению или Убеждению.
+disarming-attack|Add damage. On a failed Strength save the target drops a held object.|Добавьте урон. При провале Силы цель роняет предмет из руки.
+distracting-strike|Add damage. Give another attacker advantage on the next attack before your next turn.|Добавьте урон. Следующая чужая атака по цели до вашего следующего хода получает преимущество.
+evasive-footwork|Add the die to AC until you stop moving.|Добавьте кость к КД до остановки движения.
+feinting-attack|Bonus action against a nearby target. Gain advantage on the next attack this turn and add damage.|Бонусное действие против соседней цели. Следующая атака в этот ход получает преимущество и добавочный урон.
+goading-attack|Add damage. A failed Wisdom save hinders attacks against others until your next turn ends.|Добавьте урон. При провале Мудрости цель атакует остальных с помехой до конца вашего следующего хода.
+grappling-strike|After a melee hit grapple as a bonus action with the die added to Athletics.|После рукопашного попадания захватите цель бонусным действием с костью к Атлетике.
+lunging-attack|Extend reach by 5 ft for one melee attack and add damage on hit.|Увеличьте досягаемость одной рукопашной атаки на 5 футов. Добавьте урон при попадании.
+maneuvering-attack|Add damage. An ally may react to move half speed without provoking from that target.|Добавьте урон. Союзник реакцией проходит половину скорости без провокации от этой цели.
+menacing-attack|Add damage. A failed Wisdom save frightens until your next turn ends.|Добавьте урон. При провале Мудрости цель напугана до конца вашего следующего хода.
+parry|React to reduce melee damage by the die plus DEX.|Реакцией уменьшите рукопашный урон на кость + ЛОВ.
+precision-attack|Add the die to a weapon attack roll before resolving the hit.|Прибавьте кость к атаке оружием до определения попадания.
+pushing-attack|Add damage. On a failed Strength save push a Large or smaller target up to 15 ft.|Добавьте урон. При провале Силы оттолкните цель не крупнее Большой до 15 футов.
+quick-toss|Throw as a bonus action. Add the die to damage on hit.|Метательная атака бонусным действием. Добавьте кость к урону при попадании.
+rally|Bonus action grants an ally temporary HP equal to the die plus CHA.|Бонусным действием дайте союзнику временные хиты в размере кости + ХАР.
+riposte|React after an enemy misses you in melee. Counterattack and add damage on hit.|Ответьте реакцией на рукопашный промах по вам. Добавьте урон при попадании.
+sweeping-attack|If the original attack would also hit a second adjacent target in reach, deal the die to it.|Если атака попала бы и по соседней цели в досягаемости, нанесите ей урон костью.
+tactical-assessment|Add the die to History, Investigation or Insight.|Добавьте кость к Истории, Анализу или Проницательности.
+trip-attack|Add damage. A Large or smaller target falls prone on a failed Strength save.|Добавьте урон. При провале Силы цель не крупнее Большой падает ничком.
+banishing-arrow|Charisma save or vanish until the end of the next turn. At 18 add 2d6 force.|При провале Харизмы цель исчезает до конца следующего хода. На 18-м ещё 2к6 силового урона.
+beguiling-arrow|Psychic damage and a Wisdom save against being charmed by your ally.|Психический урон и спасбросок Мудрости от очарования вашим союзником.
+bursting-arrow|Deal force damage within 10 ft of the target, including to the target.|Силовой урон по цели и всем в 10 футах от неё.
+enfeebling-arrow|Necrotic damage. Failed Constitution save halves weapon attack damage temporarily.|Некротический урон. При провале Телосложения временно вдвое меньше урона атаками оружием.
+grasping-arrow|Poison damage and brambles slow by 10 ft and punish movement.|Урон ядом. Колючки снижают скорость на 10 футов и наносят урон при движении.
+piercing-arrow|Replace the attack roll with a Dexterity save in a 30 ft line.|Вместо атаки спасбросок Ловкости в линии 30 футов.
+seeking-arrow|Seek a creature seen in the last minute. Dexterity save for half.|Выберите цель, виденную за последнюю минуту. Ловкость уменьшает урон вдвое.
+shadow-arrow|Psychic damage. Failed Wisdom save restricts sight to 5 ft temporarily.|Психический урон. При провале Мудрости цель временно видит лишь на 5 футов.
+cloud-rune|Reaction redirects a hit within 30 ft to another eligible creature using the same roll.|Реакцией перенаправьте попадание в 30 футах на другую подходящую цель с тем же броском.
+fire-rune|On a weapon hit add 2d6 fire and force a Strength save against restraint.|При попадании оружием добавьте 2к6 огня и потребуйте спасбросок Силы от опутывания.
+frost-rune|Bonus action grants +2 on Strength and Constitution checks and saves for 10 minutes.|Бонусным действием получите +2 к проверкам и спасброскам Силы и Телосложения на 10 минут.
+hill-rune|Bonus action grants physical damage resistance for a minute.|Бонусным действием получите сопротивление физическому урону на минуту.
+stone-rune|React when a creature ends its turn in 30 ft. A failed Wisdom save leaves it charmed and incapacitated.|Реакция в конце чужого хода в 30 футах. Провал Мудрости даёт очарование и недееспособность.
+storm-rune|For one minute react to give advantage or disadvantage on a nearby roll.|Минуту реакцией давайте преимущество или помеху броску в 60 футах.
+agonizing-blast|Add CHA to damage for each eldritch blast beam.|Добавьте ХАР к урону каждого луча Мистического заряда.
+aspect-of-the-moon|Stay awake throughout a long rest while undertaking only light activity.|На долгом отдыхе можно бодрствовать, занимаясь лёгкой деятельностью.
+beguiling-influence|Gain Deception and Persuasion proficiency.|Получите владение Обманом и Убеждением.
+bond-of-the-talisman|The wearer and warlock may teleport to one another on the same plane.|Владелец талисмана и колдун могут телепортироваться друг к другу на одном плане.
+book-of-ancient-secrets|Start with two first-level rituals from any lists. Copy further rituals from written sources.|Запишите два ритуала 1-го круга любых классов. Остальные переписывайте из письменных источников.
+cloak-of-flies|Activate a 5 ft aura. Other creatures starting their turn in it take poison damage equal to CHA.|Создайте ауру 5 футов. Другие существа в начале хода в ней получают урон ядом в размере ХАР.
+devils-sight|See normally in darkness, including magical darkness, to 120 ft.|Видите в обычной и магической тьме на 120 футов.
+eldritch-mind|Advantage on Constitution saves to maintain concentration.|Преимущество на спасброски Телосложения для поддержания концентрации.
+eldritch-smite|Once on your turn spend a pact slot after a pact weapon hit for 1d8 force plus 1d8 per slot level.|Раз в свой ход при попадании оружием договора потратьте ячейку договора на 1к8 силового урона плюс 1к8 за круг.
+eldritch-spear|Eldritch blast range becomes 300 ft.|Дистанция Мистического заряда возрастает до 300 футов.
+eyes-of-the-rune-keeper|Read all writing.|Можете читать любые письмена.
+gaze-of-two-minds|Touch a willing humanoid to borrow its senses. Maintain with an action.|Коснитесь согласного гуманоида, чтобы воспринимать через него. Поддерживайте связь действием.
+ghostly-gaze|See through solid objects to 30 ft for one minute with concentration.|С концентрацией видите сквозь предметы на 30 футов в течение минуты.
+gift-of-the-ever-living-ones|With your familiar within 100 ft maximize dice that restore your HP.|Когда фамильяр в 100 футах, используйте максимум костей восстановления своих хитов.
+gift-of-the-protectors|A named creature can remain at one HP instead of dropping to zero once per shared long rest.|Одно из записанных существ остаётся при 1 хите вместо 0. Одно общее применение за долгий отдых.
+grasp-of-hadar|Once on your turn pull an eldritch blast target 10 ft closer.|Раз в свой ход притяните цель Мистического заряда на 10 футов.
+improved-pact-weapon|Use your pact weapon as focus. An eligible weapon gains +1 to attack and damage.|Оружие договора служит фокусировкой. Подходящее оружие получает +1 к атаке и урону.
+investment-of-the-chain-master|Command a familiar attack as a bonus action and use your save DC for its abilities.|Бонусным действием прикажите фамильяру атаковать. Его способности используют вашу Сл.
+lance-of-lethargy|Once on your turn a blast hit slows the target by 10 ft until your next turn ends.|Раз в свой ход попадание зарядом замедляет цель на 10 футов до конца вашего следующего хода.
+lifedrinker|Add at least one point of necrotic damage equal to CHA on pact weapon hits.|К попаданию оружием договора добавьте некротический урон в размере ХАР, минимум 1.
+maddening-hex|Bonus action deals psychic damage to a cursed target and selected neighbors.|Бонусным действием нанесите психический урон проклятой цели и выбранным соседям.
+one-with-shadows|In dim light or darkness become invisible until moving, acting or reacting.|В сумраке или тьме станьте невидимым до перемещения, действия или реакции.
+protection-of-the-talisman|After failing a save the wearer can add 1d4. Uses equal proficiency.|При провале спасброска владелец добавляет 1к4. Число применений равно бонусу мастерства.
+rebuke-of-the-talisman|React to a hit against the wearer with psychic damage and a push of up to 10 ft.|Реакцией на попадание по владельцу нанесите психический урон и оттолкните врага до 10 футов.
+relentless-hex|Teleport up to 30 ft next to a visible cursed target as a bonus action.|Бонусным действием телепортируйтесь до 30 футов к видимой проклятой цели.
+repelling-blast|Push the target straight away up to 10 ft per blast hit.|За каждое попадание зарядом оттолкните цель до 10 футов по прямой.
+thirsting-blade|Attack twice with the pact weapon as part of the Attack action.|Дважды атакуйте оружием договора действием Атака.
+tomb-of-levistus|React to damage with 10 temporary HP per warlock level. Become incapacitated, immobile and vulnerable to fire.|Реакцией на урон получите 10 временных хитов за уровень колдуна. Вы недееспособны, неподвижны и уязвимы к огню.
+voice-of-the-chain-master|Communicate and share senses with your familiar anywhere on this plane.|Общайтесь и разделяйте чувства с фамильяром в пределах одного плана.
+witch-sight|See the true form of eligible creatures within 30 ft.|Различайте истинный облик подходящих существ в 30 футах.
+arcane-propulsion-armor|Gain 5 ft speed. The armor provides magical gauntlets.|Скорость +5 футов. Доспех даёт магические перчатки.
+armor-of-magical-strength|Spend a charge to add INT to Strength checks or saves, or react to prevent falling prone.|За заряд добавьте ИНТ к проверке или спасброску Силы либо реакцией предотвратите падение.
+boots-of-the-winding-path|Bonus action teleport to a space occupied earlier this turn within 15 ft.|Бонусным действием вернитесь в точку в 15 футах, занятую вами ранее в этот ход.
+enhanced-arcane-focus|Add 1 to spell attack rolls and ignore half cover. Bonus becomes 2 at level 10.|+1 к атакам заклинаниями и игнорирование половинного укрытия. С 10-го уровня +2.
+enhanced-defense|Give armor or shield +1 AC, rising to +2 at level 10.|Доспех или щит даёт +1 КД, с 10-го уровня +2.
+enhanced-weapon|Grant +1 on weapon attack and damage rolls, rising to +2 at level 10.|+1 к атаке и урону оружием, с 10-го уровня +2.
+helm-of-awareness|Advantage on initiative. While conscious the wearer cannot be surprised.|Преимущество на инициативу. Пока носитель в сознании, его нельзя застигнуть врасплох.
+homunculus-servant|Create a construct around a gem or crystal worth 100 gp or more.|Создайте конструкта вокруг самоцвета или кристалла ценой от 100 зм.
+mind-sharpener|On a failed concentration save spend a charge and reaction to succeed.|При провале концентрации потратьте заряд и реакцию для успеха.
+radiant-weapon|Grant +1 to attack and damage. Emit light or spend a charge to attempt to blind an attacker.|+1 к атаке и урону. Излучайте свет или за заряд попытайтесь ослепить нападающего.
+repeating-shot|Grant +1 to attacks and damage and ignore the loading property.|+1 к атаке и урону, игнорируется свойство «перезарядка».
+replicate-magic-item|Choose an eligible magic item for this formula. Learn again for another item.|Выберите доступный магический предмет для формулы. Можно изучить повторно для другого предмета.
+repulsion-shield|Grant +1 AC. After a melee hit react and spend a charge to push the attacker 15 ft.|+1 КД. После рукопашного попадания реакцией за заряд оттолкните нападающего на 15 футов.
+resistant-armor|Select one permitted damage type and its associated gem for resistance.|Выберите разрешённый тип урона и соответствующий самоцвет для сопротивления.
+returning-weapon|Grant +1 to attack and damage. The thrown weapon returns after the attack.|+1 к атаке и урону. После броска оружие возвращается.
+spell-refueling-ring|Use an action to recover one expended spell slot of level 3 or lower once per dawn.|Действием восстановите потраченную ячейку до 3-го круга раз до рассвета.
+volley|Attack all chosen creatures in a 10 ft radius using separate ranged attacks.|Атакуйте выбранные цели в радиусе 10 футов отдельными дальнобойными атаками.
+whirlwind-attack|Make separate melee attacks against chosen creatures within 5 ft.|Совершите отдельные рукопашные атаки по выбранным целям в 5 футах.
+evasion|Dexterity saves for half damage now deal no damage on success and half on failure.|Спасбросок Ловкости от половины урона даёт ноль при успехе и половину при провале.
+stand-against-the-tide|React after a melee miss to force the attacker to repeat against a different creature.|При рукопашном промахе реакцией заставьте повторить атаку по другому существу.
+uncanny-dodge|React to halve one hit from an attacker you can see.|Реакцией уменьшите вдвое урон одного попадания видимого нападающего.
+escape-the-horde|Opportunity attacks against you have disadvantage.|Провоцированные атаки по вам совершаются с помехой.
+multiattack-defense|After a hit gain +4 AC against later attacks from that creature this turn.|После попадания получите +4 КД против последующих атак этого существа в этот ход.
+steel-will|Advantage on saves against fear.|Преимущество на спасброски против испуга.
+colossus-slayer|Once on your turn add 1d8 weapon damage against a creature below its HP maximum.|Раз в свой ход добавьте 1к8 урона оружием по цели с неполными хитами.
+giant-killer|React to a Large or bigger attacker within 5 ft with a weapon attack.|Реакцией атакуйте оружием напавшую цель в 5 футах, если она Большая или крупнее.
+horde-breaker|Once on your turn make a free weapon attack against another creature adjacent to the first.|Раз в свой ход атакуйте тем же оружием другую цель в 5 футах от первой.

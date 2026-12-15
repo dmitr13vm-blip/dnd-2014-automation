@@ -1,3 +1,4 @@
+import "./classes/build.mjs";
 import { mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 
 const root = new URL("../", import.meta.url);

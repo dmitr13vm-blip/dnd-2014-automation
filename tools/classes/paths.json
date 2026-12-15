@@ -1,0 +1,4466 @@
+{
+  "alchemist": {
+    "name": "Alchemist",
+    "class": "artificer",
+    "book": "TCE",
+    "features": [
+      [
+        3,
+        "Tool Proficiency",
+        "Владение инструментами"
+      ],
+      [
+        3,
+        "Alchemist Spells",
+        "Заклинания алхимика"
+      ],
+      [
+        3,
+        "Experimental Elixir",
+        "Экспериментальный эликсир"
+      ],
+      [
+        5,
+        "Alchemical Savant",
+        "Знаток алхимии"
+      ],
+      [
+        9,
+        "Restorative Reagents",
+        "Восстанавливающие реагенты"
+      ],
+      [
+        15,
+        "Chemical Mastery",
+        "Мастер химии"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "3": [
+            "healing-word",
+            "ray-of-sickness"
+          ],
+          "5": [
+            "flaming-sphere",
+            "melfs-acid-arrow"
+          ],
+          "9": [
+            "gaseous-form",
+            "mass-healing-word"
+          ],
+          "13": [
+            "blight",
+            "death-ward"
+          ],
+          "17": [
+            "cloudkill",
+            "raise-dead"
+          ]
+        }
+      ]
+    ],
+    "ru": "Алхимик"
+  },
+  "armorer": {
+    "name": "Armorer",
+    "class": "artificer",
+    "book": "TCE",
+    "features": [
+      [
+        3,
+        "Tools of the Trade",
+        "Рабочие инструменты"
+      ],
+      [
+        3,
+        "Armorer Spells",
+        "Заклинания бронника"
+      ],
+      [
+        3,
+        "Arcane Armor",
+        "Магический доспех"
+      ],
+      [
+        3,
+        "Armor Model",
+        "Модель доспеха"
+      ],
+      [
+        5,
+        "Extra Attack",
+        "Дополнительная атака"
+      ],
+      [
+        9,
+        "Armor Modifications",
+        "Модификация доспеха"
+      ],
+      [
+        15,
+        "Perfected Armor",
+        "Совершенный доспех"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "3": [
+            "magic-missile",
+            "thunderwave"
+          ],
+          "5": [
+            "mirror-image",
+            "shatter"
+          ],
+          "9": [
+            "hypnotic-pattern",
+            "lightning-bolt"
+          ],
+          "13": [
+            "fire-shield",
+            "greater-invisibility"
+          ],
+          "17": [
+            "passwall",
+            "wall-of-force"
+          ]
+        }
+      ]
+    ],
+    "ru": "Бронник"
+  },
+  "artillerist": {
+    "name": "Artillerist",
+    "class": "artificer",
+    "book": "TCE",
+    "features": [
+      [
+        3,
+        "Tool Proficiency",
+        "Владение инструментами"
+      ],
+      [
+        3,
+        "Artillerist Spells",
+        "Заклинания артиллериста"
+      ],
+      [
+        3,
+        "Eldritch Cannon",
+        "Мистическая пушка"
+      ],
+      [
+        5,
+        "Arcane Firearm",
+        "Магическое огнестрельное оружие"
+      ],
+      [
+        9,
+        "Explosive Cannon",
+        "Взрывоопасная пушка"
+      ],
+      [
+        15,
+        "Fortified Position",
+        "Укреплённая позиция"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "3": [
+            "shield",
+            "thunderwave"
+          ],
+          "5": [
+            "scorching-ray",
+            "shatter"
+          ],
+          "9": [
+            "fireball",
+            "wind-wall"
+          ],
+          "13": [
+            "ice-storm",
+            "wall-of-fire"
+          ],
+          "17": [
+            "cone-of-cold",
+            "wall-of-force"
+          ]
+        }
+      ]
+    ],
+    "ru": "Артиллерист"
+  },
+  "battle-smith": {
+    "name": "Battle Smith",
+    "class": "artificer",
+    "book": "TCE",
+    "features": [
+      [
+        3,
+        "Tool Proficiency",
+        "Владение инструментами"
+      ],
+      [
+        3,
+        "Battle Smith Spells",
+        "Заклинания боевого кузнеца"
+      ],
+      [
+        3,
+        "Battle Ready",
+        "Боевая готовность"
+      ],
+      [
+        3,
+        "Steel Defender",
+        "Стальной защитник"
+      ],
+      [
+        5,
+        "Extra Attack",
+        "Дополнительная атака"
+      ],
+      [
+        9,
+        "Arcane Jolt",
+        "Магический толчок"
+      ],
+      [
+        15,
+        "Improved Defender",
+        "Улучшенный защитник"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "3": [
+            "heroism",
+            "shield"
+          ],
+          "5": [
+            "branding-smite",
+            "warding-bond"
+          ],
+          "9": [
+            "aura-of-vitality",
+            "conjure-barrage"
+          ],
+          "13": [
+            "aura-of-purity",
+            "fire-shield"
+          ],
+          "17": [
+            "banishing-smite",
+            "mass-cure-wounds"
+          ]
+        }
+      ]
+    ],
+    "ru": "Боевой кузнец"
+  },
+  "lore": {
+    "name": "College of Lore",
+    "class": "bard",
+    "book": "PHB",
+    "features": [
+      [
+        3,
+        "Bonus Proficiencies",
+        "Дополнительные владения"
+      ],
+      [
+        3,
+        "Cutting Words",
+        "Острые слова"
+      ],
+      [
+        6,
+        "Additional Magical Secrets",
+        "Дополнительные тайны магии"
+      ],
+      [
+        14,
+        "Peerless Skill",
+        "Непревзойдённое мастерство"
+      ]
+    ],
+    "ru": "Коллегия знаний"
+  },
+  "valor": {
+    "name": "College of Valor",
+    "class": "bard",
+    "book": "PHB",
+    "features": [
+      [
+        3,
+        "Bonus Proficiencies",
+        "Дополнительные владения"
+      ],
+      [
+        3,
+        "Combat Inspiration",
+        "Боевое вдохновение"
+      ],
+      [
+        6,
+        "Extra Attack",
+        "Дополнительная атака"
+      ],
+      [
+        14,
+        "Battle Magic",
+        "Боевая магия"
+      ]
+    ],
+    "ru": "Коллегия доблести"
+  },
+  "glamour": {
+    "name": "College of Glamour",
+    "class": "bard",
+    "book": "XGE",
+    "features": [
+      [
+        3,
+        "Mantle of Inspiration",
+        "Мантия вдохновения"
+      ],
+      [
+        3,
+        "Enthralling Performance",
+        "Завораживающее выступление"
+      ],
+      [
+        6,
+        "Mantle of Majesty",
+        "Мантия величия"
+      ],
+      [
+        14,
+        "Unbreakable Majesty",
+        "Несокрушимое величие"
+      ]
+    ],
+    "ru": "Коллегия очарования"
+  },
+  "swords": {
+    "name": "College of Swords",
+    "class": "bard",
+    "book": "XGE",
+    "features": [
+      [
+        3,
+        "Bonus Proficiencies",
+        "Дополнительные владения"
+      ],
+      [
+        3,
+        "Fighting Style",
+        "Боевой стиль"
+      ],
+      [
+        3,
+        "Blade Flourish",
+        "Росчерк клинка"
+      ],
+      [
+        6,
+        "Extra Attack",
+        "Дополнительная атака"
+      ],
+      [
+        14,
+        "Master's Flourish",
+        "Мастерский росчерк"
+      ]
+    ],
+    "ru": "Коллегия мечей"
+  },
+  "whispers": {
+    "name": "College of Whispers",
+    "class": "bard",
+    "book": "XGE",
+    "features": [
+      [
+        3,
+        "Psychic Blades",
+        "Психические клинки"
+      ],
+      [
+        3,
+        "Words of Terror",
+        "Слова ужаса"
+      ],
+      [
+        6,
+        "Mantle of Whispers",
+        "Мантия шёпотов"
+      ],
+      [
+        14,
+        "Shadow Lore",
+        "Тайное знание"
+      ]
+    ],
+    "ru": "Коллегия шёпотов"
+  },
+  "creation": {
+    "name": "College of Creation",
+    "class": "bard",
+    "book": "TCE",
+    "features": [
+      [
+        3,
+        "Mote of Potential",
+        "Искра потенциала"
+      ],
+      [
+        3,
+        "Performance of Creation",
+        "Песнь творения"
+      ],
+      [
+        6,
+        "Animating Performance",
+        "Оживляющее выступление"
+      ],
+      [
+        14,
+        "Creative Crescendo",
+        "Крещендо творения"
+      ]
+    ],
+    "ru": "Коллегия творения"
+  },
+  "eloquence": {
+    "name": "College of Eloquence",
+    "class": "bard",
+    "book": "TCE",
+    "features": [
+      [
+        3,
+        "Silver Tongue",
+        "Серебряный язык"
+      ],
+      [
+        3,
+        "Unsettling Words",
+        "Тревожащие слова"
+      ],
+      [
+        6,
+        "Unfailing Inspiration",
+        "Неиссякаемое вдохновение"
+      ],
+      [
+        6,
+        "Universal Speech",
+        "Универсальная речь"
+      ],
+      [
+        14,
+        "Infectious Inspiration",
+        "Заразительное вдохновение"
+      ]
+    ],
+    "ru": "Коллегия красноречия"
+  },
+  "spirits": {
+    "name": "College of Spirits",
+    "class": "bard",
+    "book": "VRGR",
+    "features": [
+      [
+        3,
+        "Guiding Whispers",
+        "Направляющий шёпот"
+      ],
+      [
+        3,
+        "Spiritual Focus",
+        "Спиритическая фокусировка"
+      ],
+      [
+        3,
+        "Tales from Beyond",
+        "Истории из-за грани"
+      ],
+      [
+        6,
+        "Spirit Session",
+        "Спиритический сеанс"
+      ],
+      [
+        14,
+        "Mystical Connection",
+        "Мистическая связь"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "3": [
+            "guidance"
+          ]
+        }
+      ]
+    ],
+    "ru": "Коллегия духов"
+  },
+  "knowledge": {
+    "name": "Knowledge Domain",
+    "class": "cleric",
+    "book": "PHB",
+    "features": [
+      [
+        1,
+        "Blessings of Knowledge",
+        "Благословение знаний"
+      ],
+      [
+        2,
+        "Channel Divinity: Knowledge of the Ages",
+        "Знания веков"
+      ],
+      [
+        6,
+        "Channel Divinity: Read Thoughts",
+        "Чтение мыслей"
+      ],
+      [
+        8,
+        "Potent Spellcasting",
+        "Могущественное колдовство"
+      ],
+      [
+        17,
+        "Visions of the Past",
+        "Видения прошлого"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "1": [
+            "command",
+            "identify"
+          ],
+          "3": [
+            "augury",
+            "suggestion"
+          ],
+          "5": [
+            "nondetection",
+            "speak-with-dead"
+          ],
+          "7": [
+            "arcane-eye",
+            "confusion"
+          ],
+          "9": [
+            "legend-lore",
+            "scrying"
+          ]
+        }
+      ]
+    ],
+    "ru": "Домен знаний"
+  },
+  "life": {
+    "name": "Life Domain",
+    "class": "cleric",
+    "book": "PHB",
+    "features": [
+      [
+        1,
+        "Bonus Proficiency",
+        "Дополнительное владение"
+      ],
+      [
+        1,
+        "Disciple of Life",
+        "Поборник жизни"
+      ],
+      [
+        2,
+        "Channel Divinity: Preserve Life",
+        "Сохранение жизни"
+      ],
+      [
+        6,
+        "Blessed Healer",
+        "Благословенный целитель"
+      ],
+      [
+        8,
+        "Divine Strike",
+        "Божественный удар"
+      ],
+      [
+        17,
+        "Supreme Healing",
+        "Высшее исцеление"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "1": [
+            "bless",
+            "cure-wounds"
+          ],
+          "3": [
+            "lesser-restoration",
+            "spiritual-weapon"
+          ],
+          "5": [
+            "beacon-of-hope",
+            "revivify"
+          ],
+          "7": [
+            "death-ward",
+            "guardian-of-faith"
+          ],
+          "9": [
+            "mass-cure-wounds",
+            "raise-dead"
+          ]
+        }
+      ]
+    ],
+    "ru": "Домен жизни"
+  },
+  "light": {
+    "name": "Light Domain",
+    "class": "cleric",
+    "book": "PHB",
+    "features": [
+      [
+        1,
+        "Bonus Cantrip",
+        "Дополнительный заговор"
+      ],
+      [
+        1,
+        "Warding Flare",
+        "Защищающая вспышка"
+      ],
+      [
+        2,
+        "Channel Divinity: Radiance of the Dawn",
+        "Сияние рассвета"
+      ],
+      [
+        6,
+        "Improved Flare",
+        "Улучшенная вспышка"
+      ],
+      [
+        8,
+        "Potent Spellcasting",
+        "Могущественное колдовство"
+      ],
+      [
+        17,
+        "Corona of Light",
+        "Корона света"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "1": [
+            "burning-hands",
+            "faerie-fire",
+            "light"
+          ],
+          "3": [
+            "flaming-sphere",
+            "scorching-ray"
+          ],
+          "5": [
+            "daylight",
+            "fireball"
+          ],
+          "7": [
+            "guardian-of-faith",
+            "wall-of-fire"
+          ],
+          "9": [
+            "flame-strike",
+            "scrying"
+          ]
+        }
+      ]
+    ],
+    "ru": "Домен света"
+  },
+  "nature": {
+    "name": "Nature Domain",
+    "class": "cleric",
+    "book": "PHB",
+    "features": [
+      [
+        1,
+        "Acolyte of Nature",
+        "Послушник природы"
+      ],
+      [
+        1,
+        "Bonus Proficiency",
+        "Дополнительное владение"
+      ],
+      [
+        2,
+        "Channel Divinity: Charm Animals and Plants",
+        "Очарование животных и растений"
+      ],
+      [
+        6,
+        "Dampen Elements",
+        "Сдерживание стихий"
+      ],
+      [
+        8,
+        "Divine Strike",
+        "Божественный удар"
+      ],
+      [
+        17,
+        "Master of Nature",
+        "Мастер природы"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "1": [
+            "animal-friendship",
+            "speak-with-animals"
+          ],
+          "3": [
+            "barkskin",
+            "spike-growth"
+          ],
+          "5": [
+            "plant-growth",
+            "wind-wall"
+          ],
+          "7": [
+            "dominate-beast",
+            "grasping-vine"
+          ],
+          "9": [
+            "insect-plague",
+            "tree-stride"
+          ]
+        }
+      ]
+    ],
+    "ru": "Домен природы"
+  },
+  "tempest": {
+    "name": "Tempest Domain",
+    "class": "cleric",
+    "book": "PHB",
+    "features": [
+      [
+        1,
+        "Bonus Proficiencies",
+        "Дополнительные владения"
+      ],
+      [
+        1,
+        "Wrath of the Storm",
+        "Гнев бури"
+      ],
+      [
+        2,
+        "Channel Divinity: Destructive Wrath",
+        "Разрушительный гнев"
+      ],
+      [
+        6,
+        "Thunderbolt Strike",
+        "Удар грома"
+      ],
+      [
+        8,
+        "Divine Strike",
+        "Божественный удар"
+      ],
+      [
+        17,
+        "Stormborn",
+        "Рождённый бурей"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "1": [
+            "fog-cloud",
+            "thunderwave"
+          ],
+          "3": [
+            "gust-of-wind",
+            "shatter"
+          ],
+          "5": [
+            "call-lightning",
+            "sleet-storm"
+          ],
+          "7": [
+            "control-water",
+            "ice-storm"
+          ],
+          "9": [
+            "destructive-wave",
+            "insect-plague"
+          ]
+        }
+      ]
+    ],
+    "ru": "Домен бури"
+  },
+  "trickery": {
+    "name": "Trickery Domain",
+    "class": "cleric",
+    "book": "PHB",
+    "features": [
+      [
+        1,
+        "Blessing of the Trickster",
+        "Благословение обманщика"
+      ],
+      [
+        2,
+        "Channel Divinity: Invoke Duplicity",
+        "Двуличность"
+      ],
+      [
+        6,
+        "Channel Divinity: Cloak of Shadows",
+        "Плащ теней"
+      ],
+      [
+        8,
+        "Divine Strike",
+        "Божественный удар"
+      ],
+      [
+        17,
+        "Improved Duplicity",
+        "Улучшенная двуличность"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "1": [
+            "charm-person",
+            "disguise-self"
+          ],
+          "3": [
+            "mirror-image",
+            "pass-without-trace"
+          ],
+          "5": [
+            "blink",
+            "dispel-magic"
+          ],
+          "7": [
+            "dimension-door",
+            "polymorph"
+          ],
+          "9": [
+            "dominate-person",
+            "modify-memory"
+          ]
+        }
+      ]
+    ],
+    "ru": "Домен обмана"
+  },
+  "war": {
+    "name": "War Domain",
+    "class": "cleric",
+    "book": "PHB",
+    "features": [
+      [
+        1,
+        "Bonus Proficiencies",
+        "Дополнительные владения"
+      ],
+      [
+        1,
+        "War Priest",
+        "Боевой жрец"
+      ],
+      [
+        2,
+        "Channel Divinity: Guided Strike",
+        "Направленный удар"
+      ],
+      [
+        6,
+        "Channel Divinity: War God's Blessing",
+        "Благословение бога войны"
+      ],
+      [
+        8,
+        "Divine Strike",
+        "Божественный удар"
+      ],
+      [
+        17,
+        "Avatar of Battle",
+        "Воплощение битвы"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "1": [
+            "divine-favor",
+            "shield-of-faith"
+          ],
+          "3": [
+            "magic-weapon",
+            "spiritual-weapon"
+          ],
+          "5": [
+            "crusaders-mantle",
+            "spirit-guardians"
+          ],
+          "7": [
+            "freedom-of-movement",
+            "stoneskin"
+          ],
+          "9": [
+            "flame-strike",
+            "hold-monster"
+          ]
+        }
+      ]
+    ],
+    "ru": "Домен войны"
+  },
+  "death": {
+    "name": "Death Domain",
+    "class": "cleric",
+    "book": "DMG",
+    "features": [
+      [
+        1,
+        "Bonus Proficiency",
+        "Дополнительное владение"
+      ],
+      [
+        1,
+        "Reaper",
+        "Жнец"
+      ],
+      [
+        2,
+        "Channel Divinity: Touch of Death",
+        "Прикосновение смерти"
+      ],
+      [
+        6,
+        "Inescapable Destruction",
+        "Неотвратимое разрушение"
+      ],
+      [
+        8,
+        "Divine Strike",
+        "Божественный удар"
+      ],
+      [
+        17,
+        "Improved Reaper",
+        "Улучшенный жнец"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "1": [
+            "false-life",
+            "ray-of-sickness"
+          ],
+          "3": [
+            "blindness-deafness",
+            "ray-of-enfeeblement"
+          ],
+          "5": [
+            "animate-dead",
+            "vampiric-touch"
+          ],
+          "7": [
+            "blight",
+            "death-ward"
+          ],
+          "9": [
+            "antilife-shell",
+            "cloudkill"
+          ]
+        }
+      ]
+    ],
+    "ru": "Домен смерти"
+  },
+  "arcana": {
+    "name": "Arcana Domain",
+    "class": "cleric",
+    "book": "SCAG",
+    "features": [
+      [
+        1,
+        "Arcane Initiate",
+        "Посвящённый в магию"
+      ],
+      [
+        2,
+        "Channel Divinity: Arcane Abjuration",
+        "Магическое изгнание"
+      ],
+      [
+        6,
+        "Spell Breaker",
+        "Разрушитель заклинаний"
+      ],
+      [
+        8,
+        "Potent Spellcasting",
+        "Могущественное колдовство"
+      ],
+      [
+        17,
+        "Arcane Mastery",
+        "Магическое мастерство"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "1": [
+            "detect-magic",
+            "magic-missile"
+          ],
+          "3": [
+            "magic-weapon",
+            "nystuls-magic-aura"
+          ],
+          "5": [
+            "dispel-magic",
+            "magic-circle"
+          ],
+          "7": [
+            "arcane-eye",
+            "leomunds-secret-chest"
+          ],
+          "9": [
+            "planar-binding",
+            "teleportation-circle"
+          ]
+        }
+      ]
+    ],
+    "ru": "Домен магии"
+  },
+  "forge": {
+    "name": "Forge Domain",
+    "class": "cleric",
+    "book": "XGE",
+    "features": [
+      [
+        1,
+        "Bonus Proficiency",
+        "Дополнительные владения"
+      ],
+      [
+        1,
+        "Blessing of the Forge",
+        "Благословение кузни"
+      ],
+      [
+        2,
+        "Channel Divinity: Artisan's Blessing",
+        "Благословение ремесленника"
+      ],
+      [
+        6,
+        "Soul of the Forge",
+        "Душа кузни"
+      ],
+      [
+        8,
+        "Divine Strike",
+        "Божественный удар"
+      ],
+      [
+        17,
+        "Saint of Forge and Fire",
+        "Святой кузни и огня"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "1": [
+            "identify",
+            "searing-smite"
+          ],
+          "3": [
+            "heat-metal",
+            "magic-weapon"
+          ],
+          "5": [
+            "elemental-weapon",
+            "protection-from-energy"
+          ],
+          "7": [
+            "fabricate",
+            "wall-of-fire"
+          ],
+          "9": [
+            "animate-objects",
+            "creation"
+          ]
+        }
+      ]
+    ],
+    "ru": "Домен кузни"
+  },
+  "grave": {
+    "name": "Grave Domain",
+    "class": "cleric",
+    "book": "XGE",
+    "features": [
+      [
+        1,
+        "Circle of Mortality",
+        "Круг смертности"
+      ],
+      [
+        1,
+        "Eyes of the Grave",
+        "Глаза могилы"
+      ],
+      [
+        2,
+        "Channel Divinity: Path to the Grave",
+        "Путь к могиле"
+      ],
+      [
+        6,
+        "Sentinel at Death's Door",
+        "Страж на пороге смерти"
+      ],
+      [
+        8,
+        "Potent Spellcasting",
+        "Могущественное колдовство"
+      ],
+      [
+        17,
+        "Keeper of Souls",
+        "Хранитель душ"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "1": [
+            "bane",
+            "false-life",
+            "spare-the-dying"
+          ],
+          "3": [
+            "gentle-repose",
+            "ray-of-enfeeblement"
+          ],
+          "5": [
+            "revivify",
+            "vampiric-touch"
+          ],
+          "7": [
+            "blight",
+            "death-ward"
+          ],
+          "9": [
+            "antilife-shell",
+            "raise-dead"
+          ]
+        }
+      ]
+    ],
+    "ru": "Домен упокоения"
+  },
+  "order": {
+    "name": "Order Domain",
+    "class": "cleric",
+    "book": "TCE",
+    "features": [
+      [
+        1,
+        "Bonus Proficiencies",
+        "Дополнительные владения"
+      ],
+      [
+        1,
+        "Voice of Authority",
+        "Голос власти"
+      ],
+      [
+        2,
+        "Channel Divinity: Order's Demand",
+        "Требование порядка"
+      ],
+      [
+        6,
+        "Embodiment of the Law",
+        "Воплощение закона"
+      ],
+      [
+        8,
+        "Divine Strike",
+        "Божественный удар"
+      ],
+      [
+        17,
+        "Order's Wrath",
+        "Гнев порядка"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "1": [
+            "command",
+            "heroism"
+          ],
+          "3": [
+            "hold-person",
+            "zone-of-truth"
+          ],
+          "5": [
+            "mass-healing-word",
+            "slow"
+          ],
+          "7": [
+            "compulsion",
+            "locate-creature"
+          ],
+          "9": [
+            "commune",
+            "dominate-person"
+          ]
+        }
+      ]
+    ],
+    "ru": "Домен порядка"
+  },
+  "peace": {
+    "name": "Peace Domain",
+    "class": "cleric",
+    "book": "TCE",
+    "features": [
+      [
+        1,
+        "Implement of Peace",
+        "Орудие мира"
+      ],
+      [
+        1,
+        "Emboldening Bond",
+        "Ободряющая связь"
+      ],
+      [
+        2,
+        "Channel Divinity: Balm of Peace",
+        "Бальзам мира"
+      ],
+      [
+        6,
+        "Protective Bond",
+        "Защитная связь"
+      ],
+      [
+        8,
+        "Potent Spellcasting",
+        "Могущественное колдовство"
+      ],
+      [
+        17,
+        "Expansive Bond",
+        "Расширенная связь"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "1": [
+            "heroism",
+            "sanctuary"
+          ],
+          "3": [
+            "aid",
+            "warding-bond"
+          ],
+          "5": [
+            "beacon-of-hope",
+            "sending"
+          ],
+          "7": [
+            "aura-of-purity",
+            "otilukes-resilient-sphere"
+          ],
+          "9": [
+            "greater-restoration",
+            "rarys-telepathic-bond"
+          ]
+        }
+      ]
+    ],
+    "ru": "Домен мира"
+  },
+  "twilight": {
+    "name": "Twilight Domain",
+    "class": "cleric",
+    "book": "TCE",
+    "features": [
+      [
+        1,
+        "Bonus Proficiencies",
+        "Дополнительные владения"
+      ],
+      [
+        1,
+        "Eyes of Night",
+        "Глаза ночи"
+      ],
+      [
+        1,
+        "Vigilant Blessing",
+        "Благословение бдительности"
+      ],
+      [
+        2,
+        "Channel Divinity: Twilight Sanctuary",
+        "Сумеречное святилище"
+      ],
+      [
+        6,
+        "Steps of Night",
+        "Шаги ночи"
+      ],
+      [
+        8,
+        "Divine Strike",
+        "Божественный удар"
+      ],
+      [
+        17,
+        "Twilight Shroud",
+        "Сумеречная завеса"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "1": [
+            "faerie-fire",
+            "sleep"
+          ],
+          "3": [
+            "moonbeam",
+            "see-invisibility"
+          ],
+          "5": [
+            "aura-of-vitality",
+            "leomunds-tiny-hut"
+          ],
+          "7": [
+            "aura-of-life",
+            "greater-invisibility"
+          ],
+          "9": [
+            "circle-of-power",
+            "mislead"
+          ]
+        }
+      ]
+    ],
+    "ru": "Домен сумерек"
+  },
+  "land": {
+    "name": "Circle of the Land",
+    "class": "druid",
+    "book": "PHB",
+    "features": [
+      [
+        2,
+        "Bonus Cantrip",
+        "Дополнительный заговор"
+      ],
+      [
+        2,
+        "Natural Recovery",
+        "Естественное восстановление"
+      ],
+      [
+        2,
+        "Circle Spells",
+        "Заклинания круга"
+      ],
+      [
+        6,
+        "Land's Stride",
+        "Тропами земли"
+      ],
+      [
+        10,
+        "Nature's Ward",
+        "Защита природы"
+      ],
+      [
+        14,
+        "Nature's Sanctuary",
+        "Святилище природы"
+      ]
+    ],
+    "spells": [
+      [
+        "Arctic",
+        {
+          "3": [
+            "hold-person",
+            "spike-growth"
+          ],
+          "5": [
+            "sleet-storm",
+            "slow"
+          ],
+          "7": [
+            "freedom-of-movement",
+            "ice-storm"
+          ],
+          "9": [
+            "commune-with-nature",
+            "cone-of-cold"
+          ]
+        }
+      ],
+      [
+        "Coast",
+        {
+          "3": [
+            "mirror-image",
+            "misty-step"
+          ],
+          "5": [
+            "water-breathing",
+            "water-walk"
+          ],
+          "7": [
+            "control-water",
+            "freedom-of-movement"
+          ],
+          "9": [
+            "conjure-elemental",
+            "scrying"
+          ]
+        }
+      ],
+      [
+        "Desert",
+        {
+          "3": [
+            "blur",
+            "silence"
+          ],
+          "5": [
+            "create-food-and-water",
+            "protection-from-energy"
+          ],
+          "7": [
+            "blight",
+            "hallucinatory-terrain"
+          ],
+          "9": [
+            "insect-plague",
+            "wall-of-stone"
+          ]
+        }
+      ],
+      [
+        "Forest",
+        {
+          "3": [
+            "barkskin",
+            "spider-climb"
+          ],
+          "5": [
+            "call-lightning",
+            "plant-growth"
+          ],
+          "7": [
+            "divination",
+            "freedom-of-movement"
+          ],
+          "9": [
+            "commune-with-nature",
+            "tree-stride"
+          ]
+        }
+      ],
+      [
+        "Grassland",
+        {
+          "3": [
+            "invisibility",
+            "pass-without-trace"
+          ],
+          "5": [
+            "daylight",
+            "haste"
+          ],
+          "7": [
+            "divination",
+            "freedom-of-movement"
+          ],
+          "9": [
+            "dream",
+            "insect-plague"
+          ]
+        }
+      ],
+      [
+        "Mountain",
+        {
+          "3": [
+            "spider-climb",
+            "spike-growth"
+          ],
+          "5": [
+            "lightning-bolt",
+            "meld-into-stone"
+          ],
+          "7": [
+            "stone-shape",
+            "stoneskin"
+          ],
+          "9": [
+            "passwall",
+            "wall-of-stone"
+          ]
+        }
+      ],
+      [
+        "Swamp",
+        {
+          "3": [
+            "darkness",
+            "melfs-acid-arrow"
+          ],
+          "5": [
+            "water-walk",
+            "stinking-cloud"
+          ],
+          "7": [
+            "freedom-of-movement",
+            "locate-creature"
+          ],
+          "9": [
+            "insect-plague",
+            "scrying"
+          ]
+        }
+      ],
+      [
+        "Underdark",
+        {
+          "3": [
+            "spider-climb",
+            "web"
+          ],
+          "5": [
+            "gaseous-form",
+            "stinking-cloud"
+          ],
+          "7": [
+            "greater-invisibility",
+            "stone-shape"
+          ],
+          "9": [
+            "cloudkill",
+            "insect-plague"
+          ]
+        }
+      ]
+    ],
+    "ru": "Круг земли"
+  },
+  "moon": {
+    "name": "Circle of the Moon",
+    "class": "druid",
+    "book": "PHB",
+    "features": [
+      [
+        2,
+        "Combat Wild Shape",
+        "Боевой дикий облик"
+      ],
+      [
+        2,
+        "Circle Forms",
+        "Облики круга"
+      ],
+      [
+        6,
+        "Primal Strike",
+        "Первобытный удар"
+      ],
+      [
+        10,
+        "Elemental Wild Shape",
+        "Облик элементаля"
+      ],
+      [
+        14,
+        "Thousand Forms",
+        "Тысяча лиц"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "14": [
+            "alter-self"
+          ]
+        }
+      ]
+    ],
+    "ru": "Круг луны"
+  },
+  "dreams": {
+    "name": "Circle of Dreams",
+    "class": "druid",
+    "book": "XGE",
+    "features": [
+      [
+        2,
+        "Balm of the Summer Court",
+        "Бальзам летнего двора"
+      ],
+      [
+        6,
+        "Hearth of Moonlight and Shadow",
+        "Очаг лунного света и тени"
+      ],
+      [
+        10,
+        "Hidden Paths",
+        "Тайные тропы"
+      ],
+      [
+        14,
+        "Walker in Dreams",
+        "Странник снов"
+      ]
+    ],
+    "ru": "Круг снов"
+  },
+  "shepherd": {
+    "name": "Circle of the Shepherd",
+    "class": "druid",
+    "book": "XGE",
+    "features": [
+      [
+        2,
+        "Speech of the Woods",
+        "Речь лесов"
+      ],
+      [
+        2,
+        "Spirit Totem",
+        "Дух-тотем"
+      ],
+      [
+        6,
+        "Mighty Summoner",
+        "Могучий призыватель"
+      ],
+      [
+        10,
+        "Guardian Spirit",
+        "Дух-хранитель"
+      ],
+      [
+        14,
+        "Faithful Summons",
+        "Верные призванные"
+      ]
+    ],
+    "ru": "Круг пастыря"
+  },
+  "spores": {
+    "name": "Circle of Spores",
+    "class": "druid",
+    "book": "TCE",
+    "features": [
+      [
+        2,
+        "Circle Spells",
+        "Заклинания круга"
+      ],
+      [
+        2,
+        "Halo of Spores",
+        "Ореол спор"
+      ],
+      [
+        2,
+        "Symbiotic Entity",
+        "Симбиоз"
+      ],
+      [
+        6,
+        "Fungal Infestation",
+        "Грибковое заражение"
+      ],
+      [
+        10,
+        "Spreading Spores",
+        "Рассеивание спор"
+      ],
+      [
+        14,
+        "Fungal Body",
+        "Грибковое тело"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "3": [
+            "blindness-deafness",
+            "gentle-repose"
+          ],
+          "5": [
+            "animate-dead",
+            "gaseous-form"
+          ],
+          "7": [
+            "blight",
+            "confusion"
+          ],
+          "9": [
+            "cloudkill",
+            "contagion"
+          ],
+          "2": [
+            "chill-touch"
+          ]
+        }
+      ]
+    ],
+    "ru": "Круг спор"
+  },
+  "stars": {
+    "name": "Circle of Stars",
+    "class": "druid",
+    "book": "TCE",
+    "features": [
+      [
+        2,
+        "Star Map",
+        "Звёздная карта"
+      ],
+      [
+        2,
+        "Starry Form",
+        "Звёздная форма"
+      ],
+      [
+        6,
+        "Cosmic Omen",
+        "Космическое знамение"
+      ],
+      [
+        10,
+        "Twinkling Constellations",
+        "Мерцающие созвездия"
+      ],
+      [
+        14,
+        "Full of Stars",
+        "Звёздное тело"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "2": [
+            "guiding-bolt",
+            "guidance"
+          ]
+        }
+      ]
+    ],
+    "ru": "Круг звёзд"
+  },
+  "wildfire": {
+    "name": "Circle of Wildfire",
+    "class": "druid",
+    "book": "TCE",
+    "features": [
+      [
+        2,
+        "Circle Spells",
+        "Заклинания круга"
+      ],
+      [
+        2,
+        "Summon Wildfire Spirit",
+        "Призыв духа дикого огня"
+      ],
+      [
+        6,
+        "Enhanced Bond",
+        "Усиленная связь"
+      ],
+      [
+        10,
+        "Cauterizing Flames",
+        "Прижигающее пламя"
+      ],
+      [
+        14,
+        "Blazing Revival",
+        "Пылающее возрождение"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "2": [
+            "burning-hands",
+            "cure-wounds"
+          ],
+          "3": [
+            "flaming-sphere",
+            "scorching-ray"
+          ],
+          "5": [
+            "plant-growth",
+            "revivify"
+          ],
+          "7": [
+            "aura-of-life",
+            "fire-shield"
+          ],
+          "9": [
+            "flame-strike",
+            "mass-cure-wounds"
+          ]
+        }
+      ]
+    ],
+    "ru": "Круг дикого огня"
+  },
+  "battle-master": {
+    "name": "Battle Master",
+    "class": "fighter",
+    "book": "PHB",
+    "features": [
+      [
+        3,
+        "Student of War",
+        "Ученик войны"
+      ],
+      [
+        3,
+        "Combat Superiority",
+        "Боевое превосходство"
+      ],
+      [
+        3,
+        "Maneuvers",
+        "Приёмы"
+      ],
+      [
+        7,
+        "Know Your Enemy",
+        "Познай своего врага"
+      ],
+      [
+        10,
+        "Improved Combat Superiority (d10)",
+        "Улучшенное превосходство (к10)"
+      ],
+      [
+        15,
+        "Relentless",
+        "Неустанный"
+      ],
+      [
+        18,
+        "Improved Combat Superiority (d12)",
+        "Улучшенное превосходство (к12)"
+      ]
+    ],
+    "ru": "Мастер боевых искусств"
+  },
+  "champion": {
+    "name": "Champion",
+    "class": "fighter",
+    "book": "PHB",
+    "features": [
+      [
+        3,
+        "Improved Critical",
+        "Улучшенный критический удар"
+      ],
+      [
+        7,
+        "Remarkable Athlete",
+        "Выдающийся атлет"
+      ],
+      [
+        10,
+        "Additional Fighting Style",
+        "Дополнительный боевой стиль"
+      ],
+      [
+        15,
+        "Superior Critical",
+        "Превосходный критический удар"
+      ],
+      [
+        18,
+        "Survivor",
+        "Уцелевший"
+      ]
+    ],
+    "ru": "Чемпион"
+  },
+  "eldritch-knight": {
+    "name": "Eldritch Knight",
+    "class": "fighter",
+    "book": "PHB",
+    "features": [
+      [
+        3,
+        "Spellcasting",
+        "Использование заклинаний"
+      ],
+      [
+        3,
+        "Weapon Bond",
+        "Связь с оружием"
+      ],
+      [
+        7,
+        "War Magic",
+        "Боевая магия"
+      ],
+      [
+        10,
+        "Eldritch Strike",
+        "Мистический удар"
+      ],
+      [
+        15,
+        "Arcane Charge",
+        "Магический рывок"
+      ],
+      [
+        18,
+        "Improved War Magic",
+        "Улучшенная боевая магия"
+      ]
+    ],
+    "ru": "Мистический рыцарь"
+  },
+  "purple-dragon-knight-banneret": {
+    "name": "Purple Dragon Knight (Banneret)",
+    "class": "fighter",
+    "book": "SCAG",
+    "features": [
+      [
+        3,
+        "Restriction: Knighthood",
+        "Рыцарство"
+      ],
+      [
+        3,
+        "Rallying Cry",
+        "Воодушевляющий клич"
+      ],
+      [
+        7,
+        "Royal Envoy",
+        "Королевский посланник"
+      ],
+      [
+        10,
+        "Inspiring Surge",
+        "Вдохновляющий всплеск"
+      ],
+      [
+        15,
+        "Bulwark",
+        "Оплот"
+      ],
+      [
+        18,
+        "Inspiring Surge",
+        "Вдохновляющий всплеск • две цели"
+      ]
+    ],
+    "ru": "Рыцарь Пурпурного дракона"
+  },
+  "arcane-archer": {
+    "name": "Arcane Archer",
+    "class": "fighter",
+    "book": "XGE",
+    "features": [
+      [
+        3,
+        "Arcane Archer Lore",
+        "Знания магического лучника"
+      ],
+      [
+        3,
+        "Arcane Shot",
+        "Магический выстрел"
+      ],
+      [
+        7,
+        "Magic Arrow",
+        "Волшебная стрела"
+      ],
+      [
+        7,
+        "Curving Shot",
+        "Изогнутый выстрел"
+      ],
+      [
+        15,
+        "Ever-Ready Shot",
+        "Вечная готовность"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "3": [
+            "prestidigitation"
+          ]
+        }
+      ],
+      [
+        "",
+        {
+          "3": [
+            "druidcraft"
+          ]
+        }
+      ]
+    ],
+    "ru": "Магический лучник"
+  },
+  "cavalier": {
+    "name": "Cavalier",
+    "class": "fighter",
+    "book": "XGE",
+    "features": [
+      [
+        3,
+        "Bonus Proficiency",
+        "Дополнительное владение"
+      ],
+      [
+        3,
+        "Born to the Saddle",
+        "Рождённый в седле"
+      ],
+      [
+        3,
+        "Unwavering Mark",
+        "Непоколебимая метка"
+      ],
+      [
+        7,
+        "Warding Maneuver",
+        "Защитный манёвр"
+      ],
+      [
+        10,
+        "Hold the Line",
+        "Удержание позиции"
+      ],
+      [
+        15,
+        "Ferocious Charger",
+        "Свирепый натиск"
+      ],
+      [
+        18,
+        "Vigilant Defender",
+        "Бдительный защитник"
+      ]
+    ],
+    "ru": "Кавалерист"
+  },
+  "samurai": {
+    "name": "Samurai",
+    "class": "fighter",
+    "book": "XGE",
+    "features": [
+      [
+        3,
+        "Bonus Proficiency",
+        "Дополнительное владение"
+      ],
+      [
+        3,
+        "Fighting Spirit",
+        "Боевой дух"
+      ],
+      [
+        7,
+        "Elegant Courtier",
+        "Элегантный придворный"
+      ],
+      [
+        10,
+        "Tireless Spirit",
+        "Неутомимый дух"
+      ],
+      [
+        15,
+        "Rapid Strike",
+        "Стремительный удар"
+      ],
+      [
+        18,
+        "Strength before Death",
+        "Сила перед смертью"
+      ]
+    ],
+    "ru": "Самурай"
+  },
+  "echo-knight": {
+    "name": "Echo Knight",
+    "class": "fighter",
+    "book": "EGW",
+    "features": [
+      [
+        3,
+        "Manifest Echo",
+        "Проявление эха"
+      ],
+      [
+        3,
+        "Unleash Incarnation",
+        "Высвобождение воплощения"
+      ],
+      [
+        7,
+        "Echo Avatar",
+        "Воплощение эха"
+      ],
+      [
+        10,
+        "Shadow Martyr",
+        "Теневой мученик"
+      ],
+      [
+        15,
+        "Reclaim Potential",
+        "Восстановление потенциала"
+      ],
+      [
+        18,
+        "Legion of One",
+        "Легион одного"
+      ]
+    ],
+    "ru": "Рыцарь эха"
+  },
+  "psi-warrior": {
+    "name": "Psi Warrior",
+    "class": "fighter",
+    "book": "TCE",
+    "features": [
+      [
+        3,
+        "Psionic Power",
+        "Псионическая сила"
+      ],
+      [
+        7,
+        "Telekinetic Adept",
+        "Адепт телекинеза"
+      ],
+      [
+        10,
+        "Guarded Mind",
+        "Защищённый разум"
+      ],
+      [
+        15,
+        "Bulwark of Force",
+        "Силовой оплот"
+      ],
+      [
+        18,
+        "Telekinetic Master",
+        "Мастер телекинеза"
+      ]
+    ],
+    "ru": "Пси-воин"
+  },
+  "rune-knight": {
+    "name": "Rune Knight",
+    "class": "fighter",
+    "book": "TCE",
+    "features": [
+      [
+        3,
+        "Bonus Proficiencies",
+        "Дополнительные владения"
+      ],
+      [
+        3,
+        "Rune Carver",
+        "Резчик рун"
+      ],
+      [
+        3,
+        "Giant's Might",
+        "Мощь великана"
+      ],
+      [
+        7,
+        "Runic Shield",
+        "Рунный щит"
+      ],
+      [
+        10,
+        "Great Stature",
+        "Великий рост"
+      ],
+      [
+        15,
+        "Master of Runes",
+        "Мастер рун"
+      ],
+      [
+        18,
+        "Runic Juggernaut",
+        "Рунный исполин"
+      ]
+    ],
+    "ru": "Рунный рыцарь"
+  },
+  "beast-master": {
+    "name": "Beast Master",
+    "class": "ranger",
+    "book": "PHB",
+    "features": [
+      [
+        3,
+        "Ranger's Companion",
+        "Спутник следопыта"
+      ],
+      [
+        7,
+        "Exceptional Training",
+        "Исключительная дрессировка"
+      ],
+      [
+        11,
+        "Bestial Fury",
+        "Звериная ярость"
+      ],
+      [
+        15,
+        "Share Spells",
+        "Общие заклинания"
+      ]
+    ],
+    "ru": "Повелитель зверей"
+  },
+  "hunter": {
+    "name": "Hunter",
+    "class": "ranger",
+    "book": "PHB",
+    "features": [
+      [
+        3,
+        "Hunter's Prey",
+        "Добыча охотника"
+      ],
+      [
+        7,
+        "Defensive Tactics",
+        "Оборонительная тактика"
+      ],
+      [
+        11,
+        "Multiattack",
+        "Мультиатака"
+      ],
+      [
+        15,
+        "Superior Hunter's Defense",
+        "Высшая защита охотника"
+      ]
+    ],
+    "ru": "Охотник"
+  },
+  "gloom-stalker": {
+    "name": "Gloom Stalker",
+    "class": "ranger",
+    "book": "XGE",
+    "features": [
+      [
+        3,
+        "Gloom Stalker Magic",
+        "Магия сумрачного охотника"
+      ],
+      [
+        3,
+        "Dread Ambusher",
+        "Ужасающая засада"
+      ],
+      [
+        3,
+        "Umbral Sight",
+        "Сумрачное зрение"
+      ],
+      [
+        7,
+        "Iron Mind",
+        "Железный разум"
+      ],
+      [
+        11,
+        "Stalker's Flurry",
+        "Шквал охотника"
+      ],
+      [
+        15,
+        "Shadowy Dodge",
+        "Теневое уклонение"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "3": [
+            "disguise-self"
+          ],
+          "5": [
+            "rope-trick"
+          ],
+          "9": [
+            "fear"
+          ],
+          "13": [
+            "greater-invisibility"
+          ],
+          "17": [
+            "seeming"
+          ]
+        }
+      ]
+    ],
+    "ru": "Сумрачный охотник"
+  },
+  "horizon-walker": {
+    "name": "Horizon Walker",
+    "class": "ranger",
+    "book": "XGE",
+    "features": [
+      [
+        3,
+        "Horizon Walker Magic",
+        "Магия странника горизонта"
+      ],
+      [
+        3,
+        "Detect Portal",
+        "Обнаружение порталов"
+      ],
+      [
+        3,
+        "Planar Warrior",
+        "Планарный воин"
+      ],
+      [
+        7,
+        "Ethereal Step",
+        "Эфирный шаг"
+      ],
+      [
+        11,
+        "Distant Strike",
+        "Дальний удар"
+      ],
+      [
+        15,
+        "Spectral Defense",
+        "Призрачная защита"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "3": [
+            "protection-from-evil-and-good"
+          ],
+          "5": [
+            "misty-step"
+          ],
+          "9": [
+            "haste"
+          ],
+          "13": [
+            "banishment"
+          ],
+          "17": [
+            "teleportation-circle"
+          ]
+        }
+      ]
+    ],
+    "ru": "Странник горизонта"
+  },
+  "monster-slayer": {
+    "name": "Monster Slayer",
+    "class": "ranger",
+    "book": "XGE",
+    "features": [
+      [
+        3,
+        "Monster Slayer Magic",
+        "Магия убийцы монстров"
+      ],
+      [
+        3,
+        "Hunter's Sense",
+        "Чутьё охотника"
+      ],
+      [
+        3,
+        "Slayer's Prey",
+        "Добыча убийцы"
+      ],
+      [
+        7,
+        "Supernatural Defense",
+        "Сверхъестественная защита"
+      ],
+      [
+        11,
+        "Magic-User's Nemesis",
+        "Немезида заклинателя"
+      ],
+      [
+        15,
+        "Slayer's Counter",
+        "Контрудар убийцы"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "3": [
+            "protection-from-evil-and-good"
+          ],
+          "5": [
+            "zone-of-truth"
+          ],
+          "9": [
+            "magic-circle"
+          ],
+          "13": [
+            "banishment"
+          ],
+          "17": [
+            "hold-monster"
+          ]
+        }
+      ]
+    ],
+    "ru": "Убийца монстров"
+  },
+  "fey-wanderer": {
+    "name": "Fey Wanderer",
+    "class": "ranger",
+    "book": "TCE",
+    "features": [
+      [
+        3,
+        "Dreadful Strikes",
+        "Жуткие удары"
+      ],
+      [
+        3,
+        "Fey Wanderer Magic",
+        "Магия странника фей"
+      ],
+      [
+        3,
+        "Otherworldly Glamour",
+        "Потустороннее обаяние"
+      ],
+      [
+        7,
+        "Beguiling Twist",
+        "Обманчивый поворот"
+      ],
+      [
+        11,
+        "Fey Reinforcements",
+        "Подкрепление фей"
+      ],
+      [
+        15,
+        "Misty Wanderer",
+        "Туманный странник"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "3": [
+            "charm-person"
+          ],
+          "5": [
+            "misty-step"
+          ],
+          "9": [
+            "dispel-magic"
+          ],
+          "13": [
+            "dimension-door"
+          ],
+          "17": [
+            "mislead"
+          ]
+        }
+      ]
+    ],
+    "ru": "Странник фей"
+  },
+  "swarmkeeper": {
+    "name": "Swarmkeeper",
+    "class": "ranger",
+    "book": "TCE",
+    "features": [
+      [
+        3,
+        "Gathered Swarm",
+        "Собранный рой"
+      ],
+      [
+        3,
+        "Swarmkeeper Magic",
+        "Магия хранителя роя"
+      ],
+      [
+        7,
+        "Writhing Tide",
+        "Бурлящая волна"
+      ],
+      [
+        11,
+        "Mighty Swarm",
+        "Могучий рой"
+      ],
+      [
+        15,
+        "Swarming Dispersal",
+        "Рассеивание роя"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "3": [
+            "mage-hand",
+            "faerie-fire"
+          ],
+          "5": [
+            "web"
+          ],
+          "9": [
+            "gaseous-form"
+          ],
+          "13": [
+            "arcane-eye"
+          ],
+          "17": [
+            "insect-plague"
+          ]
+        }
+      ]
+    ],
+    "ru": "Хранитель роя"
+  },
+  "drakewarden": {
+    "name": "Drakewarden",
+    "class": "ranger",
+    "book": "FTD",
+    "features": [
+      [
+        3,
+        "Draconic Gift",
+        "Драконий дар"
+      ],
+      [
+        3,
+        "Drake Companion",
+        "Спутник-дракон"
+      ],
+      [
+        7,
+        "Bond of Fang and Scale",
+        "Связь клыка и чешуи"
+      ],
+      [
+        11,
+        "Drake's Breath",
+        "Драконье дыхание"
+      ],
+      [
+        15,
+        "Perfected Bond",
+        "Совершенная связь"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "3": [
+            "thaumaturgy"
+          ]
+        }
+      ]
+    ],
+    "ru": "Драконий страж"
+  },
+  "arcane-trickster": {
+    "name": "Arcane Trickster",
+    "class": "rogue",
+    "book": "PHB",
+    "features": [
+      [
+        3,
+        "Spellcasting",
+        "Использование заклинаний"
+      ],
+      [
+        3,
+        "Mage Hand Legerdemain",
+        "Ловкость магической руки"
+      ],
+      [
+        9,
+        "Magical Ambush",
+        "Магическая засада"
+      ],
+      [
+        13,
+        "Versatile Trickster",
+        "Многогранный ловкач"
+      ],
+      [
+        17,
+        "Spell Thief",
+        "Вор заклинаний"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "3": [
+            "mage-hand"
+          ]
+        }
+      ]
+    ],
+    "ru": "Мистический ловкач"
+  },
+  "assassin": {
+    "name": "Assassin",
+    "class": "rogue",
+    "book": "PHB",
+    "features": [
+      [
+        3,
+        "Assassinate",
+        "Ликвидация"
+      ],
+      [
+        3,
+        "Bonus Proficiencies",
+        "Дополнительные владения"
+      ],
+      [
+        9,
+        "Infiltration Expertise",
+        "Мастер внедрения"
+      ],
+      [
+        13,
+        "Impostor",
+        "Самозванец"
+      ],
+      [
+        17,
+        "Death Strike",
+        "Смертельный удар"
+      ]
+    ],
+    "ru": "Убийца"
+  },
+  "thief": {
+    "name": "Thief",
+    "class": "rogue",
+    "book": "PHB",
+    "features": [
+      [
+        3,
+        "Fast Hands",
+        "Быстрые руки"
+      ],
+      [
+        3,
+        "Second-Story Work",
+        "Форточник"
+      ],
+      [
+        9,
+        "Supreme Sneak",
+        "Высшая скрытность"
+      ],
+      [
+        13,
+        "Use Magic Device",
+        "Использование магических устройств"
+      ],
+      [
+        17,
+        "Thief's Reflexes",
+        "Воровские рефлексы"
+      ]
+    ],
+    "ru": "Вор"
+  },
+  "inquisitive": {
+    "name": "Inquisitive",
+    "class": "rogue",
+    "book": "XGE",
+    "features": [
+      [
+        3,
+        "Ear for Deceit",
+        "Чутьё на ложь"
+      ],
+      [
+        3,
+        "Eye for Detail",
+        "Внимание к деталям"
+      ],
+      [
+        3,
+        "Insightful Fighting",
+        "Проницательный бой"
+      ],
+      [
+        9,
+        "Steady Eye",
+        "Пристальный взгляд"
+      ],
+      [
+        13,
+        "Unerring Eye",
+        "Безошибочный взгляд"
+      ],
+      [
+        17,
+        "Eye for Weakness",
+        "Поиск слабостей"
+      ]
+    ],
+    "ru": "Сыщик"
+  },
+  "mastermind": {
+    "name": "Mastermind",
+    "class": "rogue",
+    "book": "XGE",
+    "features": [
+      [
+        3,
+        "Master of Intrigue",
+        "Мастер интриги"
+      ],
+      [
+        3,
+        "Master of Tactics",
+        "Мастер тактики"
+      ],
+      [
+        9,
+        "Insightful Manipulator",
+        "Проницательный манипулятор"
+      ],
+      [
+        13,
+        "Misdirection",
+        "Перенаправление"
+      ],
+      [
+        17,
+        "Soul of Deceit",
+        "Душа обмана"
+      ]
+    ],
+    "ru": "Комбинатор"
+  },
+  "scout": {
+    "name": "Scout",
+    "class": "rogue",
+    "book": "XGE",
+    "features": [
+      [
+        3,
+        "Skirmisher",
+        "Застрельщик"
+      ],
+      [
+        3,
+        "Survivalist",
+        "Специалист по выживанию"
+      ],
+      [
+        9,
+        "Superior Mobility",
+        "Превосходная мобильность"
+      ],
+      [
+        13,
+        "Ambush Master",
+        "Мастер засад"
+      ],
+      [
+        17,
+        "Sudden Strike",
+        "Внезапный удар"
+      ]
+    ],
+    "ru": "Разведчик"
+  },
+  "swashbuckler": {
+    "name": "Swashbuckler",
+    "class": "rogue",
+    "book": "XGE",
+    "features": [
+      [
+        3,
+        "Fancy Footwork",
+        "Изящная работа ног"
+      ],
+      [
+        3,
+        "Rakish Audacity",
+        "Лихая удаль"
+      ],
+      [
+        9,
+        "Panache",
+        "Щегольство"
+      ],
+      [
+        13,
+        "Elegant Maneuver",
+        "Изящный манёвр"
+      ],
+      [
+        17,
+        "Master Duelist",
+        "Мастер дуэли"
+      ]
+    ],
+    "ru": "Головорез"
+  },
+  "phantom": {
+    "name": "Phantom",
+    "class": "rogue",
+    "book": "TCE",
+    "features": [
+      [
+        3,
+        "Whispers of the Dead",
+        "Шёпот мёртвых"
+      ],
+      [
+        3,
+        "Wails from the Grave",
+        "Плач из могилы"
+      ],
+      [
+        9,
+        "Tokens of the Departed",
+        "Безделушки усопших"
+      ],
+      [
+        13,
+        "Ghost Walk",
+        "Призрачный шаг"
+      ],
+      [
+        17,
+        "Death's Friend",
+        "Друг смерти"
+      ]
+    ],
+    "ru": "Фантом"
+  },
+  "soulknife": {
+    "name": "Soulknife",
+    "class": "rogue",
+    "book": "TCE",
+    "features": [
+      [
+        3,
+        "Psionic Power",
+        "Псионическая сила"
+      ],
+      [
+        3,
+        "Psychic Blades",
+        "Психические клинки"
+      ],
+      [
+        9,
+        "Soul Blades",
+        "Клинки души"
+      ],
+      [
+        13,
+        "Psychic Veil",
+        "Психическая завеса"
+      ],
+      [
+        17,
+        "Rend Mind",
+        "Разрыв разума"
+      ]
+    ],
+    "ru": "Клинок души"
+  },
+  "draconic": {
+    "name": "Draconic Bloodline",
+    "class": "sorcerer",
+    "book": "PHB",
+    "features": [
+      [
+        1,
+        "Dragon Ancestor",
+        "Драконий предок"
+      ],
+      [
+        1,
+        "Draconic Resilience",
+        "Драконья устойчивость"
+      ],
+      [
+        6,
+        "Elemental Affinity",
+        "Родство со стихией"
+      ],
+      [
+        14,
+        "Dragon Wings",
+        "Крылья дракона"
+      ],
+      [
+        18,
+        "Draconic Presence",
+        "Драконье присутствие"
+      ]
+    ],
+    "ru": "Драконья родословная"
+  },
+  "wild": {
+    "name": "Wild Magic",
+    "class": "sorcerer",
+    "book": "PHB",
+    "features": [
+      [
+        1,
+        "Wild Magic Surge",
+        "Всплеск дикой магии"
+      ],
+      [
+        1,
+        "Tides of Chaos",
+        "Поток хаоса"
+      ],
+      [
+        6,
+        "Bend Luck",
+        "Искажение удачи"
+      ],
+      [
+        14,
+        "Controlled Chaos",
+        "Контролируемый хаос"
+      ],
+      [
+        18,
+        "Spell Bombardment",
+        "Бомбардировка заклинанием"
+      ]
+    ],
+    "ru": "Дикая магия"
+  },
+  "divine-soul": {
+    "name": "Divine Soul",
+    "class": "sorcerer",
+    "book": "XGE",
+    "features": [
+      [
+        1,
+        "Divine Magic",
+        "Божественная магия"
+      ],
+      [
+        1,
+        "Favored by the Gods",
+        "Любимец богов"
+      ],
+      [
+        6,
+        "Empowered Healing",
+        "Усиленное лечение"
+      ],
+      [
+        14,
+        "Otherworldly Wings",
+        "Потусторонние крылья"
+      ],
+      [
+        18,
+        "Unearthly Recovery",
+        "Неземное восстановление"
+      ]
+    ],
+    "spells": [
+      [
+        "Good",
+        {
+          "1": [
+            "cure-wounds"
+          ]
+        }
+      ],
+      [
+        "Evil",
+        {
+          "1": [
+            "inflict-wounds"
+          ]
+        }
+      ],
+      [
+        "Law",
+        {
+          "1": [
+            "bless"
+          ]
+        }
+      ],
+      [
+        "Chaos",
+        {
+          "1": [
+            "bane"
+          ]
+        }
+      ],
+      [
+        "Neutrality",
+        {
+          "1": [
+            "protection-from-evil-and-good"
+          ]
+        }
+      ]
+    ],
+    "ru": "Божественная душа"
+  },
+  "shadow": {
+    "name": "Shadow Magic",
+    "class": "sorcerer",
+    "book": "XGE",
+    "features": [
+      [
+        1,
+        "Eyes of the Dark",
+        "Глаза тьмы"
+      ],
+      [
+        1,
+        "Strength of the Grave",
+        "Сила могилы"
+      ],
+      [
+        6,
+        "Hound of Ill Omen",
+        "Гончая дурного предзнаменования"
+      ],
+      [
+        14,
+        "Shadow Walk",
+        "Теневой шаг"
+      ],
+      [
+        18,
+        "Umbral Form",
+        "Теневая форма"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "3": [
+            "darkness"
+          ]
+        }
+      ]
+    ],
+    "ru": "Теневая магия"
+  },
+  "storm": {
+    "name": "Storm Sorcery",
+    "class": "sorcerer",
+    "book": "XGE",
+    "features": [
+      [
+        1,
+        "Wind Speaker",
+        "Говорящий с ветром"
+      ],
+      [
+        1,
+        "Tempestuous Magic",
+        "Бурная магия"
+      ],
+      [
+        6,
+        "Heart of the Storm",
+        "Сердце бури"
+      ],
+      [
+        6,
+        "Storm Guide",
+        "Проводник бури"
+      ],
+      [
+        14,
+        "Storm's Fury",
+        "Гнев бури"
+      ],
+      [
+        18,
+        "Wind Soul",
+        "Душа ветра"
+      ]
+    ],
+    "ru": "Штормовое колдовство"
+  },
+  "aberrant-mind": {
+    "name": "Aberrant Mind",
+    "class": "sorcerer",
+    "book": "TCE",
+    "features": [
+      [
+        1,
+        "Psionic Spells",
+        "Псионические заклинания"
+      ],
+      [
+        1,
+        "Telepathic Speech",
+        "Телепатическая речь"
+      ],
+      [
+        6,
+        "Psionic Sorcery",
+        "Псионическое колдовство"
+      ],
+      [
+        6,
+        "Psychic Defenses",
+        "Психическая защита"
+      ],
+      [
+        14,
+        "Revelation in Flesh",
+        "Откровение во плоти"
+      ],
+      [
+        18,
+        "Warping Implosion",
+        "Искривляющий взрыв"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "1": [
+            "mind-sliver",
+            "arms-of-hadar",
+            "dissonant-whispers"
+          ],
+          "3": [
+            "calm-emotions",
+            "detect-thoughts"
+          ],
+          "5": [
+            "hunger-of-hadar",
+            "sending"
+          ],
+          "7": [
+            "evards-black-tentacles",
+            "summon-aberration"
+          ],
+          "9": [
+            "rarys-telepathic-bond",
+            "telekinesis"
+          ]
+        }
+      ]
+    ],
+    "ru": "Аберрантный разум"
+  },
+  "clockwork-soul": {
+    "name": "Clockwork Soul",
+    "class": "sorcerer",
+    "book": "TCE",
+    "features": [
+      [
+        1,
+        "Clockwork Magic",
+        "Механическая магия"
+      ],
+      [
+        1,
+        "Restore Balance",
+        "Восстановление равновесия"
+      ],
+      [
+        6,
+        "Bastion of Law",
+        "Бастион закона"
+      ],
+      [
+        14,
+        "Trance of Order",
+        "Транс порядка"
+      ],
+      [
+        18,
+        "Clockwork Cavalcade",
+        "Механическая кавалькада"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "1": [
+            "alarm",
+            "protection-from-evil-and-good"
+          ],
+          "3": [
+            "aid",
+            "lesser-restoration"
+          ],
+          "5": [
+            "dispel-magic",
+            "protection-from-energy"
+          ],
+          "7": [
+            "freedom-of-movement",
+            "summon-construct"
+          ],
+          "9": [
+            "greater-restoration",
+            "wall-of-force"
+          ]
+        }
+      ]
+    ],
+    "ru": "Заводная душа"
+  },
+  "lunar": {
+    "name": "Lunar Sorcery",
+    "class": "sorcerer",
+    "book": "SDQ",
+    "features": [
+      [
+        1,
+        "Lunar Embodiment",
+        "Воплощение луны"
+      ],
+      [
+        1,
+        "Moon Fire",
+        "Лунное пламя"
+      ],
+      [
+        6,
+        "Lunar Boons",
+        "Лунные дары"
+      ],
+      [
+        6,
+        "Waxing and Waning",
+        "Смена лунных фаз"
+      ],
+      [
+        14,
+        "Lunar Empowerment",
+        "Лунное усиление"
+      ],
+      [
+        18,
+        "Lunar Phenomenon",
+        "Лунное явление"
+      ]
+    ],
+    "spells": [
+      [
+        "Full Moon",
+        {
+          "1": [
+            "sacred-flame",
+            "shield",
+            "ray-of-sickness",
+            "color-spray"
+          ],
+          "3": [
+            "lesser-restoration",
+            "blindness-deafness",
+            "alter-self"
+          ],
+          "5": [
+            "dispel-magic",
+            "vampiric-touch",
+            "phantom-steed"
+          ],
+          "7": [
+            "death-ward",
+            "confusion",
+            "hallucinatory-terrain"
+          ],
+          "9": [
+            "rarys-telepathic-bond",
+            "hold-monster",
+            "mislead"
+          ]
+        }
+      ]
+    ],
+    "ru": "Лунное чародейство"
+  },
+  "archfey": {
+    "name": "The Archfey",
+    "class": "warlock",
+    "book": "PHB",
+    "features": [
+      [
+        1,
+        "Fey Presence",
+        "Присутствие феи"
+      ],
+      [
+        6,
+        "Misty Escape",
+        "Туманный побег"
+      ],
+      [
+        10,
+        "Beguiling Defenses",
+        "Чарующая защита"
+      ],
+      [
+        14,
+        "Dark Delirium",
+        "Тёмное исступление"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "1": [
+            "faerie-fire",
+            "sleep"
+          ],
+          "3": [
+            "calm-emotions",
+            "phantasmal-force"
+          ],
+          "5": [
+            "blink",
+            "plant-growth"
+          ],
+          "7": [
+            "dominate-beast",
+            "greater-invisibility"
+          ],
+          "9": [
+            "dominate-person",
+            "seeming"
+          ]
+        }
+      ]
+    ],
+    "ru": "Архифея"
+  },
+  "fiend": {
+    "name": "The Fiend",
+    "class": "warlock",
+    "book": "PHB",
+    "features": [
+      [
+        1,
+        "Dark One's Blessing",
+        "Благословение Темнейшего"
+      ],
+      [
+        6,
+        "Dark One's Own Luck",
+        "Удача Темнейшего"
+      ],
+      [
+        10,
+        "Fiendish Resilience",
+        "Устойчивость исчадия"
+      ],
+      [
+        14,
+        "Hurl Through Hell",
+        "Бросок сквозь ад"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "1": [
+            "burning-hands",
+            "command"
+          ],
+          "3": [
+            "blindness-deafness",
+            "scorching-ray"
+          ],
+          "5": [
+            "fireball",
+            "stinking-cloud"
+          ],
+          "7": [
+            "fire-shield",
+            "wall-of-fire"
+          ],
+          "9": [
+            "flame-strike",
+            "hallow"
+          ]
+        }
+      ]
+    ],
+    "ru": "Исчадие"
+  },
+  "great-old-one": {
+    "name": "The Great Old One",
+    "class": "warlock",
+    "book": "PHB",
+    "features": [
+      [
+        1,
+        "Awakened Mind",
+        "Пробуждённый разум"
+      ],
+      [
+        6,
+        "Entropic Ward",
+        "Энтропический оберег"
+      ],
+      [
+        10,
+        "Thought Shield",
+        "Щит мыслей"
+      ],
+      [
+        14,
+        "Create Thrall",
+        "Создание раба"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "1": [
+            "dissonant-whispers",
+            "tashas-hideous-laughter"
+          ],
+          "3": [
+            "detect-thoughts",
+            "phantasmal-force"
+          ],
+          "5": [
+            "clairvoyance",
+            "sending"
+          ],
+          "7": [
+            "dominate-beast",
+            "evards-black-tentacles"
+          ],
+          "9": [
+            "dominate-person",
+            "telekinesis"
+          ]
+        }
+      ]
+    ],
+    "ru": "Великий Древний"
+  },
+  "undying": {
+    "name": "The Undying",
+    "class": "warlock",
+    "book": "SCAG",
+    "features": [
+      [
+        1,
+        "Among the Dead",
+        "Среди мёртвых"
+      ],
+      [
+        6,
+        "Defy Death",
+        "Отрицание смерти"
+      ],
+      [
+        10,
+        "Undying Nature",
+        "Бессмертная природа"
+      ],
+      [
+        14,
+        "Indestructible Life",
+        "Неразрушимая жизнь"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "1": [
+            "spare-the-dying",
+            "false-life",
+            "ray-of-sickness"
+          ],
+          "3": [
+            "blindness-deafness",
+            "silence"
+          ],
+          "5": [
+            "feign-death",
+            "speak-with-dead"
+          ],
+          "7": [
+            "aura-of-life",
+            "death-ward"
+          ],
+          "9": [
+            "contagion",
+            "legend-lore"
+          ]
+        }
+      ]
+    ],
+    "ru": "Бессмертный"
+  },
+  "celestial": {
+    "name": "The Celestial",
+    "class": "warlock",
+    "book": "XGE",
+    "features": [
+      [
+        1,
+        "Bonus Cantrips",
+        "Дополнительные заговоры"
+      ],
+      [
+        1,
+        "Healing Light",
+        "Исцеляющий свет"
+      ],
+      [
+        6,
+        "Radiant Soul",
+        "Сияющая душа"
+      ],
+      [
+        10,
+        "Celestial Resilience",
+        "Небесная устойчивость"
+      ],
+      [
+        14,
+        "Searing Vengeance",
+        "Опаляющее возмездие"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "1": [
+            "sacred-flame",
+            "light",
+            "cure-wounds",
+            "guiding-bolt"
+          ],
+          "3": [
+            "flaming-sphere",
+            "lesser-restoration"
+          ],
+          "5": [
+            "daylight",
+            "revivify"
+          ],
+          "7": [
+            "guardian-of-faith",
+            "wall-of-fire"
+          ],
+          "9": [
+            "flame-strike",
+            "greater-restoration"
+          ]
+        }
+      ]
+    ],
+    "ru": "Небожитель"
+  },
+  "hexblade": {
+    "name": "The Hexblade",
+    "class": "warlock",
+    "book": "XGE",
+    "features": [
+      [
+        1,
+        "Hexblade's Curse",
+        "Проклятие ведьмовского клинка"
+      ],
+      [
+        1,
+        "Hex Warrior",
+        "Проклятый воин"
+      ],
+      [
+        6,
+        "Accursed Specter",
+        "Проклятый спектр"
+      ],
+      [
+        10,
+        "Armor of Hexes",
+        "Доспех проклятий"
+      ],
+      [
+        14,
+        "Master of Hexes",
+        "Мастер проклятий"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "1": [
+            "shield",
+            "wrathful-smite"
+          ],
+          "3": [
+            "blur",
+            "branding-smite"
+          ],
+          "5": [
+            "blink",
+            "elemental-weapon"
+          ],
+          "7": [
+            "phantasmal-killer",
+            "staggering-smite"
+          ],
+          "9": [
+            "banishing-smite",
+            "cone-of-cold"
+          ]
+        }
+      ]
+    ],
+    "ru": "Ведьмовской клинок"
+  },
+  "fathomless": {
+    "name": "The Fathomless",
+    "class": "warlock",
+    "book": "TCE",
+    "features": [
+      [
+        1,
+        "Tentacle of the Deeps",
+        "Щупальце глубин"
+      ],
+      [
+        1,
+        "Gift of the Sea",
+        "Дар моря"
+      ],
+      [
+        6,
+        "Oceanic Soul",
+        "Душа океана"
+      ],
+      [
+        6,
+        "Guardian Coil",
+        "Защищающая спираль"
+      ],
+      [
+        10,
+        "Grasping Tentacles",
+        "Хватающие щупальца"
+      ],
+      [
+        14,
+        "Fathomless Plunge",
+        "Погружение в бездну"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "1": [
+            "create-or-destroy-water",
+            "thunderwave"
+          ],
+          "3": [
+            "gust-of-wind",
+            "silence"
+          ],
+          "5": [
+            "lightning-bolt",
+            "sleet-storm"
+          ],
+          "7": [
+            "control-water",
+            "summon-elemental"
+          ],
+          "9": [
+            "bigbys-hand",
+            "cone-of-cold"
+          ]
+        }
+      ]
+    ],
+    "ru": "Бездонный"
+  },
+  "genie": {
+    "name": "The Genie",
+    "class": "warlock",
+    "book": "TCE",
+    "features": [
+      [
+        1,
+        "Genie's Vessel",
+        "Сосуд гения"
+      ],
+      [
+        6,
+        "Elemental Gift",
+        "Дар стихии"
+      ],
+      [
+        10,
+        "Sanctuary Vessel",
+        "Сосуд-убежище"
+      ],
+      [
+        14,
+        "Limited Wish",
+        "Ограниченное желание"
+      ]
+    ],
+    "spells": [
+      [
+        "Dao",
+        {
+          "9": [
+            "creation",
+            "wall-of-stone"
+          ],
+          "1": [
+            "detect-evil-and-good",
+            "sanctuary"
+          ],
+          "3": [
+            "phantasmal-force",
+            "spike-growth"
+          ],
+          "5": [
+            "create-food-and-water",
+            "meld-into-stone"
+          ],
+          "7": [
+            "phantasmal-killer",
+            "stone-shape"
+          ],
+          "17": [
+            "wish"
+          ]
+        }
+      ],
+      [
+        "Djinni",
+        {
+          "9": [
+            "creation",
+            "seeming"
+          ],
+          "1": [
+            "detect-evil-and-good",
+            "thunderwave"
+          ],
+          "3": [
+            "phantasmal-force",
+            "gust-of-wind"
+          ],
+          "5": [
+            "create-food-and-water",
+            "wind-wall"
+          ],
+          "7": [
+            "phantasmal-killer",
+            "greater-invisibility"
+          ],
+          "17": [
+            "wish"
+          ]
+        }
+      ],
+      [
+        "Efreeti",
+        {
+          "9": [
+            "creation",
+            "flame-strike"
+          ],
+          "1": [
+            "detect-evil-and-good",
+            "burning-hands"
+          ],
+          "3": [
+            "phantasmal-force",
+            "scorching-ray"
+          ],
+          "5": [
+            "create-food-and-water",
+            "fireball"
+          ],
+          "7": [
+            "phantasmal-killer",
+            "fire-shield"
+          ],
+          "17": [
+            "wish"
+          ]
+        }
+      ],
+      [
+        "Marid",
+        {
+          "9": [
+            "creation",
+            "cone-of-cold"
+          ],
+          "1": [
+            "detect-evil-and-good",
+            "fog-cloud"
+          ],
+          "3": [
+            "phantasmal-force",
+            "blur"
+          ],
+          "5": [
+            "create-food-and-water",
+            "sleet-storm"
+          ],
+          "7": [
+            "phantasmal-killer",
+            "control-water"
+          ],
+          "17": [
+            "wish"
+          ]
+        }
+      ]
+    ],
+    "ru": "Гений"
+  },
+  "undead": {
+    "name": "The Undead",
+    "class": "warlock",
+    "book": "VRGR",
+    "features": [
+      [
+        1,
+        "Form of Dread",
+        "Форма ужаса"
+      ],
+      [
+        6,
+        "Grave Touched",
+        "Могильное прикосновение"
+      ],
+      [
+        10,
+        "Necrotic Husk",
+        "Некротическая оболочка"
+      ],
+      [
+        14,
+        "Spirit Projection",
+        "Проекция духа"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "1": [
+            "bane",
+            "false-life"
+          ],
+          "3": [
+            "blindness-deafness",
+            "phantasmal-force"
+          ],
+          "5": [
+            "phantom-steed",
+            "speak-with-dead"
+          ],
+          "7": [
+            "death-ward",
+            "greater-invisibility"
+          ],
+          "9": [
+            "antilife-shell",
+            "cloudkill"
+          ]
+        }
+      ]
+    ],
+    "ru": "Нежить"
+  },
+  "abjuration": {
+    "name": "School of Abjuration",
+    "class": "wizard",
+    "book": "PHB",
+    "features": [
+      [
+        2,
+        "Abjuration Savant",
+        "Мастер ограждения"
+      ],
+      [
+        2,
+        "Arcane Ward",
+        "Магический щит"
+      ],
+      [
+        6,
+        "Projected Ward",
+        "Проецируемый щит"
+      ],
+      [
+        10,
+        "Improved Abjuration",
+        "Улучшенное ограждение"
+      ],
+      [
+        14,
+        "Spell Resistance",
+        "Сопротивление магии"
+      ]
+    ],
+    "ru": "Школа ограждения"
+  },
+  "conjuration": {
+    "name": "School of Conjuration",
+    "class": "wizard",
+    "book": "PHB",
+    "features": [
+      [
+        2,
+        "Conjuration Savant",
+        "Мастер вызова"
+      ],
+      [
+        2,
+        "Minor Conjuration",
+        "Малый вызов"
+      ],
+      [
+        6,
+        "Benign Transposition",
+        "Безопасное перемещение"
+      ],
+      [
+        10,
+        "Focused Conjuration",
+        "Устойчивый вызов"
+      ],
+      [
+        14,
+        "Durable Summons",
+        "Стойкие призванные"
+      ]
+    ],
+    "ru": "Школа вызова"
+  },
+  "divination": {
+    "name": "School of Divination",
+    "class": "wizard",
+    "book": "PHB",
+    "features": [
+      [
+        2,
+        "Divination Savant",
+        "Мастер прорицания"
+      ],
+      [
+        2,
+        "Portent",
+        "Знамение"
+      ],
+      [
+        6,
+        "Expert Divination",
+        "Экспертное прорицание"
+      ],
+      [
+        10,
+        "The Third Eye",
+        "Третий глаз"
+      ],
+      [
+        14,
+        "Greater Portent",
+        "Великое знамение"
+      ]
+    ],
+    "ru": "Школа прорицания"
+  },
+  "enchantment": {
+    "name": "School of Enchantment",
+    "class": "wizard",
+    "book": "PHB",
+    "features": [
+      [
+        2,
+        "Enchantment Savant",
+        "Мастер очарования"
+      ],
+      [
+        2,
+        "Hypnotic Gaze",
+        "Гипнотический взгляд"
+      ],
+      [
+        6,
+        "Instinctive Charm",
+        "Инстинктивное очарование"
+      ],
+      [
+        10,
+        "Split Enchantment",
+        "Раздвоенное очарование"
+      ],
+      [
+        14,
+        "Alter Memories",
+        "Изменение воспоминаний"
+      ]
+    ],
+    "ru": "Школа очарования"
+  },
+  "evocation": {
+    "name": "School of Evocation",
+    "class": "wizard",
+    "book": "PHB",
+    "features": [
+      [
+        2,
+        "Evocation Savant",
+        "Мастер воплощения"
+      ],
+      [
+        2,
+        "Sculpt Spells",
+        "Формирование заклинаний"
+      ],
+      [
+        6,
+        "Potent Cantrip",
+        "Могущественный заговор"
+      ],
+      [
+        10,
+        "Empowered Evocation",
+        "Усиленное воплощение"
+      ],
+      [
+        14,
+        "Overchannel",
+        "Перегрузка"
+      ]
+    ],
+    "ru": "Школа воплощения"
+  },
+  "illusion": {
+    "name": "School of Illusion",
+    "class": "wizard",
+    "book": "PHB",
+    "features": [
+      [
+        2,
+        "Illusion Savant",
+        "Мастер иллюзии"
+      ],
+      [
+        2,
+        "Improved Minor Illusion",
+        "Улучшенная малая иллюзия"
+      ],
+      [
+        6,
+        "Malleable Illusions",
+        "Изменяемые иллюзии"
+      ],
+      [
+        10,
+        "Illusory Self",
+        "Иллюзорное «я»"
+      ],
+      [
+        14,
+        "Illusory Reality",
+        "Иллюзорная реальность"
+      ]
+    ],
+    "spells": [
+      [
+        "",
+        {
+          "1": [
+            "minor-illusion"
+          ]
+        }
+      ]
+    ],
+    "ru": "Школа иллюзии"
+  },
+  "necromancy": {
+    "name": "School of Necromancy",
+    "class": "wizard",
+    "book": "PHB",
+    "features": [
+      [
+        2,
+        "Necromancy Savant",
+        "Мастер некромантии"
+      ],
+      [
+        2,
+        "Grim Harvest",
+        "Мрачная жатва"
+      ],
+      [
+        6,
+        "Undead Thralls",
+        "Слуги нежити"
+      ],
+      [
+        10,
+        "Inured to Undeath",
+        "Сопротивление нежизни"
+      ],
+      [
+        14,
+        "Command Undead",
+        "Подчинение нежити"
+      ]
+    ],
+    "ru": "Школа некромантии"
+  },
+  "transmutation": {
+    "name": "School of Transmutation",
+    "class": "wizard",
+    "book": "PHB",
+    "features": [
+      [
+        2,
+        "Transmutation Savant",
+        "Мастер преобразования"
+      ],
+      [
+        2,
+        "Minor Alchemy",
+        "Малая алхимия"
+      ],
+      [
+        6,
+        "Transmuter's Stone",
+        "Камень преобразователя"
+      ],
+      [
+        10,
+        "Shapechanger",
+        "Перевёртыш"
+      ],
+      [
+        14,
+        "Master Transmuter",
+        "Мастер преобразования"
+      ]
+    ],
+    "ru": "Школа преобразования"
+  },
+  "war-magic": {
+    "name": "War Magic",
+    "class": "wizard",
+    "book": "XGE",
+    "features": [
+      [
+        2,
+        "Arcane Deflection",
+        "Магическое отражение"
+      ],
+      [
+        2,
+        "Tactical Wit",
+        "Тактическая смекалка"
+      ],
+      [
+        6,
+        "Power Surge",
+        "Всплеск мощи"
+      ],
+      [
+        10,
+        "Durable Magic",
+        "Стойкая магия"
+      ],
+      [
+        14,
+        "Deflecting Shroud",
+        "Отражающий покров"
+      ]
+    ],
+    "ru": "Военная магия"
+  },
+  "chronurgy": {
+    "name": "Chronurgy Magic",
+    "class": "wizard",
+    "book": "EGW",
+    "features": [
+      [
+        2,
+        "Chronal Shift",
+        "Хрональный сдвиг"
+      ],
+      [
+        2,
+        "Temporal Awareness",
+        "Временная осведомлённость"
+      ],
+      [
+        6,
+        "Momentary Stasis",
+        "Мгновенный стазис"
+      ],
+      [
+        10,
+        "Arcane Abeyance",
+        "Магическая отсрочка"
+      ],
+      [
+        14,
+        "Convergent Future",
+        "Сходящееся будущее"
+      ]
+    ],
+    "ru": "Хронургия"
+  },
+  "graviturgy": {
+    "name": "Graviturgy Magic",
+    "class": "wizard",
+    "book": "EGW",
+    "features": [
+      [
+        2,
+        "Adjust Density",
+        "Регулировка плотности"
+      ],
+      [
+        6,
+        "Gravity Well",
+        "Гравитационный колодец"
+      ],
+      [
+        10,
+        "Violent Attraction",
+        "Силовое притяжение"
+      ],
+      [
+        14,
+        "Event Horizon",
+        "Горизонт событий"
+      ]
+    ],
+    "ru": "Гравитургия"
+  },
+  "bladesinging": {
+    "name": "Bladesinging",
+    "class": "wizard",
+    "book": "TCE",
+    "features": [
+      [
+        2,
+        "Training in War and Song (Bladesinging)",
+        "Обучение войне и песне"
+      ],
+      [
+        2,
+        "Bladesong",
+        "Песнь клинка"
+      ],
+      [
+        6,
+        "Extra Attack",
+        "Дополнительная атака"
+      ],
+      [
+        10,
+        "Song of Defense",
+        "Песнь защиты"
+      ],
+      [
+        14,
+        "Song of Victory",
+        "Песнь победы"
+      ]
+    ],
+    "ru": "Песнь клинка"
+  },
+  "scribes": {
+    "name": "Order of Scribes",
+    "class": "wizard",
+    "book": "TCE",
+    "features": [
+      [
+        2,
+        "Wizardly Quill",
+        "Перо волшебника"
+      ],
+      [
+        2,
+        "Awakened Spellbook",
+        "Пробуждённая книга заклинаний"
+      ],
+      [
+        6,
+        "Manifest Mind",
+        "Проявление разума"
+      ],
+      [
+        10,
+        "Master Scrivener",
+        "Мастер-писец"
+      ],
+      [
+        14,
+        "One with the Word",
+        "Единство со словом"
+      ]
+    ],
+    "ru": "Орден писцов"
+  }
+}

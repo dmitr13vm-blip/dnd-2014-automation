@@ -1,3 +1,4 @@
+import { has as classFeature } from "../classes/shared.mjs";
 import { afterDamage, deferDamage, reduceIncoming, resistPart } from "../damage.mjs";
 import { measureWithin } from "../geometry.mjs";
 import { chooseValue, temporaryHP } from "../barbarian/effects.mjs";
@@ -19,7 +20,7 @@ const DIAMOND = Symbol("diamondSoulRetry");
 const elements = ["acid","cold","fire","force","lightning","thunder"];
 
 export function evades(actor, ability, onSave) {
-  return ability==="dex" && onSave==="half" && !!feature(actor,"monk-evasion");
+  return ability==="dex" && onSave==="half" && !!(feature(actor,"monk-evasion") || classFeature(actor,"rogue","evasion") || classFeature(actor,"ranger","evasion"));
 }
 
 const messageOf = options => options.originatingMessage ?? options.origin;

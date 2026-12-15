@@ -1,0 +1,661 @@
+{
+  "artificer": {
+    "hd": 8,
+    "cantrips": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "known": [],
+    "traits": [
+      [
+        1,
+        "",
+        "default",
+        "armor:lgt armor:med armor:shl tool:thief tool:art:tinker"
+      ],
+      [
+        1,
+        "primary",
+        "default",
+        "weapon:sim saves:con saves:int"
+      ],
+      [
+        1,
+        "primary",
+        "default",
+        "",
+        1,
+        "tool:art:*"
+      ],
+      [
+        1,
+        "primary",
+        "default",
+        "",
+        2,
+        "skills:arc skills:his skills:inv skills:med skills:nat skills:prc skills:slt"
+      ]
+    ]
+  },
+  "bard": {
+    "hd": 8,
+    "cantrips": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "known": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      15,
+      15,
+      16,
+      18,
+      19,
+      19,
+      20,
+      22,
+      22,
+      22
+    ],
+    "traits": [
+      [
+        1,
+        "",
+        "default",
+        "armor:lgt"
+      ],
+      [
+        1,
+        "primary",
+        "default",
+        "weapon:sim weapon:mar:handcrossbow weapon:mar:longsword weapon:mar:rapier weapon:mar:shortsword"
+      ],
+      [
+        1,
+        "primary",
+        "default",
+        "",
+        3,
+        "tool:music:*"
+      ],
+      [
+        1,
+        "primary",
+        "default",
+        "saves:dex saves:cha"
+      ],
+      [
+        1,
+        "primary",
+        "default",
+        "",
+        3,
+        "skills:*"
+      ],
+      [
+        1,
+        "secondary",
+        "default",
+        "",
+        1,
+        "tool:music:*"
+      ],
+      [
+        1,
+        "secondary",
+        "default",
+        "",
+        1,
+        "skills:*"
+      ],
+      [
+        3,
+        "",
+        "expertise",
+        "",
+        2,
+        "skills:*"
+      ],
+      [
+        10,
+        "",
+        "expertise",
+        "",
+        2,
+        "skills:*"
+      ]
+    ]
+  },
+  "cleric": {
+    "hd": 8,
+    "cantrips": [
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "known": [],
+    "traits": [
+      [
+        1,
+        "",
+        "default",
+        "armor:lgt armor:med armor:shl"
+      ],
+      [
+        1,
+        "primary",
+        "default",
+        "weapon:sim"
+      ],
+      [
+        1,
+        "primary",
+        "default",
+        "saves:wis saves:cha"
+      ],
+      [
+        1,
+        "primary",
+        "default",
+        "",
+        2,
+        "skills:his skills:ins skills:med skills:per skills:rel"
+      ]
+    ]
+  },
+  "druid": {
+    "hd": 8,
+    "cantrips": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "known": [],
+    "traits": [
+      [
+        1,
+        "",
+        "default",
+        "armor:lgt armor:med armor:shl"
+      ],
+      [
+        1,
+        "primary",
+        "default",
+        "weapon:sim:club weapon:sim:dagger weapon:sim:dart weapon:sim:javelin weapon:sim:mace weapon:sim:quarterstaff weapon:sim:sickle weapon:sim:spear weapon:sim:sling weapon:mar:scimitar"
+      ],
+      [
+        1,
+        "primary",
+        "default",
+        "tool:herb"
+      ],
+      [
+        1,
+        "primary",
+        "default",
+        "saves:int saves:wis"
+      ],
+      [
+        1,
+        "primary",
+        "default",
+        "",
+        2,
+        "skills:ani skills:arc skills:ins skills:med skills:nat skills:prc skills:rel skills:sur"
+      ],
+      [
+        1,
+        "",
+        "default",
+        "languages:druidic"
+      ]
+    ]
+  },
+  "fighter": {
+    "hd": 10,
+    "cantrips": [],
+    "known": [],
+    "traits": [
+      [
+        1,
+        "primary",
+        "default",
+        "armor:lgt armor:med armor:hvy armor:shl"
+      ],
+      [
+        1,
+        "",
+        "default",
+        "weapon:sim weapon:mar"
+      ],
+      [
+        1,
+        "primary",
+        "default",
+        "saves:str saves:con"
+      ],
+      [
+        1,
+        "primary",
+        "default",
+        "",
+        2,
+        "skills:acr skills:ani skills:ath skills:his skills:ins skills:itm skills:prc skills:sur"
+      ],
+      [
+        1,
+        "secondary",
+        "default",
+        "armor:lgt armor:med armor:shl"
+      ]
+    ]
+  },
+  "ranger": {
+    "hd": 10,
+    "cantrips": [],
+    "known": [
+      0,
+      2,
+      3,
+      3,
+      4,
+      4,
+      5,
+      5,
+      6,
+      6,
+      7,
+      7,
+      8,
+      8,
+      9,
+      9,
+      10,
+      10,
+      11,
+      11
+    ],
+    "traits": [
+      [
+        1,
+        "",
+        "default",
+        "armor:lgt armor:med armor:shl"
+      ],
+      [
+        1,
+        "",
+        "default",
+        "weapon:sim weapon:mar"
+      ],
+      [
+        1,
+        "primary",
+        "default",
+        "saves:str saves:dex"
+      ],
+      [
+        1,
+        "primary",
+        "default",
+        "",
+        3,
+        "skills:ani skills:ath skills:ins skills:inv skills:nat skills:prc skills:ste skills:sur"
+      ],
+      [
+        1,
+        "secondary",
+        "default",
+        "",
+        1,
+        "skills:ani skills:ath skills:ins skills:inv skills:nat skills:prc skills:ste skills:sur"
+      ]
+    ]
+  },
+  "rogue": {
+    "hd": 8,
+    "cantrips": [],
+    "known": [],
+    "traits": [
+      [
+        1,
+        "",
+        "default",
+        "armor:lgt"
+      ],
+      [
+        1,
+        "primary",
+        "default",
+        "weapon:sim weapon:mar:handcrossbow weapon:mar:longsword weapon:mar:rapier weapon:mar:shortsword"
+      ],
+      [
+        1,
+        "",
+        "default",
+        "tool:thief"
+      ],
+      [
+        1,
+        "primary",
+        "default",
+        "saves:dex saves:int"
+      ],
+      [
+        1,
+        "primary",
+        "default",
+        "",
+        4,
+        "skills:acr skills:ath skills:dec skills:ins skills:itm skills:inv skills:prc skills:prf skills:per skills:slt skills:ste"
+      ],
+      [
+        1,
+        "",
+        "expertise",
+        "",
+        2,
+        "tool:thief skills:*"
+      ],
+      [
+        6,
+        "",
+        "expertise",
+        "",
+        2,
+        "skills:* tool:thief"
+      ],
+      [
+        1,
+        "secondary",
+        "default",
+        "",
+        1,
+        "skills:acr skills:ath skills:dec skills:ins skills:itm skills:inv skills:prc skills:prf skills:per skills:slt skills:ste"
+      ],
+      [
+        1,
+        "",
+        "default",
+        "languages:cant"
+      ],
+      [
+        15,
+        "",
+        "default",
+        "saves:wis"
+      ]
+    ]
+  },
+  "sorcerer": {
+    "hd": 6,
+    "cantrips": [
+      4,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "known": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      12,
+      13,
+      13,
+      14,
+      14,
+      15,
+      15,
+      15,
+      15
+    ],
+    "traits": [
+      [
+        1,
+        "primary",
+        "default",
+        "weapon:sim:dagger weapon:sim:dart weapon:sim:lightcrossbow weapon:sim:quarterstaff weapon:sim:sling"
+      ],
+      [
+        1,
+        "primary",
+        "default",
+        "saves:con saves:cha"
+      ],
+      [
+        1,
+        "primary",
+        "default",
+        "",
+        2,
+        "skills:arc skills:dec skills:ins skills:itm skills:per skills:rel"
+      ]
+    ]
+  },
+  "warlock": {
+    "hd": 8,
+    "cantrips": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "known": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      10,
+      11,
+      11,
+      12,
+      12,
+      13,
+      13,
+      14,
+      14,
+      15,
+      15
+    ],
+    "traits": [
+      [
+        1,
+        "",
+        "default",
+        "armor:lgt"
+      ],
+      [
+        1,
+        "",
+        "default",
+        "weapon:sim"
+      ],
+      [
+        1,
+        "primary",
+        "default",
+        "saves:wis saves:cha"
+      ],
+      [
+        1,
+        "primary",
+        "default",
+        "",
+        2,
+        "skills:arc skills:dec skills:his skills:itm skills:inv skills:nat skills:rel"
+      ]
+    ]
+  },
+  "wizard": {
+    "hd": 6,
+    "cantrips": [
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "known": [],
+    "traits": [
+      [
+        1,
+        "primary",
+        "default",
+        "weapon:sim:dagger weapon:sim:dart weapon:sim:lightcrossbow weapon:sim:quarterstaff weapon:sim:sling"
+      ],
+      [
+        1,
+        "primary",
+        "default",
+        "saves:int saves:wis"
+      ],
+      [
+        1,
+        "primary",
+        "default",
+        "",
+        2,
+        "skills:arc skills:his skills:ins skills:inv skills:med skills:rel"
+      ]
+    ]
+  }
+}

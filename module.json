@@ -1,8 +1,8 @@
 {
   "id": "dnd-2014-automation",
   "title": "D&D 2014 Automation",
-  "description": "D&D 2014 compendiums and automation for paladins, barbarians, monks, spells, species, feats, equipment and encounters. Includes an ability editor.",
-  "version": "0.0.31",
+  "description": "D&D 2014 compendiums and automation for all 13 classes, subclasses, spells, species, feats, equipment and encounters. Includes an ability editor.",
+  "version": "0.0.32",
   "compatibility": {
     "minimum": "14.369"
   },
@@ -182,6 +182,176 @@
             "race",
             "feat",
             "spell"
+          ]
+        }
+      }
+    },
+    {
+      "name": "artificer-2014",
+      "label": "Artificer (2014)",
+      "path": "packs/artificer-2014",
+      "type": "Item",
+      "system": "dnd5e",
+      "flags": {
+        "dnd5e": {
+          "rulesVersion": "legacy",
+          "types": [
+            "class",
+            "feat",
+            "subclass"
+          ]
+        }
+      }
+    },
+    {
+      "name": "bard-2014",
+      "label": "Bard (2014)",
+      "path": "packs/bard-2014",
+      "type": "Item",
+      "system": "dnd5e",
+      "flags": {
+        "dnd5e": {
+          "rulesVersion": "legacy",
+          "types": [
+            "class",
+            "feat",
+            "subclass"
+          ]
+        }
+      }
+    },
+    {
+      "name": "cleric-2014",
+      "label": "Cleric (2014)",
+      "path": "packs/cleric-2014",
+      "type": "Item",
+      "system": "dnd5e",
+      "flags": {
+        "dnd5e": {
+          "rulesVersion": "legacy",
+          "types": [
+            "class",
+            "feat",
+            "subclass"
+          ]
+        }
+      }
+    },
+    {
+      "name": "druid-2014",
+      "label": "Druid (2014)",
+      "path": "packs/druid-2014",
+      "type": "Item",
+      "system": "dnd5e",
+      "flags": {
+        "dnd5e": {
+          "rulesVersion": "legacy",
+          "types": [
+            "class",
+            "feat",
+            "subclass"
+          ]
+        }
+      }
+    },
+    {
+      "name": "fighter-2014",
+      "label": "Fighter (2014)",
+      "path": "packs/fighter-2014",
+      "type": "Item",
+      "system": "dnd5e",
+      "flags": {
+        "dnd5e": {
+          "rulesVersion": "legacy",
+          "types": [
+            "class",
+            "feat",
+            "subclass"
+          ]
+        }
+      }
+    },
+    {
+      "name": "ranger-2014",
+      "label": "Ranger (2014)",
+      "path": "packs/ranger-2014",
+      "type": "Item",
+      "system": "dnd5e",
+      "flags": {
+        "dnd5e": {
+          "rulesVersion": "legacy",
+          "types": [
+            "class",
+            "feat",
+            "subclass"
+          ]
+        }
+      }
+    },
+    {
+      "name": "rogue-2014",
+      "label": "Rogue (2014)",
+      "path": "packs/rogue-2014",
+      "type": "Item",
+      "system": "dnd5e",
+      "flags": {
+        "dnd5e": {
+          "rulesVersion": "legacy",
+          "types": [
+            "class",
+            "feat",
+            "subclass"
+          ]
+        }
+      }
+    },
+    {
+      "name": "sorcerer-2014",
+      "label": "Sorcerer (2014)",
+      "path": "packs/sorcerer-2014",
+      "type": "Item",
+      "system": "dnd5e",
+      "flags": {
+        "dnd5e": {
+          "rulesVersion": "legacy",
+          "types": [
+            "class",
+            "feat",
+            "subclass"
+          ]
+        }
+      }
+    },
+    {
+      "name": "warlock-2014",
+      "label": "Warlock (2014)",
+      "path": "packs/warlock-2014",
+      "type": "Item",
+      "system": "dnd5e",
+      "flags": {
+        "dnd5e": {
+          "rulesVersion": "legacy",
+          "types": [
+            "class",
+            "feat",
+            "subclass"
+          ]
+        }
+      }
+    },
+    {
+      "name": "wizard-2014",
+      "label": "Wizard (2014)",
+      "path": "packs/wizard-2014",
+      "type": "Item",
+      "system": "dnd5e",
+      "flags": {
+        "dnd5e": {
+          "rulesVersion": "legacy",
+          "types": [
+            "class",
+            "feat",
+            "subclass"
           ]
         }
       }

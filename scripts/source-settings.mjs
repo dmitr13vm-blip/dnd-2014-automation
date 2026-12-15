@@ -52,8 +52,8 @@ function registerMenu() {
         on: tr("Select all", "Выбрать все"), off: tr("Clear all", "Снять все"),
         hint: tr("Turning a book or group off preserves individual selections. Already assigned ability scores and proficiencies are retained.",
           "Отключение книги или группы сохраняет галочки внутри неё. Уже распределённые характеристики и владения останутся у персонажей."),
-        classesHint: tr("Only barbarian, monk and paladin are bundled. Other classes require compatible 2014 features.",
-          "В модуле есть варвар, монах и паладин. Для остальных классов нужны совместимые умения 2014 года.")
+        classesHint: tr("All 13 classes use the 2014 rules. The artificer requires TCE.",
+          "Все 13 классов используют правила 2014 года. Для изобретателя требуется TCE.")
       };
     }
     _onRender(context, options) {

@@ -851,6 +851,7 @@
         "effects": "Effects only"
       },
       "SectionsById": {
+        "classes": "Other 2014 classes",
         "paladin": "Paladin features",
         "spells": "Spell automation",
         "weapons": "Weapon attacks and damage",

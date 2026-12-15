@@ -1,0 +1,2034 @@
+{
+  "abi-dalzims-horrid-wilting": [
+    "sorcerer wizard",
+    ""
+  ],
+  "absorb-elements": [
+    "artificer druid ranger sorcerer wizard",
+    ""
+  ],
+  "acid-splash": [
+    "artificer sorcerer wizard",
+    ""
+  ],
+  "aganazzars-scorcher": [
+    "sorcerer wizard",
+    ""
+  ],
+  "aid": [
+    "artificer cleric paladin",
+    "bard ranger"
+  ],
+  "air-bubble": [
+    "artificer druid ranger sorcerer wizard",
+    ""
+  ],
+  "alarm": [
+    "artificer ranger wizard",
+    ""
+  ],
+  "alter-self": [
+    "artificer sorcerer wizard",
+    ""
+  ],
+  "animal-friendship": [
+    "bard druid ranger",
+    ""
+  ],
+  "animal-messenger": [
+    "bard druid ranger",
+    ""
+  ],
+  "animal-shapes": [
+    "druid",
+    ""
+  ],
+  "animate-dead": [
+    "cleric wizard",
+    ""
+  ],
+  "animate-objects": [
+    "artificer bard sorcerer wizard",
+    ""
+  ],
+  "antagonize": [
+    "bard sorcerer warlock wizard",
+    ""
+  ],
+  "antilife-shell": [
+    "druid",
+    ""
+  ],
+  "antimagic-field": [
+    "cleric wizard",
+    ""
+  ],
+  "antipathy-sympathy": [
+    "druid wizard",
+    "bard"
+  ],
+  "arcane-eye": [
+    "artificer wizard",
+    ""
+  ],
+  "arcane-gate": [
+    "sorcerer warlock wizard",
+    ""
+  ],
+  "arcane-lock": [
+    "artificer wizard",
+    ""
+  ],
+  "armor-of-agathys": [
+    "warlock",
+    ""
+  ],
+  "arms-of-hadar": [
+    "warlock",
+    ""
+  ],
+  "ashardalons-stride": [
+    "artificer ranger sorcerer wizard",
+    ""
+  ],
+  "astral-projection": [
+    "cleric monk warlock wizard",
+    ""
+  ],
+  "augury": [
+    "cleric",
+    "druid wizard"
+  ],
+  "aura-of-life": [
+    "paladin",
+    "cleric"
+  ],
+  "aura-of-purity": [
+    "paladin",
+    "cleric"
+  ],
+  "aura-of-vitality": [
+    "paladin",
+    "cleric druid"
+  ],
+  "awaken": [
+    "bard druid",
+    ""
+  ],
+  "bane": [
+    "bard cleric",
+    ""
+  ],
+  "banishing-smite": [
+    "paladin",
+    ""
+  ],
+  "banishment": [
+    "cleric paladin sorcerer warlock wizard",
+    ""
+  ],
+  "barkskin": [
+    "druid ranger",
+    ""
+  ],
+  "beacon-of-hope": [
+    "cleric",
+    ""
+  ],
+  "beast-bond": [
+    "druid ranger",
+    ""
+  ],
+  "beast-sense": [
+    "druid ranger",
+    ""
+  ],
+  "bestow-curse": [
+    "bard cleric wizard",
+    ""
+  ],
+  "bigbys-hand": [
+    "artificer wizard",
+    "sorcerer"
+  ],
+  "blade-barrier": [
+    "cleric",
+    ""
+  ],
+  "blade-of-disaster": [
+    "",
+    "sorcerer warlock wizard"
+  ],
+  "blade-ward": [
+    "bard sorcerer warlock wizard",
+    ""
+  ],
+  "bless": [
+    "cleric paladin",
+    ""
+  ],
+  "blight": [
+    "druid sorcerer warlock wizard",
+    ""
+  ],
+  "blinding-smite": [
+    "paladin",
+    ""
+  ],
+  "blindness-deafness": [
+    "bard cleric sorcerer wizard",
+    ""
+  ],
+  "blink": [
+    "artificer sorcerer wizard",
+    ""
+  ],
+  "blur": [
+    "artificer sorcerer wizard",
+    ""
+  ],
+  "bones-of-the-earth": [
+    "druid",
+    ""
+  ],
+  "booming-blade": [
+    "artificer sorcerer warlock wizard",
+    ""
+  ],
+  "borrowed-knowledge": [
+    "bard cleric warlock wizard",
+    ""
+  ],
+  "branding-smite": [
+    "paladin",
+    ""
+  ],
+  "burning-hands": [
+    "sorcerer wizard",
+    ""
+  ],
+  "call-lightning": [
+    "druid",
+    ""
+  ],
+  "calm-emotions": [
+    "bard cleric",
+    ""
+  ],
+  "catapult": [
+    "artificer sorcerer wizard",
+    ""
+  ],
+  "catnap": [
+    "artificer bard sorcerer wizard",
+    ""
+  ],
+  "cause-fear": [
+    "warlock wizard",
+    ""
+  ],
+  "ceremony": [
+    "cleric paladin",
+    ""
+  ],
+  "chain-lightning": [
+    "sorcerer wizard",
+    ""
+  ],
+  "chaos-bolt": [
+    "sorcerer",
+    ""
+  ],
+  "charm-monster": [
+    "bard druid sorcerer warlock wizard",
+    ""
+  ],
+  "charm-person": [
+    "bard druid sorcerer warlock wizard",
+    ""
+  ],
+  "chill-touch": [
+    "sorcerer warlock wizard",
+    ""
+  ],
+  "chromatic-orb": [
+    "sorcerer wizard",
+    ""
+  ],
+  "circle-of-death": [
+    "sorcerer warlock wizard",
+    ""
+  ],
+  "circle-of-power": [
+    "paladin",
+    ""
+  ],
+  "clairvoyance": [
+    "bard cleric sorcerer wizard",
+    ""
+  ],
+  "clone": [
+    "wizard",
+    ""
+  ],
+  "cloud-of-daggers": [
+    "bard sorcerer warlock wizard",
+    ""
+  ],
+  "cloudkill": [
+    "sorcerer wizard",
+    ""
+  ],
+  "color-spray": [
+    "sorcerer wizard",
+    "bard"
+  ],
+  "command": [
+    "cleric paladin",
+    "bard"
+  ],
+  "commune": [
+    "cleric",
+    ""
+  ],
+  "commune-with-nature": [
+    "druid ranger",
+    ""
+  ],
+  "compelled-duel": [
+    "paladin",
+    ""
+  ],
+  "comprehend-languages": [
+    "bard sorcerer warlock wizard",
+    ""
+  ],
+  "compulsion": [
+    "bard",
+    ""
+  ],
+  "cone-of-cold": [
+    "sorcerer wizard",
+    "druid"
+  ],
+  "confusion": [
+    "bard druid sorcerer wizard",
+    ""
+  ],
+  "conjure-animals": [
+    "druid ranger",
+    ""
+  ],
+  "conjure-barrage": [
+    "ranger",
+    ""
+  ],
+  "conjure-celestial": [
+    "cleric",
+    ""
+  ],
+  "conjure-elemental": [
+    "druid wizard",
+    ""
+  ],
+  "conjure-fey": [
+    "druid warlock",
+    ""
+  ],
+  "conjure-minor-elementals": [
+    "druid wizard",
+    ""
+  ],
+  "conjure-volley": [
+    "ranger",
+    ""
+  ],
+  "conjure-woodland-beings": [
+    "druid ranger",
+    ""
+  ],
+  "contact-other-plane": [
+    "warlock wizard",
+    ""
+  ],
+  "contagion": [
+    "cleric druid",
+    ""
+  ],
+  "contingency": [
+    "wizard",
+    ""
+  ],
+  "continual-flame": [
+    "artificer cleric wizard",
+    "druid"
+  ],
+  "control-flames": [
+    "druid sorcerer wizard",
+    ""
+  ],
+  "control-water": [
+    "cleric druid wizard",
+    ""
+  ],
+  "control-weather": [
+    "cleric druid wizard",
+    ""
+  ],
+  "control-winds": [
+    "druid sorcerer wizard",
+    ""
+  ],
+  "cordon-of-arrows": [
+    "ranger",
+    ""
+  ],
+  "counterspell": [
+    "sorcerer warlock wizard",
+    ""
+  ],
+  "create-bonfire": [
+    "artificer druid sorcerer warlock wizard",
+    ""
+  ],
+  "create-food-and-water": [
+    "artificer cleric paladin",
+    ""
+  ],
+  "create-homunculus": [
+    "wizard",
+    ""
+  ],
+  "create-magen": [
+    "wizard",
+    ""
+  ],
+  "create-or-destroy-water": [
+    "cleric druid",
+    ""
+  ],
+  "create-spelljamming-helm": [
+    "artificer wizard",
+    ""
+  ],
+  "create-undead": [
+    "cleric warlock wizard",
+    ""
+  ],
+  "creation": [
+    "artificer sorcerer wizard",
+    ""
+  ],
+  "crown-of-madness": [
+    "bard sorcerer warlock wizard",
+    ""
+  ],
+  "crown-of-stars": [
+    "sorcerer warlock wizard",
+    ""
+  ],
+  "crusaders-mantle": [
+    "paladin",
+    ""
+  ],
+  "cure-wounds": [
+    "artificer bard cleric druid paladin ranger",
+    ""
+  ],
+  "dancing-lights": [
+    "artificer bard sorcerer wizard",
+    ""
+  ],
+  "danse-macabre": [
+    "warlock wizard",
+    ""
+  ],
+  "darkness": [
+    "sorcerer warlock wizard",
+    ""
+  ],
+  "darkvision": [
+    "artificer druid ranger sorcerer wizard",
+    ""
+  ],
+  "dawn": [
+    "cleric wizard",
+    ""
+  ],
+  "daylight": [
+    "cleric druid paladin ranger sorcerer",
+    ""
+  ],
+  "death-ward": [
+    "cleric paladin",
+    ""
+  ],
+  "delayed-blast-fireball": [
+    "sorcerer wizard",
+    ""
+  ],
+  "demiplane": [
+    "warlock wizard",
+    "sorcerer"
+  ],
+  "destructive-wave": [
+    "paladin",
+    ""
+  ],
+  "detect-evil-and-good": [
+    "cleric paladin",
+    ""
+  ],
+  "detect-magic": [
+    "artificer bard cleric druid paladin ranger sorcerer wizard",
+    ""
+  ],
+  "detect-poison-and-disease": [
+    "cleric druid paladin ranger",
+    ""
+  ],
+  "detect-thoughts": [
+    "bard sorcerer wizard",
+    ""
+  ],
+  "dimension-door": [
+    "bard sorcerer warlock wizard",
+    ""
+  ],
+  "disguise-self": [
+    "artificer bard sorcerer wizard",
+    ""
+  ],
+  "disintegrate": [
+    "sorcerer wizard",
+    ""
+  ],
+  "dispel-evil-and-good": [
+    "cleric paladin",
+    ""
+  ],
+  "dispel-magic": [
+    "artificer bard cleric druid paladin sorcerer warlock wizard",
+    ""
+  ],
+  "dissonant-whispers": [
+    "bard",
+    ""
+  ],
+  "distort-value": [
+    "bard sorcerer warlock wizard",
+    ""
+  ],
+  "divination": [
+    "cleric",
+    "druid wizard"
+  ],
+  "divine-favor": [
+    "paladin",
+    ""
+  ],
+  "divine-word": [
+    "cleric",
+    ""
+  ],
+  "dominate-beast": [
+    "druid sorcerer",
+    "ranger"
+  ],
+  "dominate-monster": [
+    "bard sorcerer warlock wizard",
+    ""
+  ],
+  "dominate-person": [
+    "bard sorcerer wizard",
+    ""
+  ],
+  "draconic-transformation": [
+    "druid sorcerer wizard",
+    ""
+  ],
+  "dragons-breath": [
+    "sorcerer wizard",
+    ""
+  ],
+  "drawmijs-instant-summons": [
+    "wizard",
+    ""
+  ],
+  "dream": [
+    "bard warlock wizard",
+    ""
+  ],
+  "dream-of-the-blue-veil": [
+    "",
+    "bard sorcerer warlock wizard"
+  ],
+  "druid-grove": [
+    "druid",
+    ""
+  ],
+  "druidcraft": [
+    "druid",
+    ""
+  ],
+  "dust-devil": [
+    "druid sorcerer wizard",
+    ""
+  ],
+  "earth-tremor": [
+    "bard druid sorcerer wizard",
+    ""
+  ],
+  "earthbind": [
+    "druid sorcerer warlock wizard",
+    ""
+  ],
+  "earthquake": [
+    "cleric druid sorcerer",
+    ""
+  ],
+  "eldritch-blast": [
+    "warlock",
+    ""
+  ],
+  "elemental-bane": [
+    "artificer druid warlock wizard",
+    ""
+  ],
+  "elemental-weapon": [
+    "artificer paladin",
+    "druid ranger"
+  ],
+  "enemies-abound": [
+    "bard sorcerer warlock wizard",
+    ""
+  ],
+  "enervation": [
+    "sorcerer warlock wizard",
+    ""
+  ],
+  "enhance-ability": [
+    "artificer bard cleric druid sorcerer",
+    "ranger wizard"
+  ],
+  "enlarge-reduce": [
+    "artificer sorcerer wizard",
+    "bard druid"
+  ],
+  "ensnaring-strike": [
+    "ranger",
+    ""
+  ],
+  "entangle": [
+    "druid",
+    "ranger"
+  ],
+  "enthrall": [
+    "bard warlock",
+    ""
+  ],
+  "erupting-earth": [
+    "druid sorcerer wizard",
+    ""
+  ],
+  "etherealness": [
+    "bard cleric sorcerer warlock wizard",
+    ""
+  ],
+  "evards-black-tentacles": [
+    "wizard",
+    ""
+  ],
+  "expeditious-retreat": [
+    "artificer sorcerer warlock wizard",
+    ""
+  ],
+  "eyebite": [
+    "bard sorcerer warlock wizard",
+    ""
+  ],
+  "fabricate": [
+    "artificer wizard",
+    ""
+  ],
+  "faerie-fire": [
+    "artificer bard druid",
+    ""
+  ],
+  "false-life": [
+    "artificer sorcerer wizard",
+    ""
+  ],
+  "far-step": [
+    "sorcerer warlock wizard",
+    ""
+  ],
+  "fast-friends": [
+    "bard cleric wizard",
+    ""
+  ],
+  "fear": [
+    "bard sorcerer warlock wizard",
+    ""
+  ],
+  "feather-fall": [
+    "artificer bard sorcerer wizard",
+    ""
+  ],
+  "feeblemind": [
+    "bard druid warlock wizard",
+    ""
+  ],
+  "feign-death": [
+    "bard cleric druid wizard",
+    ""
+  ],
+  "find-familiar": [
+    "wizard",
+    ""
+  ],
+  "find-greater-steed": [
+    "paladin",
+    ""
+  ],
+  "find-steed": [
+    "paladin",
+    ""
+  ],
+  "find-the-path": [
+    "bard cleric druid",
+    ""
+  ],
+  "find-traps": [
+    "cleric druid ranger",
+    ""
+  ],
+  "finger-of-death": [
+    "sorcerer warlock wizard",
+    ""
+  ],
+  "fire-bolt": [
+    "artificer sorcerer wizard",
+    ""
+  ],
+  "fire-shield": [
+    "wizard",
+    "druid sorcerer"
+  ],
+  "fire-storm": [
+    "cleric druid sorcerer",
+    ""
+  ],
+  "fireball": [
+    "sorcerer wizard",
+    ""
+  ],
+  "fizbans-platinum-shield": [
+    "sorcerer wizard",
+    ""
+  ],
+  "flame-arrows": [
+    "artificer druid ranger sorcerer wizard",
+    ""
+  ],
+  "flame-blade": [
+    "druid",
+    "sorcerer"
+  ],
+  "flame-strike": [
+    "cleric",
+    ""
+  ],
+  "flaming-sphere": [
+    "druid wizard",
+    "sorcerer"
+  ],
+  "flesh-to-stone": [
+    "warlock wizard",
+    "druid sorcerer"
+  ],
+  "flock-of-familiars": [
+    "warlock wizard",
+    ""
+  ],
+  "fly": [
+    "artificer sorcerer warlock wizard",
+    ""
+  ],
+  "fog-cloud": [
+    "druid ranger sorcerer wizard",
+    ""
+  ],
+  "forbiddance": [
+    "cleric",
+    ""
+  ],
+  "forcecage": [
+    "bard warlock wizard",
+    ""
+  ],
+  "foresight": [
+    "bard druid warlock wizard",
+    ""
+  ],
+  "freedom-of-movement": [
+    "artificer bard cleric druid ranger",
+    ""
+  ],
+  "friends": [
+    "bard sorcerer warlock wizard",
+    ""
+  ],
+  "frost-fingers": [
+    "wizard",
+    ""
+  ],
+  "frostbite": [
+    "artificer druid sorcerer warlock wizard",
+    ""
+  ],
+  "galders-speedy-courier": [
+    "warlock wizard",
+    ""
+  ],
+  "galders-tower": [
+    "wizard",
+    ""
+  ],
+  "gaseous-form": [
+    "sorcerer warlock wizard",
+    ""
+  ],
+  "gate": [
+    "cleric sorcerer wizard",
+    "warlock"
+  ],
+  "gate-seal": [
+    "sorcerer warlock wizard",
+    ""
+  ],
+  "geas": [
+    "bard cleric druid paladin wizard",
+    ""
+  ],
+  "gentle-repose": [
+    "cleric wizard",
+    "paladin"
+  ],
+  "giant-insect": [
+    "druid",
+    ""
+  ],
+  "gift-of-gab": [
+    "bard wizard",
+    ""
+  ],
+  "glibness": [
+    "bard warlock",
+    ""
+  ],
+  "globe-of-invulnerability": [
+    "sorcerer wizard",
+    ""
+  ],
+  "glyph-of-warding": [
+    "artificer bard cleric wizard",
+    ""
+  ],
+  "goodberry": [
+    "druid ranger",
+    ""
+  ],
+  "grasping-vine": [
+    "druid ranger",
+    ""
+  ],
+  "grease": [
+    "artificer wizard",
+    "sorcerer"
+  ],
+  "greater-invisibility": [
+    "bard sorcerer wizard",
+    ""
+  ],
+  "greater-restoration": [
+    "artificer bard cleric druid",
+    "ranger"
+  ],
+  "green-flame-blade": [
+    "artificer sorcerer warlock wizard",
+    ""
+  ],
+  "guardian-of-faith": [
+    "cleric",
+    ""
+  ],
+  "guardian-of-nature": [
+    "druid ranger",
+    ""
+  ],
+  "guards-and-wards": [
+    "bard wizard",
+    ""
+  ],
+  "guidance": [
+    "artificer cleric druid",
+    ""
+  ],
+  "guiding-bolt": [
+    "cleric",
+    ""
+  ],
+  "gust": [
+    "druid sorcerer wizard",
+    ""
+  ],
+  "gust-of-wind": [
+    "druid sorcerer wizard",
+    "ranger"
+  ],
+  "hail-of-thorns": [
+    "ranger",
+    ""
+  ],
+  "hallow": [
+    "cleric",
+    ""
+  ],
+  "hallucinatory-terrain": [
+    "bard druid warlock wizard",
+    ""
+  ],
+  "harm": [
+    "cleric",
+    ""
+  ],
+  "haste": [
+    "artificer sorcerer wizard",
+    ""
+  ],
+  "heal": [
+    "cleric druid",
+    ""
+  ],
+  "healing-spirit": [
+    "druid ranger",
+    ""
+  ],
+  "healing-word": [
+    "bard cleric druid",
+    ""
+  ],
+  "heat-metal": [
+    "artificer bard druid",
+    ""
+  ],
+  "hellish-rebuke": [
+    "warlock",
+    ""
+  ],
+  "heroes-feast": [
+    "cleric druid",
+    "bard"
+  ],
+  "heroism": [
+    "bard paladin",
+    ""
+  ],
+  "hex": [
+    "warlock",
+    ""
+  ],
+  "hold-monster": [
+    "bard sorcerer warlock wizard",
+    ""
+  ],
+  "hold-person": [
+    "bard cleric druid sorcerer warlock wizard",
+    ""
+  ],
+  "holy-aura": [
+    "cleric",
+    ""
+  ],
+  "holy-weapon": [
+    "cleric paladin",
+    ""
+  ],
+  "hunger-of-hadar": [
+    "warlock",
+    ""
+  ],
+  "hunters-mark": [
+    "ranger",
+    ""
+  ],
+  "hypnotic-pattern": [
+    "bard sorcerer warlock wizard",
+    ""
+  ],
+  "ice-knife": [
+    "druid sorcerer wizard",
+    ""
+  ],
+  "ice-storm": [
+    "druid sorcerer wizard",
+    ""
+  ],
+  "identify": [
+    "artificer bard wizard",
+    ""
+  ],
+  "illusory-dragon": [
+    "wizard",
+    ""
+  ],
+  "illusory-script": [
+    "bard warlock wizard",
+    ""
+  ],
+  "immolation": [
+    "sorcerer wizard",
+    ""
+  ],
+  "imprisonment": [
+    "warlock wizard",
+    ""
+  ],
+  "incendiary-cloud": [
+    "sorcerer wizard",
+    "druid"
+  ],
+  "incite-greed": [
+    "cleric sorcerer warlock wizard",
+    ""
+  ],
+  "infernal-calling": [
+    "warlock wizard",
+    ""
+  ],
+  "infestation": [
+    "druid sorcerer warlock wizard",
+    ""
+  ],
+  "inflict-wounds": [
+    "cleric",
+    ""
+  ],
+  "insect-plague": [
+    "cleric druid sorcerer",
+    ""
+  ],
+  "intellect-fortress": [
+    "artificer",
+    "bard sorcerer warlock wizard"
+  ],
+  "investiture-of-flame": [
+    "druid sorcerer warlock wizard",
+    ""
+  ],
+  "investiture-of-ice": [
+    "druid sorcerer warlock wizard",
+    ""
+  ],
+  "investiture-of-stone": [
+    "druid sorcerer warlock wizard",
+    ""
+  ],
+  "investiture-of-wind": [
+    "druid sorcerer warlock wizard",
+    ""
+  ],
+  "invisibility": [
+    "artificer bard sorcerer warlock wizard",
+    ""
+  ],
+  "invulnerability": [
+    "wizard",
+    ""
+  ],
+  "jims-glowing-coin": [
+    "wizard",
+    ""
+  ],
+  "jims-magic-missile": [
+    "wizard",
+    ""
+  ],
+  "jump": [
+    "artificer druid ranger sorcerer wizard",
+    ""
+  ],
+  "kinetic-jaunt": [
+    "artificer bard sorcerer wizard",
+    ""
+  ],
+  "knock": [
+    "bard sorcerer wizard",
+    ""
+  ],
+  "legend-lore": [
+    "bard cleric wizard",
+    ""
+  ],
+  "leomunds-secret-chest": [
+    "artificer wizard",
+    ""
+  ],
+  "leomunds-tiny-hut": [
+    "bard wizard",
+    ""
+  ],
+  "lesser-restoration": [
+    "artificer bard cleric druid paladin ranger",
+    ""
+  ],
+  "levitate": [
+    "artificer sorcerer wizard",
+    ""
+  ],
+  "life-transference": [
+    "cleric wizard",
+    ""
+  ],
+  "light": [
+    "artificer bard cleric sorcerer wizard",
+    ""
+  ],
+  "lightning-arrow": [
+    "ranger",
+    ""
+  ],
+  "lightning-bolt": [
+    "sorcerer wizard",
+    ""
+  ],
+  "lightning-lure": [
+    "artificer sorcerer warlock wizard",
+    ""
+  ],
+  "locate-animals-or-plants": [
+    "bard druid ranger",
+    ""
+  ],
+  "locate-creature": [
+    "bard cleric druid paladin ranger wizard",
+    ""
+  ],
+  "locate-object": [
+    "bard cleric druid paladin ranger wizard",
+    ""
+  ],
+  "longstrider": [
+    "artificer bard druid ranger wizard",
+    ""
+  ],
+  "maddening-darkness": [
+    "warlock wizard",
+    ""
+  ],
+  "maelstrom": [
+    "druid",
+    ""
+  ],
+  "mage-armor": [
+    "sorcerer wizard",
+    ""
+  ],
+  "mage-hand": [
+    "artificer bard sorcerer warlock wizard",
+    ""
+  ],
+  "magic-circle": [
+    "cleric paladin warlock wizard",
+    ""
+  ],
+  "magic-jar": [
+    "wizard",
+    ""
+  ],
+  "magic-missile": [
+    "sorcerer wizard",
+    ""
+  ],
+  "magic-mouth": [
+    "artificer bard wizard",
+    ""
+  ],
+  "magic-stone": [
+    "artificer druid warlock",
+    ""
+  ],
+  "magic-weapon": [
+    "artificer paladin wizard",
+    "ranger sorcerer"
+  ],
+  "major-image": [
+    "bard sorcerer warlock wizard",
+    ""
+  ],
+  "mass-cure-wounds": [
+    "bard cleric druid",
+    ""
+  ],
+  "mass-heal": [
+    "cleric",
+    ""
+  ],
+  "mass-healing-word": [
+    "cleric",
+    "bard"
+  ],
+  "mass-polymorph": [
+    "bard sorcerer wizard",
+    ""
+  ],
+  "mass-suggestion": [
+    "bard sorcerer warlock wizard",
+    ""
+  ],
+  "maximilians-earthen-grasp": [
+    "sorcerer wizard",
+    ""
+  ],
+  "maze": [
+    "wizard",
+    ""
+  ],
+  "meld-into-stone": [
+    "cleric druid",
+    "ranger"
+  ],
+  "melfs-acid-arrow": [
+    "wizard",
+    ""
+  ],
+  "melfs-minute-meteors": [
+    "sorcerer wizard",
+    ""
+  ],
+  "mending": [
+    "artificer bard cleric druid sorcerer wizard",
+    ""
+  ],
+  "mental-prison": [
+    "sorcerer warlock wizard",
+    ""
+  ],
+  "message": [
+    "artificer bard sorcerer wizard",
+    ""
+  ],
+  "meteor-swarm": [
+    "sorcerer wizard",
+    ""
+  ],
+  "mighty-fortress": [
+    "wizard",
+    ""
+  ],
+  "mind-blank": [
+    "bard wizard",
+    ""
+  ],
+  "mind-sliver": [
+    "",
+    "sorcerer warlock wizard"
+  ],
+  "mind-spike": [
+    "sorcerer warlock wizard",
+    ""
+  ],
+  "minor-illusion": [
+    "bard sorcerer warlock wizard",
+    ""
+  ],
+  "mirage-arcane": [
+    "bard druid wizard",
+    ""
+  ],
+  "mirror-image": [
+    "sorcerer warlock wizard",
+    "bard"
+  ],
+  "mislead": [
+    "bard wizard",
+    "warlock"
+  ],
+  "misty-step": [
+    "sorcerer warlock wizard",
+    ""
+  ],
+  "modify-memory": [
+    "bard wizard",
+    ""
+  ],
+  "mold-earth": [
+    "druid sorcerer wizard",
+    ""
+  ],
+  "moonbeam": [
+    "druid",
+    ""
+  ],
+  "mordenkainens-faithful-hound": [
+    "artificer wizard",
+    ""
+  ],
+  "mordenkainens-magnificent-mansion": [
+    "bard wizard",
+    ""
+  ],
+  "mordenkainens-private-sanctum": [
+    "artificer wizard",
+    ""
+  ],
+  "mordenkainens-sword": [
+    "bard wizard",
+    ""
+  ],
+  "motivational-speech": [
+    "bard cleric",
+    ""
+  ],
+  "move-earth": [
+    "druid sorcerer wizard",
+    ""
+  ],
+  "nathairs-mischief": [
+    "bard sorcerer wizard",
+    ""
+  ],
+  "negative-energy-flood": [
+    "warlock wizard",
+    ""
+  ],
+  "nondetection": [
+    "bard ranger wizard",
+    ""
+  ],
+  "nystuls-magic-aura": [
+    "wizard",
+    ""
+  ],
+  "otilukes-freezing-sphere": [
+    "wizard",
+    "sorcerer"
+  ],
+  "otilukes-resilient-sphere": [
+    "artificer wizard",
+    ""
+  ],
+  "ottos-irresistible-dance": [
+    "bard wizard",
+    ""
+  ],
+  "pass-without-trace": [
+    "druid ranger",
+    ""
+  ],
+  "passwall": [
+    "wizard",
+    ""
+  ],
+  "phantasmal-force": [
+    "bard sorcerer wizard",
+    ""
+  ],
+  "phantasmal-killer": [
+    "wizard",
+    "bard"
+  ],
+  "phantom-steed": [
+    "wizard",
+    ""
+  ],
+  "planar-ally": [
+    "cleric",
+    ""
+  ],
+  "planar-binding": [
+    "bard cleric druid wizard",
+    "warlock"
+  ],
+  "plane-shift": [
+    "cleric druid sorcerer warlock wizard",
+    ""
+  ],
+  "plant-growth": [
+    "bard druid ranger",
+    ""
+  ],
+  "poison-spray": [
+    "artificer druid sorcerer warlock wizard",
+    ""
+  ],
+  "polymorph": [
+    "bard druid sorcerer wizard",
+    ""
+  ],
+  "power-word-heal": [
+    "bard",
+    "cleric"
+  ],
+  "power-word-kill": [
+    "bard sorcerer warlock wizard",
+    ""
+  ],
+  "power-word-pain": [
+    "sorcerer warlock wizard",
+    ""
+  ],
+  "power-word-stun": [
+    "bard sorcerer warlock wizard",
+    ""
+  ],
+  "prayer-of-healing": [
+    "cleric",
+    "paladin"
+  ],
+  "prestidigitation": [
+    "artificer bard sorcerer warlock wizard",
+    ""
+  ],
+  "primal-savagery": [
+    "druid",
+    ""
+  ],
+  "primordial-ward": [
+    "druid",
+    ""
+  ],
+  "prismatic-spray": [
+    "sorcerer wizard",
+    "bard"
+  ],
+  "prismatic-wall": [
+    "wizard",
+    "bard"
+  ],
+  "produce-flame": [
+    "druid",
+    ""
+  ],
+  "programmed-illusion": [
+    "bard wizard",
+    ""
+  ],
+  "project-image": [
+    "bard wizard",
+    ""
+  ],
+  "protection-from-energy": [
+    "artificer cleric druid ranger sorcerer wizard",
+    ""
+  ],
+  "protection-from-evil-and-good": [
+    "cleric paladin warlock wizard",
+    "druid"
+  ],
+  "protection-from-poison": [
+    "artificer cleric druid paladin ranger",
+    ""
+  ],
+  "psychic-scream": [
+    "bard sorcerer warlock wizard",
+    ""
+  ],
+  "purify-food-and-drink": [
+    "artificer cleric druid paladin",
+    ""
+  ],
+  "pyrotechnics": [
+    "artificer bard sorcerer wizard",
+    ""
+  ],
+  "raise-dead": [
+    "bard cleric paladin",
+    ""
+  ],
+  "rarys-telepathic-bond": [
+    "wizard",
+    "bard"
+  ],
+  "raulothims-psychic-lance": [
+    "bard sorcerer warlock wizard",
+    ""
+  ],
+  "ray-of-enfeeblement": [
+    "warlock wizard",
+    ""
+  ],
+  "ray-of-frost": [
+    "artificer sorcerer wizard",
+    ""
+  ],
+  "ray-of-sickness": [
+    "sorcerer wizard",
+    ""
+  ],
+  "regenerate": [
+    "bard cleric druid",
+    ""
+  ],
+  "reincarnate": [
+    "druid",
+    ""
+  ],
+  "remove-curse": [
+    "cleric paladin warlock wizard",
+    ""
+  ],
+  "resistance": [
+    "artificer cleric druid",
+    ""
+  ],
+  "resurrection": [
+    "bard cleric",
+    ""
+  ],
+  "reverse-gravity": [
+    "druid sorcerer wizard",
+    ""
+  ],
+  "revivify": [
+    "artificer cleric paladin",
+    "druid ranger"
+  ],
+  "rimes-binding-ice": [
+    "sorcerer wizard",
+    ""
+  ],
+  "rope-trick": [
+    "artificer wizard",
+    ""
+  ],
+  "sacred-flame": [
+    "cleric",
+    ""
+  ],
+  "sanctuary": [
+    "artificer cleric",
+    ""
+  ],
+  "scatter": [
+    "sorcerer warlock wizard",
+    ""
+  ],
+  "scorching-ray": [
+    "sorcerer wizard",
+    ""
+  ],
+  "scrying": [
+    "bard cleric druid warlock wizard",
+    ""
+  ],
+  "searing-smite": [
+    "paladin",
+    "ranger"
+  ],
+  "see-invisibility": [
+    "artificer bard sorcerer wizard",
+    ""
+  ],
+  "seeming": [
+    "bard sorcerer wizard",
+    ""
+  ],
+  "sending": [
+    "bard cleric wizard",
+    ""
+  ],
+  "sequester": [
+    "wizard",
+    ""
+  ],
+  "shadow-blade": [
+    "sorcerer warlock wizard",
+    ""
+  ],
+  "shadow-of-moil": [
+    "warlock",
+    ""
+  ],
+  "shape-water": [
+    "druid sorcerer wizard",
+    ""
+  ],
+  "shapechange": [
+    "druid wizard",
+    ""
+  ],
+  "shatter": [
+    "bard sorcerer warlock wizard",
+    ""
+  ],
+  "shield": [
+    "sorcerer wizard",
+    ""
+  ],
+  "shield-of-faith": [
+    "cleric paladin",
+    ""
+  ],
+  "shillelagh": [
+    "druid",
+    ""
+  ],
+  "shocking-grasp": [
+    "artificer sorcerer wizard",
+    ""
+  ],
+  "sickening-radiance": [
+    "sorcerer warlock wizard",
+    ""
+  ],
+  "silence": [
+    "bard cleric ranger",
+    ""
+  ],
+  "silent-image": [
+    "bard sorcerer wizard",
+    ""
+  ],
+  "silvery-barbs": [
+    "bard sorcerer wizard",
+    ""
+  ],
+  "simulacrum": [
+    "wizard",
+    ""
+  ],
+  "skill-empowerment": [
+    "artificer bard sorcerer wizard",
+    ""
+  ],
+  "skywrite": [
+    "artificer bard druid wizard",
+    ""
+  ],
+  "sleep": [
+    "bard sorcerer wizard",
+    ""
+  ],
+  "sleet-storm": [
+    "druid sorcerer wizard",
+    ""
+  ],
+  "slow": [
+    "sorcerer wizard",
+    "bard"
+  ],
+  "snare": [
+    "artificer druid ranger wizard",
+    ""
+  ],
+  "snillocs-snowball-swarm": [
+    "sorcerer wizard",
+    ""
+  ],
+  "soul-cage": [
+    "warlock wizard",
+    ""
+  ],
+  "spare-the-dying": [
+    "artificer cleric",
+    ""
+  ],
+  "speak-with-animals": [
+    "bard druid ranger",
+    ""
+  ],
+  "speak-with-dead": [
+    "bard cleric",
+    "wizard"
+  ],
+  "speak-with-plants": [
+    "bard druid ranger",
+    ""
+  ],
+  "spider-climb": [
+    "artificer sorcerer warlock wizard",
+    ""
+  ],
+  "spike-growth": [
+    "druid ranger",
+    ""
+  ],
+  "spirit-guardians": [
+    "cleric",
+    ""
+  ],
+  "spirit-of-death": [
+    "sorcerer warlock wizard",
+    ""
+  ],
+  "spirit-shroud": [
+    "",
+    "cleric paladin warlock wizard"
+  ],
+  "spiritual-weapon": [
+    "cleric",
+    ""
+  ],
+  "spray-of-cards": [
+    "bard sorcerer warlock wizard",
+    ""
+  ],
+  "staggering-smite": [
+    "paladin",
+    ""
+  ],
+  "steel-wind-strike": [
+    "ranger wizard",
+    ""
+  ],
+  "stinking-cloud": [
+    "bard sorcerer wizard",
+    ""
+  ],
+  "stone-shape": [
+    "artificer cleric druid wizard",
+    ""
+  ],
+  "stoneskin": [
+    "artificer druid ranger sorcerer wizard",
+    ""
+  ],
+  "storm-of-vengeance": [
+    "druid",
+    ""
+  ],
+  "storm-sphere": [
+    "sorcerer wizard",
+    ""
+  ],
+  "suggestion": [
+    "bard sorcerer warlock wizard",
+    ""
+  ],
+  "summon-aberration": [
+    "",
+    "warlock wizard"
+  ],
+  "summon-beast": [
+    "",
+    "druid ranger"
+  ],
+  "summon-celestial": [
+    "",
+    "cleric paladin"
+  ],
+  "summon-construct": [
+    "artificer",
+    "wizard"
+  ],
+  "summon-draconic-spirit": [
+    "druid sorcerer wizard",
+    ""
+  ],
+  "summon-elemental": [
+    "",
+    "druid ranger wizard"
+  ],
+  "summon-fey": [
+    "",
+    "druid ranger warlock wizard"
+  ],
+  "summon-fiend": [
+    "",
+    "warlock wizard"
+  ],
+  "summon-greater-demon": [
+    "warlock wizard",
+    ""
+  ],
+  "summon-lesser-demons": [
+    "warlock wizard",
+    ""
+  ],
+  "summon-shadowspawn": [
+    "",
+    "warlock wizard"
+  ],
+  "summon-undead": [
+    "",
+    "warlock wizard"
+  ],
+  "sunbeam": [
+    "druid sorcerer wizard",
+    "cleric"
+  ],
+  "sunburst": [
+    "druid sorcerer wizard",
+    "cleric"
+  ],
+  "swift-quiver": [
+    "ranger",
+    ""
+  ],
+  "sword-burst": [
+    "artificer sorcerer warlock wizard",
+    ""
+  ],
+  "symbol": [
+    "bard cleric wizard",
+    "druid"
+  ],
+  "synaptic-static": [
+    "bard sorcerer warlock wizard",
+    ""
+  ],
+  "tashas-caustic-brew": [
+    "artificer",
+    "sorcerer wizard"
+  ],
+  "tashas-hideous-laughter": [
+    "bard wizard",
+    ""
+  ],
+  "tashas-mind-whip": [
+    "",
+    "sorcerer wizard"
+  ],
+  "tashas-otherworldly-guise": [
+    "",
+    "sorcerer warlock wizard"
+  ],
+  "telekinesis": [
+    "sorcerer wizard",
+    ""
+  ],
+  "telepathy": [
+    "wizard",
+    ""
+  ],
+  "teleport": [
+    "bard sorcerer wizard",
+    ""
+  ],
+  "teleportation-circle": [
+    "bard sorcerer wizard",
+    "warlock"
+  ],
+  "temple-of-the-gods": [
+    "cleric",
+    ""
+  ],
+  "tensers-floating-disk": [
+    "wizard",
+    ""
+  ],
+  "tensers-transformation": [
+    "wizard",
+    ""
+  ],
+  "thaumaturgy": [
+    "cleric",
+    ""
+  ],
+  "thorn-whip": [
+    "artificer druid",
+    ""
+  ],
+  "thunder-step": [
+    "sorcerer warlock wizard",
+    ""
+  ],
+  "thunderclap": [
+    "artificer bard druid sorcerer warlock wizard",
+    ""
+  ],
+  "thunderous-smite": [
+    "paladin",
+    ""
+  ],
+  "thunderwave": [
+    "bard druid sorcerer wizard",
+    ""
+  ],
+  "tidal-wave": [
+    "druid sorcerer wizard",
+    ""
+  ],
+  "time-stop": [
+    "sorcerer wizard",
+    ""
+  ],
+  "tiny-servant": [
+    "artificer wizard",
+    ""
+  ],
+  "toll-the-dead": [
+    "cleric warlock wizard",
+    ""
+  ],
+  "tongues": [
+    "bard cleric sorcerer warlock wizard",
+    ""
+  ],
+  "transmute-rock": [
+    "artificer druid wizard",
+    ""
+  ],
+  "transport-via-plants": [
+    "druid",
+    ""
+  ],
+  "tree-stride": [
+    "druid ranger",
+    ""
+  ],
+  "true-polymorph": [
+    "bard warlock wizard",
+    ""
+  ],
+  "true-resurrection": [
+    "cleric druid",
+    ""
+  ],
+  "true-seeing": [
+    "bard cleric sorcerer warlock wizard",
+    ""
+  ],
+  "true-strike": [
+    "bard sorcerer warlock wizard",
+    ""
+  ],
+  "tsunami": [
+    "druid",
+    ""
+  ],
+  "unseen-servant": [
+    "bard warlock wizard",
+    ""
+  ],
+  "vampiric-touch": [
+    "warlock wizard",
+    "sorcerer"
+  ],
+  "vicious-mockery": [
+    "bard",
+    ""
+  ],
+  "vitriolic-sphere": [
+    "sorcerer wizard",
+    ""
+  ],
+  "vortex-warp": [
+    "artificer sorcerer wizard",
+    ""
+  ],
+  "wall-of-fire": [
+    "druid sorcerer wizard",
+    ""
+  ],
+  "wall-of-force": [
+    "wizard",
+    ""
+  ],
+  "wall-of-ice": [
+    "wizard",
+    ""
+  ],
+  "wall-of-light": [
+    "sorcerer warlock wizard",
+    ""
+  ],
+  "wall-of-sand": [
+    "wizard",
+    ""
+  ],
+  "wall-of-stone": [
+    "artificer druid sorcerer wizard",
+    ""
+  ],
+  "wall-of-thorns": [
+    "druid",
+    ""
+  ],
+  "wall-of-water": [
+    "druid sorcerer wizard",
+    ""
+  ],
+  "warding-bond": [
+    "cleric",
+    "paladin"
+  ],
+  "warding-wind": [
+    "bard druid sorcerer wizard",
+    ""
+  ],
+  "warp-sense": [
+    "sorcerer warlock wizard",
+    ""
+  ],
+  "water-breathing": [
+    "artificer druid ranger sorcerer wizard",
+    ""
+  ],
+  "water-walk": [
+    "artificer cleric druid ranger sorcerer",
+    ""
+  ],
+  "watery-sphere": [
+    "druid sorcerer wizard",
+    ""
+  ],
+  "web": [
+    "artificer sorcerer wizard",
+    ""
+  ],
+  "weird": [
+    "wizard",
+    "warlock"
+  ],
+  "whirlwind": [
+    "druid sorcerer wizard",
+    ""
+  ],
+  "wind-walk": [
+    "druid",
+    ""
+  ],
+  "wind-wall": [
+    "druid ranger",
+    ""
+  ],
+  "wish": [
+    "sorcerer wizard",
+    ""
+  ],
+  "witch-bolt": [
+    "sorcerer warlock wizard",
+    ""
+  ],
+  "wither-and-bloom": [
+    "druid sorcerer wizard",
+    ""
+  ],
+  "word-of-radiance": [
+    "cleric",
+    ""
+  ],
+  "word-of-recall": [
+    "cleric",
+    ""
+  ],
+  "wrath-of-nature": [
+    "druid ranger",
+    ""
+  ],
+  "wrathful-smite": [
+    "paladin",
+    ""
+  ],
+  "zephyr-strike": [
+    "ranger",
+    ""
+  ],
+  "zone-of-truth": [
+    "bard cleric paladin",
+    ""
+  ]
+}
