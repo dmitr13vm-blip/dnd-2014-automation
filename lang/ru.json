@@ -1,5 +1,9 @@
 {
   "DLA": {
+    "ClassDecisions": {
+      "class-defend": { "title": "Защитная реакция", "prompt": "Получаете {amount} урона. Потратить реакцию? {name}" },
+      "class-ward": { "title": "Магическая защита", "prompt": "Создать «{name}» до продолжительного отдыха?" }
+    },
     "UnsupportedRules": "D&D 2014 Automation требует систему D&D 5e с правилами 2014 года (Legacy).",
     "SpeciesDecisions": {
       "species-defend": {

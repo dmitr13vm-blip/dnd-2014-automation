@@ -1,4 +1,4 @@
-import { sourceAllowed } from "./sources.mjs";
+import { revisedDocument, sourceAllowed } from "./sources.mjs";
 import { local, warn } from "./paladin/foundry.mjs";
 
 const MODULE = "dnd-2014-automation";
@@ -16,7 +16,7 @@ async function choose(actor, name, groups) {
     const id = foundry.utils.randomID();
     const byUuid = new Map();
     for (const [value, doc] of choices) {
-      if (doc?.uuid && sourceAllowed(doc) && !byUuid.has(doc.uuid)) byUuid.set(doc.uuid, value);
+      if (doc?.uuid && !revisedDocument(doc) && sourceAllowed(doc) && !byUuid.has(doc.uuid)) byUuid.set(doc.uuid, value);
     }
     if (!byUuid.size) return warn("GearUnavailable");
     index.set(id, { key, byUuid });

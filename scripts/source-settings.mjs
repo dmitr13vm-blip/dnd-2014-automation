@@ -1,4 +1,4 @@
-import { books, feats, groups, registerBooks, groupEnabled, optionAllowed, policy, sourceAllowed, uuidAllowed, SOURCE_SETTING } from "./sources.mjs";
+import { bookAllowed, books, feats, groups, registerBooks, groupEnabled, optionAllowed, policy, sourceAllowed, uuidAllowed, officialLegacy, SOURCE_SETTING } from "./sources.mjs";
 import { contentLanguage } from "./content-language.mjs";
 
 const MODULE = "dnd-2014-automation";
@@ -36,7 +36,7 @@ function registerMenu() {
     async _prepareContext() {
       const current = policy();
       return {
-        books: Object.entries(books).map(([code, name]) => ({ code, name, checked: current.books?.[code] !== false })),
+        books: Object.entries(books).map(([code, name]) => ({ code, name, checked: bookAllowed(code,current) })),
         groups: Object.entries(groups).map(([group, [en, ru, options]]) => ({
           group, common: ["origin", "barbarian", "monk", "paladin", "ranger"].includes(group), name: tr(en, ru), checked: groupEnabled(group, current),
           options: Object.entries(options).map(([key, label]) => ({
@@ -125,7 +125,7 @@ export function registerSources(supported) {
       const indexFields = new Set([...(options.indexFields ?? []), "system.source", "system.identifier"]);
       const results = await fetch.call(this, documentClass, { ...options, indexFields });
       const rules = policy();
-      return results.filter(entry => sourceAllowed(entry, rules));
+      return results.filter(entry => officialLegacy(entry, undefined, rules));
     };
   });
   const reject = item => supported() && !sourceAllowed(item);

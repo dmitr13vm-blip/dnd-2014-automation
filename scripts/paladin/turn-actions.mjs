@@ -1,3 +1,4 @@
+import { revisedDocument } from "../sources.mjs";
 import { MODULE } from "./rules.mjs";
 import { enqueue, local, runOnce } from "./foundry.mjs";
 
@@ -70,7 +71,7 @@ function clearSpent(actor, combat, current) {
   }));
 }
 
-export function registerTurnActions() {
+export function registerTurnActions(supported=()=>true) {
   game.settings.register(MODULE, "trackTurnActions", {
     name: "DLA.Settings.TrackTurnActions.Name", hint: "DLA.Settings.TrackTurnActions.Hint",
     config: true, scope: "world", type: Boolean, default: true
@@ -84,14 +85,14 @@ export function registerTurnActions() {
     }
   });
   Hooks.on("dnd5e.postUseActivity", (activity, _usage, result) => {
-    if (activity.type === "attack" || activity.item.system.identifier === "counterspell"
+    if (!supported() || revisedDocument(activity.item) || activity.type === "attack" || activity.item.system.identifier === "counterspell"
       && activity.item.getFlag(MODULE, "paladinSpell") === false) return;
     void runOnce(`${activity.uuid}.record-use`, () => noteSpent(activity.actor, activity.activation?.type,
       result.message?.getAssociatedToken?.()));
   });
   Hooks.on("dnd5e.postRollAttack", (rolls, { subject }) => {
     const message = rolls[0]?.parent;
-    if (message?.author?.id !== game.user.id) return;
+    if (!supported() || revisedDocument(subject?.item) || message?.author?.id !== game.user.id) return;
     const override = message.getFlag(MODULE, "barbarianAttackActivation");
     const reaction = message.getFlag(MODULE, "paladinCounter") || message.getFlag(MODULE, "paladinOpportunity");
     const usage = message.getOriginatingMessage()?.getFlag(MODULE, "metamagic");
@@ -99,7 +100,7 @@ export function registerTurnActions() {
     void runOnce(`${message.id}.record-attack`, () => noteSpent(subject.actor, type, message.getAssociatedToken?.()));
   });
   Hooks.on("createChatMessage", message => {
-    if (!tracked() || !game.user.isActiveGM) return;
+    if (!supported() || !tracked() || !game.user.isActiveGM) return;
     const mark = message.getFlag(MODULE, "protectionUsed");
     const scene = message.getAssociatedToken?.()?.parent;
     if (!mark || !scene) return;
@@ -107,13 +108,13 @@ export function registerTurnActions() {
     if (protector) void runOnce(`${message.id}.record-protection`, () => noteSpent(protector.actor, "reaction", protector));
   });
   Hooks.on("combatTurnChange", (combat, previous, current) => {
-    if (!game.user.isActiveGM || !current?.round
+    if (!supported() || !game.user.isActiveGM || !current?.round
       || (previous?.combatantId === current.combatantId && previous.round === current.round)) return;
     const actor = combat.combatants.get(current.combatantId)?.actor;
     clearSpent(actor, combat, `${combat.id}.${current.round}.${current.combatantId}`);
   });
   const clean = combat => {
-    if (!game.user.isActiveGM) return;
+    if (!supported() || !game.user.isActiveGM) return;
     for (const entry of combat.combatants) clearSpent(entry.actor, combat);
   };
   Hooks.on("deleteCombat", clean);

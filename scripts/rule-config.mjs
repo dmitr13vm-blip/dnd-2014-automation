@@ -1,4 +1,4 @@
-import { sourceAllowed } from "./sources.mjs";
+import { revisedDocument, sourceAllowed } from "./sources.mjs";
 import { hasReplacement } from "./workflows/store.mjs";
 import { AUTOMATION_RULES } from "./automation-rules.mjs";
 
@@ -66,7 +66,8 @@ export function ruleValue(group, field, document, nativeValue) {
 export function automationEnabled(section, document) {
   if (section && worldRules().sections?.[section] === false) return false;
   const item = document?.item ?? document;
-  return sourceAllowed(item) && sourceAllowed(item?.actor) && !hasReplacement(item) && flag(item)?.enabled !== false && flag(item?.actor)?.enabled !== false;
+  return !revisedDocument(item) && !revisedDocument(item?.actor) && sourceAllowed(item) && sourceAllowed(item?.actor)
+    && !hasReplacement(item) && flag(item)?.enabled !== false && flag(item?.actor)?.enabled !== false;
 }
 
 export function requirementMode(document) {

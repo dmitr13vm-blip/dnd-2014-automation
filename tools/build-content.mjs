@@ -1,3 +1,5 @@
+import "./classes/spell-cards.mjs";
+import "./classes/companions.mjs";
 import "./classes/build.mjs";
 import { mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 
@@ -6,6 +8,9 @@ const read = async path => JSON.parse(await readFile(new URL(path, root), "utf8"
 const manifest = await read("module.json");
 
 function describe(doc) {
+  if (doc.system?.source?.rules !== "2014" || !Object.hasOwn(manifest.flags.dnd5e.sourceBooks, doc.system.source.book)) {
+    throw new Error(`Invalid Legacy source for ${doc.name} (${doc._id})`);
+  }
   const { name, description, oldName, oldDescription, oldBook, activities, oldActivities, languages, retiredActivities, previousDescriptions,
     previousNames, previousImage, previousImageAliases, previousTokenImage } =
     doc.flags[manifest.id].contentLocale;
@@ -30,6 +35,7 @@ function describe(doc) {
 
 const content = {};
 for (const pack of manifest.packs) {
+  if (pack.flags?.dnd5e?.rulesVersion !== "legacy") throw new Error(`Non-Legacy pack ${pack.name}`);
   const path = `packs/_source/${pack.name}/`;
   content[pack.name] = {};
   for (const file of (await readdir(new URL(path, root))).sort()) {

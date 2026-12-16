@@ -1,5 +1,5 @@
 import { pickEquipment } from "../native-equipment.mjs";
-import { sourceAllowed } from "../sources.mjs";
+import { sourceAllowed, legacyDocument, bookAllowed } from "../sources.mjs";
 import { gear } from "../generated/classes.mjs";
 import { MODULE, tr, copy, meta, primary } from "./shared.mjs";
 
@@ -24,7 +24,7 @@ export function kit(key,trained=false,heavy=false) {
     case "wizard": return [["quarterstaff dagger",focus,"scholars-pack explorers-pack"],["spellbook"]];
   }
 }
-const srd = id => fromUuid("Compendium.dnd5e.items.Item."+id);
+const srd = id => bookAllowed("PHB") && bookAllowed("SRD 5.1") ? fromUuid("Compendium.dnd5e.items.Item."+id) : null;
 export async function grantKit(actor,item) {
   const key=meta(item).key;
   if (!primary(actor,item) || item.getFlag(MODULE,"kit")) return;
@@ -40,7 +40,7 @@ export async function grantKit(actor,item) {
   await Promise.all([...tags].filter(k=>gear.items[k] && !lookup.has(k)).map(async k=>lookup.set(k,await srd(gear.items[k]))));
   const rows=groups.map((group,i)=>{
     const ids=group.split(" ").flatMap(id=>category[id] ? weapons.filter(w=>category[id].includes(w.system.type.value)).map(w=>w.system.identifier) : [id]);
-    const options=[...new Set(ids)].filter(id=>lookup.get(id) && sourceAllowed(lookup.get(id)));
+    const options=[...new Set(ids)].filter(id=>legacyDocument(lookup.get(id)) && sourceAllowed(lookup.get(id)));
     const note = key==="fighter" && i===0 ? tr("Leather includes a longbow","К кожаному доспеху прилагается длинный лук")
       : key==="fighter" && i===3 ? tr("Two handaxes or a crossbow","Два ручных топора либо арбалет")
       : key==="ranger" && i===1 ? tr("Two shortswords or two simple melee weapons","Два коротких меча либо два простых рукопашных оружия")
@@ -64,14 +64,14 @@ export async function grantKit(actor,item) {
   const picked=[...picks,...fixed];
   const items=[];
   async function add(doc,quantity=1,parent=null) {
-    if (!doc || !sourceAllowed(doc)) throw new Error(tr("Missing or forbidden equipment","Снаряжение отсутствует или запрещено"));
+    if (!legacyDocument(doc) || !sourceAllowed(doc)) throw new Error(tr("Missing or forbidden equipment","Снаряжение отсутствует или запрещено"));
     const data=copy(doc);
     Object.assign(data.system,{quantity,container:parent});
     data.flags[MODULE].startingClass=item.id;
     items.push(data);
     for (const id of gear.children[doc.id] ?? []) {
       const child=await srd(id);
-      await add(child,child.system.quantity,data._id);
+      await add(child,child?.system.quantity,data._id);
     }
   }
   for (const id of picked) await add(lookup.get(id));

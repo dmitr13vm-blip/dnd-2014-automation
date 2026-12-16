@@ -12,7 +12,7 @@ const promptActions = new Set([
   "barbarian-hunt-consent", "barbarian-hunt-damage", "barbarian-impel-consent", "barbarian-crushing-throw",
   "barbarian-infectious-fury", "barbarian-forced-attack", "barbarian-tail-defense", "barbarian-spirit-shield",
   "barbarian-retaliation", "barbarian-unstable-backlash", "barbarian-desert-retort", "barbarian-sea-retort",
-  "species-defend", "species-endurance",
+  "class-defend", "class-ward", "species-defend", "species-endurance",
   "barbarian-grapple-defense", "monk-defend", "monk-mastery", "monk-return-missile", "monk-redirect", "monk-sun-shield",
   "monk-opportunist", "feat-telekinesis", "feat-defensive-duelist", "feat-metallic", "feat-second-chance", "feat-sentinel", "feat-polearm", "feat-mage-slayer"
 ]);
@@ -43,6 +43,7 @@ function takingAttack(actor, request, choice) {
 }
 
 function promptLabel(action) {
+  if (action.startsWith("class-")) return moduleText("ClassDecisions." + action + ".title");
   if (action.startsWith("species-")) return moduleText("SpeciesDecisions." + action + ".title");
   if (action.startsWith("feat-")) return moduleText(`Feats.Decisions.${action}.title`);
   if (action.startsWith("barbarian-")) return moduleText(`Barbarian.Decisions.${action}.title`);
@@ -73,6 +74,7 @@ function show(actor, request) {
     const consent = action === "ceremony-consent";
     const label = promptLabel(action);
     const content = `<p>${escape(consent ? local("CeremonyConsentPrompt", { ...details, rite: local(`Rite.${details.rite}`) })
+      : action.startsWith("class-") ? moduleText("ClassDecisions." + action + ".prompt", details)
       : action.startsWith("species-") ? moduleText("SpeciesDecisions." + action + ".prompt", details)
       : action.startsWith("feat-") ? moduleText(`Feats.Decisions.${action}.prompt`, details)
         : action.startsWith("barbarian-") ? moduleText(`Barbarian.Decisions.${action}.prompt`, details)

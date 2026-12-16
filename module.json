@@ -2,7 +2,7 @@
   "id": "dnd-2014-automation",
   "title": "D&D 2014 Automation",
   "description": "D&D 2014 compendiums and automation for all 13 classes, subclasses, spells, species, feats, equipment and encounters. Includes an ability editor.",
-  "version": "0.0.32",
+  "version": "0.0.33",
   "compatibility": {
     "minimum": "14.369"
   },
@@ -110,11 +110,28 @@
       }
     },
     {
+      "name": "class-spells-2014",
+      "label": "Supplemental Class Spells (2014)",
+      "path": "packs/class-spells-2014",
+      "type": "Item",
+      "system": "dnd5e",
+      "flags": { "dnd5e": { "rulesVersion": "legacy", "types": ["spell"] } }
+    },
+    {
+      "name": "companions-2014",
+      "label": "Class Companions (2014)",
+      "path": "packs/companions-2014",
+      "type": "Actor",
+      "system": "dnd5e",
+      "flags": { "dnd5e": { "rulesVersion": "legacy" } }
+    },
+    {
       "name": "paladin-steeds-2014",
       "label": "Paladin Summons (2014)",
       "path": "packs/paladin-steeds-2014",
       "type": "Actor",
-      "system": "dnd5e"
+      "system": "dnd5e",
+      "flags": { "dnd5e": { "rulesVersion": "legacy" } }
     },
     {
       "name": "equipment-2014",
@@ -133,7 +150,8 @@
       "label": "Enemies (2014)",
       "path": "packs/enemies-2014",
       "type": "Actor",
-      "system": "dnd5e"
+      "system": "dnd5e",
+      "flags": { "dnd5e": { "rulesVersion": "legacy" } }
     },
     {
       "name": "origins-2014",
@@ -391,6 +409,8 @@
         "MTF": "Mordenkainen's Tome of Foes",
         "MPMM": "Mordenkainen Presents: Monsters of the Multiverse",
         "AAG": "Astral Adventurer's Guide",
+        "AITFRAVT": "Adventures in the Forgotten Realms: A Verdant Tomb",
+        "LLK": "Lost Laboratory of Kwalish",
         "LR": "Locathah Rising",
         "TTP": "The Tortle Package",
         "OGA": "One Grung Above",

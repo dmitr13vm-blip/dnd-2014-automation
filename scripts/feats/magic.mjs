@@ -1,53 +1,13 @@
+import { choicePool, selectionSpells as featSpells } from "../classes/feat-lists.mjs";
+export { featSpells };
 import { sourceAllowed } from "../sources.mjs";
 import { featSpellData } from "../background-magic.mjs";
 import { MODULE } from "../rule-config.mjs";
-import { abilities, identifier, PACK, rules, selected, text } from "./data.mjs";
+import { abilities, identifier, rules, selected, text } from "./data.mjs";
 import { invocations } from "./invocations.mjs";
 
-const attackCantrips = {
-  druid: "produce-flame thorn-whip primal-savagery",
-  sorcerer: "chill-touch fire-bolt ray-of-frost shocking-grasp",
-  wizard: "chill-touch fire-bolt ray-of-frost shocking-grasp", warlock: "chill-touch eldritch-blast magic-stone"
-};
-const rituals = {
-  bard: "comprehend-languages detect-magic identify illusory-script speak-with-animals unseen-servant",
-  cleric: "detect-magic detect-poison-and-disease purify-food-and-drink ceremony",
-  druid: "detect-magic detect-poison-and-disease purify-food-and-drink speak-with-animals",
-  sorcerer: "comprehend-languages detect-magic",
-  warlock: "comprehend-languages illusory-script unseen-servant",
-  wizard: "alarm comprehend-languages detect-magic find-familiar floating-disk identify illusory-script unseen-servant"
-};
-const cantrips = {
-  artificer: "acid-splash dancing-lights fire-bolt guidance light mage-hand magic-stone mending message poison-spray prestidigitation ray-of-frost resistance shocking-grasp spare-the-dying thorn-whip",
-  druid: "druidcraft guidance mending poison-spray produce-flame resistance shillelagh thorn-whip primal-savagery magic-stone",
-  cleric: "guidance light mending resistance sacred-flame spare-the-dying thaumaturgy",
-  sorcerer: "acid-splash chill-touch dancing-lights fire-bolt light mage-hand mending message minor-illusion poison-spray prestidigitation ray-of-frost shocking-grasp true-strike"
-};
-const firstLevel = {
-  artificer: "absorb-elements alarm catapult cure-wounds detect-magic disguise-self expeditious-retreat faerie-fire false-life feather-fall grease identify jump longstrider purify-food-and-drink sanctuary snare tashas-caustic-brew",
-  sorcerer: "absorb-elements burning-hands catapult charm-person chromatic-orb color-spray comprehend-languages detect-magic disguise-self expeditious-retreat false-life feather-fall fog-cloud ice-knife jump mage-armor magic-missile ray-of-sickness shield silent-image sleep thunderwave witch-bolt",
-  cleric: "bane bless command create-or-destroy-water cure-wounds detect-evil-and-good detect-magic detect-poison-and-disease guiding-bolt healing-word inflict-wounds protection-from-evil-and-good purify-food-and-drink sanctuary shield-of-faith",
-  druid: "animal-friendship charm-person create-or-destroy-water cure-wounds detect-magic detect-poison-and-disease entangle faerie-fire fog-cloud goodberry jump longstrider purify-food-and-drink speak-with-animals thunderwave",
-  warlock: "armor-of-agathys arms-of-hadar charm-person comprehend-languages expeditious-retreat hellish-rebuke hex illusory-script protection-from-evil-and-good unseen-servant"
-};
-const lists = {
-  fey: "animal-friendship bane bless charm-person command comprehend-languages detect-evil-and-good detect-magic detect-poison-and-disease dissonant-whispers hunters-mark hex heroism hideous-laughter identify silvery-barbs speak-with-animals",
-  shadow: "cause-fear color-spray disguise-self false-life illusory-script inflict-wounds ray-of-sickness silent-image",
-  white: "aid arcane-lock augury beast-sense detect-thoughts find-traps lesser-restoration locate-animals-or-plants locate-object pass-without-trace protection-from-poison see-invisibility warding-bond",
-  red: "alter-self barkskin blindness-deafness blur darkvision enlarge-reduce enhance-ability heat-metal invisibility knock levitate magic-weapon mirror-image nystuls-magic-aura phantasmal-force rope-trick silence skywrite spider-climb spike-growth",
-  black: "animal-messenger blindness-deafness calm-emotions crown-of-madness enthrall gentle-repose hold-person mind-spike ray-of-enfeeblement suggestion tasha-mind-whip"
-};
 const casterAbility = { artificer: "int", bard: "cha", cleric: "wis", druid: "wis", sorcerer: "cha", warlock: "cha", wizard: "int" };
 const schoolBy = { white: ["abj", "div"], red: ["ill", "trs"], black: ["enc", "nec"] };
-let catalog;
-export function featSpells() {
-  catalog ??= Promise.all(["origins-2014", "paladin-spells-2014", "monk-2014", "barbarian-2014", "feats-2014"]
-    .map(name => game.packs.get(name === "feats-2014" ? PACK : `${MODULE}.${name}`)?.getDocuments({ type: "spell" }) ?? []))
-    .then(results => results.reverse().flat().filter(item => item.type === "spell"))
-    .catch(error => { catalog = undefined; throw error; });
-  return catalog.then(items => new Map(items.filter(item => sourceAllowed(item)).map(item => [identifier(item), item])));
-}
-
 export async function pickMagic(actor, item, value, pick) {
   const key = identifier(item);
   if (!rules(item).spells && value.invocation !== "book-of-ancient-secrets") return value;
@@ -69,20 +29,21 @@ export async function pickMagic(actor, item, value, pick) {
 
   if (key === "fey-touched" || key === "shadow-touched") {
     const fey = key === "fey-touched";
-    const chosen = await choose(lists[fey ? "fey" : "shadow"], "bonusSpell", spell);
+    const chosen = await choose(choicePool(catalog,1,[],fey?["div","enc"]:["ill","nec"]), "bonusSpell", spell);
     if (chosen) return auto(value.ability, [...chosen, fey ? "misty-step" : "invisibility"], "lr", true);
     return;
   }
   if (key === "spell-sniper" || key === "ritual-caster" || value.invocation === "book-of-ancient-secrets") {
     const sniper = key === "spell-sniper";
     const book = value.invocation === "book-of-ancient-secrets";
-    const table = sniper ? attackCantrips : rituals;
+    const table = Object.fromEntries(["bard","cleric","druid","sorcerer","warlock","wizard"]
+      .map(cls=>[cls,choicePool(catalog,sniper?0:1,[cls])]));
     const count = sniper ? 1 : 2;
     const valid = doc => sniper ? doc.system.level === 0
       && [...doc.system.activities.values()].some(activity => activity.type === "attack") : doc.system.properties.has("ritual");
     const [cls] = book ? ["warlock"] : await pick(item, text("Class", "Класс"), classRows(table, count, valid), 1, [original.magic?.classId]) ?? [];
     if (!cls) return;
-    const choices = await choose(book ? Object.values(rituals).join(" ") : table[cls], "spells",
+    const choices = await choose(book ? choicePool(catalog,1) : table[cls], "spells",
       sniper ? cantrip : spell, count, valid);
     if (choices) return auto(casterAbility[cls], choices, "lr", false, { ritual: !sniper, classId: cls });
     return;
@@ -90,25 +51,25 @@ export async function pickMagic(actor, item, value, pick) {
   if (key === "artificer-initiate" || key === "aberrant-dragonmark") {
     const artificer = key === "artificer-initiate";
     const cls = artificer ? "artificer" : "sorcerer";
-    const c = await choose(cantrips[cls], "cantrip", cantrip);
+    const c = await choose(choicePool(catalog,0,[cls]), "cantrip", cantrip);
     if (!c) return;
-    const s = await choose(firstLevel[cls], "spell", spell);
+    const s = await choose(choicePool(catalog,1,[cls]), "spell", spell);
     if (s) return auto(artificer ? "int" : "con", [...c, ...s], artificer ? "lr" : "sr", artificer);
     return;
   }
   if (key === "wood-elf-magic") {
-    const chosen = await choose(cantrips.druid, "cantrip", cantrip);
+    const chosen = await choose(choicePool(catalog,0,["druid"]), "cantrip", cantrip);
     if (chosen) return auto("wis", [...chosen, "longstrider", "pass-without-trace"]);
     return;
   }
   if (key === "divinely-favored") {
     const abl = await ability();
-    const c = abl && await choose(cantrips.cleric, "cantrip", cantrip);
+    const c = abl && await choose(choicePool(catalog,0,["cleric"]), "cantrip", cantrip);
     const [alignment] = c ? await pick(item, text("Alignment", "Мировоззрение"),
       [["good", text("Good", "Добро")], ["neutral", text("Neutral", "Нейтральное")],
         ["evil", text("Evil", "Зло")]]) ?? [] : [];
     const list = { good: "cleric", neutral: "druid", evil: "warlock" }[alignment];
-    const s = list && await choose(firstLevel[list], "spell", spell);
+    const s = list && await choose(choicePool(catalog,1,[list]), "spell", spell);
     if (s) return auto(abl, [...c, ...s, "augury"], "lr", true);
     return;
   }
@@ -116,7 +77,7 @@ export async function pickMagic(actor, item, value, pick) {
     const group = key.split("-")[3];
     const initiates = actor.itemTypes.feat.find(item => identifier(item) === "initiate-of-high-sorcery");
     const abl = initiates?.getFlag(MODULE, "backgroundMagic")?.ability ?? await ability();
-    const s = abl && await choose(lists[group], "spell", spell, 1, doc => doc.system.level === 2 && schoolBy[group].includes(doc.system.school));
+    const s = abl && await choose(choicePool(catalog,2,[],schoolBy[group]), "spell", spell, 1, doc => doc.system.level === 2 && schoolBy[group].includes(doc.system.school));
     if (s) return auto(abl, s, "lr", true);
     return;
   }
@@ -158,6 +119,7 @@ function spellData(document, item, casting, usage) {
   }
   if (key === "mage-hand" && casting.bonusRange) data.system.range.value = String(Number(data.system.range.value) + casting.bonusRange);
   for (const activity of Object.values(data.system.activities)) {
+    if (activity.flags?.[MODULE]?.continuation) continue;
     if (usage === "free" || usage === "pact") {
       activity.consumption.targets = (activity.consumption.targets ?? []).filter(part => part.type !== "itemUses");
       activity.consumption.targets.push({ type: "itemUses", target: "", value: "1" });

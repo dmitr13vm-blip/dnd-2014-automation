@@ -193,8 +193,8 @@ Hooks.once("init", () => {
   registerPaladinHooks(supported);
   registerBarbarian(supported, waitForAttack);
   registerMonk(supported, waitForAttack);
-  registerCastingRequirements();
-  registerTurnActions();
+  registerCastingRequirements(supported);
+  registerTurnActions(supported);
   registerOrigins(supported);
   registerWeaponCombat(() => supported() && automationEnabled("weapons"));
   registerVampireHooks(() => supported() && automationEnabled("vampire"), waitForAttack);

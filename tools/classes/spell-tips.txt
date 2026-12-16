@@ -1,0 +1,182 @@
+abi-dalzims-horrid-wilting|Ужасное иссушение Аби-Далзима|Exclude undead and constructs from the cube.|Исключите из куба нежить и конструктов.
+absorb-elements|Поглощение стихий|Choose the triggering element for resistance. Roll extra damage on the next turn's first melee hit.|Получите сопротивление вызвавшей реакцию стихии. Добавьте урон к первому рукопашному попаданию на следующем ходу.
+aganazzars-scorcher|Пламя Агназзара|Draw a line 30 ft long and 5 ft wide.|Проведите линию длиной 30 и шириной 5 футов.
+air-bubble|Воздушный пузырь|Mark a portable supply of breathable air around a head.|Отметьте у цели пузырь с воздухом вокруг головы.
+antagonize|Провокация|A failed save can force a reaction attack against a creature you designate.|При провале выберите, кого цель атакует реакцией.
+arcane-gate|Магические врата|Mark both entrances and their active faces.|Отметьте два портала и активную сторону каждого.
+arms-of-hadar|Руки Хадара|On a failure also block reactions until the target's next turn.|При провале цель также теряет реакции до своего следующего хода.
+ashardalons-stride|Шаг Ашардалона|Track fire once per turn per target as you move.|Отмечайте урон огнём каждой цели один раз за ход при перемещении.
+beast-bond|Звериная связь|Check Intelligence and line of sight before using the bond.|Проверьте Интеллект зверя и прямую видимость.
+beast-sense|Звериное чутьё|Switch perception to the willing beast.|Переключите восприятие на согласного зверя.
+blade-of-disaster|Клинок бедствия|Resolve two attacks. On 18–20 replace normal damage with 12d12.|Сделайте две атаки. При 18–20 замените обычный урон на 12к12.
+blade-ward|Защита от оружия|Resist physical weapon damage through your next turn.|Отмечайте сопротивление физическому урону от атак оружием до конца следующего хода.
+bones-of-the-earth|Кости земли|Mark columns. Roll damage only if a creature is pinned against a surface.|Отметьте колонны. Урон получают только прижатые к поверхности цели.
+booming-blade|Громовой клинок|Roll a melee weapon attack. Check voluntary movement separately.|Совершите рукопашную атаку оружием. Отдельно проверьте добровольное перемещение.
+borrowed-knowledge|Заимствованные знания|Mark one missing skill proficiency for the duration.|Временно добавьте владение одним новым навыком.
+catapult|Катапульта|Trace the object's path up to 90 ft. Stop on the first failed save or solid obstacle.|Проследите путь предмета до 90 футов, до первой преграды или провала спасброска.
+catnap|Дрёма|Up to three willing creatures may complete a short rest while unconscious.|До трёх согласных существ могут завершить короткий отдых во сне.
+cause-fear|Вызвать страх|Repeat the save at the end of each frightened target's turn.|Испуганные цели повторяют спасбросок в конце своего хода.
+chaos-bolt|Хаотический снаряд|Use the d8 results for damage type and check doubles for a leap.|По к8 выберите тип урона. Дубль позволяет перебросить снаряд в другую цель.
+charm-monster|Очарование монстра|A target fighting you or your allies has advantage.|Если вы или союзники сражаетесь с целью, она спасается с преимуществом.
+chromatic-orb|Цветной шарик|Choose one of six damage types for this attack.|Выберите один из шести типов урона для атаки.
+cloud-of-daggers|Облако кинжалов|Check first entry each turn and the start of a turn in the cube.|Проверяйте первый вход за ход и начало хода в кубе.
+conjure-barrage|Призыв заграждения|Match damage type to the ammunition or thrown weapon.|Тип урона совпадает с типом урона боеприпаса или метательного оружия.
+conjure-volley|Призыв залпа|Mark a 40 ft radius cylinder. Match the projectile's damage type.|Отметьте цилиндр радиусом 40 футов. Используйте тип урона снаряда.
+control-flames|Управление огнём|Choose how to alter one nonmagical flame.|Выберите изменение немагического пламени.
+control-winds|Управление ветрами|Choose a gust, downdraft or updraft.|Выберите порыв, нисходящий или восходящий поток.
+cordon-of-arrows|Облако стрел|Track remaining ammunition and excluded creatures.|Отмечайте оставшиеся боеприпасы и исключённых существ.
+create-bonfire|Сотворение костра|Mark a 5 ft cube. Check entry and end of turn.|Отметьте куб со стороной 5 футов. Проверяйте вход и конец хода.
+create-homunculus|Создание гомункула|Check a 1,000 gp dagger separately. Consume only the reagents and record Hit Dice.|Отдельно проверьте кинжал за 1000 зм. Расходуются только реагенты. Отметьте переданные кости хитов.
+create-magen|Создание магена|Keep the 1,500 gp crystal rod. Consume quicksilver and the doll, then adjust maximum HP.|Сохраните хрустальный жезл за 1500 зм. Потратьте ртуть и куклу, затем пересчитайте максимум хитов.
+create-spelljamming-helm|Создание штурвала заклинателя|Mark the modified chair as a magical helm.|Отметьте превращение кресла в магический штурвал.
+crown-of-stars|Корона звёзд|Track seven motes at base level. Spend one per bonus action attack.|Начните с семи звёзд. На каждую атаку бонусным действием расходуйте одну.
+danse-macabre|Пляска смерти|Mark the corpses raised and add the caster's modifier to their attacks and damage.|Отметьте поднятые тела. Добавьте модификатор заклинателя к их атакам и урону.
+dark-star|Тёмная звезда|Choose a radius up to 40 ft. Check entry and start of turn for force damage. The sphere blocks light and sound.|Выберите радиус до 40 футов. Проверяйте урон при входе и в начале хода. Сфера глушит звук и не пропускает свет.
+dawn|Рассвет|Place a cylinder of sunlight. Check creatures there on casting and at the end of their turns.|Отметьте цилиндр солнечного света. Проверяйте цели при наложении и в конце их ходов.
+dissonant-whispers|Диссонирующий шёпот|Failure can force immediate retreat using the target's reaction.|При провале цель отступает, если может потратить реакцию.
+distort-value|Искажение стоимости|Record apparent value separately from actual price.|Отметьте кажущуюся стоимость отдельно от действительной.
+draconic-transformation|Драконье превращение|Add flight and blindsight. Resolve the breath in a 60 ft cone.|Добавьте полёт и слепое зрение. Дыхание охватывает конус 60 футов.
+dragons-breath|Дыхание дракона|Choose the element. The recipient uses an action to breathe in a 15 ft cone.|Выберите стихию. Цель действием выдыхает её в конусе 15 футов.
+dream-of-the-blue-veil|Сон синей вуали|Confirm the destination world and the link to it.|Согласуйте мир назначения и связь с ним.
+druid-grove|Роща друида|Mark the warded area, effects and unaffected creatures.|Отметьте границы рощи, её эффекты и исключённых существ.
+dust-devil|Пылевой вихрь|Check nearby creatures at the end of their turns for damage and forced movement.|В конце хода соседей проверьте урон и отталкивание.
+earth-tremor|Дрожь земли|A failed save also knocks the creature prone.|При провале цель также сбивается с ног.
+earthbind|Земляные путы|On failure set flying speed to zero and track descent.|При провале обнулите скорость полёта и отслеживайте снижение.
+elemental-bane|Проклятие стихий|Choose one element. Track extra damage once per turn.|Выберите стихию. Отмечайте дополнительный урон один раз за ход.
+encode-thoughts|Кодирование мыслей|Draw out a thought as a strand or read a strand you hold. This cantrip expands the Dimir list.|Извлеките мысль в виде нити или прочитайте нить в руке. Заговор входит в расширенный список Димир.
+enemies-abound|Враги повсюду|Randomize eligible targets and repeat the save when damaged.|Выбирайте допустимые цели случайно. Повторите спасбросок при получении урона.
+enervation|Истощение|On success apply only 2d8. On failure track the tether and healing.|При успехе только 2к8. При провале отслеживайте связь и лечение.
+erupting-earth|Извержение земли|Mark difficult terrain in the affected area.|Отметьте труднопроходимую местность в области.
+far-step|Дальний шаг|Track one teleport per bonus action up to 60 ft.|За бонусное действие переместитесь на расстояние до 60 футов.
+fast-friends|Закадычные друзья|Record requests and check for additional saves.|Запишите просьбы и проверьте основания для повторного спасброска.
+feign-death|Притворная смерть|Mark a willing creature as apparently dead and incapacitated.|Отметьте согласную цель как недееспособную и внешне мёртвую.
+fizbans-platinum-shield|Платиновый щит Физбана|Track the shield's recipient, cover and resistances.|Отмечайте получателя щита, укрытие и сопротивления.
+flame-arrows|Огненные стрелы|Count ammunition drawn from the enchanted quiver and add fire on hits.|Считайте боеприпасы из зачарованного колчана и добавляйте огонь при попадании.
+flock-of-familiars|Стая фамильяров|Count existing familiars against the summon limit.|Учитывайте имеющегося фамильяра при определении числа призываемых.
+fortunes-favor|Благосклонность удачи|Spend the blessing once for another d20 on a check, save or attack, including an attack against you. Pick which die to use.|Потратьте благословение на дополнительный к20 для проверки, спасброска или атаки, в том числе по вам. Выберите результат.
+friends|Дружба|Choose one nonhostile creature. Note its reaction when the spell ends.|Выберите одно невраждебное существо. Учтите его отношение после окончания чар.
+frost-fingers|Ледяные пальцы|Resolve a 15 ft cone and check exposed water.|Проверьте цели и открытую воду в конусе 15 футов.
+frostbite|Обморожение|On failure impose disadvantage on the next weapon attack before the end of the next turn.|При провале следующая атака оружием до конца следующего хода совершается с помехой.
+galders-speedy-courier|Скорый курьер Галдера|Record the chest contents and designated recipient.|Запишите содержимое сундука и получателя.
+galders-tower|Башня Галдера|Choose a layout for each floor.|Выберите назначение каждого этажа.
+gate-seal|Печать врат|Mark the space blocked to planar travel.|Отметьте область запрета межпланарных переходов.
+gift-of-alacrity|Дар расторопности|A willing creature adds 1d8 to initiative for eight hours.|Согласное существо добавляет 1к8 к инициативе в течение восьми часов.
+gift-of-gab|Дар красноречия|State the replacement words for nearby listeners.|Назовите фразу, которую запомнят слушатели поблизости.
+grasping-vine|Цепкая лоза|On a failure pull the target up to 20 ft toward the vine.|При провале притяните цель к лозе на расстояние до 20 футов.
+gravity-fissure|Гравитационный разлом|Resolve the line first. Creatures outside it within 10 ft use the second save. On a failure pull them into the line.|Сначала проверьте цели в линии. Для тех, кто снаружи в пределах 10 футов, используйте второй спасбросок. При провале притяните их в линию.
+gravity-sinkhole|Гравитационная воронка|Move each creature that fails its save toward the center of the sphere.|При провале спасброска переместите существо к центру сферы.
+green-flame-blade|Клинок зелёного пламени|Use the weapon attack first. Resolve the leap to a second creature separately.|Сначала совершите атаку оружием. Переход огня на вторую цель разрешите отдельно.
+guardian-of-nature|Страж природы|Choose the beast or tree form and mark its benefits.|Выберите облик зверя или дерева и отметьте его преимущества.
+gust|Порыв ветра|Choose a push, an object or a harmless air effect.|Выберите толчок, перемещение предмета или безвредный эффект.
+hail-of-thorns|Град шипов|After the next ranged weapon hit, check creatures within 5 ft of the target, including it.|После попадания дальнобойной атакой оружием проверьте цель и существ в 5 футах.
+healing-spirit|Лечащий дух|Track heals up to 1 + casting modifier, minimum two.|Отмечайте число исцелений до 1 + модификатор заклинателя, минимум два.
+hex|Сглаз|Choose an ability for checks. Roll extra damage on each attack hit against the cursed target.|Выберите характеристику для проверок. Добавляйте урон при каждом попадании атакой по проклятой цели.
+hunger-of-hadar|Голод Хадара|Start of turn deals 2d6 cold. Use the Dexterity save for acid at the end.|В начале хода 2к6 холодом. В конце спасбросок Ловкости против кислоты.
+ice-knife|Ледяной нож|The piercing attack can miss and still cause a cold explosion within 5 ft.|Даже при промахе колющей атаки проверьте взрыв холода в радиусе 5 футов.
+illusory-dragon|Иллюзорный дракон|Resolve initial fear separately from the Intelligence save against breath.|Первичный испуг проверяйте отдельно от спасброска Интеллекта против дыхания.
+immolation|Испепеление|Failure ignites the target. Resolve further 4d6 separately.|Провал поджигает цель. Последующие 4к6 проверяйте отдельно.
+immovable-object|Неподвижный предмет|Fix an object of up to 10 lb in place. Name creatures that may move it normally.|Зафиксируйте предмет весом до 10 фунтов. Назовите тех, кто сможет свободно его двигать.
+incite-greed|Внушение алчности|Track charmed creatures moving toward the gem.|Отмечайте движение очарованных существ к самоцвету.
+infernal-calling|Инфернальный призыв|Confirm the devil and resolve attempts to command it separately.|Согласуйте дьявола. Отдельно разрешайте попытки командовать им.
+infestation|Нашествие|On failure roll a random direction for movement.|При провале определите направление перемещения случайным броском.
+intellect-fortress|Крепость разума|Grant psychic resistance and advantage on mental saves.|Отметьте сопротивление психическому урону и преимущество на спасброски Интеллекта, Мудрости и Харизмы.
+investiture-of-flame|Облачение огнём|Use the save for a line of fire. Apply nearby heat separately.|Спасбросок относится к линии огня. Жар вблизи учитывайте отдельно.
+investiture-of-ice|Облачение льдом|Resolve the cone and halve speed on a failed save.|Разрешите конус. При провале уменьшите скорость вдвое.
+investiture-of-stone|Облачение камнем|Track resistance and check nearby creatures when shaking the ground.|Отметьте сопротивление. При сотрясении земли проверьте соседних существ.
+investiture-of-wind|Облачение ветром|Mark flight and resolve the whirlwind as a separate action.|Отметьте полёт и разрешайте вихрь отдельным действием.
+invulnerability|Неуязвимость|Mark immunity to damage while concentration lasts.|Отметьте иммунитет к урону на время концентрации.
+jims-glowing-coin|Сияющая монета Джима|Check which creatures can see the distracting coin.|Проверьте, кто видит отвлекающую монету.
+jims-magic-missile|Волшебная стрела Джима|Roll attacks separately and check natural ones before applying damage.|Бросайте атаки отдельно. Проверьте натуральные единицы до применения урона.
+kinetic-jaunt|Кинетический скачок|Track speed and check whether movement ends in another creature's space.|Отметьте скорость и проверьте, где закончилось перемещение.
+life-transference|Перенос жизни|Apply the caster's unavoidable damage first. Heal the recipient for twice the damage taken.|Сначала примените неизбежный урон заклинателю. Цель лечится на удвоенное значение.
+lightning-arrow|Стрела-молния|Resolve the main attack separately. Check nearby creatures for the burst.|Основную атаку разрешите отдельно. Проверьте соседние цели на урон вспышкой.
+lightning-lure|Приманка-молния|Roll damage only if the pulled target ends within 5 ft.|Бросайте урон, если притянутая цель оказалась в пределах 5 футов.
+linked-glyphs|Связанные глифы|Link a trigger to an alarm or stored spell. Record the trigger, both locations and any stored spell with the GM.|Свяжите условие срабатывания с тревогой или запасённым заклинанием. Запишите условие, оба места и выбранное заклинание вместе с мастером.
+maddening-darkness|Сводящая с ума тьма|Check affected creatures at the start of their turns.|Проверяйте существ в области в начале их ходов.
+maelstrom|Водоворот|On failure move the creature 10 ft toward the center.|При провале переместите цель на 10 футов к центру.
+magic-stone|Волшебный камень|Track three stones. Use the caster's ability for the attack.|Отметьте три камня. Для атаки используйте характеристику заклинателя.
+magnify-gravity|Усиление гравитации|On a failed save halve speed until the end of the creature’s next turn. Check Strength to lift unattended objects in the area.|При провале уменьшите скорость вдвое до конца следующего хода цели. Для подъёма свободных предметов в области требуется проверка Силы.
+mass-polymorph|Массовое превращение|Track temporary HP for each new form separately.|Учитывайте временные хиты каждого нового облика отдельно.
+maximilians-earthen-grasp|Земляная хватка Максимилиана|On failure restrain the target. Resolve later crushing attempts separately.|При провале опутайте цель. Последующее сдавливание разрешайте отдельно.
+melfs-minute-meteors|Маленькие метеоры Мельфа|Track remaining meteors and resolve each 5 ft burst.|Отмечайте оставшиеся метеоры. Каждый взрыв имеет радиус 5 футов.
+mental-prison|Ментальная тюрьма|Both outcomes deal initial damage. Resolve the additional 10d10 separately.|Первичный урон наносится при любом исходе. Дополнительные 10к10 разрешайте отдельно.
+mighty-fortress|Могучая крепость|Mark the footprint and duration of the fortress.|Отметьте границы и время существования крепости.
+mind-sliver|Расщепление разума|On failure subtract 1d4 from the next save before the end of your next turn.|При провале вычтите 1к4 из следующего спасброска до конца вашего следующего хода.
+mind-spike|Шип разума|On failure track the target while on the same plane.|При провале отслеживайте цель в пределах одного плана.
+mold-earth|Лепка земли|Choose excavation or a surface change.|Выберите выемку грунта или изменение поверхности.
+motivational-speech|Воодушевляющая речь|Track temporary HP and benefits separately for each listener.|Отмечайте временные хиты и преимущества каждого слушателя.
+nathairs-mischief|Шалость Натейра|Roll a new effect each round before choosing a save.|В каждом раунде определите эффект перед выбором спасброска.
+negative-energy-flood|Поток негативной энергии|Use a different outcome for undead. Check for a zombie on a kill.|Для нежити примените особый результат. При гибели цели проверьте появление зомби.
+phantasmal-force|Воображаемая сила|Agree on the illusion. Resolve situational psychic damage separately.|Определите иллюзию. Возможный психический урон учитывайте отдельно.
+power-word-heal|Слово силы исцеление|Restore the eligible target to full HP and clear specified conditions.|Восстановите допустимой цели все хиты и снимите предусмотренные состояния.
+power-word-pain|Слово силы боль|Check the 100 HP threshold before applying pain.|До применения боли проверьте порог 100 хитов.
+primal-savagery|Первобытная дикость|Make a melee spell attack against an adjacent creature.|Совершите рукопашную атаку заклинанием по соседней цели.
+primordial-ward|Первородная защита|Track elemental resistances. A reaction can exchange the ward for temporary immunity.|Отмечайте сопротивления стихиям. Реакцией можно обменять защиту на краткий иммунитет.
+psychic-scream|Психический крик|On failure track stun and repeat saves at the end of each turn.|При провале отметьте ошеломление. Повторяйте спасбросок в конце каждого хода.
+pulse-wave|Импульсная волна|Choose push or pull for the whole cone. Move failed saves up to 15 ft.|Выберите для всего конуса притяжение или отталкивание. При провале переместите цель на расстояние до 15 футов.
+pyrotechnics|Пиротехника|Choose smoke or fireworks. Only the flash uses a save.|Выберите дым или фейерверк. Спасбросок нужен для вспышки.
+raulothims-psychic-lance|Психическое копьё Раулотима|On failure the target is also incapacitated until your next turn.|При провале цель также недееспособна до вашего следующего хода.
+ravenous-void|Прожорливая пустота|Check the pull on creation and at the start of your turn. Resolve damage and restraint separately inside the sphere.|При создании сферы и в начале своего хода проверьте притяжение. Внутри сферы отдельно примените урон и опутывание.
+ray-of-sickness|Луч болезни|Roll the attack first. On a hit check the save against poisoning.|Сначала бросьте атаку. При попадании проверьте спасбросок против отравления.
+reality-break|Разрыв реальности|On failure the target loses reactions. Roll 1d10 at the start of each affected turn and choose the matching effect. Repeat the Wisdom save at the end.|При провале цель лишается реакций. В начале каждого её хода бросайте 1к10 и выбирайте соответствующее действие. В конце хода повторяйте спасбросок Мудрости.
+rimes-binding-ice|Сковывающий лёд Райм|On failure mark zero speed until the ice is removed.|При провале обнулите скорость до разрушения льда.
+sapping-sting|Истощающее жало|A failed save also knocks the creature prone.|При провале спасброска существо также падает ничком.
+scatter|Разброс|Check unwilling targets before placing them in visible free spaces.|Проверьте несогласные цели перед размещением в видимых свободных местах.
+shadow-blade|Теневой клинок|Use a separate melee weapon attack with the chosen ability modifier.|Проведите отдельную атаку рукопашным оружием с выбранным модификатором.
+shadow-of-moil|Тень смятения|Check the attacker's distance before applying retaliation.|Проверьте расстояние до атакующего перед ответным уроном.
+shape-water|Формование воды|Choose movement, shape, color or freezing.|Выберите движение, форму, цвет или замораживание.
+sickening-radiance|Болезненное сияние|On failure track exhaustion gained from this spell separately.|При провале отдельно отметьте истощение от этого заклинания.
+silvery-barbs|Серебристые шипы|Reroll the triggering success using the lower d20. Designate a different creature for advantage.|Перебросьте успешный к20 и оставьте меньший. Назначьте другое существо для преимущества.
+skill-empowerment|Усиление навыка|Choose a proficient skill without expertise.|Выберите освоенный навык без компетентности.
+skywrite|Небесное письмо|Write up to ten words and check wind conditions.|Запишите до десяти слов и проверьте ветер.
+snare|Силок|Mark the trap and resolve detection separately from the Dexterity save.|Отметьте ловушку. Обнаружение проверяйте отдельно от спасброска Ловкости.
+snillocs-snowball-swarm|Снежный шквал Сниллока|Check creatures within 5 ft of the chosen point.|Проверьте цели в 5 футах от выбранной точки.
+soul-cage|Клетка душ|Track a dead humanoid's soul and six available uses.|Отметьте душу погибшего гуманоида и шесть применений.
+spirit-of-death|Дух смерти|Mark the haunted target and place the reaper spirit.|Отметьте преследуемую цель и разместите дух жнеца.
+spray-of-cards|Веер карт|On failure also mark temporary blindness.|При провале также отметьте временную слепоту.
+steel-wind-strike|Удар стального ветра|Roll separately against up to five different creatures. Choose the landing space.|Проведите атаки по пяти разным существам максимум. Отметьте конечную позицию.
+storm-sphere|Сфера бури|Use Strength for the storm. Resolve lightning as a separate ranged spell attack.|Для бури используйте Силу. Молнию разрешите отдельной дальнобойной атакой заклинанием.
+summon-aberration|Призыв аберрации|Choose the aberration form and use the expended slot for its statistics.|Выберите вид аберрации и рассчитайте параметры по ячейке.
+summon-beast|Призыв зверя|Choose air, land or water and scale to the expended slot.|Выберите воздух, сушу или воду. Учтите круг ячейки.
+summon-construct|Призыв конструкта|Choose clay, metal or stone for the construct.|Выберите глину, металл или камень.
+summon-draconic-spirit|Призыв драконьего духа|Select the dragon family and shared resistance.|Укажите семейство дракона и общее сопротивление.
+summon-elemental|Призыв элементаля|Choose the element and record its movement and resistances.|Выберите стихию. Отметьте передвижение и сопротивления духа.
+summon-fey|Призыв феи|Choose the spirit's mood for its teleport effect.|Выберите настроение духа для эффекта телепортации.
+summon-fiend|Призыв исчадия|Choose demon, devil or yugoloth and adjust the spirit's statistics.|Выберите демона, дьявола или юголота и пересчитайте параметры духа.
+summon-greater-demon|Призыв высшего демона|Check control at the end of each of the demon's turns.|Проверяйте контроль в конце каждого хода демона.
+summon-lesser-demons|Призыв низших демонов|Roll the number of demons before placing them.|Определите число демонов перед размещением.
+summon-shadowspawn|Призыв порождения тени|Choose fury, despair or fear for the spirit.|Выберите ярость, отчаяние или страх для духа.
+summon-undead|Призыв нежити|Choose ghostly, putrid or skeletal form.|Выберите призрачную, гниющую или скелетную форму.
+swift-quiver|Быстрый колчан|Resolve two ranged attacks as a bonus action on subsequent turns.|В последующие ходы совершайте две дальнобойные атаки бонусным действием.
+sword-burst|Вспышка мечей|Check all other creatures within 5 ft.|Проверьте всех остальных существ в 5 футах.
+synaptic-static|Синаптический разряд|On failure track the d6 penalty. Repeat the Intelligence save each turn.|При провале отметьте штраф к6. Повторяйте спасбросок Интеллекта каждый ход.
+tashas-caustic-brew|Едкое варево Таши|On failure apply acid at the start of each turn until removed.|При провале применяйте кислоту в начале каждого хода до её удаления.
+tashas-mind-whip|Ментальный хлыст Таши|Failure restricts reactions and the choice of movement, action or bonus action.|При провале ограничьте реакции и выбор между перемещением, действием и бонусным действием.
+tashas-otherworldly-guise|Потусторонний облик Таши|Choose upper or lower planes and mark the corresponding immunities.|Выберите Верхние или Нижние планы и отметьте соответствующие иммунитеты.
+telepathy|Телепатия|Establish a link with a willing familiar creature on this plane.|Установите связь со знакомым согласным существом на этом плане.
+temple-of-the-gods|Храм богов|Mark the temple boundary and restricted creature types.|Отметьте границы храма и запрещённые типы существ.
+temporal-shunt|Временное смещение|React to an attack roll or the start of a casting. Failure displaces the target until its next turn and spoils that attack or spell.|Реакция на бросок атаки или начало сотворения заклинания. При провале цель исчезает до своего следующего хода, а атака или заклинание пропадает.
+tensers-transformation|Преображение Тенсера|Track extra force damage on weapon hits. Check exhaustion when the spell ends.|Отмечайте силовой урон при попаданиях оружием. При окончании проверьте истощение.
+tether-essence|Связь сущностей|Both targets must fail. Within 30 ft of one another they save with disadvantage. Track shared damage and healing.|Обе цели должны провалить спасбросок. Если между ними не более 30 футов, они бросают с помехой. Учитывайте общий урон и лечение.
+thorn-whip|Терновый кнут|On a hit pull a Large or smaller creature up to 10 ft closer.|При попадании притяните существо не крупнее Большого на расстояние до 10 футов.
+thunder-step|Громовой шаг|Resolve the burst around the departure point.|Проверяйте урон вокруг точки отправления.
+thunderclap|Раскат грома|Check nearby creatures other than yourself.|Проверьте соседних существ, кроме себя.
+tidal-wave|Приливная волна|On failure knock the target prone and check extinguished flames.|При провале сбейте цель с ног. Проверьте погасшее пламя.
+time-ravage|Бремя времени|A failed save ages the target to 30 days short of natural death. Track the penalties and remaining days separately.|При провале цель стареет так, что до естественной смерти остаётся 30 дней. Отмечайте штрафы и оставшийся срок отдельно.
+tiny-servant|Крошечный слуга|Mark an eligible object and track its orders.|Отметьте подходящий предмет и записывайте его приказы.
+transmute-rock|Преобразование камня|Choose stone or mud before resolving saves and terrain.|Выберите камень или грязь перед проверкой спасбросков и местности.
+tsunami|Цунами|Resolve the initial wave separately from diminishing damage on later rounds.|Первую волну разрешите отдельно от убывающего урона в следующих раундах.
+vitriolic-sphere|Кислотная сфера|On failure also apply 5d4 acid at the end of the target's next turn.|При провале в конце следующего хода цели дополнительно нанесите 5к4 кислотой.
+vortex-warp|Вихревая деформация|Choose a free destination. A willing creature can fail the save voluntarily.|Выберите свободное место. Согласное существо может добровольно провалить спасбросок.
+wall-of-light|Стена света|Use the save for the initial flash. Resolve later rays separately.|Для первой вспышки используйте спасбросок. Последующие лучи разрешайте отдельно.
+wall-of-sand|Стена песка|Mark obscured vision and extra movement through the wall.|Отметьте ухудшение видимости и затраты перемещения сквозь стену.
+wall-of-water|Стена воды|Mark difficult terrain and check passing attacks.|Отметьте труднопроходимую местность и проверяйте проходящие сквозь стену атаки.
+warding-wind|Защитный ветер|Track deafness within the wind and ranged weapon attacks crossing it.|Отмечайте глухоту внутри ветра и дальнобойные атаки оружием сквозь него.
+warp-sense|Чувство порталов|Locate portals before examining a specific destination.|Найдите порталы перед изучением конкретного назначения.
+watery-sphere|Водяная сфера|Track restrained creatures and remaining space inside the sphere.|Отмечайте опутанных существ и свободное место внутри сферы.
+whirlwind|Вихрь|Use Dexterity against damage and Strength to check restraint separately.|Ловкость проверяйте против урона, Силу отдельно против опутывания.
+witch-bolt|Ведьмин снаряд|Only the initial attack scales. Later actions deal 1d12 while the link holds.|Усиливается только первая атака. Последующие действия наносят 1к12, пока сохраняется связь.
+wither-and-bloom|Увядание и цветение|One creature may spend a Hit Die and add your casting modifier.|Одно существо может потратить кость хитов и добавить ваш модификатор заклинателя.
+wrath-of-nature|Гнев природы|Resolve trees, roots, grasses and rocks separately.|Разрешайте деревья, корни, траву и камни отдельно.
+wristpocket|Карман на запястье|Store a held object of up to 5 lb. Use an action to retrieve or hide it again while concentrating.|Спрячьте предмет из руки весом до 5 фунтов. Пока сохраняете концентрацию, действием доставайте его или прячьте снова.
+zephyr-strike|Удар зефира|Mark one weapon attack for advantage and extra force damage on a hit.|Выберите одну атаку оружием с преимуществом и дополнительным силовым уроном при попадании.

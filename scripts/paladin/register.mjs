@@ -266,7 +266,7 @@ export function registerPaladinHooks(legacy) {
       if (!actor?.isOwner) return;
       const initiated = args.at(-1) === game.user.id;
       const affectsSpellbook = item.type === "class" && item.system.identifier === "paladin"
-        && item.system.source?.rules !== "2024" || item.type === "subclass" && paladinLevel(actor);
+        && item.system.source?.rules !== "2024" || ["subclass","background","race"].includes(item.type) && paladinLevel(actor);
       if (initiated && affectsSpellbook) void runOnce(`${actor.uuid}.paladin-spellbook`, () => syncOathSpells(actor));
       if (!supported() || !paladinLevel(actor)) return;
       if (item.type === "class" && hook !== "deleteItem" && initiated) {

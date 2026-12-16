@@ -1,3 +1,4 @@
+import { revisedDocument } from "../sources.mjs";
 import { automationEnabled, passesRule, ruleValue } from "../rule-config.mjs";
 import { measureWithin } from "../geometry.mjs";
 import { activeToken, escape, form, local, noTotalCover, readDocument, runOnce, select, sendNotice, warn } from "./foundry.mjs";
@@ -14,6 +15,7 @@ const ORDERS = ["approach", "drop", "flee", "grovel", "halt", "other"];
 function counterable(message, token) {
   if (!token || message.type !== "usage" || !message.isContentVisible || message.getFlag(MODULE, "spellResolved")
     || message.getFlag(MODULE, "countered") || message.getAssociatedItem()?.type !== "spell") return false;
+  if (revisedDocument(message.getAssociatedItem()) || message.getAssociatedActivity?.()?.flags?.[MODULE]?.continuation) return false;
   if (message.timestamp && Date.now() - message.timestamp > 60000) return false;
   const source = message.getAssociatedToken?.();
   return source && source !== token && !source.hidden && !source.actor.statuses.has("invisible")
@@ -90,7 +92,7 @@ export async function offerCounterspell(message) {
     if (!actor?.isOwner || !canAct(actor) || token.disposition === origin.disposition
       || !counterable(message, token) || !reactionAvailable(token)) continue;
     const item = actor.itemTypes.spell.find(spell => spell.system.identifier === "counterspell"
-      && spell.system.prepared > 0 && spell.getFlag(MODULE, "paladinSpell") === false);
+      && spell.system.prepared > 0 && !revisedDocument(spell) && spell.getFlag(MODULE, "paladinSpell") === false);
     const slots = spellSlots(actor).filter(slot => slot.level >= 3);
     if (!item || !slots.length) continue;
     const choice = await chooseFor(actor, "counterspell", { caster: origin.name, spell: message.getAssociatedItem().name },

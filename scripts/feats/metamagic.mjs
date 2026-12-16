@@ -1,3 +1,4 @@
+import { revisedDocument } from "../sources.mjs";
 import { features, has, meta } from "../classes/shared.mjs";
 const resourceFor = actor => feat(actor, "metamagic-adept") ?? has(actor, "sorcerer", "metamagic");
 const optionsFor = item => [...new Set([...(selected(item)?.metamagic ?? []),
@@ -10,7 +11,7 @@ const delayed = new Set(["empowered", "seeking"]);
 const itemFlag = `flags.${MODULE}.metamagic`;
 const label = key => text(...metamagic[key].slice(0, 2));
 const levelOf = activity => Number(activity.item.system.level) || 0;
-const sorceryPool = actor => has(actor,"sorcerer","font-of-magic") ?? actor?.itemTypes?.feat?.find(item => !meta(item) && item.system.identifier === "font-of-magic");
+const sorceryPool = actor => has(actor,"sorcerer","font-of-magic") ?? actor?.itemTypes?.feat?.find(item => !meta(item) && !revisedDocument(item) && item.system.identifier === "font-of-magic");
 const points = item => availableUses(item) + availableUses(sorceryPool(item?.actor));
 
 async function spendPoints(item, cost) {
@@ -124,7 +125,8 @@ function configure(activity, mark, message) {
 
 function registerCast(supported) {
   Hooks.on("dnd5e.preUseActivity", (activity, usage, dialog, message) => {
-    if (!supported() || activity.item.type !== "spell" || !activity.actor?.isOwner) return;
+    if (!supported() || activity.item.type !== "spell" || !activity.actor?.isOwner || revisedDocument(activity.item)
+      || activity.flags?.[MODULE]?.continuation) return;
     const resource = resourceFor(activity.actor);
     if (!resource || usage.consume === false) return;
     if (usage.dlaMetamagic && usage.dlaMetamagic.feat === resource.id) {

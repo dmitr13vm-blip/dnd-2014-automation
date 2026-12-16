@@ -1,7 +1,8 @@
-import { availableUses, escape, form, select, runOnce } from "../paladin/foundry.mjs";
-import { meta, MODULE, level, has, pathOf, enabled, tr } from "./shared.mjs";
+import { dawnInfusions } from "./infusions.mjs";
+import { availableUses, form, select, runOnce } from "../paladin/foundry.mjs";
+import { meta, MODULE, level, has, enabled, tr } from "./shared.mjs";
 import { canSing, singing } from "./passives.mjs";
-import { slotCosts, wildShape } from "./profiles.mjs";
+import { slotCosts } from "./profiles.mjs";
 
 const missing=()=>ui.notifications.warn(tr("No eligible resource available","Нет доступного ресурса"));
 const slots=actor=>Object.entries(actor.system.spells??{}).filter(([key,s])=>
@@ -67,6 +68,8 @@ async function recover(item) {
 }
 export async function classRest(actor,longRest) {
   const updates=[],data={};
+  const ward=has(actor,"wizard","arcane-ward");
+  if (longRest && ward?.flags?.[MODULE]?.ward) updates.push({_id:ward.id,["flags."+MODULE+".-=ward"]:null});
   const signature=has(actor,"wizard","signature-spells");
   if (signature?.getFlag(MODULE,"spent")?.length) updates.push({_id:signature.id,["flags."+MODULE+".-=spent"]:null});
   if (!longRest) {
@@ -93,7 +96,10 @@ export function registerResources(supported) {
     return false;
   });
   Hooks.on("dnd5e.restCompleted",(actor,result)=>{
-    if (supported() && actor?.isOwner && actor.type==="character") void runOnce(actor.uuid+".classRest",()=>classRest(actor,result.longRest));
+    if (supported() && actor?.isOwner && actor.type==="character") void runOnce(actor.uuid+".classRest",async()=>{
+      await classRest(actor,result.longRest);
+      if (result.newDay) await dawnInfusions(actor);
+    });
   });
   Hooks.on("dnd5e.preUseActivity",(activity,usage)=>{
     const {item,actor}=activity;
@@ -114,12 +120,7 @@ export function registerResources(supported) {
       return false;
     }
     if (key==="druid" && (id==="wild-shape" || activity.consumption?.targets?.some(t=>t.target==="feat:wild-shape" || meta(actor.items.get(t.target))?.id==="wild-shape"))) {
-      const shape=wildShape(level(actor,key),pathOf(actor,key)==="moon");
-      if (shape.unlimited && has(actor,key,"archdruid") && usage.consume) usage.consume.resources=[];
-      if (["wild-shape","combat-wild-shape"].includes(id)) {
-        const restrictions=[!shape.swim && tr("no swimming","без плавания"),!shape.fly && tr("no flight","без полёта")].filter(Boolean);
-        ui.notifications.info([escape(item.name),tr("CR","ПО")+" ≤ "+shape.cr,shape.hours+tr(" h"," ч"),...restrictions].join(" · "));
-      }
+      if (has(actor,key,"archdruid") && usage.consume) usage.consume.resources=[];
     }
   });
   Hooks.on("dnd5e.postUseActivity",(activity,usage)=>{

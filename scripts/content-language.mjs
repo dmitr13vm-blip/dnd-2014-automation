@@ -1,3 +1,4 @@
+import { materials } from "./classes/materials.mjs";
 import { classes, title } from "./classes/profiles.mjs";
 import { content, messages } from "./generated/content.mjs";
 import { MODULE } from "./paladin/rules.mjs";
@@ -9,6 +10,8 @@ const packNames = {
   "barbarian-2014": { en: "Barbarian (2014)", ru: "Варвар (2014)" },
   "monk-2014": { en: "Monk (2014)", ru: "Монах (2014)" },
   "paladin-spells-2014": { en: "Paladin Spells (2014)", ru: "Заклинания паладина (2014)" },
+  "class-spells-2014": { en: "Supplemental Class Spells (2014)", ru: "Дополнительные заклинания классов (2014)" },
+  "companions-2014": { en: "Class Companions (2014)", ru: "Классовые спутники (2014)" },
   "paladin-steeds-2014": { en: "Paladin Summons (2014)", ru: "Призываемые существа паладина (2014)" },
   "feats-2014": { en: "Feats (2014)", ru: "Черты (2014)" },
   "equipment-2014": { en: "Weapons & Equipment (2014)", ru: "Оружие и снаряжение (2014)" },
@@ -88,7 +91,7 @@ function entryFor(doc) {
   }
   if (flags?.testEnemy === "vampire-spawn") return vampire;
   if (doc.documentName === "Actor" && flags?.contentLocale) {
-    const matches = Object.values(content["paladin-steeds-2014"]).filter(entry =>
+    const matches = Object.values(content[flags.companion?"companions-2014":"paladin-steeds-2014"]).filter(entry =>
       entry.names.ru === flags.contentLocale.name && [entry.names.en, entry.names.ru].includes(doc._source?.name));
     return matches.length === 1 ? matches[0] : undefined;
   }
@@ -120,6 +123,10 @@ export function localizeDocument(doc, language=contentLanguage()) {
   doc.name = nameFor(doc._source.name, entry, language);
 
   const system = doc.system;
+  const component = materials[system.identifier];
+  if (doc.flags?.[MODULE]?.supplement && component?.includes(system.materials?.value)) {
+    system.materials.value = component[language==="ru"?1:0];
+  }
   const description = system.description ?? system.details?.biography;
   const sourceDescription = doc._source.system?.description ?? doc._source.system?.details?.biography;
   if (description && typeof sourceDescription?.value === "string") {

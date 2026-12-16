@@ -6,6 +6,10 @@ Changes include translations, structured progressions, abbreviated play aids and
 
 The equipment and spell tables reference compendium identifiers in [Foundry dnd5e](https://github.com/foundryvtt/dnd5e). Item data is read from the installed game system.
 
+## Spell references
+
+The spell selections use *Explorer’s Guide to Wildemount* chapter 4 (tradition tags), *Guildmasters’ Guide to Ravnica* (guild spell tables and page 47), *Strixhaven: A Curriculum of Chaos* (college spell tables), *Eberron: Rising from the Last War* (dragonmarks) and [A Verdant Tomb, page 9](https://media.wizards.com/2021/downloads/AFR_Adventures/MTGAFR_EN_Adventures_EP3_37HFhwey.pdf#page=9). The module contains original play notes. Matching installed book names in the source menu does not install those books.
+
 ## Foundry dnd5e
 
 Copyright 2021 Andrew Clayton

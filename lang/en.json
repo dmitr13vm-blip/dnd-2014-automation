@@ -1,5 +1,9 @@
 {
   "DLA": {
+    "ClassDecisions": {
+      "class-defend": { "title": "Defensive reaction", "prompt": "Incoming damage {amount}. Use a reaction? {name}" },
+      "class-ward": { "title": "Arcane Ward", "prompt": "Create {name} until the next long rest?" }
+    },
     "UnsupportedRules": "D&D 2014 Automation requires the D&D 5e system with 2014 (Legacy) rules.",
     "SpeciesDecisions": {
       "species-defend": {

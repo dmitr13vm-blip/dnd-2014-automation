@@ -1107,6 +1107,10 @@
     "artificer sorcerer warlock wizard",
     ""
   ],
+  "linked-glyphs": [
+    "artificer bard cleric wizard",
+    ""
+  ],
   "locate-animals-or-plants": [
     "bard druid ranger",
     ""

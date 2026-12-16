@@ -1,3 +1,6 @@
+import { has } from "../classes/shared.mjs";
+import { revisedDocument } from "../sources.mjs";
+import { materials, meleeComponent } from "../classes/materials.mjs";
 import { MODULE } from "./rules.mjs";
 import { activeToken, confirmRule, local, readDocument, runOnce, warn } from "./foundry.mjs";
 import { automationEnabled } from "../rule-config.mjs";
@@ -19,7 +22,7 @@ const NORMALIZATIONS = {
 };
 
 const hasStatus = (actor, id) => actor.statuses?.has(id);
-const inventory = actor => [...(actor.items ?? [])].filter(item => item.system.quantity > 0);
+const inventory = actor => [...(actor.items ?? [])].filter(item => item.system.quantity > 0 && !revisedDocument(item));
 const identifier = item => item.system.identifier;
 const held = item => item.system.equipped && (item.type === "weapon"
   && !["natural", "unarmed"].includes(item.system.type?.value) && identifier(item) !== "unarmed-strike"
@@ -35,6 +38,10 @@ function specificMaterials(actor, spell) {
   const { cost=0, value="" } = spell.system.materials ?? {};
   const name = identifier(spell);
   return inventory(actor).filter(item => {
+    if (meleeComponent.has(name) && item.type==="weapon" && item.system.equipped
+      && ["simpleM","martialM"].includes(item.system.type?.value) && materialCost(item)>=cost) return true;
+    if (spell.flags?.[MODULE]?.supplement && materials[name]?.some(label=>label.toLowerCase()===item.name?.toLowerCase())
+      && (!cost || materialCost(item)>=cost)) return true;
     const component = item.getFlag?.(MODULE, "spellComponent");
     if (component?.spells?.includes(name)) return !cost || materialCost(item) >= cost || Number(component.value) >= cost;
     const matcher = NORMALIZATIONS[name];
@@ -62,7 +69,8 @@ export function castingRequirements(activity, message) {
   const properties = item.system.properties;
   const materials = item.system.materials;
   const errors = [];
-  const subtle = isSubtle(activity, message);
+  const archdruid = item.system.sourceItem==="class:druid" && has(actor,"druid","archdruid");
+  const subtle = archdruid || isSubtle(activity, message);
   if (!subtle && properties?.has("vocal") && verbalBlocked(actor)) errors.push({ key: "CastSilenced" });
   if (hasStatus(actor, "incapacitated") || hasStatus(actor, "unconscious")) errors.push({ key: "CastIncapacitated" });
 
@@ -70,7 +78,8 @@ export function castingRequirements(activity, message) {
   const hands = equipment.filter(held).reduce((count, item) => count + (item.getFlag?.(MODULE, "heldHands") === 2 ? 2 : 1), 0);
   const hasFreeHand = hands < 2;
   const somatic = !subtle && properties?.has("somatic");
-  const material = properties?.has("material") && !freeResurrection(activity, message);
+  const material = properties?.has("material") && !freeResurrection(activity, message)
+    && (!archdruid || materials?.cost > 0 || materials?.consumed);
   const specific = material && (materials?.cost > 0 || materials?.consumed);
   const candidates = material ? specificMaterials(actor, item) : [];
   const component = candidates[0];
@@ -79,30 +88,30 @@ export function castingRequirements(activity, message) {
   const focusInHand = emblem || equipment.some(item => item.system.equipped && item.system.properties?.has("foc"));
   const pouch = equipment.some(item => identifier(item) === "component-pouch");
   const named = identifier(item) === "ceremony" ? local("CeremonySilver") : materials?.value;
-  const warCaster = actor.itemTypes?.feat?.some(feat => feat.system.identifier === "war-caster");
+  const warCaster = actor.itemTypes?.feat?.some(feat => feat.system.identifier === "war-caster" && automationEnabled("feats",feat));
   if (material && (specific ? !component && !usesSupply : !component && !focusInHand && !pouch)) {
     errors.push({ key: "CastMissingMaterial", data: { component: named || local("CastFocus") } });
   }
-  if (!hasFreeHand && (somatic && !warCaster || material) && !(material && !specific && focusInHand)) {
+  if (!hasFreeHand && (somatic && !warCaster || material) && !(material && ((!specific && focusInHand) || (meleeComponent.has(identifier(item)) && component?.system.equipped)))) {
     errors.push({ key: "CastHands" });
   }
   return { errors, component: materials?.consumed ? component : null, usesSupply: materials?.consumed && usesSupply };
 }
 
 function enabled(activity) {
-  return activity.item?.type === "spell" && activity.actor?.isOwner && automationEnabled("spells", activity.item)
+  return !activity.flags?.[MODULE]?.continuation && activity.item?.type === "spell" && activity.actor?.isOwner && automationEnabled("spells", activity.item)
     && game.settings.get(MODULE, "checkCastingComponents")
     && !activity.item.getFlag(MODULE, "ignoreCastingComponents");
 }
 
-export function registerCastingRequirements() {
+export function registerCastingRequirements(supported=()=>true) {
   game.settings.register(MODULE, "checkCastingComponents", {
     name: "DLA.Settings.CastingRequirements.Name", hint: "DLA.Settings.CastingRequirements.Hint",
     config: true, scope: "world", type: Boolean, default: true
   });
 
   Hooks.on("dnd5e.preUseActivity", (activity, usage, dialog, message) => {
-    if (!enabled(activity) || usage.dlaCastingConfirmed) return;
+    if (!supported() || !enabled(activity) || usage.dlaCastingConfirmed) return;
     const { errors } = castingRequirements(activity, message);
     if (!errors.length) return;
     const proceed = async () => {
@@ -114,7 +123,7 @@ export function registerCastingRequirements() {
   });
 
   Hooks.on("dnd5e.activityConsumption", (activity, usage, message, updates) => {
-    if (!enabled(activity) || usage.consume === false) return;
+    if (!supported() || !enabled(activity) || usage.consume === false) return;
     const { errors, component, usesSupply } = castingRequirements(activity, message);
     if (errors.length && !usage.dlaCastingConfirmed) return warn(errors[0].key, errors[0].data);
     if (!component && !usesSupply) return;

@@ -2,11 +2,23 @@
 
 Foundry VTT 14.369+ and D&D 5e 6.1.2, 2014 Legacy rules. English and Russian are supported.
 
-## Class progression in 0.0.32
+## Official material for the 2014 rules
+
+In a **Legacy** world, open **Sources and optional rules** and enable the desired books and SRD 5.1. Publication year is independent of rules revision. Class spell selection uses stable references from the installed system and this module. World items are preserved.
+
+With all sources enabled, the catalog resolves 525 distinct spells. SRD 5.1 provides 319, the paladin pack adds 24 and **Supplemental Class Spells (2014)** adds 182. Where present, a follow-up activity reuses the latest casting level without consuming a second slot. Consult the indicated source for complex effects and exceptions.
+
+- Use **Development → Learn or restore spells** after changing an origin or enabling a source. Paladins can reopen spell preparation. Previously issued spells are checked on use.
+- Chronurgy and Graviturgy offer 9 and 11 dunamancy spells respectively, with 5 in common. These choices count toward the normal limits. Guild backgrounds, college backgrounds and dragonmarks expand class lists without granting free casts.
+- The GM can enable **Adventures in the Forgotten Realms: A Verdant Tomb** to make Linked Glyphs available after discovery. This source is off by default. The implementation uses page 9 of that adventure.
+
+## Class progression in 0.0.33
 
 Drag the class document from its **(2014)** compendium to the character sheet and use the standard dnd5e level-up workflow. The module ships 13 classes and 118 subclasses. Previously installed classes from other compendiums keep their original data.
 
-The ten newly bundled classes have a **Development** button for revisiting choices. Only the original class receives starting equipment. Enable TCE for artificers. Spell selection uses the installed SRD and available 2014 documents with compatible identifiers. Missing auto-granted spells are reported. Prepare spells on the character sheet. Source restrictions and class levels are checked when using granted spells.
+Ten of the classes have a **Development** button for revisiting choices. Only the original class receives starting equipment. Enable TCE for artificers. Missing auto-granted spells are reported. Prepare spells on the character sheet. Source restrictions and class levels are checked when using granted spells.
+
+Use **Wild Shape** to choose a form the druid has seen. **Development → Companions** places a companion on the active scene and lets you refresh its statistics while retaining damage. Ten templates are included. Check Foundry permissions for transformations and token creation. Use **Development → Manage infusions** to bind a known infusion to an eligible item in the artificer’s inventory.
 
 The degree of automation varies by ability. Some entries provide a resource, roll or play reminder. Creature forms, companion setup, targeting, environment checks and certain replacements require manual decisions. See [class design and limitations in Russian](docs/CLASSES-2014.md) and [attribution](docs/ATTRIBUTION.md).
 
@@ -14,7 +26,7 @@ The degree of automation varies by ability. Some entries provide a resource, rol
 
 Open **Game Settings → D&D 2014 Automation → Sources and optional rules → Configure** as GM. Choose books, individual feats and Tasha’s options by class. To enable only Dedicated Weapon for monks, enable TCE and Monk, click **Clear all** inside Monk, select Dedicated Weapon and save. Disabling TCE preserves your selections. The module reads earlier class switches until the first save.
 
-The menu covers 36 bundled books, additional registered sources and 105 feats. External 2014 items can use compatible identifiers, such as `deft-explorer`, `favored-foe` or `primal-companion` for ranger. Shared features need a class identifier. Unmarked content and independent scripts from other modules may bypass these controls. Previously assigned ability scores, proficiencies and inventory remain intact.
+The menu covers 38 built-in source entries, recognized installed books and 105 feats. External 2014 items can use compatible identifiers, such as `deft-explorer`, `favored-foe` or `primal-companion` for ranger. Shared features need a class identifier. Unmarked content and independent scripts from other modules may bypass these controls. Previously assigned ability scores, proficiencies and inventory remain intact.
 
 Choose origin swaps when adding a race, or use **Ancestry choices** on the race sheet. Each increase retains its size, must use a distinct ability and cannot raise it above 20. Options native to the race remain available without TCE.
 

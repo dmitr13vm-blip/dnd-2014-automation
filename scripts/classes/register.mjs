@@ -1,3 +1,7 @@
+import { registerDefenses } from "./defenses.mjs";
+import { registerShapes } from "./shapes.mjs";
+import { companionMenu, companionFeatures, registerSummons } from "./summons.mjs";
+import { registerInfusions, infusionMenu } from "./infusions.mjs";
 import { registerWizard, wizardChoices } from "./wizard.mjs";
 import { catalogue } from "../generated/classes.mjs";
 import { optionAllowed, sourceAllowed } from "../sources.mjs";
@@ -5,7 +9,7 @@ import { form, escape, select, runOnce } from "../paladin/foundry.mjs";
 import { openNativeSubclass } from "../paladin/starting-options.mjs";
 import { MODULE, tr, cls, level, meta, has, pathOf, copy, primary } from "./shared.mjs";
 import { grantKit } from "./equipment.mjs";
-import { chooseMany, syncSpells } from "./spells.mjs";
+import { chooseMany, syncSpells, registerSpellFollowups } from "./spells.mjs";
 import { registerResources } from "./resources.mjs";
 
 const ownedClasses=actor=>(actor.itemTypes.class??[]).filter(i=>cls(actor,meta(i)?.key)===i);
@@ -79,6 +83,10 @@ async function development(actor,item,manual) {
   const {key}=meta(item);
   const n=level(actor,key);
   const operations=[];
+  if (key==="artificer" && (has(actor,key,"infuse-item") || actor.items.some(i=>i.flags?.[MODULE]?.infusion))) {
+    operations.push(["infusions",tr("Manage infusions","Управление инфузиями")]);
+  }
+  if (companionFeatures(actor,key).length) operations.push(["companion",tr("Companions","Спутники")]);
   if (availableKit(actor,item)) operations.push(["gear",tr("Starting equipment","Стартовое снаряжение")]);
   if (optionalChoices(actor,item,true).length) operations.push(["options",tr("Optional features","Опциональные умения")+" · TCE"]);
   if (key==="ranger") operations.push(["ranger",tr("Favored enemy, terrain and skills","Враг, местность и навыки")]);
@@ -89,6 +97,8 @@ async function development(actor,item,manual) {
   operations.push(["view",tr("Class advancement","Таблица развития")]);
   const action=manual?(await form(item.name,select("action",tr("Development","Развитие"),operations),{modal:true}))?.get("action"):"auto";
   if (!action) return;
+  if (action==="infusions") return infusionMenu(actor);
+  if (action==="companion") return companionMenu(actor,key);
   if (action==="view") return item.sheet.render(true);
   if (action==="end") return actor.unsetFlag(MODULE,"songUntil");
   if (action==="gear" || (!manual && !item.getFlag(MODULE,"progress") && !actor.itemTypes.weapon?.some(i=>i.system.identifier!=="unarmed-strike"))) {
@@ -103,8 +113,11 @@ async function development(actor,item,manual) {
   if (!manual && level(actor,key)===n && actor.items.has(item.id)) await item.setFlag(MODULE,"progress",n);
 }
 export function registerClasses(supported) {
-  registerResources(supported);
+  registerDefenses(supported);
+  registerInfusions(supported);
+  registerSummons(supported);
   registerWizard(supported);
+  registerSpellFollowups(supported);
   Hooks.on("renderSubclassFlow",(flow,html)=>{
     const key=meta(flow.advancement?.item)?.key;
     if (supported() && catalogue[key]) void openNativeSubclass(flow,html,flow.advancement.id,tr("Subclass","Подкласс"),
@@ -131,4 +144,6 @@ export function registerClasses(supported) {
       (html.querySelector(".sheet-header")??html).append(button);
     }
   });
+  registerShapes(supported);
+  registerResources(supported);
 }

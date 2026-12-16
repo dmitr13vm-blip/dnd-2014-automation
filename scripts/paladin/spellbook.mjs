@@ -1,4 +1,5 @@
-import { optionAllowed, sourceAllowed } from "../sources.mjs";
+import { indexSpells, resolveSpell, spellKey } from "../classes/spells.mjs";
+import { originSpells, optionAllowed, sourceAllowed, revisedDocument } from "../sources.mjs";
 import { extraRacialSpells } from "../species/spells.mjs";
 import { automationEnabled } from "../rule-config.mjs";
 import { MODULE, paladinLevel, preparationLimit } from "./rules.mjs";
@@ -46,7 +47,7 @@ export const OATH_SPELLS = {
 let catalogue;
 const spellbooks = new Map();
 
-async function getCatalogue() {
+async function getCatalogue(actor) {
   const pack = game.packs.get(`${MODULE}.paladin-spells-2014`);
   if (!pack) return [];
   catalogue ??= Promise.all([pack.getDocuments(), extraRacialSpells()]).then(([moduleSpells, racial]) => {
@@ -57,17 +58,27 @@ async function getCatalogue() {
     catalogue = undefined;
     throw error;
   });
-  return catalogue;
+  const docs=await catalogue;
+  const expanded=originSpells(actor);
+  if (!expanded.size) return docs;
+  const present=new Set(docs.filter(d=>sourceAllowed(d)).map(spellKey));
+  const index=await indexSpells();
+  const extra=await Promise.all([...expanded].filter(id=>!present.has(id) && index.get(id)?.level>0)
+    .map(id=>resolveSpell(index.get(id))));
+  return [...docs,...extra.filter(Boolean)];
 }
 
 function isPaladinSpell(item) {
-  return item.system.sourceItem === "class:paladin";
+  return item.system.sourceItem === "class:paladin" && !revisedDocument(item);
 }
 
 function spellData(document, prepared) {
   const data = document.toObject();
   delete data._id;
   data._stats = { compendiumSource: document.uuid };
+  data.flags ??= {};
+  data.flags[MODULE] ??= {};
+  if (document.uuid?.startsWith("Compendium.dnd5e.spells.") && !data.system.source.book) data.system.source.book="PHB";
   data.system = { ...data.system, sourceItem: "class:paladin", ability: "cha", method: "spell", prepared };
   return data;
 }
@@ -75,35 +86,34 @@ function spellData(document, prepared) {
 export function availablePaladinSpells(documents, actor) {
   const level = paladinLevel(actor);
   const maxLevel = level < 2 ? 0 : Math.min(5, Math.ceil(level / 4));
-  const subclass = actor.itemTypes.subclass.find(item => item.system.classIdentifier === "paladin");
+  const subclass = actor.itemTypes.subclass.find(item => item.system.classIdentifier === "paladin" && !revisedDocument(item));
   const oath = sourceAllowed(subclass) ? OATH_SPELLS[subclass?.system.identifier] : undefined;
   const oathKeys = new Set((oath ?? []).flatMap((tier, i) => level >= [3, 5, 9, 13, 17][i] ? tier : []));
-  const marks = sourceAllowed(actor.itemTypes.race?.[0]) && actor.itemTypes.race?.[0]?.getFlag(MODULE, "speciesEdition")?.expanded;
-  const expanded = new Set(Object.values(marks ?? {}).flat());
+  const expanded = originSpells(actor);
   return new Map(documents.flatMap(spell => {
-    if (!sourceAllowed(spell)) return [];
-    const key = spell.system.identifier;
+    if (revisedDocument(spell) || !sourceAllowed(spell)) return [];
+    const key = spellKey(spell);
     if (oathKeys.has(key)) return [[key, { spell, always: true }]];
-    if (expanded.has(key) && spell.system.level > 0 && spell.system.level <= maxLevel) return [[key, { spell, always: false, mark: true }]];
     if (spell.getFlag(MODULE, "paladinSpell") && spell.system.level > 0 && spell.system.level <= maxLevel
       && !(spell.getFlag(MODULE, "paladinTceSpell") && (!optionAllowed("paladin", "additional-spells") || actor.getFlag?.(MODULE, "tashaExpandedSpells") === false))) {
       return [[key, { spell, always: false }]];
     }
+    if (expanded.has(key) && spell.system.level > 0 && spell.system.level <= maxLevel) return [[key, { spell, always: false, mark: true }]];
     return [];
   }));
 }
 
 async function updateSpellbook(actor) {
-  const documents = await getCatalogue();
+  const documents = await getCatalogue(actor);
   if (!documents.length) return;
   const available = availablePaladinSpells(documents, actor);
   const current = actor.itemTypes.spell.filter(isPaladinSpell);
-  const existing = new Map(current.map(item => [item.system.identifier, item]));
+  const existing = new Map(current.map(item => [spellKey(item), item]));
   const retired = [];
   const updates = [];
   for (const known of current) {
     if (!sourceAllowed(known) || (known.getFlag(MODULE, "paladinTceSpell") && !optionAllowed("paladin", "additional-spells"))) continue;
-    const entry = available.get(known.system.identifier);
+    const entry = available.get(spellKey(known));
     if (!entry && known.getFlag(MODULE, "paladinCatalogue")) {
       retired.push(known.id);
     } else if (!entry?.always && known.getFlag(MODULE, "paladinOathSpell")) {
@@ -114,8 +124,10 @@ async function updateSpellbook(actor) {
   for (const [key, { spell, always, mark }] of available) {
     const known = existing.get(key);
     if (known) {
-      if (known.getFlag(MODULE, "paladinCatalogue") && !!known.getFlag(MODULE, "paladinMarkSpell") !== !!mark) {
-        updates.push({ _id: known.id, [`flags.${MODULE}.paladinMarkSpell`]: !!mark });
+      if (known.getFlag(MODULE, "paladinCatalogue") &&
+          (!!known.getFlag(MODULE, "paladinMarkSpell") !== !!mark || (mark && known.getFlag(MODULE, "paladinOriginSpell")!==key))) {
+        updates.push({ _id: known.id, [`flags.${MODULE}.paladinMarkSpell`]: !!mark,
+          [`flags.${MODULE}.paladinOriginSpell`]: mark?key:null });
       }
       if (always && (known.system.prepared !== 2 || !known.getFlag(MODULE, "paladinOathSpell"))) {
         updates.push({ _id: known.id, "system.prepared": 2, [`flags.${MODULE}.paladinOathSpell`]: true });
@@ -125,7 +137,7 @@ async function updateSpellbook(actor) {
     const data = spellData(spell, always ? 2 : 0);
     data.flags[MODULE].paladinCatalogue = true;
     if (always) data.flags[MODULE].paladinOathSpell = true;
-    if (mark) data.flags[MODULE].paladinMarkSpell = true;
+    if (mark) Object.assign(data.flags[MODULE], {paladinMarkSpell:true,paladinOriginSpell:key});
     items.push(data);
   }
   if (retired.length) await actor.deleteEmbeddedDocuments("Item", retired);
@@ -148,12 +160,12 @@ export async function preparePaladinSpells(actor) {
   await syncOathSpells(actor);
   const limit = preparationLimit(actor);
   const existing = actor.itemTypes.spell.filter(isPaladinSpell);
-  const always = new Set(existing.filter(item => item.system.prepared === 2).map(item => item.system.identifier));
-  const candidates = [...availablePaladinSpells(await getCatalogue(), actor).values()]
-    .map(({ spell }) => spell).filter(spell => !always.has(spell.system.identifier));
-  const prepared = new Set(existing.filter(spell => spell.system.prepared === 1).map(spell => spell.system.identifier));
+  const always = new Set(existing.filter(item => item.system.prepared === 2).map(spellKey));
+  const candidates = [...availablePaladinSpells(await getCatalogue(actor), actor).values()]
+    .map(({ spell }) => spell).filter(spell => !always.has(spellKey(spell)));
+  const prepared = new Set(existing.filter(spell => spell.system.prepared === 1).map(spellKey));
   const switches = candidates.map(spell => {
-    const key = spell.system.identifier;
+    const key = spellKey(spell);
     return `<label class="form-group"><input type="checkbox" name="spell" value="${escape(key)}"
       ${prepared.has(key) ? "checked" : ""}>${escape(spell.name)} · ${spell.system.level}</label>`;
   }).join("");
@@ -161,12 +173,12 @@ export async function preparePaladinSpells(actor) {
   if (!choice) return;
 
   const selected = new Set(choice.getAll("spell"));
-  const validKeys = new Set(candidates.map(spell => spell.system.identifier));
+  const validKeys = new Set(candidates.map(spellKey));
   if ([...selected].some(key => !validKeys.has(key))) return warn("InvalidTarget");
   if (!await confirmRule(selected.size <= limit, "PrepLimit", { limit }, document)) return;
   const updates = existing.flatMap(spell => {
     if (spell.system.prepared === 2) return [];
-    const desired = selected.has(spell.system.identifier) ? 1 : 0;
+    const desired = selected.has(spellKey(spell)) ? 1 : 0;
     return desired !== spell.system.prepared ? [{ _id: spell.id, "system.prepared": desired }] : [];
   });
   if (updates.length) {

@@ -21,12 +21,13 @@ afterEach(() => {
 });
 
 test("each bundled document respects its own book, even if only its UUID is available", () => {
-  assert.equal(Object.keys(books).length, 36);
+  assert.equal(Object.keys(books).length, 38);
+  assert.equal(books.LLK, "Lost Laboratory of Kwalish");
   assert.equal(feats.size, 105);
   for (const [pack, entries] of Object.entries(content)) for (const [id, entry] of Object.entries(entries)) {
     const uuid = uid(pack, id).replace(".Item.", entry.key.startsWith("npc:") ? ".Actor." : ".Item.");
     assert.ok(books[entry.source.book], uuid);
-    assert.ok(uuidAllowed(uuid, {}), uuid);
+    assert.ok(uuidAllowed(uuid, { books: { [entry.source.book]: true } }), uuid);
     assert.equal(uuidAllowed(uuid, { books: { [entry.source.book]: false } }), false, uuid);
   }
 });
@@ -175,4 +176,36 @@ test("pre-use and creation reject disabled documents, while cancellation leaves 
   const choice = await pickEquipment({ system: { details: { level: 0 } } }, [["one", "Pick", [["axe", { uuid: "axe" }]]]], "Gear");
   assert.equal(choice, undefined);
   assert.equal(hooks.size, 0);
+});
+
+test("the legacy browser, mixed compendiums, registered books and automation exclude revised sources",async t=>{
+  const {registerBooks,revisedDocument}=await import("../scripts/sources.mjs");
+  const rows=[doc("alert","PHB"),doc("alert","PHB"),doc("new","XPHB"),doc("new","SRD 5.2"),doc("mixed","PHB")];
+  rows[1].system.source.rules="2024";
+  rows[4]._stats={compendiumSource:"Compendium.external.modern.Item.entry"};
+  const pack={collection:"external.modern",metadata:{flags:{dnd5e:{rulesVersion:"modern",sourceBook:"NEWBOOK"}}}};
+  const packs=[pack];packs.get=id=>packs.find(p=>p.collection===id);
+  set({});
+  game.packs=packs;
+  game.settings.register=()=>{};
+  registerBooks({"SRD 5.1":"SRD 5.1","SRD 5.2":"SRD 5.2",XPHB:"Player's Handbook (2024)",NEWBOOK:"New book"},packs);
+  assert.ok(books.SRD51);
+  assert.ok(!books.SRD52 && !books.XPHB && !books.NEWBOOK);
+  assert.ok(!uuidAllowed(rows[4]._stats.compendiumSource));
+  for (const row of rows.slice(1)) {
+    assert.ok(revisedDocument(row));
+    assert.equal(automationEnabled("feats",row),false);
+  }
+  let legacy=true;
+  const hooks=new Map();
+  globalThis.Hooks={on(){},once:(k,fn)=>hooks.set(k,fn)};
+  globalThis.CONFIG={DND5E:{}};
+  t.after(()=>delete globalThis.CONFIG);
+  const Browser={fetch:async()=>rows};
+  globalThis.dnd5e={applications:{CompendiumBrowser:Browser}};
+  registerSources(()=>legacy);
+  hooks.get("setup")();
+  assert.deepEqual(await Browser.fetch({metadata:{name:"Item"}}),[rows[0]]);
+  legacy=false;
+  assert.equal(await Browser.fetch({metadata:{name:"Item"}}),rows);
 });

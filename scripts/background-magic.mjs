@@ -1,21 +1,9 @@
+import { choicePool, selectionSpells as spellDocuments } from "./classes/feat-lists.mjs";
 import { sourceAllowed } from "./sources.mjs";
 import { form, local, runOnce, select, warn } from "./paladin/foundry.mjs";
 import { MODULE } from "./paladin/rules.mjs";
 
-const classes = {
-  bard: ["cha", "dancing-lights light mage-hand mending message minor-illusion prestidigitation true-strike vicious-mockery",
-    "animal-friendship bane charm-person comprehend-languages cure-wounds detect-magic disguise-self dissonant-whispers faerie-fire feather-fall healing-word heroism hideous-laughter identify illusory-script longstrider silent-image sleep speak-with-animals thunderwave unseen-servant"],
-  cleric: ["wis", "guidance light mending resistance sacred-flame spare-the-dying thaumaturgy",
-    "bane bless command create-or-destroy-water cure-wounds detect-evil-and-good detect-magic detect-poison-and-disease guiding-bolt healing-word inflict-wounds protection-from-evil-and-good purify-food-and-drink sanctuary shield-of-faith"],
-  druid: ["wis", "druidcraft guidance mending poison-spray produce-flame resistance shillelagh",
-    "animal-friendship charm-person create-or-destroy-water cure-wounds detect-magic detect-poison-and-disease entangle faerie-fire fog-cloud goodberry healing-word jump longstrider purify-food-and-drink speak-with-animals thunderwave"],
-  sorcerer: ["cha", "acid-splash chill-touch dancing-lights fire-bolt light mage-hand mending message minor-illusion poison-spray prestidigitation ray-of-frost shocking-grasp true-strike",
-    "burning-hands charm-person color-spray comprehend-languages detect-magic disguise-self expeditious-retreat false-life feather-fall fog-cloud jump mage-armor magic-missile ray-of-sickness shield silent-image sleep thunderwave"],
-  warlock: ["cha", "chill-touch eldritch-blast mage-hand minor-illusion poison-spray prestidigitation true-strike",
-    "armor-of-agathys arms-of-hadar charm-person comprehend-languages expeditious-retreat hellish-rebuke hex illusory-script protection-from-evil-and-good unseen-servant"],
-  wizard: ["int", "acid-splash chill-touch dancing-lights fire-bolt light mage-hand mending message minor-illusion poison-spray prestidigitation ray-of-frost shocking-grasp true-strike",
-    "alarm burning-hands charm-person chromatic-orb color-spray comprehend-languages detect-magic disguise-self expeditious-retreat false-life feather-fall find-familiar floating-disk fog-cloud grease identify illusory-script jump longstrider mage-armor magic-missile protection-from-evil-and-good ray-of-sickness shield silent-image sleep hideous-laughter thunderwave unseen-servant"]
-};
+const classes = {bard:"cha",cleric:"wis",druid:"wis",sorcerer:"cha",warlock:"cha",wizard:"int"};
 const colleges = {
   lorehold: ["light prestidigitation sacred-flame", ["cleric", "wizard"]],
   prismari: ["fire-bolt prestidigitation ray-of-frost", ["bard", "sorcerer"]],
@@ -42,27 +30,13 @@ const runes = {
 };
 const abilityOptions = () => ["int", "wis", "cha"].map(key => [key, CONFIG.DND5E.abilities[key].label]);
 const options = (table, group) => Object.keys(table).map(key => [key, local(`BackgroundMagic.${group}.${key}`)]);
-const spellPacks = ["origins-2014", "paladin-spells-2014"];
 const spellChoice = "backgroundMagic";
-let catalogue;
 
 function isMagicFeat(item) {
   const key = item.system.identifier;
   return item.type === "feat" && item.getFlag(MODULE, "originFeature")
     && (key.startsWith("magic-initiate") || key.startsWith("strixhaven-")
       || ["initiate-of-high-sorcery", "scion-of-the-outer-planes", "rune-shaper"].includes(key));
-}
-
-async function spellDocuments() {
-  const packs = spellPacks.map(pack => game.packs.get(`${MODULE}.${pack}`));
-  if (packs.some(pack => !pack)) return;
-  catalogue ??= Promise.all(packs.map(pack => pack.getDocuments())).then(documents => new Map(
-    documents.flat().filter(item => item.type === "spell").map(item => [item.system.identifier, item])
-  )).catch(error => {
-    catalogue = undefined;
-    throw error;
-  });
-  return new Map([...(await catalogue)].filter(([, item]) => sourceAllowed(item)));
 }
 
 async function pickKeys(feat, label, rows, count=1) {
@@ -91,11 +65,11 @@ async function magicSelection(feat, spells) {
     const id = key === "magic-initiate-cleric" ? "cleric" : !college &&
       (await pickKeys(feat, local("BackgroundMagic.Source"), classNames))?.[0];
     if (!college && !id) return;
-    const ability = college ? await genericAbility() : classes[id][0];
+    const ability = college ? await genericAbility() : classes[id];
     if (!ability) return;
-    const cantrips = await chooser("Cantrip", college?.[0] ?? classes[id][1], 2);
+    const cantrips = await chooser("Cantrip", college?.[0] ?? choicePool(spells,0,[id]), 2);
     if (!cantrips) return;
-    const pool = college ? college[1].map(entry => classes[entry][2]).join(" ") : classes[id][2];
+    const pool = choicePool(spells,1,college ? college[1] : [id]);
     const levelled = await chooser("FirstLevel", pool, 1);
     if (levelled) return { ability, cantrips, levelled, classId: id || undefined, withSlots: Boolean(college) };
     return;
@@ -111,7 +85,7 @@ async function magicSelection(feat, spells) {
   if (key === "initiate-of-high-sorcery") {
     const [moon] = await pickKeys(feat, local("BackgroundMagic.Moon"), options(moons, "Moons")) ?? [];
     if (!moon) return;
-    const cantrips = await chooser("Cantrip", classes.wizard[1], 1);
+    const cantrips = await chooser("Cantrip", choicePool(spells,0,["wizard"]), 1);
     if (!cantrips) return;
     const levelled = await chooser("FirstLevel", moons[moon], 2);
     if (levelled) return { ability, cantrips, levelled, withSlots: true };
@@ -131,6 +105,9 @@ export function featSpellData(document, feat, selection, usage, runeItem) {
   data._stats = { compendiumSource: document.uuid };
   data.system = { ...data.system, sourceItem: `feat:${feat.system.identifier}`, ability: selection.ability,
     method: usage === "slots" ? "spell" : "innate", prepared: 2 };
+  data.flags ??= {};
+  data.flags[MODULE] ??= {};
+  if (document.uuid?.startsWith("Compendium.dnd5e.spells.") && !data.system.source.book) data.system.source.book="PHB";
   data.flags[MODULE].backgroundSpell = { feat: feat.id, usage, runeItem };
   if (selection.resistance || runeItem && usage === "free") {
     data.system.properties = data.system.properties.filter(key => key !== "material");
@@ -138,6 +115,7 @@ export function featSpellData(document, feat, selection, usage, runeItem) {
   const free = usage === "free" && data.system.level > 0;
   if (free) data.system.uses = { max: "1", spent: 0, recovery: [{ period: "lr", type: "recoverAll" }] };
   for (const activity of Object.values(data.system.activities)) {
+    if (activity.flags?.[MODULE]?.continuation) continue;
     const cost = activity.consumption ??= {};
     cost.spellSlot = usage === "slots";
     cost.targets = (cost.targets ?? []).filter(entry => entry.type !== "itemUses");

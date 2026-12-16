@@ -2,6 +2,7 @@ import { attackWorkflows, hasAttackWorkflows } from "./workflows/runtime.mjs";
 import { empowerBite, speciesRiders } from "./species/riders.mjs";
 import { offerGreatWeapon } from "./feats/bonus-attacks.mjs";
 import { sentinelHit } from "./feats/advanced-combat.mjs";
+import { classStrikes } from "./classes/strikes.mjs";
 import { featDamageRiders } from "./feats/hits.mjs";
 import { automationEnabled, passesRule, requirementMode } from "./rule-config.mjs";
 import { barbarianDamageRiders, handleBarbarianHit } from "./barbarian/path-combat.mjs";
@@ -219,7 +220,8 @@ export async function rollWeaponDamage(attack, activity) {
   if (smite?.target) targets = [smite.target];
   const spell = prepareSpellRider(attack, targets, { untargeted });
   const originRiders = await backgroundAttackRiders(attack, activity, targets);
-  const featRiders = [...await featDamageRiders(attack, activity, targets, untargeted), ...await speciesRiders(activity, targets)];
+  const featRiders = [...await classStrikes(attack, activity, targets, untargeted),
+    ...await featDamageRiders(attack, activity, targets, untargeted), ...await speciesRiders(activity, targets)];
   if (!studio.damage.length && !featRiders.length && !untargeted && !smite && !spell && !originRiders.length && !barbarian.rolls.length && !monk.rolls.length && !monk.replace && !autoWeaponDamage()) return;
   const { ability, ammunitionItem: ammunition } = attack.system;
   const attackMode = attackModeOf(attack);

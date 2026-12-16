@@ -1,8 +1,9 @@
-import { sourceAllowed } from "../sources.mjs";
+import { legacyDocument, sourceAllowed } from "../sources.mjs";
 import { MODULE, has, tr } from "./shared.mjs";
 import { chooseMany } from "./spells.mjs";
 
-const bookSpells=actor=>actor.itemTypes.spell.filter(s=>s.system.sourceItem==="class:wizard" && sourceAllowed(s));
+const bookSpell=s=>legacyDocument(s) && s.system.sourceItem==="class:wizard" && sourceAllowed(s);
+const bookSpells=actor=>actor.itemTypes.spell.filter(bookSpell);
 export async function wizardChoices(actor) {
   const mastery=has(actor,"wizard","spell-mastery");
   const signature=has(actor,"wizard","signature-spells");
@@ -26,12 +27,12 @@ export async function wizardChoices(actor) {
 export function prepareSignature(actor,feature) {
   const ids=feature.flags?.[MODULE]?.signature??[];
   for (const item of actor.itemTypes.spell??[]) {
-    if (ids.includes(item.id) && item.system.sourceItem==="class:wizard" && item.system.level===3) item.system.prepared=2;
+    if (ids.includes(item.id) && bookSpell(item) && item.system.level===3) item.system.prepared=2;
   }
 }
 export function freeWizardCast(actor,item,usage) {
   if (!usage?.consume?.spellSlot || usage.scaling || item?.type!=="spell" || item.system.sourceItem!=="class:wizard"
-    || !item.system.prepared || !sourceAllowed(item)) return;
+    || !item.system.prepared || !bookSpell(item)) return;
   const n=item.system.level;
   if (n===1 || n===2) {
     if (has(actor,"wizard","spell-mastery")?.getFlag(MODULE,"level"+n)===item.id) return {free:true};

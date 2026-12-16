@@ -1,3 +1,4 @@
+import { infusionPassives } from "./infusions.mjs";
 import { prepareSignature } from "./wizard.mjs";
 import { MODULE, enabled, meta, level } from "./shared.mjs";
 
@@ -16,6 +17,7 @@ export function prepareClasses(system) {
   const actor=system.parent;
   const items=actor.itemTypes.feat?.filter(i=>meta(i) && enabled(i));
   if (!items?.length) return;
+  if (items.some(i=>meta(i).id==="infuse-item")) infusionPassives(system);
   const byId=new Map(items.map(item=>[meta(item).id,item]));
   const has=id=>byId.has(id);
   const flags=(actor.flags.dnd5e??={});

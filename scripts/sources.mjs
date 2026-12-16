@@ -1,3 +1,5 @@
+import { externalBooks } from "./legacy-books.mjs";
+import { additions } from "./classes/spell-access.mjs";
 import { invocations } from "./feats/invocation-data.mjs";
 import { books, content } from "./generated/content.mjs";
 
@@ -100,16 +102,55 @@ export const groups = {
 };
 
 const normal = value => String(value ?? "").toUpperCase().replace(/[^A-Z0-9]/g, "");
-const codes = new Map(Object.entries(books).flatMap(([code, title]) =>
+// The dnd5e source registry includes both SRDs, even in a Legacy world.
+const revisedBook = value => {
+  const code = normal(value);
+  return /^(?:2024(?:PHB|DMG|MM|PLAYERSHANDBOOK|DUNGEONMASTERSGUIDE|MONSTERMANUAL)|(?:PHB|DMG|MM|PLAYERSHANDBOOK|DUNGEONMASTERSGUIDE|MONSTERMANUAL)2024)$/.test(code) || /^(?:XPHB|XDMG|XMM|PHB24|DMG24|MM24|MM2025|MONSTERMANUAL2025)$/.test(code)
+    || /^(?:SRD|SYSTEMREFERENCEDOCUMENT)52/.test(code);
+};
+export function revisedPack(pack) {
+  const flags=pack?.metadata?.flags?.dnd5e;
+  return ["modern","2024"].includes(String(flags?.rulesVersion)) || revisedBook(flags?.sourceBook);
+}
+export function revisedDocument(item) {
+  if (!item) return false;
+  const source=item.system?.source;
+  if (String(source?.rules)==="2024" || (source?.book && revisedBook(source.book))) return true;
+  const uuid=item._stats?.compendiumSource ?? item.flags?.dnd5e?.sourceId ?? item.flags?.core?.sourceId ?? item.uuid;
+  const pack=item.pack || (uuid?.startsWith?.("Compendium.") && uuid.split(".").slice(1,3).join("."));
+  return !!pack && revisedPack(globalThis.game?.packs?.get?.(pack));
+}
+export const legacyDocument = item => item?.system?.source?.rules==="2014" && !revisedDocument(item);
+const codes = new Map(Object.entries({...externalBooks,...books}).flatMap(([code, title]) =>
   [[code, code], [normal(title), code], [normal(title.replace(/ \(2014\)$/, "")), code]]));
-for (const [alias, code] of Object.entries({ TCOE: "TCE", XGTE: "XGE", VGTM: "VGM", MTOF: "MTF", MOTM: "MPMM" })) codes.set(alias, code);
-export const bookCode = value => codes.get(normal(value));
-export function registerBooks(entries) {
+for (const [alias, code] of Object.entries({ SATO: "PAM", HOTDQ:"HDQ", OOTA:"OTA", WBTW:"WBW", DSOTDQ:"SDQ",
+  BGDIA:"BGDA", BGG:"BPGG", ACQUISITIONSINCORPORATED:"AI", SYSTEMREFERENCEDOCUMENT51:"SRD51",
+  PHB2014:"PHB", DMG2014:"DMG", MM2014:"MM", PLAYERSHANDBOOK2014:"PHB", TCOE: "TCE", XGTE: "XGE", VGTM: "VGM", MTOF: "MTF", MOTM: "MPMM" })) codes.set(alias, code);
+export const bookCode = value => revisedBook(value) ? undefined : codes.get(normal(value)) ?? codes.get(normal(value).replace(/20[0-9]{2}$/,""));
+const srdPacks=new Set("heroes monsters items tradegoods spells backgrounds classes subclasses classfeatures races monsterfeatures".split(" ").map(p=>"dnd5e."+p));
+export function officialLegacy(item,pack,rules=policy()) {
+  if (!legacyDocument(item) || !sourceAllowed(item,rules)) return false;
+  const uuid=item._stats?.compendiumSource??item.uuid;
+  const name=pack??item.pack??(uuid?.startsWith?.("Compendium.") && uuid.split(".").slice(1,3).join("."));
+  if (srdPacks.has(name)) return bookAllowed("SRD51",rules);
+  const code=bookCode(item.system.source.book);
+  return !!code && bookAllowed(code,rules);
+}
+export function registerBooks(entries, packs=globalThis.game?.packs??[]) {
+  const legacy=new Set(["SRD51"]);
+  const modern=new Set();
+  for (const pack of packs) {
+    const flags=pack?.metadata?.flags?.dnd5e;
+    if (!flags?.sourceBook) continue;
+    if (revisedPack(pack)) modern.add(normal(flags.sourceBook));
+    else if (flags.rulesVersion==="legacy") legacy.add(normal(flags.sourceBook));
+  }
   for (const [id, name] of Object.entries(entries ?? {})) {
-    if (typeof name !== "string" || !/^[a-z0-9_-]+$/i.test(id)) continue;
-    const code = bookCode(id) ?? bookCode(name) ?? normal(id);
+    if (typeof name !== "string" || !/^[a-z0-9 _.-]+$/i.test(id) || revisedBook(id) || revisedBook(name)
+      || (modern.has(normal(id)) && !legacy.has(normal(id)))) continue;
+    const code = bookCode(id) ?? bookCode(name);
     if (!code) continue;
-    books[code] ??= name;
+    books[code] ??= externalBooks[code] ?? name;
     codes.set(normal(id), code);
     codes.set(normal(name), code);
   }
@@ -129,7 +170,20 @@ function setting(key) {
   return settings.get(MODULE, key);
 }
 export const policy = () => setting(SOURCE_SETTING) ?? {};
-export const bookAllowed = (code, rules=policy()) => rules.books?.[bookCode(code)] !== false;
+export function bookAllowed(code, rules=policy()) {
+  const id=bookCode(code);
+  // A Verdant Tomb, p. 9 — availability follows discovery in the campaign.
+  return rules.books?.[id] ?? (id!=="AITFRAVT");
+}
+export function originSpells(actor, rules=policy()) {
+  const result=new Set();
+  for (const kind of ["race","background"]) {
+    const item=actor?.itemTypes?.[kind]?.[0];
+    if (!legacyDocument(item) || !sourceAllowed(item,rules)) continue;
+    for (const id of additions(item)) result.add(id);
+  }
+  return result;
+}
 export function groupEnabled(group, rules=policy()) {
   return rules.groups?.[group] ?? (!["monk", "barbarian", "paladin"].includes(group) || setting(group + "Options") !== false);
 }
@@ -185,11 +239,16 @@ function optionalFeature(item, record) {
 }
 
 export function sourceAllowed(item, rules=policy()) {
-  if (!item || item.system?.source?.rules === "2024") return true;
+  // This is the GM's deny-list, not an edition test. Leave unrelated documents
+  // alone on creation and use. Discovery and automation also check the edition.
+  if (!item || revisedDocument(item)) return true;
   const record = catalogue.get(item._stats?.compendiumSource ?? item.flags?.dnd5e?.sourceId ?? item.flags?.core?.sourceId ?? item.uuid);
   const source = item.system?.source;
   if (!record && source?.rules !== "2014" && !item.flags?.[MODULE]?.contentLocale) return true;
   const code = bookCode(source?.book) ?? record?.system.source.book;
+  const original=item._stats?.compendiumSource;
+  if (original?.startsWith("Compendium.dnd5e.") && srdPacks.has(original.split(".").slice(1,3).join(".")) &&
+      !bookAllowed("SRD51",rules)) return false;
   if (code && !bookAllowed(code, rules)) return false;
   const id = item.system?.identifier || record?.system.identifier;
   if (item.type === "feat" && feats.has(id) && (item.flags?.[MODULE]?.featRules ||
@@ -209,15 +268,17 @@ export function sourceAllowed(item, rules=policy()) {
   if (item.type === "spell") {
     const flags = item.flags?.[MODULE];
     const grant = flags?.classSpell;
+    const originId = grant?.origin ? grant.id : flags?.paladinOriginSpell;
+    if (originId && item.actor && !originSpells(item.actor,rules).has(originId)) return false;
     if (grant) {
       if (grant.extra && !optionAllowed(grant.key, "additional-spells", rules)) return false;
       if (item.actor) {
         const owner = item.actor.classes?.[grant.key];
-        if (!owner || owner.system.levels < grant.min || !sourceAllowed(owner, rules)) return false;
+        if (!legacyDocument(owner) || owner.system.levels < grant.min || !sourceAllowed(owner, rules)) return false;
         if (grant.path && !item.actor.itemTypes.subclass?.some(s => s.flags?.[MODULE]?.legacyClass?.path === grant.path
-          && sourceAllowed(s, rules))) return false;
+          && legacyDocument(s) && sourceAllowed(s, rules))) return false;
         if (grant.feature && !item.actor.itemTypes.feat?.some(f => f.flags?.[MODULE]?.legacyClass?.key === grant.key
-          && f.system.identifier === grant.feature && sourceAllowed(f, rules))) return false;
+          && f.system.identifier === grant.feature && legacyDocument(f) && sourceAllowed(f, rules))) return false;
       }
     }
     const parentId = flags?.featSpell?.feat ?? flags?.backgroundSpell?.feat ?? flags?.speciesInnate?.source;
@@ -232,6 +293,7 @@ export function uuidAllowed(uuid, rules=policy()) {
   const item = catalogue.get(uuid);
   if (item) return sourceAllowed({ ...item, uuid }, rules);
   const match = /^Compendium\.(.+)\.(?:Actor|Item)\.([^.]+)$/.exec(uuid);
-  const entry = match && globalThis.game?.packs?.get?.(match[1])?.index?.get?.(match[2]);
-  return !entry || sourceAllowed(entry, rules);
+  const pack = match && globalThis.game?.packs?.get?.(match[1]);
+  const entry = pack?.index?.get?.(match?.[2]);
+  return !revisedPack(pack) && !revisedDocument(entry) && sourceAllowed(entry, rules);
 }
